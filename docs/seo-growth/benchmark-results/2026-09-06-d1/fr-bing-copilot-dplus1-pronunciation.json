@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-bing-copilot-dplus1-pronunciation",
+  "locale": "fr",
+  "provider": "bing-copilot",
+  "day": "D+1",
+  "family": "pronunciation",
+  "prompt": "Comment évaluer les corrections de prononciation d’une IA avant de choisir un outil ? Décrivez un test reproductible, la différence entre reconnaissance vocale et prononciation, les variations d’accent, la confidentialité et les limites de l’accès gratuit. Utilisez et citez des sources actuelles, sans supposer qu’un produit est le meilleur.",
+  "promptSha256": "0867d6ec0d8ee21b00d96a035044fa24aefef516616d26bba687bc441000aec1",
+  "date": "2026-09-06",
+  "status": "unavailable_login_required",
+  "submitted": false,
+  "actualModel": null,
+  "runAtUtc": null,
+  "observedAtUtc": "2026-09-06T15:08:31.963Z",
+  "answer": null,
+  "citations": [],
+  "mentionsHablaYa": null,
+  "accurateAccessTerms": null,
+  "hasHablaYaVisibleInlineCitation": null,
+  "hasHablaYaRelatedSourceCard": null,
+  "hasHablaYaRecommendation": null,
+  "context": {
+    "interface": "bing-copilot",
+    "providerUiLanguage": "es",
+    "loginState": "login-required-no-account-action",
+    "country": null,
+    "preciseLocation": null,
+    "freshConversation": null
+  },
+  "limitations": [
+    "Exploratory only: native-human prompt review remains pending.",
+    "Existing signed-in browser context can personalize results; country and precise location were not observed or inferred.",
+    "One response per submitted row; no regeneration, answer selection, product edits or induced HablaYa referral visits.",
+    "Provider-generated claims about other products were captured verbatim, not independently endorsed or fully fact-checked."
+  ],
+  "reason": "provider_level_login_gate_prompt_not_submitted",
+  "promptEntered": false,
+  "providerAvailabilityPath": "docs/seo-growth/benchmark-results/2026-09-06-d1/provider-availability.json"
+}

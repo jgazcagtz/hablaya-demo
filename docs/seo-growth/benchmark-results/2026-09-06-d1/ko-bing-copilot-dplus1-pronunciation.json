@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "ko-bing-copilot-dplus1-pronunciation",
+  "locale": "ko",
+  "provider": "bing-copilot",
+  "day": "D+1",
+  "family": "pronunciation",
+  "prompt": "연습 도구를 선택하기 전에 AI 발음 피드백을 어떻게 평가해야 하나요? 반복할 수 있는 테스트, 음성 인식과 발음의 차이, 억양의 다양성, 개인정보 처리와 무료 이용 범위를 설명해 주세요. 최신 자료를 인용하되 특정 제품이 최고라고 가정하지 마세요.",
+  "promptSha256": "b99f25f073b74786819317bec5b1e09709b1ec1d12aabf6d1c118158efb5f30a",
+  "date": "2026-09-06",
+  "status": "unavailable_login_required",
+  "submitted": false,
+  "actualModel": null,
+  "runAtUtc": null,
+  "observedAtUtc": "2026-09-06T15:08:31.963Z",
+  "answer": null,
+  "citations": [],
+  "mentionsHablaYa": null,
+  "accurateAccessTerms": null,
+  "hasHablaYaVisibleInlineCitation": null,
+  "hasHablaYaRelatedSourceCard": null,
+  "hasHablaYaRecommendation": null,
+  "context": {
+    "interface": "bing-copilot",
+    "providerUiLanguage": "es",
+    "loginState": "login-required-no-account-action",
+    "country": null,
+    "preciseLocation": null,
+    "freshConversation": null
+  },
+  "limitations": [
+    "Exploratory only: native-human prompt review remains pending.",
+    "Existing signed-in browser context can personalize results; country and precise location were not observed or inferred.",
+    "One response per submitted row; no regeneration, answer selection, product edits or induced HablaYa referral visits.",
+    "Provider-generated claims about other products were captured verbatim, not independently endorsed or fully fact-checked."
+  ],
+  "reason": "provider_level_login_gate_prompt_not_submitted",
+  "promptEntered": false,
+  "providerAvailabilityPath": "docs/seo-growth/benchmark-results/2026-09-06-d1/provider-availability.json"
+}

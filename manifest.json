@@ -1,0 +1,50 @@
+{
+  "name": "HablaYa! · AI Language Tutor",
+  "short_name": "HablaYa!",
+  "description": "HablaYa AI offers adaptive voice, text, pronunciation, vocabulary, story, and game practice in 16 languages.",
+  "start_url": "/app.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#121c1b",
+  "theme_color": "#121c1b",
+  "lang": "es",
+  "dir": "ltr",
+  "categories": ["education", "productivity", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Talk now",
+      "short_name": "Voice",
+      "description": "Open the live voice tutor",
+      "url": "/app.html#talk?mode=voice",
+      "icons": [{ "src": "/icons/icon-192.svg", "sizes": "192x192", "type": "image/svg+xml" }]
+    },
+    {
+      "name": "Continue plan",
+      "short_name": "Today",
+      "description": "Continue your personalized plan",
+      "url": "/app.html#today",
+      "icons": [{ "src": "/icons/icon-192.svg", "sizes": "192x192", "type": "image/svg+xml" }]
+    }
+  ]
+}

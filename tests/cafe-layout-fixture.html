@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Café active conversation layout fixture</title>
+  <link rel="stylesheet" href="/fonts.css">
+  <link rel="stylesheet" href="/icons.css">
+  <link rel="stylesheet" href="/tailwind.min.css">
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/course-v3.css">
+  <link rel="stylesheet" href="/experience.css">
+</head>
+<body class="app-shell tw:min-h-dvh tw:bg-hy-canvas tw:text-hy-text tw:antialiased">
+  <header class="app-topbar tw:sticky tw:top-0 tw:z-40" role="banner">
+    <a href="#today" class="app-brand" aria-label="HablaYa home"><img class="brand-logo-img app-brand-logo" src="/icons/responsive/hablaya-logo-light-256.webp" alt="HablaYa" width="118" height="38"></a>
+    <div class="topbar-actions"><button class="icon-btn" type="button" aria-label="Profile"><i class="fa-solid fa-user" aria-hidden="true"></i></button></div>
+  </header>
+  <nav class="app-sidenav app-sidenav-2026 tw:z-30" aria-label="Primary"><ul></ul></nav>
+  <main id="main" class="app-main tw:min-w-0" tabindex="-1" data-dashboard-refresh="v232" data-active-view="practice">
+    <section class="view" data-view="practice">
+      <!-- Same live conversation structure as app/views/cafe.js chatHTML(). -->
+      <div class="cafe-chat tw:mx-auto tw:w-full tw:max-w-5xl tw:min-w-0">
+        <header class="cafe-chat-head">
+          <button type="button" class="icon-btn" data-act="back" aria-label="Back"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+          <div class="cafe-topic-pill"><i class="fa-solid fa-comments" aria-hidden="true"></i> <span data-bind="topic"></span></div>
+          <div class="cafe-controls">
+            <button type="button" class="icon-btn" data-act="toggle-ambience" aria-pressed="false" title="Background ambience"><i class="fa-solid fa-volume-low" aria-hidden="true"></i></button>
+            <button type="button" class="icon-btn" data-act="toggle-auto" aria-pressed="false" title="Auto-advance"><i class="fa-solid fa-play" aria-hidden="true"></i></button>
+            <span class="cafe-timer" data-bind="timer">03:28</span>
+          </div>
+        </header>
+        <ol class="cafe-transcript" data-slot="transcript" aria-live="polite"></ol>
+        <div class="cafe-status" data-slot="status" hidden></div>
+        <footer class="cafe-foot">
+          <input type="text" class="cafe-input" aria-label="Jump in to the conversation" placeholder="Jump in… (press Enter)" enterkeyhint="send">
+          <button type="button" class="btn btn-ghost-light cafe-record" data-act="record" aria-pressed="false" aria-label="Speak your answer" title="Speak your answer"><i class="fa-solid fa-microphone" aria-hidden="true"></i><span class="sr-only" data-bind="record-label">Speak your answer</span></button>
+          <button type="button" class="btn btn-primary" data-act="send" aria-label="Send message"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
+          <button type="button" class="btn btn-ghost-light" data-act="finish" disabled>Finish &amp; review</button>
+          <small class="cafe-participation muted" data-slot="participation" aria-live="polite">Add two replies to unlock feedback.</small>
+        </footer>
+      </div>
+    </section>
+  </main>
+  <nav class="app-bottombar app-bottombar-2026 tw:z-50" role="navigation" aria-label="Mobile primary" data-nav-layout="converged"></nav>
+  <script type="module">
+    const params = new URLSearchParams(location.search);
+    const language = params.get('lang') === 'ar' ? 'ar' : 'en';
+    const root = document.documentElement;
+    root.lang = language; root.dir = language === 'ar' ? 'rtl' : 'ltr';
+    root.dataset.theme = params.get('theme') || 'light';
+    if (params.get('experience') === 'next') root.dataset.experience = 'next';
+    try {
+      const strings = await (await fetch(`/i18n/${language}.json`)).json();
+      const t = (key) => key.split('.').reduce((value, part) => value?.[part], strings) || key;
+      const navigation = [['today', 'fa-sun', 'nav.todayShort'], ['learn', 'fa-graduation-cap', 'nav.learnShort'], ['talk', 'fa-comments', 'nav.talkShort'], ['practice', 'fa-gamepad', 'nav.practiceShort'], ['you', 'fa-chart-line', 'nav.progress']];
+      for (const [view, icon, label] of navigation) {
+        const link = document.createElement('a'); link.href = `#${view}`; link.dataset.view = view;
+        link.innerHTML = `<i class="fa-solid ${icon}" aria-hidden="true"></i><span></span>`;
+        link.querySelector('span').textContent = t(label);
+        const desktop = link.cloneNode(true); const item = document.createElement('li'); item.append(desktop);
+        document.querySelector('.app-sidenav ul').append(item);
+        link.className = view === 'talk' ? 'bb-fab' : 'bb-tab';
+        if (view === 'talk') link.querySelector('span').className = 'bb-fab-label';
+        document.querySelector('.app-bottombar').append(link);
+      }
+      document.querySelector('[data-bind="topic"]').textContent = params.get('topic') === 'long'
+        ? (language === 'ar' ? 'موضوع'.repeat(16) : 'LongTopic'.repeat(9).slice(0, 80)) : t('cafe.topic.weekend_plans');
+      const input = document.querySelector('.cafe-input');
+      input.placeholder = t('cafe.inputPlaceholder'); input.setAttribute('aria-label', t('cafe.inputPlaceholder'));
+      document.querySelector('[data-act="send"]').setAttribute('aria-label', t('cafe.send'));
+      document.querySelector('[data-act="finish"]').textContent = t('cafe.finish');
+      document.querySelector('[data-slot="participation"]').textContent = t('cafe.needTwoTurns');
+      const statusKind = params.get('status');
+      const status = document.querySelector('.cafe-status');
+      if (statusKind === 'loading' || statusKind === 'error') {
+        status.hidden = false;
+        const waiting = statusKind === 'loading';
+        input.disabled = waiting;
+        document.querySelector('[data-act="send"]').disabled = waiting;
+        document.querySelector('[data-act="record"]').disabled = waiting;
+        if (waiting) {
+          // Matches cafe.js renderStatus() loading markup and disabled controls.
+          document.querySelector('[data-act="send"]').setAttribute('aria-busy', 'true');
+          status.innerHTML = '<div class="cafe-loading glass" role="status" aria-live="polite"><i class="fa-solid fa-mug-hot" aria-hidden="true"></i><span></span></div>';
+          status.querySelector('span').textContent = t('cafe.loading');
+        } else {
+          // Matches createErrorState({ variant: 'centered', onRetry }) used
+          // by cafe.js; this fixture performs no provider or authentication work.
+          status.innerHTML = '<div class="error-state error-state-centered glass" role="alert"><span class="error-state-icon" aria-hidden="true"><i class="fa-solid fa-circle-exclamation"></i></span><div class="error-state-body"><strong class="error-state-title"></strong><p class="error-state-msg"></p></div><button type="button" class="btn btn-ghost btn-sm error-state-retry"><i class="fa-solid fa-rotate-right" aria-hidden="true"></i><span></span></button></div>';
+          status.querySelector('.error-state-title').textContent = t('cafe.errorTitle');
+          status.querySelector('.error-state-msg').textContent = t('cafe.error');
+          status.querySelector('.error-state-retry span').textContent = t('common.retry');
+          status.querySelector('.error-state-retry').addEventListener('click', () => { root.dataset.fixtureRetried = 'true'; });
+        }
+      }
+      const transcript = document.querySelector('.cafe-transcript');
+      for (let index = 0; index < 28; index++) {
+        const user = index % 3 === 2;
+        const line = document.createElement('li'); line.className = `cafe-line cafe-line-${user ? 'user' : 'sophia'}`; line.dataset.i = index;
+        const name = document.createElement('strong'); name.className = 'cafe-name'; name.textContent = user ? t('common.you') : 'Sophia';
+        const text = document.createElement(user ? 'span' : 'button'); text.className = 'cafe-text';
+        if (!user) { text.type = 'button'; text.dataset.act = 'replay-line'; text.title = t('cafe.replay'); }
+        text.textContent = language === 'ar' ? 'لنتحدث عن خطط عطلة نهاية الأسبوع. ماذا تحب أن تفعل مع أصدقائك؟' : 'Let’s talk about our weekend plans. What do you enjoy doing with your friends?';
+        line.append(name, text); transcript.append(line);
+      }
+      await document.fonts.ready;
+      if (params.get('text') === '200') {
+        // Text-only enlargement: capture sizes before applying any changes,
+        // including pixel-sized copy, without compounding inherited sizes.
+        const sizes = Array.from(document.body.querySelectorAll('*')).filter((element) =>
+          element.matches('input, textarea') || Array.from(element.childNodes).some((node) => node.nodeType === Node.TEXT_NODE && node.textContent.trim())
+        ).map((element) => [element, parseFloat(getComputedStyle(element).fontSize)]);
+        sizes.forEach(([element, size]) => { element.style.fontSize = `${size * 2}px`; });
+      }
+      transcript.scrollTop = transcript.scrollHeight;
+      document.querySelector('[data-act="send"]').addEventListener('click', () => { root.dataset.fixtureSent = 'true'; });
+      root.dataset.fixtureReady = 'true';
+    } catch (error) { root.dataset.fixtureError = error.message; }
+  </script>
+</body>
+</html>

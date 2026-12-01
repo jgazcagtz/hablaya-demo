@@ -1,0 +1,63 @@
+(function () {
+  function installThemeController() {
+    if (window.HablaTheme) return window.HablaTheme;
+    var media = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+    var valid = { system: true, light: true, dark: true };
+    function normalize(preference) { return valid[preference] ? preference : 'system'; }
+    function readPreference() {
+      try {
+        var saved = localStorage.getItem('habla.themePreference');
+        if (valid[saved]) return saved;
+        var legacy = localStorage.getItem('habla.theme') || localStorage.getItem('theme') || localStorage.getItem('admin.theme');
+        return legacy === 'light' || legacy === 'dark' ? legacy : 'system';
+      } catch (_) { return 'system'; }
+    }
+    function resolve(preference) {
+      var normalized = normalize(preference);
+      return normalized === 'system' ? (media && media.matches ? 'dark' : 'light') : normalized;
+    }
+    function syncChrome(resolvedTheme) {
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute('content', resolvedTheme === 'dark' ? '#0f172a' : '#f8fafc');
+    }
+    function apply(preference, options) {
+      var opts = options || {};
+      var normalized = normalize(preference);
+      var resolvedTheme = resolve(normalized);
+      document.documentElement.setAttribute('data-theme-preference', normalized);
+      document.documentElement.setAttribute('data-theme', resolvedTheme);
+      try {
+        if (opts.persistPreference !== false) localStorage.setItem('habla.themePreference', normalized);
+        localStorage.setItem('habla.theme', resolvedTheme);
+        localStorage.setItem('theme', resolvedTheme);
+        localStorage.setItem('admin.theme', resolvedTheme);
+      } catch (_) {}
+      syncChrome(resolvedTheme);
+      var detail = { preference: normalized, resolvedTheme: resolvedTheme };
+      if (opts.emit) window.dispatchEvent(new CustomEvent('habla:theme-change', { detail: detail }));
+      return detail;
+    }
+    function cycle() {
+      var current = readPreference();
+      return current === 'system' ? 'light' : (current === 'light' ? 'dark' : 'system');
+    }
+    var controller = { readPreference: readPreference, resolve: resolve, apply: apply, cycle: cycle };
+    if (media) {
+      var onSystemChange = function () {
+        if (readPreference() === 'system') apply('system', { persistPreference: false, emit: true });
+      };
+      if (media.addEventListener) media.addEventListener('change', onSystemChange);
+      else if (media.addListener) media.addListener(onSystemChange);
+    }
+    window.HablaTheme = controller;
+    return controller;
+  }
+
+  try {
+    var themeController = installThemeController();
+    themeController.apply(themeController.readPreference(), { emit: false });
+    document.addEventListener('DOMContentLoaded', function () {
+      themeController.apply(themeController.readPreference(), { persistPreference: false, emit: false });
+    }, { once: true });
+  } catch (_) {}
+}());

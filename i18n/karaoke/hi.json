@@ -1,0 +1,75 @@
+{
+  "language": "hi",
+  "items": [
+    {
+      "id": "hi-tw-1",
+      "category": "tongue_twister",
+      "text": "कच्चा पापड़, पक्का पापड़।",
+      "translation": "Raw wafer, cooked wafer.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "hi-tw-2",
+      "category": "tongue_twister",
+      "text": "चंदू के चाचा ने चंदू की चाची को चाँदनी चौक में चटनी चटाई।",
+      "translation": "Chandu's uncle gave Chandu's aunt chutney in Chandni Chowk.",
+      "difficulty": "B2"
+    },
+    {
+      "id": "hi-phrase-1",
+      "category": "phrase",
+      "text": "मुझे टिकट खरीदना है।",
+      "translation": "I need to buy a ticket.",
+      "difficulty": "A1"
+    },
+    {
+      "id": "hi-phrase-2",
+      "category": "phrase",
+      "text": "कृपया धीरे बोलिए।",
+      "translation": "Please speak slowly.",
+      "difficulty": "A1"
+    },
+    {
+      "id": "hi-phrase-3",
+      "category": "phrase",
+      "text": "यह खाना बहुत स्वादिष्ट है।",
+      "translation": "This food is very tasty.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "hi-phrase-4",
+      "category": "phrase",
+      "text": "मैं हर दिन हिंदी का अभ्यास करता हूँ।",
+      "translation": "I practice Hindi every day.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "hi-phrase-5",
+      "category": "phrase",
+      "text": "आपसे मिलकर खुशी हुई।",
+      "translation": "Nice to meet you.",
+      "difficulty": "A1"
+    },
+    {
+      "id": "hi-phrase-6",
+      "category": "phrase",
+      "text": "कल मौसम कैसा रहेगा?",
+      "translation": "What will the weather be like tomorrow?",
+      "difficulty": "B1"
+    },
+    {
+      "id": "hi-phrase-7",
+      "category": "phrase",
+      "text": "मुझे अपने उच्चारण पर काम करना है।",
+      "translation": "I need to work on my pronunciation.",
+      "difficulty": "B1"
+    },
+    {
+      "id": "hi-phrase-8",
+      "category": "phrase",
+      "text": "क्या आप इसे दोबारा समझा सकते हैं?",
+      "translation": "Can you explain this again?",
+      "difficulty": "B1"
+    }
+  ]
+}

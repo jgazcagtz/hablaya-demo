@@ -1,0 +1,82 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>face-anchor calibration harness</title>
+<body>
+<pre id="log">starting…</pre>
+<script type="module">
+import * as faceapi from '/node_modules/@vladmandic/face-api/dist/face-api.esm.js';
+
+const log = (msg) => { document.getElementById('log').textContent += `\n${msg}`; };
+const IMAGE_SIZE = 1024; // source portraits are square 1024²
+
+async function anchorsFor(persona) {
+  const img = await faceapi.fetchImage(`/characters/${persona}.webp`);
+  const det = await faceapi
+    .detectSingleFace(img, new faceapi.TinyFaceDetectorOptions({ inputSize: 512, scoreThreshold: 0.25 }))
+    .withFaceLandmarks();
+  if (!det) return null;
+  const pts = det.landmarks.positions; // 68 points, image pixels
+  const mean = (list) => ({
+    x: list.reduce((s, p) => s + p.x, 0) / list.length,
+    y: list.reduce((s, p) => s + p.y, 0) / list.length,
+  });
+  const dist = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
+  // dlib-68 indices: 36–41 image-left eye, 42–47 image-right eye,
+  // 48 + 54 mouth corners, 48–67 outer+inner lips.
+  const eyeL = mean(pts.slice(36, 42));
+  const eyeR = mean(pts.slice(42, 48));
+  const eyeHeight = (list) => {
+    const ys = list.map((p) => p.y);
+    return (Math.max(...ys) - Math.min(...ys)) / 2;
+  };
+  const eyeRadius = Math.max(eyeHeight(pts.slice(36, 42)), eyeHeight(pts.slice(42, 48))) * 0.85;
+  const mouth = mean(pts.slice(48, 68));
+  return {
+    score: Number(det.detection.score.toFixed(3)),
+    box: det.detection.box,
+    mouthCx: mouth.x / IMAGE_SIZE,
+    mouthCy: mouth.y / IMAGE_SIZE,
+    mouthW: dist(pts[48], pts[54]) / 2 / IMAGE_SIZE,
+    leftEyeCx: eyeL.x / IMAGE_SIZE,
+    leftEyeCy: eyeL.y / IMAGE_SIZE,
+    rightEyeCx: eyeR.x / IMAGE_SIZE,
+    rightEyeCy: eyeR.y / IMAGE_SIZE,
+    eyeR: eyeRadius / IMAGE_SIZE,
+    // Full 68-point landmark set, normalized 0..1 — consumed by
+    // export-warp-mesh.mjs to build the per-persona warp mesh in
+    // characters/anchors/. The legacy 7-value fields above stay for
+    // cross-checking against app/lib/faceAnchors.js.
+    points: pts.map((p) => [
+      Number((p.x / IMAGE_SIZE).toFixed(4)),
+      Number((p.y / IMAGE_SIZE).toFixed(4)),
+    ]),
+  };
+}
+
+try {
+  window.__faceapi = faceapi;
+  try {
+    await faceapi.tf.setBackend('webgl');
+    await faceapi.tf.ready();
+  } catch {
+    // Headless / software-rendering browsers: fall back to the CPU backend —
+    // slower but identical results for a one-shot calibration.
+    await faceapi.tf.setBackend('cpu');
+    await faceapi.tf.ready();
+  }
+  log(`backend: ${faceapi.tf.getBackend()}`);
+  await faceapi.nets.tinyFaceDetector.loadFromUri('/output/face-models');
+  await faceapi.nets.faceLandmark68Net.loadFromUri('/output/face-models');
+  log('models loaded');
+  const results = {};
+  for (const persona of ['sophia', 'marco', 'yuki', 'lucas', 'nina']) {
+    results[persona] = await anchorsFor(persona);
+    log(`${persona}: ${results[persona] ? `score ${results[persona].score}` : 'NO FACE DETECTED'}`);
+  }
+  window.__RESULTS = results;
+  log('DONE');
+} catch (err) {
+  window.__RESULTS = { error: String(err && err.message || err) };
+  log(`ERROR ${err}`);
+}
+</script>

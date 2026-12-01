@@ -1,0 +1,68 @@
+{
+  "case": "Final fresh email signup availability and acknowledged queue retention across full reload",
+  "status": "passed",
+  "clientBuildId": "build-7a6b19ff6857",
+  "observedBootAsset": "/assets/app/boot-5TD6RSZL.js",
+  "startedAtUtc": "2026-09-06T00:44:17Z",
+  "completedAtUtc": "2026-09-06T00:46:33.156Z",
+  "environment": {
+    "origin": "http://127.0.0.1:4310",
+    "firebaseProject": "demo-hablaya-seo",
+    "identity": "Fresh synthetic example.test identity; account identifiers omitted",
+    "evidenceType": "Isolated desktop Chromium, actual final built client, local API handlers and Firebase emulators",
+    "productionFirebaseWrites": false,
+    "realGoogleLogin": false,
+    "browserClosedAfterEvidence": true
+  },
+  "journey": [
+    "Opened the actual generated /blog/en/best-free-ai-language-tutor/ page in a fresh isolated browser.",
+    "Clicked its visible Start free header link: /index.html?entry=onboarding&lang=en#signup. This general article CTA intentionally carries reading locale only and does not infer a target language.",
+    "Submitted a new synthetic email identity through the visible signup form.",
+    "Reached English onboarding at /app.html#onboarding?lang=en.",
+    "Read only the dedicated acquisition context and retry-marker presence, then captured an independent anonymous server receipt baseline.",
+    "Fully reloaded the app, waited for English onboarding to hydrate, repeated the same bounded browser and server checks, and closed the browser."
+  ],
+  "beforeReload": {
+    "observedAtUtc": "2026-09-06T00:45:12.587Z",
+    "locale": "en",
+    "acquisitionContextPresent": true,
+    "acquisitionContextWithinSlidingLifetime": true,
+    "landingPath": "/blog/en/best-free-ai-language-tutor/",
+    "pendingSignupMarkerPresent": false,
+    "pendingAvailabilityMarkerPresent": false,
+    "postSigninResponseStatus": 200,
+    "trackResponseStatuses": [200, 200],
+    "observed409Count": 0,
+    "googleAnalyticsCollectResourceCount": 0
+  },
+  "afterReload": {
+    "observedAtUtc": "2026-09-06T00:46:17.571Z",
+    "locale": "en",
+    "acquisitionContextPresent": true,
+    "acquisitionContextWithinSlidingLifetime": true,
+    "landingPath": "/blog/en/best-free-ai-language-tutor/",
+    "pendingSignupMarkerPresent": false,
+    "pendingAvailabilityMarkerPresent": false,
+    "trackResponseStatuses": [200],
+    "postSigninRetriedAfterAcknowledgment": false,
+    "observed409Count": 0,
+    "googleAnalyticsCollectResourceCount": 0
+  },
+  "independentServerProof": {
+    "beforeArtifact": "output/seo-growth-final-availability-before.json",
+    "afterArtifact": "output/seo-growth-final-availability-after.json",
+    "availability": "available",
+    "availabilitySchemaValid": true,
+    "availabilityRecordedWithin30MinutesOfAuth": true,
+    "signupAcknowledgmentPresent": true,
+    "signupReceiptCount": 1,
+    "originalSignupClockUnchanged": true,
+    "originalAvailabilityClockUnchanged": true
+  },
+  "limits": [
+    "This verifies the final local artifact and demo receipts, not deployed production behavior, a real user cohort or the 95 percent healthy-day persistence target.",
+    "The browser's DNT and GPC flags were false; denial and inaccessible-storage cases are covered by focused privacy regressions rather than this permitted-session browser case.",
+    "Practice was intentionally not repeated because the final corrections changed acquisition availability and duplicate acknowledgment only. The separate EN and KO full practice journeys identify their exact preceding build-8a1edeb55256.",
+    "No synthetic acquisition context, auth state or success event was injected. No auth token, account identifier or transcript is stored in this artifact."
+  ]
+}

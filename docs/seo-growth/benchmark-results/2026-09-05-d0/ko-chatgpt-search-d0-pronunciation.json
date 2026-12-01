@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "ko-chatgpt-search-d0-pronunciation",
+  "locale": "ko",
+  "provider": "chatgpt-search",
+  "day": "D0",
+  "family": "pronunciation",
+  "prompt": "연습 도구를 선택하기 전에 AI 발음 피드백을 어떻게 평가해야 하나요? 반복할 수 있는 테스트, 음성 인식과 발음의 차이, 억양의 다양성, 개인정보 처리와 무료 이용 범위를 설명해 주세요. 최신 자료를 인용하되 특정 제품이 최고라고 가정하지 마세요.",
+  "status": "blocked_browser_connection",
+  "submitted": false,
+  "runAtUtc": null,
+  "runTimestampMeaning": null,
+  "availabilityCheckedOn": "2026-09-05",
+  "actualModel": null,
+  "productMode": null,
+  "loginState": "signed_in_existing_session",
+  "countryContext": {
+    "country": null,
+    "evidence": "Unknown; not inferred from account or device."
+  },
+  "promptReviewStatus": "exploratory-pending-native-human-review",
+  "answer": null,
+  "rawResponse": null,
+  "rawResponseFormat": null,
+  "citations": [],
+  "citationUrlFidelity": null,
+  "citationCaptureComplete": false,
+  "mentionsHablaYa": null,
+  "accurateAccessTerms": null,
+  "accessTermsAssessment": null,
+  "availabilityReason": "The browser repeatedly failed to attach or resolve DOM nodes, including after session resets and one 60-second recovery attempt. This prompt was not submitted; no response or mention result exists.",
+  "retryPolicy": "One planned answer per fresh chat; no regeneration, no branded follow-up, no citation-click visits."
+}

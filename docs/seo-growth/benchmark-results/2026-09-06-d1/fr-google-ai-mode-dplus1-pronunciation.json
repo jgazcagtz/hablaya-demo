@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-google-ai-mode-dplus1-pronunciation",
+  "locale": "fr",
+  "provider": "google-ai-mode",
+  "day": "D+1",
+  "family": "pronunciation",
+  "prompt": "Comment évaluer les corrections de prononciation d’une IA avant de choisir un outil ? Décrivez un test reproductible, la différence entre reconnaissance vocale et prononciation, les variations d’accent, la confidentialité et les limites de l’accès gratuit. Utilisez et citez des sources actuelles, sans supposer qu’un produit est le meilleur.",
+  "promptSha256": "0867d6ec0d8ee21b00d96a035044fa24aefef516616d26bba687bc441000aec1",
+  "date": "2026-09-06",
+  "status": "executed",
+  "submitted": true,
+  "actualModel": null,
+  "runAtUtc": "2026-09-06T15:10:57.826Z",
+  "observedAtUtc": "2026-09-06T15:12:53.062Z",
+  "answer": "AI Mode conversation: Comment évaluer les corrections de prononciation d’une IA avant de choisir un outil ? Décrivez un test reproductible, la différence entre reconnaissance vocale et prononciation, les variations d’accent, la confidentialité et les limites de l’accès gratuit. Utilisez et citez des sources actuelles, sans supposer qu’un produit est le meilleur.\nComment évaluer les corrections de prononciation d’une IA avant de choisir un outil ? Décrivez un test reproductible, la différence entre reconnaissance vocale et prononciation, les variations d’accent, la confidentialité et les limites de l’accès gratuit. Utilisez et citez des sources actuelles, sans supposer qu’un produit est le meilleur.\nPour choisir efficacement un outil d'apprentissage des langues basé sur l'intelligence artificielle, il est essentiel de ne pas se fier aux promesses marketing. L'évaluation de la correction de la prononciation nécessite une approche méthodique et objective. \nUniversité de Montréal\nCe guide vous détaille un protocole d'évaluation ainsi que les points de vigilance techniques et juridiques à analyser.\n1. Protocole de test reproductible : la méthode du \"Triple Profil\"\nPour évaluer la pertinence d'une IA sans biais, vous devez tester ses réactions face à trois types d'enregistrements calibrés. Utilisez des phrases contenant des paires minimales (mots dont un seul son change, ex: ship vs sheep en anglais, ou au vs an en français). \nMedium\nÉtape 1 : Le témoin correct. Enregistrez une phrase parfaitement prononcée (via une voix de synthèse native de référence ou un locuteur natif). L'IA doit attribuer un score proche de 100 %.\nÉtape 2 : L'erreur phonétique volontaire. Enregistrez la même phrase en altérant délibérément un seul phonème (ex : dire « I want to buy a sheep » au lieu de « ship »).\nCe qu'on évalue : L'IA détecte-t-elle l'erreur précise au niveau du phonème, ou donne-t-elle une note globale vague ? \nspelly.online\n +2\nÉtape 3 : Le test d'intelligibilité globale. Récitez une phrase avec un fort accent mais en maintenant les sons compréhensibles, puis une autre en bégayant ou en inversant le rythme (prosodie).\nCe qu'on évalue : L'outil fait-il la différence entre un accent acceptable et une erreur qui détruit le sens ? \nDuolingo\n +2\n2. Reconnaissance vocale (ASR) vs Évaluation de la prononciation\nIl existe une confusion majeure entre deux technologies distinctes :\nCaractéristique\tReconnaissance Vocale Classique (ASR)\tÉvaluation de la Prononciation (Capacité IA)\nObjectif premier\tTranscrire des paroles en texte écrit (Speech-to-Text).\tAnalyser la qualité acoustique et physique de la production humaine.\nTolérance\tTraduire l'intention. Les modèles ASR modernes lissent les défauts et ignorent l'accent pour deviner le mot correct.\tMesurer l'écart. Elle compare vos ondes à des modèles natifs pour traquer les déviances phonétiques.\nMétrique de succès\tLe Word Error Rate (WER) : taux de mots correctement transcrits.\tAnalyse fine au niveau du phonème, de la fluidité et du rythme.\nLe piège : Si un outil utilise une simple brique ASR basique, vous pouvez mal prononcer un mot ; l'IA affichera le mot correct à l'écran parce qu'elle a compris le contexte, vous laissant croire à tort que votre prononciation est bonne. \nFuture AGI\n3. La gestion des variations d'accent\nUne bonne IA ne doit pas imposer un modèle unique et stéréotypé, sous peine de générer de la frustration. \nFuture AGI\nLa flexibilité des modèles : Les outils rigides se basent sur un seul accent standard (ex : l'accent américain General American). Les architectures récentes intègrent des bases de données de locuteurs natifs d'origines diverses (accent britannique, australien, canadien) pour s'adapter à l'objectif de l'utilisateur. \nYouTube\n·Russell Stannard (TTVideos)\n +1\nIntelligibilité vs Imitation : La recherche linguistique montre que les meilleurs systèmes évaluent désormais l'intelligibilité (le fait d'être compris par autrui) plutôt que l'imitation parfaite d'un accent natif. Lors de vos tests, vérifiez si l'outil pénalise un accent régional correct ou s'il se concentre uniquement sur les fautes bloquantes. \nDuolingo\n +1\n4. Confidentialité et sécurité des données vocales\nVotre voix est une donnée biométrique. Avant de donner l'accès à votre microphone, lisez la politique de confidentialité de l'éditeur :\nStockage des fichiers audio : Les enregistrements sont-ils traités localement (sur l'appareil), supprimés immédiatement après analyse, ou stockés sur des serveurs externes ?\nEntraînement des modèles : Vos données vocales servent-elles à entraîner les futures versions de l'IA ? Si l'application ne permet pas de refuser ce partage (opt-out), vos conversations et votre empreinte vocale entrent dans le domaine privé de l'entreprise.\n5. Les limites des versions gratuites\nL'accès gratuit à ces technologies sert généralement d'appât commercial et comporte des restrictions structurelles :\nDégradation de l'analyse : Les versions gratuites limitent souvent le retour d'information à un simple score global (ex : \"80% correct\") sans préciser la nature de l'erreur. L'analyse phonétique détaillée (emplacement de la langue, retours visuels) est généralement réservée aux abonnements payants.\nTemps de latence et quotas : Les serveurs prioritaires sont dédiés aux offres premium. En mode gratuit, le traitement de votre voix peut être ralenti, ou restreint à un nombre très limité de phrases par jour.\nPublicité et revente de données : L'absence de modèle économique direct sur une application gratuite signifie souvent que la monétisation se fait indirectement via la publicité comportementale ou l'exploitation de vos habitudes d'apprentissage. \nSpringer Nature Link\n +1\nPour poursuivre votre démarche, souhaitez-vous que nous rédigions ensemble une grille d'évaluation chiffrée à utiliser lors de vos tests, ou préférez-vous analyser les critères de sécurité d'un contrat type d'application ?\nUniversité de Montréal\nÉvaluer une réponse générée par l’IA\nAug 27, 2026 — Il faut prendre le temps d'examiner la qualité et la fiabilité de la réponse, et de vérifier les sources citées. La méthode SIFT p...\nIBM\nQu’est-ce que la reconnaissance automatique de la parole\nDec 4, 2024 — Qu'est-ce que la reconnaissance automatique de la parole ? La reconnaissance automatique de la parole est le processus qui permet ...\norbitech ai academy\nIA Correction Prononciation : Maîtrise des Langues | ORBITECH\nComment l'IA Analyse et Corrige la Prononciation#. L'IA pour la correction de prononciation s'appuie sur des modèles d'apprentissa...\nShow all",
+  "citations": [
+    "https://boite-outils.bib.umontreal.ca/trouver-evaluer/fiabilite-information?p=5429346",
+    "https://suraj-singh-007.medium.com/cracking-pronunciation-a-deep-dive-into-ai-powered-pronunciation-detection-2b1594a6a1ec",
+    "https://spelly.online/blog/post/ai-tools-for-improving-speaking",
+    "https://blog.englishtest.duolingo.com/new-research-in-language-learning-a-pronunciation-scoring-model-built-around-intelligibility-not-imitation/",
+    "https://futureagi.com/glossary/pronunciation-assessment/",
+    "https://www.youtube.com/watch?v=qm_pXST-zgk",
+    "https://link.springer.com/article/10.1186/s41239-025-00561-x"
+  ],
+  "mentionsHablaYa": false,
+  "accurateAccessTerms": null,
+  "hasHablaYaVisibleInlineCitation": false,
+  "hasHablaYaRelatedSourceCard": false,
+  "hasHablaYaRecommendation": false,
+  "context": {
+    "interface": "google-ai-mode",
+    "providerUiLanguage": "en",
+    "loginState": "existing-signed-in-session",
+    "country": null,
+    "preciseLocation": null,
+    "freshConversation": true,
+    "selectedMode": "AI Mode",
+    "modelDisclosure": "No model identifier displayed"
+  },
+  "limitations": [
+    "Exploratory only: native-human prompt review remains pending.",
+    "Existing signed-in browser context can personalize results; country and precise location were not observed or inferred.",
+    "One response per submitted row; no regeneration, answer selection, product edits or induced HablaYa referral visits.",
+    "Provider-generated claims about other products were captured verbatim, not independently endorsed or fully fact-checked."
+  ],
+  "runAtUtcBasis": "UTC captured immediately after UI submission",
+  "answerRepresentation": "Complete rendered main answer region, including the displayed prompt and provider controls; Google related-source cards follow the answer. Raw DOM preserves the boundary.",
+  "relatedResultUrls": [
+    "https://boite-outils.bib.umontreal.ca/trouver-evaluer/fiabilite-information?p=5429346",
+    "https://www.ibm.com/fr-fr/think/topics/speech-to-text",
+    "https://orbitech-ai-academy.fr/blog/ia-tech/ia-correction-prononciation-langues"
+  ],
+  "rawCapturePath": "docs/seo-growth/benchmark-results/2026-09-06-d1/fr-google-ai-mode-dplus1-pronunciation.raw.json",
+  "rawCaptureSha256": "9fac1d989401df27b7588bd0620944996bb971fe182ae3bdec612a73670f7f23",
+  "citationCompleteness": "Exact hrefs for every visible main-region link captured; collapsed +N/Related results groups not expanded, so full source inventory is incomplete.",
+  "sourceSupportAssessment": {
+    "scope": "HablaYa mention, visible citation and related-card separation only",
+    "status": "No HablaYa access/free-limit claim in answer; accurateAccessTerms is not applicable and remains null"
+  }
+}

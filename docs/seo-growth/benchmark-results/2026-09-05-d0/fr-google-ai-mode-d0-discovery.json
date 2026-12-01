@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-google-ai-mode-d0-discovery",
+  "locale": "fr",
+  "provider": "google-ai-mode",
+  "day": "D0",
+  "family": "discovery",
+  "prompt": "Quels outils gratuits dans un navigateur peuvent m’aider à pratiquer la conversation dans une langue ? Vérifiez les limites d’accès actuelles, le contrôle de l’apprenant, les corrections et la confidentialité. Précisez à qui chaque option convient et citez vos sources, sans supposer qu’un outil est le meilleur.",
+  "status": "blocked_browser_connection",
+  "submitted": false,
+  "runAtUtc": null,
+  "runTimestampMeaning": null,
+  "availabilityCheckedOn": "2026-09-05",
+  "actualModel": null,
+  "productMode": null,
+  "loginState": "unknown",
+  "countryContext": {
+    "country": null,
+    "evidence": "Unknown; not inferred from account or device."
+  },
+  "promptReviewStatus": "exploratory-pending-native-human-review",
+  "answer": null,
+  "rawResponse": null,
+  "rawResponseFormat": null,
+  "citations": [],
+  "citationUrlFidelity": null,
+  "citationCaptureComplete": false,
+  "mentionsHablaYa": null,
+  "accurateAccessTerms": null,
+  "accessTermsAssessment": null,
+  "availabilityReason": "The browser repeatedly failed to attach or resolve DOM nodes, including after session resets and one 60-second recovery attempt. This prompt was not submitted; no response or mention result exists.",
+  "retryPolicy": "One planned answer per fresh chat; no regeneration, no branded follow-up, no citation-click visits."
+}

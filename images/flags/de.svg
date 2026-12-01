@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 48" role="img" aria-label="German flag">
+  <rect width="72" height="16" fill="#000"/>
+  <rect width="72" height="16" y="16" fill="#dd0000"/>
+  <rect width="72" height="16" y="32" fill="#ffce00"/>
+</svg>

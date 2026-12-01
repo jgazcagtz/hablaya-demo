@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "en-google-ai-mode-dplus1-discovery",
+  "locale": "en",
+  "provider": "google-ai-mode",
+  "day": "D+1",
+  "family": "discovery",
+  "prompt": "Which free browser-based tools can help me practise speaking a language? Check current official access limits, learner control, feedback, privacy and limitations. Explain who each option fits and cite sources. Do not assume any product is best.",
+  "promptSha256": "2361f531427e9617ed5e35799606f7d78e77c29180d0f232decf1d3c4b73ad39",
+  "date": "2026-09-06",
+  "status": "executed",
+  "submitted": true,
+  "actualModel": null,
+  "runAtUtc": "2026-09-06T15:08:31.963Z",
+  "observedAtUtc": "2026-09-06T15:12:49.024Z",
+  "answer": "AI Mode conversation: Which free browser-based tools can help me practise speaking a language? Check current official access limits, learner control, feedback, privacy and limitations. Explain who each option fits and cite sources. Do not assume any product is best.\nWhich free browser-based tools can help me practise speaking a language? Check current official access limits, learner control, feedback, privacy and limitations. Explain who each option fits and cite sources. Do not assume any product is best.\nFinding the right tool to practice speaking a language depends on whether you need open-ended conversation, guided real-life roleplays, or structured proficiency assessments. As of 2026, several prominent free browser-based platforms offer distinct methods for verbal practice without requiring an app installation. The most notable options include Gliglish, LinguaLive, Speak & Improve, and SmallTalk2Me. No single product is universally superior; each carries specific access ceilings, feedback loops, and privacy constraints. \nYouTube\n·Speak English with Shivangi\n +6\nDirect Comparison of Free Browser-Based Speaking Tools\nPlatform\tCore Language Focus\tFree Daily Access Limit\tPrimary Feedback Type\nGliglish\tDozens of languages\t10 minutes or 50 messages\tVisible grammar corrections and text transcripts\nLinguaLive\t7 major languages\t10 minutes\tLive, mid-conversation verbal grammar corrections\nSpeak & Improve\tEnglish only\tTask-based (no time cap)\tInstant CEFR grade (A1–C2) per task\nSmallTalk2Me\tEnglish only\t15-minute test & limited tasks\tDetailed breakdown of fluency, vocabulary, and grammar\nGliglish\nOfficial Access Limits: The free plan allows 10 minutes per day or up to 50 messages. It operates on a recurring daily reset rather than a trial period. However, free users face restricted access during peak usage hours. \nISSEN\nLearner Control: High control over settings. You can adjust the AI speech speed, select specific regional accents (e.g., UK vs. US English), and toggle between an open \"Teacher Mode\" and structured roleplay scenarios like ordering food or job interviews. \nISSEN\nFeedback: Provides instant grammar corrections and complete written transcripts alongside the audio. Reviewers from SpeakShark note that advanced pronunciation drilling sits behind their paid plan. \nISSEN\nPrivacy & Limitations: No sign-up or account creation is mandatory to start practicing. A primary limitation documented by ISSEN is the complete lack of cross-session memory; the AI forgets prior conversations and user history once the browser tab is closed. \nGliglish\n +1\nWho it fits: Best for independent, multilingual learners looking for quick, low-friction conversational drills without creating an online account. \nISSEN\nLinguaLive\nOfficial Access Limits: Genuinely free for 10 minutes of live audio conversation per day. It requires an email signup but does not ask for a credit card to access the free tier.\nLearner Control: Driven by Google Gemini Live, allowing sub-second audio response latency. The conversation is fluid and unscripted, letting the user talk casually about any topic.\nFeedback: The AI tutor interrupts gently or replies mid-conversation to verbally correct grammar and pronunciation mistakes in real time.\nPrivacy & Limitations: Adheres to standard data tracking for account maintenance. The free tier does not natively include pre-built scenarios or deep progress analytics, and it only supports 7 core languages (Spanish, French, German, Italian, Japanese, Korean, and English).\nWho it fits: Ideal for intermediate to advanced speakers who want highly realistic, fast back-and-forth verbal dialogue to conquer speaking anxiety. \nLinguaLive\n +4\nSpeak & Improve (by Cambridge English)\nOfficial Access Limits: This is an ongoing, fully free research project funded by the University of Cambridge. There are no explicit daily minute caps; instead, access is organized around completing specific speaking modules.\nLearner Control: Low conversational flexibility. You do not chat freely with the bot (named Sandy). Instead, you respond to structured prompts across distinct proficiency tasks, such as reading text aloud, summarizing topics, or making balanced arguments.\nFeedback: Highly objective. The platform analyzes sentence structure, pronunciation, vocabulary richness, and fluency to issue an official CEFR alignment grade from A1 to C2.\nPrivacy & Limitations: Your recorded audio data is explicitly added to the Cambridge Speak & Improve Corpus to help train educational linguistic models. It is restricted strictly to English.\nWho it fits: Perfect for test-takers preparing for exams (like IELTS or Cambridge benchmarks) who need a rigorous, non-judgmental evaluation of their speech metrics. \nCambridge University Press & Assessment\n +2\nSmallTalk2Me\nOfficial Access Limits: Free tier users receive access to a standalone 15-minute speaking proficiency test alongside limited daily practice modules. Extended IELTS simulators and unlimited open practice require a premium upgrade.\nLearner Control: Functions primarily as an assessment engine rather than an interactive chat partner. Learners control which track they evaluate against—such as English for Work, everyday conversation, or job interview prep.\nFeedback: Generates an immediate, comprehensive report mapping out a CEFR score, specific grammatical errors, vocabulary depth, and patterns in your speaking speed or hesitation.\nPrivacy & Limitations: Requires account creation via Google or email. According to data evaluated by ResearchGate, it cannot replicate the organic unpredictability of real-life human conversation because it relies heavily on evaluating recorded answers to static prompts. It only supports English.\nWho it fits: Tailored for job applicants and working professionals needing a benchmark of their presentation or interview readiness. \nSmallTalk2Me\n +2\nTo help narrow down which platform aligns with your routine, please share:\nThe target language you are trying to practice.\nYour current estimated proficiency level (e.g., absolute beginner, conversational, or advanced).\nWhether your primary goal is casual fluency or preparing for an upcoming exam/interview.\nBusuu\nBusuu - Learn Languages Online: Start for Free\nLearn for real life. Get instant feedback for lasting confidence. Speaking practice helps you beat speaking anxiety through person...\nYouTube\n·\nSpeak English with Shivangi\nFREE Website/ AI APP for English Speaking Practice\nFeb 28, 2026 — The app offers options to practice speaking skills or take a complete test where users can answer questions, receive a grade, and ...\n9:49\nLinguaLive\nLinguaLive\nLinguaLive gives you 10 minutes of live AI speaking practice every day, free, forever — no credit card and no app install required...\nShow all",
+  "citations": [
+    "https://www.youtube.com/watch?v=GfI0qK-NbZ4",
+    "https://www.issen.com/blog/best-ai-apps-for-learning-english-speaking",
+    "https://speakshark.com/blog/talk-to-ai-in-english-free",
+    "https://gliglish.com/",
+    "https://www.lingualive.ai/",
+    "https://researchdatasets.cambridge.org/datasets/speak-and-improve-corpus-2025",
+    "https://www.researchgate.net/publication/375413801_Strengths_and_Limitations_of_SmallTalk2Me_App_in_English_Language_Proficiency_Evaluation",
+    "https://smalltalk2.me/"
+  ],
+  "mentionsHablaYa": false,
+  "accurateAccessTerms": null,
+  "hasHablaYaVisibleInlineCitation": false,
+  "hasHablaYaRelatedSourceCard": false,
+  "hasHablaYaRecommendation": false,
+  "context": {
+    "interface": "google-ai-mode",
+    "providerUiLanguage": "en",
+    "loginState": "existing-signed-in-session",
+    "country": null,
+    "preciseLocation": null,
+    "freshConversation": true,
+    "selectedMode": "AI Mode",
+    "modelDisclosure": "No model identifier displayed"
+  },
+  "limitations": [
+    "Exploratory only: native-human prompt review remains pending.",
+    "Existing signed-in browser context can personalize results; country and precise location were not observed or inferred.",
+    "One response per submitted row; no regeneration, answer selection, product edits or induced HablaYa referral visits.",
+    "Provider-generated claims about other products were captured verbatim, not independently endorsed or fully fact-checked."
+  ],
+  "runAtUtcBasis": "First post-submission CUA tool-result UTC timestamp; click timestamp not separately instrumented",
+  "answerRepresentation": "Complete rendered main answer region, including the displayed prompt and provider controls; Google related-source cards follow the answer. Raw DOM preserves the boundary.",
+  "relatedResultUrls": [
+    "https://www.busuu.com/",
+    "https://www.youtube.com/watch?v=GfI0qK-NbZ4",
+    "https://www.lingualive.ai/"
+  ],
+  "rawCapturePath": "docs/seo-growth/benchmark-results/2026-09-06-d1/en-google-ai-mode-dplus1-discovery.raw.json",
+  "rawCaptureSha256": "7a2b98b191cd3019a686bd2276114c5c521918811c55fc3b122162df0d6c731b",
+  "citationCompleteness": "Exact hrefs for every visible main-region link captured; collapsed +N/Related results groups not expanded, so full source inventory is incomplete.",
+  "sourceSupportAssessment": {
+    "scope": "HablaYa mention, visible citation and related-card separation only",
+    "status": "No HablaYa access/free-limit claim in answer; accurateAccessTerms is not applicable and remains null"
+  }
+}

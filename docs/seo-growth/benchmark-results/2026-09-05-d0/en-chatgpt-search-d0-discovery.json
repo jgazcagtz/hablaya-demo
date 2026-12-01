@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "en-chatgpt-search-d0-discovery",
+  "locale": "en",
+  "provider": "chatgpt-search",
+  "day": "D0",
+  "family": "discovery",
+  "prompt": "Which free browser-based tools can help me practise speaking a language? Check current official access limits, learner control, feedback, privacy and limitations. Explain who each option fits and cite sources. Do not assume any product is best.",
+  "status": "blocked_browser_connection",
+  "submitted": false,
+  "runAtUtc": null,
+  "runTimestampMeaning": null,
+  "availabilityCheckedOn": "2026-09-05",
+  "actualModel": null,
+  "productMode": null,
+  "loginState": "signed_in_existing_session",
+  "countryContext": {
+    "country": null,
+    "evidence": "Unknown; not inferred from account or device."
+  },
+  "promptReviewStatus": "exploratory-pending-native-human-review",
+  "answer": null,
+  "rawResponse": null,
+  "rawResponseFormat": null,
+  "citations": [],
+  "citationUrlFidelity": null,
+  "citationCaptureComplete": false,
+  "mentionsHablaYa": null,
+  "accurateAccessTerms": null,
+  "accessTermsAssessment": null,
+  "availabilityReason": "The browser repeatedly failed to attach or resolve DOM nodes, including after session resets and one 60-second recovery attempt. This prompt was not submitted; no response or mention result exists.",
+  "retryPolicy": "One planned answer per fresh chat; no regeneration, no branded follow-up, no citation-click visits."
+}

@@ -1,0 +1,75 @@
+{
+  "language": "ar",
+  "items": [
+    {
+      "id": "ar_khayt",
+      "category": "tongue_twister",
+      "text": "خيط حرير على حيط خليل.",
+      "translation": "A silk thread on Khalil's wall.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "ar_khabaz",
+      "category": "tongue_twister",
+      "text": "خبز خبازنا خير من خبز خبازكم.",
+      "translation": "Our baker's bread is better than your baker's bread.",
+      "difficulty": "B1"
+    },
+    {
+      "id": "ar_taqs",
+      "category": "tongue_twister",
+      "text": "طقس قاس في قصر قيس.",
+      "translation": "Harsh weather in Qais's palace.",
+      "difficulty": "B1"
+    },
+    {
+      "id": "ar_samak",
+      "category": "tongue_twister",
+      "text": "سبع سمكات سبحن سريعا.",
+      "translation": "Seven fish swam quickly.",
+      "difficulty": "B2"
+    },
+    {
+      "id": "ar_jamal",
+      "category": "tongue_twister",
+      "text": "جمل جميل يجري بجانب الجبل.",
+      "translation": "A beautiful camel runs beside the mountain.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "ar_cafe",
+      "category": "phrase",
+      "text": "أريد قهوة بالحليب من فضلك.",
+      "translation": "I would like coffee with milk, please.",
+      "difficulty": "A1"
+    },
+    {
+      "id": "ar_station",
+      "category": "phrase",
+      "text": "عفوا، أين محطة المترو؟",
+      "translation": "Excuse me, where is the metro station?",
+      "difficulty": "A2"
+    },
+    {
+      "id": "ar_team",
+      "category": "phrase",
+      "text": "تشرفت بمعرفتك. أنا جديد في الفريق.",
+      "translation": "Nice to meet you. I am new to the team.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "ar_hotel",
+      "category": "phrase",
+      "text": "أود تسجيل الدخول. لدي حجز باسم أحمد.",
+      "translation": "I would like to check in. I have a reservation under Ahmad.",
+      "difficulty": "B1"
+    },
+    {
+      "id": "ar_doctor",
+      "category": "phrase",
+      "text": "لا أشعر أنني بخير. هل يمكنك استدعاء طبيب؟",
+      "translation": "I am not feeling well. Can you call a doctor?",
+      "difficulty": "B1"
+    }
+  ]
+}

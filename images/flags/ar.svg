@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 48" role="img" aria-label="Arabic flag">
+  <rect width="72" height="16" fill="#111"/>
+  <rect width="72" height="16" y="16" fill="#fff"/>
+  <rect width="72" height="16" y="32" fill="#149954"/>
+  <path d="M0 0 31 24 0 48Z" fill="#ce1126"/>
+</svg>

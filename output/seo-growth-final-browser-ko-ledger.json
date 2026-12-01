@@ -1,0 +1,51 @@
+{
+  "evidence": "isolated_emulator_final_browser_account_read_only",
+  "language": "ko",
+  "phase": "final",
+  "checkedAtUtc": "2026-09-06T00:39:05.785Z",
+  "signupAttributionAcknowledgementPresent": true,
+  "availabilityReceiptPresent": true,
+  "availability": "unavailable",
+  "availabilitySchemaHasOnlyExpectedFields": true,
+  "availabilityRecordedWithin30MinutesOfAuth": true,
+  "qualifiedReceiptCount": 2,
+  "textReceipts": 2,
+  "voiceReceipts": 0,
+  "firstMilestonePresent": true,
+  "firstReferencesExistingReceipt": true,
+  "publicPracticeRuns": [
+    {
+      "surface": "text",
+      "status": "completed",
+      "levelIsA0": true
+    }
+  ],
+  "pendingQualifiedQueueCount": 0,
+  "pendingQualifiedExternalRefCount": 0,
+  "pairs": [
+    {
+      "validOwnedReferences": true,
+      "learnerPersisted": true,
+      "tutorPersisted": true,
+      "sourceIsChat": true,
+      "qualifiedAtMatchesPairCreation": true,
+      "qualifiedWithin24HoursOfAuth": true,
+      "originPracticeMatchesRequestedExercise": true,
+      "linksOwnedPublicRun": true,
+      "levelIsA0": true,
+      "provider": "cerebras"
+    },
+    {
+      "validOwnedReferences": true,
+      "learnerPersisted": true,
+      "tutorPersisted": true,
+      "sourceIsChat": true,
+      "qualifiedAtMatchesPairCreation": true,
+      "qualifiedWithin24HoursOfAuth": true,
+      "originPracticeMatchesRequestedExercise": true,
+      "linksOwnedPublicRun": true,
+      "levelIsA0": true,
+      "provider": "cerebras"
+    }
+  ]
+}

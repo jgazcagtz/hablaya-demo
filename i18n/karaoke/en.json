@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "items": [
+    { "id": "en_quick_brown",      "category": "tongue_twister", "text": "The quick brown fox jumps over the lazy dog.", "translation": "El rápido zorro marrón salta sobre el perro perezoso.", "difficulty": "A1" },
+    { "id": "en_she_sells",        "category": "tongue_twister", "text": "She sells seashells by the seashore.", "translation": "Ella vende conchas marinas en la orilla del mar.", "difficulty": "A2" },
+    { "id": "en_peter_piper",      "category": "tongue_twister", "text": "Peter Piper picked a peck of pickled peppers.", "translation": "Peter Piper recogió un puñado de pimientos en vinagre.", "difficulty": "B1" },
+    { "id": "en_red_lorry",        "category": "tongue_twister", "text": "Red lorry, yellow lorry, red lorry, yellow lorry.", "translation": "Camión rojo, camión amarillo.", "difficulty": "B1" },
+    { "id": "en_unique_zebras",    "category": "tongue_twister", "text": "Six sleek swans swam swiftly southwards.", "translation": "Seis cisnes elegantes nadaron rápidamente hacia el sur.", "difficulty": "B2" },
+    { "id": "en_ordering",         "category": "phrase",         "text": "Could I have a small coffee, please?", "translation": "¿Me das un café pequeño, por favor?", "difficulty": "A1" },
+    { "id": "en_directions",       "category": "phrase",         "text": "Excuse me, how do I get to the train station?", "translation": "Disculpa, ¿cómo llego a la estación de tren?", "difficulty": "A2" },
+    { "id": "en_introduce",        "category": "phrase",         "text": "Pleased to meet you. I'm new to the team.", "translation": "Encantado de conocerte. Soy nuevo en el equipo.", "difficulty": "A2" },
+    { "id": "en_hotel_check",      "category": "phrase",         "text": "I'd like to check in. I have a reservation under Smith.", "translation": "Quisiera registrarme. Tengo una reserva a nombre de Smith.", "difficulty": "B1" },
+    { "id": "en_emergency",        "category": "phrase",         "text": "I'm not feeling well. Can you call a doctor, please?", "translation": "No me siento bien. ¿Puedes llamar a un médico, por favor?", "difficulty": "B1" }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "case": "Korean generated CTA through Google Auth Emulator and public practice",
+  "dateUtc": "2026-09-05",
+  "clientBuildId": "build-9f7914f8baa7",
+  "environment": {
+    "origin": "http://127.0.0.1:4310",
+    "firebaseProject": "demo-hablaya-seo",
+    "provider": "google.com via local Firebase Auth Emulator",
+    "identity": "Fresh synthetic example.test identity; identifiers omitted",
+    "realGoogleLogin": false,
+    "productionFirebaseWrites": false,
+    "evidenceType": "Headed desktop Chromium via an isolated Playwright CLI session; actual built app and local API handlers"
+  },
+  "observedJourney": [
+    "Opened /learn/ko/ in a fresh isolated browser session.",
+    "Clicked its actual generated header CTA: /index.html?entry=onboarding&target=ko&lang=ko&practice=ko-restaurant-v1#signup.",
+    "Korean signup modal appeared; practice query was captured and removed while target=ko and lang=ko remained.",
+    "Clicked the Google provider button and created a synthetic identity through the local Auth Emulator UI.",
+    "Redirected to /app.html#onboarding?target=ko&lang=ko; the legacy hash practice parameter was removed after capture.",
+    "Korean onboarding loaded with the Korean target tile active, localized language-search labels, and localized voice-ready and tone-beta labels.",
+    "Selected English as native language and the Korean A0 beginner option.",
+    "Selected the Travel goal and retained the default 2 hours per week.",
+    "The initial plan request returned HTTP 500; the localized retry state appeared. Backend inspection identified an undefined optional voiceMission.communicativeGoal rejected by Firestore. This failure is pending a bounded backend correction and UI retry."
+  ],
+  "status": "superseded_build_signup_and_locale_target_handoff_passed_plan_failure_recorded",
+  "supersededBy": "output/playwright/seo-final-ko-2026-09-06.json records the fresh build-8a1edeb55256 journey through the corrected roadmap and two real tutor exchanges after reload. This earlier artifact remains evidence of the original failure; the final availability-only correction has a separate verification.",
+  "qualifiedActivationProven": false,
+  "analyticsIsolation": {
+    "initialHarnessGap": "Before the harness correction, the local browser recorded the production gtag loader and four GA /g/collect resource entries. This is possible QA contamination, not proof of GA property ingestion.",
+    "before": {
+      "googletagmanagerLoaderResourceCount": 1,
+      "googleAnalyticsCollectResourceCount": 4,
+      "doNotTrack": null,
+      "globalPrivacyControl": false
+    },
+    "correction": "Harness-only response CSP derived from the production policy removes Google Analytics and Tag Manager hosts, permits loopback emulator transports, and preserves the built client and consent-aware demo /api/track.",
+    "serviceWorkerCaveat": "The first reload served cached HTML. A second reload returned X-Habla-QA-Analytics: blocked plus the restrictive CSP, confirmed from the browser navigation response.",
+    "after": {
+      "browserCspViolationConfirmed": "Chrome blocked the gtag loader under script-src.",
+      "googletagmanagerBlockedLoaderResourceCount": 1,
+      "googleAnalyticsCollectResourceCount": 0,
+      "operationalTrackResponseStatus": 200,
+      "locale": "ko"
+    },
+    "privacy": "Only host/path counts, response statuses and policy headers were inspected for this check; URL queries, request headers and auth tokens are omitted."
+  },
+  "limits": [
+    "This is local emulator evidence, not deployed production proof or a real Google OAuth verification.",
+    "No physical microphone or real-device measurement is claimed.",
+    "No account or session state was injected to bypass onboarding."
+  ]
+}

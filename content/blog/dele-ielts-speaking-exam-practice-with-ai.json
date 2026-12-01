@@ -1,0 +1,1368 @@
+{
+  "schemaVersion": 1,
+  "slug": "dele-ielts-speaking-exam-practice-with-ai",
+  "state": "published",
+  "cornerstone": true,
+  "locales": {
+    "es": {
+      "state": "published",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página del producto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodología editorial de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Página oficial del DELE (Instituto Cervantes)",
+          "url": "https://cervantes.org/es/examenes/dele"
+        },
+        {
+          "title": "Take IELTS del British Council",
+          "url": "https://takeielts.britishcouncil.org/take-ielts"
+        }
+      ],
+      "query": "práctica de speaking del DELE e IELTS con IA",
+      "title": "Práctica del speaking del DELE e IELTS con IA",
+      "description": "Monta un examen oral simulado justo para el DELE o el IELTS con IA: tiempos reales, consignas por parte y corrección con la rúbrica oficial.",
+      "answer": "La IA sirve para el speaking del DELE o del IELTS cuando simula el formato real: partes cronometradas, preguntas de seguimiento y sin segundas oportunidades. Complementa la simulación con la rúbrica oficial de cada examen para puntuarte, y reserva la práctica con humanos para los matices que la IA no reproduce.",
+      "examples": [
+        "Graba una parte 2 del IELTS completa con un minuto de preparación y dos de exposición; pide feedback sobre coherencia y vocabulario temático, y repite con el mismo tema sin apuntes.",
+        "Simula el monólogo del DELE B1 con un tema del temario oficial, sin pausas ni ayudas, y pide que señale dónde faltó argumentación y no solo gramática."
+      ],
+      "sections": [
+        {
+          "id": "exam-formats",
+          "title": "Qué exige cada examen oral",
+          "body": "El IELTS Speaking tiene tres partes: entrevista breve, exposición con preparación y debate; dura entre once y catorce minutos. El DELE oral varía por nivel y combina monólogo con interacción en pareja o con el examinador. Antes de practicar, lee el formato actual en la web oficial del examen que vas a presentar: tiempos, tareas y criterios cambian más de lo que crees."
+        },
+        {
+          "id": "ai-mock-setup",
+          "title": "Cómo montar un simulacro justo",
+          "body": "Un simulacro honra al examen si respeta tres condiciones: los tiempos reales de cada parte, las consignas tal como aparecen en el examen y ninguna repetición dentro de la misma parte. Graba todo, incluso los silencios. Solo después de terminar pide corrección; interrumpir para arreglar una frase convierte el simulacro en clase y le quita el nervio que lo vuelve útil."
+        },
+        {
+          "id": "score-with-rubric",
+          "title": "Puntúate con la rúbrica oficial",
+          "body": "Pide que evalúe cada parte con los criterios oficiales: en el IELTS, fluidez, léxico, gramática y pronunciación; en el DELE, coherencia, alcance, corrección e interacción. Que te diga qué criterio cae y por qué, con un ejemplo literal de tu grabación. Una nota por criterio te dice exactamente qué parte repetir; un comentario genérico de “suena bien” no sirve para decidir nada."
+        },
+        {
+          "id": "limits",
+          "title": "Lo que la IA no te da",
+          "body": "Un examinador humano corta, cambia de tema sin avisar y te hace preguntas ambiguas; la IA suele ser más amable y más predecible. Tampoco evalúa la pronunciación con el ojo oficial del examen ni reproduce los nervios del día. Por eso el plan sensato es combinar: simulacros frecuentes con IA para volumen y rúbrica, y alguna sesión con personas para acostumbrarte a interrupciones y preguntas incómodas."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Quien prepara el DELE o el IELTS busca simulacros que respeten tiempos y consignas reales, y una corrección que sepa explicar con qué criterio oficial falla o acierta.",
+      "practicePrompt": "Haz un simulacro completo: en el IELTS, parte 1 cuatro minutos, parte 2 tres minutos y un minuto de preparación, parte 3 cinco minutos; en el DELE B1, monólogo y diálogo con un tema del temario. Pide que evalúe cada parte con la rúbrica oficial y repite la parte más floja.",
+      "takeaways": [
+        "Simula tiempos y consignas reales antes de pulir el idioma.",
+        "Pide que te puntúe con la rúbrica oficial del examen elegido.",
+        "Complementa con interlocutores humanos para matices y nervios reales."
+      ],
+      "faq": [
+        [
+          "¿Puede la IA sustituir a un examinador?",
+          "No para la nota final: solo el examinador decide. Pero sí para el 80 por ciento del entrenamiento, que es volumen cronometrado y corrección con rúbrica. Úsala para llegar al examen con decenas de partes completas grabadas."
+        ],
+        [
+          "¿Cuántos simulacros conviene hacer?",
+          "Cinco simulacros completos con rúbrica enseñan más que veinte minisessions sueltas. Hazlos espaciados en la semana final de preparación y repite siempre la parte con el criterio más flojo antes del siguiente simulacro."
+        ]
+      ],
+      "qualityStatus": "reviewed",
+      "qualityIssues": []
+    },
+    "en": {
+      "state": "published",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa product surface",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editorial methodology",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Official DELE page (Instituto Cervantes)",
+          "url": "https://cervantes.org/es/examenes/dele"
+        },
+        {
+          "title": "British Council Take IELTS",
+          "url": "https://takeielts.britishcouncil.org/take-ielts"
+        }
+      ],
+      "query": "DELE and IELTS speaking exam practice with AI",
+      "title": "DELE and IELTS speaking practice with AI: a fair mock",
+      "description": "Build a fair DELE or IELTS speaking mock with AI: real timings, part-by-part tasks, and scoring against the official rubric.",
+      "answer": "AI helps DELE or IELTS speaking prep when it simulates the real format: timed parts, follow-up questions, and no second attempts. Score each part against the exam's official rubric, and keep human practice for the nuances AI cannot reproduce.",
+      "examples": [
+        "Record a full IELTS part 2 with one minute of preparation and two of talk; ask for feedback on coherence and topic vocabulary, then repeat the same prompt without notes.",
+        "Simulate the DELE B1 monologue from the official syllabus with no pauses or aids, and ask where the argumentation fell apart, not just the grammar."
+      ],
+      "sections": [
+        {
+          "id": "exam-formats",
+          "title": "What each oral exam demands",
+          "body": "IELTS Speaking has three parts: a short interview, a prepared long turn, and a discussion; it lasts eleven to fourteen minutes. The DELE oral varies by level and combines monologue with interaction in a pair or with the examiner. Before practicing, read the current format on the official page of the exam you will take: timings, tasks, and criteria change more than you think."
+        },
+        {
+          "id": "ai-mock-setup",
+          "title": "How to set up a fair mock",
+          "body": "A mock honors the exam if it respects three conditions: the real timings of each part, the prompts exactly as they appear, and no retakes inside the same part. Record everything, including silences. Ask for correction only after finishing; stopping mid-answer to fix a sentence turns the mock into a lesson and removes the pressure that makes it useful."
+        },
+        {
+          "id": "score-with-rubric",
+          "title": "Score yourself with the official rubric",
+          "body": "Ask for a per-criterion evaluation: in IELTS, fluency, lexical resource, grammar, and pronunciation; in DELE, coherence, range, accuracy, and interaction. Insist on the criterion that failed and why, with a literal quote from your recording. A score per criterion tells you exactly which part to repeat; a generic “sounds good” decides nothing."
+        },
+        {
+          "id": "limits",
+          "title": "What AI cannot give you",
+          "body": "A human examiner interrupts, changes topic without warning, and asks ambiguous questions; AI tends to be kinder and more predictable. It also cannot judge pronunciation with the exam's official ear or reproduce the nerves of exam day. The sensible plan is a mix: frequent AI mocks for volume and rubric work, plus occasional sessions with people to get used to interruptions and awkward questions."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Candidates preparing DELE or IELTS want mocks that respect real timings and prompts, plus feedback that names the official criterion each answer passes or fails.",
+      "practicePrompt": "Run a complete mock: for IELTS, part 1 four minutes, part 2 one minute of preparation plus two of talk, part 3 five minutes; for DELE B1, a monologue and an interaction from the syllabus. Ask for a rubric-based score per part and repeat the weakest one.",
+      "takeaways": [
+        "Simulate real timings and prompts before polishing language.",
+        "Ask to be scored with the official rubric of your chosen exam.",
+        "Keep human practice for nuances and real exam nerves."
+      ],
+      "faq": [
+        [
+          "Can AI replace a real examiner?",
+          "Not for the final grade: only the examiner decides. But it covers most of the training, which is timed volume and rubric-based correction. Use it to arrive at the exam with dozens of recorded complete parts."
+        ],
+        [
+          "How many mocks should I do?",
+          "Five complete rubric-scored mocks teach more than twenty loose mini-sessions. Space them across the final weeks and always repeat the part with the weakest criterion before the next mock."
+        ]
+      ],
+      "qualityStatus": "reviewed",
+      "qualityIssues": []
+    },
+    "pt": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página do produto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editorial da HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Página oficial do DELE (Instituto Cervantes)",
+          "url": "https://cervantes.org/es/examenes/dele"
+        },
+        {
+          "title": "Take IELTS do British Council",
+          "url": "https://takeielts.britishcouncil.org/take-ielts"
+        }
+      ],
+      "query": "prática de speaking do DELE e IELTS com IA",
+      "title": "Prática do speaking do DELE e IELTS com IA",
+      "description": "Monte um simulado oral justo do DELE ou do IELTS com IA: tempos reais, tarefas por parte e correção com a rubrica oficial.",
+      "answer": "A IA ajuda no speaking do DELE ou do IELTS quando simula o formato real: partes cronometradas, perguntas de continuação e sem segunda tentativa. Combine o simulado com a rubrica oficial de cada exame para pontuar, e deixe a prática com pessoas para os matizes que a IA não reproduz.",
+      "examples": [
+        "Grave uma parte 2 do IELTS completa com um minuto de preparação e dois de exposição; peça feedback sobre coerência e vocabulário do tema e repita o mesmo prompt sem anotações.",
+        "Simule o monólogo do DELE B1 com um tema do programa oficial, sem pausas nem apoios, e peça onde faltou argumentação, não só gramática."
+      ],
+      "sections": [
+        {
+          "id": "exam-formats",
+          "title": "O que cada exame oral exige",
+          "body": "O IELTS Speaking tem três partes: entrevista breve, exposição com preparação e debate; dura entre onze e catorze minutos. O oral do DELE varia por nível e combina monólogo com interação em dupla ou com o examinador. Antes de praticar, leia o formato atual na página oficial do exame que vai fazer: tempos, tarefas e critérios mudam mais do que se imagina."
+        },
+        {
+          "id": "ai-mock-setup",
+          "title": "Como montar um simulado justo",
+          "body": "Um simulado honra o exame se respeitar três condições: os tempos reais de cada parte, as tarefas exatamente como aparecem e nenhuma repetição dentro da mesma parte. Grave tudo, inclusive os silêncios. Só depois de terminar peça correção; interromper para consertar uma frase transforma o simulado em aula e tira o nervosismo que o torna útil."
+        },
+        {
+          "id": "score-with-rubric",
+          "title": "Pontue com a rubrica oficial",
+          "body": "Peça avaliação por critério: no IELTS, fluência, léxico, gramática e pronúncia; no DELE, coerência, alcance, correção e interação. Exija que diga qual critério caiu e por quê, com um trecho literal da sua gravação. Uma nota por critério mostra exatamente qual parte repetir; um genérico “soou bem” não decide nada."
+        },
+        {
+          "id": "limits",
+          "title": "O que a IA não entrega",
+          "body": "Um examinador humano corta, muda de tema sem avisar e faz perguntas ambíguas; a IA costuma ser mais gentil e previsível. Também não avalia pronúncia com o ouvido oficial do exame nem reproduz o nervosismo do dia. O plano sensato é combinar: simulados frequentes com IA para volume e rubrica, e sessões ocasionais com pessoas para se acostumar com interrupções e perguntas incômodas."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Quem prepara o DELE ou o IELTS quer simulados que respeitem tempos e tarefas reais, e uma correção que diga com qual critério oficial a resposta passou ou falhou.",
+      "practicePrompt": "Faça um simulado completo: no IELTS, parte 1 quatro minutos, parte 2 um minuto de preparação e dois de fala, parte 3 cinco minutos; no DELE B1, monólogo e interação com um tema do programa. Peça nota por critério da rubrica e repita a parte mais fraca.",
+      "takeaways": [
+        "Simule tempos e tarefas reais antes de lapidar o idioma.",
+        "Peça pontuação com a rubrica oficial do exame escolhido.",
+        "Guarde a prática com pessoas para matizes e nervosismo real."
+      ],
+      "faq": [
+        [
+          "A IA pode substituir um examinador?",
+          "Não para a nota final: só o examinador decide. Mas cobre a maior parte do treino, que é volume cronometrado e correção com rubrica. Use-a para chegar ao exame com dezenas de partes completas gravadas."
+        ],
+        [
+          "Quantos simulados valem a pena?",
+          "Cinco simulados completos com rubrica ensinam mais que vinte minisessões soltas. Espalhe-os nas semanas finais e repita sempre a parte com o critério mais fraco antes do próximo simulado."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "fr": {
+      "state": "published",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Page du produit HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Méthodologie éditoriale de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Page officielle du DELE (Institut Cervantès)",
+          "url": "https://cervantes.org/es/examenes/dele"
+        },
+        {
+          "title": "Take IELTS du British Council",
+          "url": "https://takeielts.britishcouncil.org/take-ielts"
+        }
+      ],
+      "query": "pratique de l’oral du DELE et de l’IELTS avec l’IA",
+      "title": "L’oral du DELE et de l’IELTS avec l’IA : un mock équitable",
+      "description": "Montez un oral blanc équitable du DELE ou de l’IELTS avec l’IA : temps réels, tâches par partie et notation selon la grille officielle.",
+      "answer": "L’IA aide pour l’oral du DELE ou de l’IELTS quand elle simule le format réel : parties chronométrées, questions de relance et pas de deuxième essai. Notez chaque partie selon la grille officielle de l’examen, et gardez la pratique humaine pour les nuances que l’IA ne reproduit pas.",
+      "examples": [
+        "Enregistrez une partie 2 de l’IELTS complète avec une minute de préparation et deux de discours ; demandez un retour sur la cohérence et le vocabulaire du thème, puis rejouez sans notes.",
+        "Simulez le monologue du DELE B1 d’après le programme officiel, sans pauses ni aides, et demandez où l’argumentation a failli, pas seulement la grammaire."
+      ],
+      "sections": [
+        {
+          "id": "exam-formats",
+          "title": "Ce que chaque oral exige",
+          "body": "L’IELTS Speaking compte trois parties : entretien court, prise de parole préparée et discussion ; il dure onze à quatorze minutes. L’oral du DELE varie selon le niveau et combine monologue et interaction en binôme ou avec l’examinateur. Avant de vous entraîner, lisez le format en vigueur sur la page officielle de l’examen visé : durées, tâches et critères changent plus qu’on ne croit."
+        },
+        {
+          "id": "ai-mock-setup",
+          "title": "Monter un mock équitable",
+          "body": "Un mock rend honneur à l’examen s’il respecte trois conditions : les durées réelles de chaque partie, les consignes telles quelles et aucune reprise dans la même partie. Enregistrez tout, silences compris. Ne demandez la correction qu’après la fin ; interrompre pour réparer une phrase transforme le mock en leçon et supprime la pression qui le rend utile."
+        },
+        {
+          "id": "score-with-rubric",
+          "title": "Vous noter avec la grille officielle",
+          "body": "Demandez une évaluation critère par critère : en IELTS, fluidité, lexique, grammaire et prononciation ; en DELE, cohérence, étendue, correction et interaction. Exigez le critère qui chute et pourquoi, avec une citation littérale de votre enregistrement. Une note par critère indique exactement quelle partie rejouer ; un « ça sonne bien » ne décide rien."
+        },
+        {
+          "id": "limits",
+          "title": "Ce que l’IA ne fournit pas",
+          "body": "Un examinateur humain coupe, change de sujet sans prévenir et pose des questions ambiguës ; l’IA reste plus aimable et plus prévisible. Elle n’évalue pas la prononciation avec l’oreille officielle de l’examen et ne reproduit pas le trac du jour. Le plan raisonnable mêle les deux : mocks fréquents avec l’IA pour le volume et la grille, et quelques séances humaines pour s’habituer aux interruptions et aux questions déstabilisantes."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Les candidats au DELE ou à l’IELTS veulent des blancs qui respectent les temps et les consignes réelles, et une correction qui nomme le critère officiel réussi ou manqué.",
+      "practicePrompt": "Faites un mock complet : pour l’IELTS, partie 1 quatre minutes, partie 2 une minute de préparation et deux de prise de parole, partie 3 cinq minutes ; pour le DELE B1, monologue et interaction d’après le programme. Demandez une note par critère et rejouez la partie la plus faible.",
+      "takeaways": [
+        "Simulez les temps et consignes réels avant de peaufiner la langue.",
+        "Demandez une notation selon la grille officielle de votre examen.",
+        "Gardez la pratique humaine pour les nuances et le trac du jour J."
+      ],
+      "faq": [
+        [
+          "L’IA peut-elle remplacer un examinateur ?",
+          "Pas pour la note finale : seul l’examinateur décide. Mais elle couvre l’essentiel de l’entraînement, c’est-à-dire du volume chronométré et de la correction par grille. Servez-vous-en pour arriver à l’examen avec des dizaines de parties complètes enregistrées."
+        ],
+        [
+          "Combien de mocks faut-il faire ?",
+          "Cinq mocks complets notés selon la grille enseignent plus que vingt mini-séances éparses. Espacez-les sur les dernières semaines et rejouez toujours la partie au critère le plus faible avant le mock suivant."
+        ]
+      ],
+      "qualityStatus": "reviewed",
+      "qualityIssues": []
+    },
+    "it": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Pagina del prodotto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editoriale di HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Pagina ufficiale del DELE (Istituto Cervantes)",
+          "url": "https://cervantes.org/es/examenes/dele"
+        },
+        {
+          "title": "Take IELTS del British Council",
+          "url": "https://takeielts.britishcouncil.org/take-ielts"
+        }
+      ],
+      "query": "pratica dell’orale DELE e IELTS con l’IA",
+      "title": "Orale DELE e IELTS con l’IA: un mock equo",
+      "description": "Costruisci un orale simulato equo del DELE o dell’IELTS con l’IA: tempi reali, compiti per parte e valutazione con la griglia ufficiale.",
+      "answer": "L’IA serve per l’orale del DELE o dell’IELTS quando simula il formato reale: parti a tempo, domande di approfondimento e nessun secondo tentativo. Valuta ogni parte con la griglia ufficiale dell’esame scelto e tieni la pratica con le persone per le sfumature che l’IA non riproduce.",
+      "examples": [
+        "Registra una parte 2 dell’IELTS completa con un minuto di preparazione e due di parlato; chiedi un riscontro su coerenza e lessico del tema e ripeti senza appunti.",
+        "Simula il monologo del DELE B1 su un tema del programma ufficiale, senza pause né aiuti, e chiedi dove è mancata l’argomentazione, non solo la grammatica."
+      ],
+      "sections": [
+        {
+          "id": "exam-formats",
+          "title": "Cosa chiede ogni orale",
+          "body": "L’IELTS Speaking ha tre parti: colloquio breve, monologo preparato e discussione; dura da undici a quattordici minuti. L’orale del DELE varia per livello e unisce monologo e interazione in coppia o con l’esaminatore. Prima di allenarti, leggi il formato attuale nella pagina ufficiale dell’esame che sosterrai: tempi, compiti e criteri cambiano più di quanto pensi."
+        },
+        {
+          "id": "ai-mock-setup",
+          "title": "Come costruire un mock equo",
+          "body": "Una simulazione onora l’esame se rispetta tre condizioni: i tempi reali di ogni parte, le consegne così come compaiono e nessuna ripetizione dentro la stessa parte. Registra tutto, silenzi compresi. Chiedi la correzione solo alla fine; interrompere per sistemare una frase trasforma la simulazione in lezione e toglie la pressione che la rende utile."
+        },
+        {
+          "id": "score-with-rubric",
+          "title": "Valutati con la griglia ufficiale",
+          "body": "Chiedi una valutazione per criterio: in IELTS, fluidità, lessico, grammatica e pronuncia; in DELE, coerenza, ampiezza, correttezza e interazione. Pretendi il criterio che crolla e il perché, con una citazione letterale della tua registrazione. Un voto per criterio dice esattamente quale parte ripetere; un generico “suona bene” non decide nulla."
+        },
+        {
+          "id": "limits",
+          "title": "Cosa l’IA non ti dà",
+          "body": "Un esaminatore umano interrompe, cambia tema senza avvisare e fa domande ambigue; l’IA tende a essere più gentile e prevedibile. Inoltre non giudica la pronuncia con l’orecchio ufficiale dell’esame né riproduce i nervi del giorno. Il piano sensato mescola: simulazioni frequenti con l’IA per volume e griglia, e qualche sessione con persone per abituarsi a interruzioni e domande scomode."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Chi prepara il DELE o l’IELTS cerca simulazioni che rispettino tempi e consegne reali, e una valutazione che dica con quale criterio ufficiale la risposta supera o fallisce.",
+      "practicePrompt": "Fai una simulazione completa: per l’IELTS, parte 1 quattro minuti, parte 2 un minuto di preparazione e due di discorso, parte 3 cinque minuti; per il DELE B1, monologo e interazione su un tema del programma. Chiedi un punteggio per criterio e ripeti la parte più debole.",
+      "takeaways": [
+        "Simula tempi e consegne reali prima di rifinire la lingua.",
+        "Chiedi la valutazione con la griglia ufficiale dell’esame che sosterrai.",
+        "Riserva la pratica con persone alle sfumature e ai nervi veri."
+      ],
+      "faq": [
+        [
+          "L’IA può sostituire un esaminatore?",
+          "Non per il voto finale: decide solo l’esaminatore. Ma copre gran parte dell’allenamento, cioè volume a tempo e correzione con griglia. Usala per arrivare all’esame con decine di parti complete registrate."
+        ],
+        [
+          "Quante simulazioni conviene fare?",
+          "Cinque simulazioni complete valutate con la griglia insegnano più di venti minisessioni sparse. Distribuiscile nelle ultime settimane e ripeti sempre la parte con il criterio più debole prima della successiva."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "de": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-Produktseite",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redaktionsmethodik von HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Offizielle DELE-Seite (Instituto Cervantes)",
+          "url": "https://cervantes.org/es/examenes/dele"
+        },
+        {
+          "title": "Take IELTS des British Council",
+          "url": "https://takeielts.britishcouncil.org/take-ielts"
+        }
+      ],
+      "query": "DELE und IELTS sprechprüfung üben mit KI",
+      "title": "DELE- und IELTS-Sprechprüfung mit KI üben",
+      "description": "Baue eine faire DELE- oder IELTS-Mündlich-Simulation mit KI auf: echte Zeiten, Aufgaben je Teil und Bewertung mit dem offiziellen Bewertungsraster.",
+      "answer": "KI hilft bei der DELE- oder IELTS-Sprechprüfung, wenn sie das echte Format simuliert: zeitlich begrenzte Teile, Nachfragen und keinen zweiten Versuch. Werte jeden Teil mit dem offiziellen Raster des jeweiligen Exams aus und behalte die Übung mit Menschen für die Feinheiten, die KI nicht abbildet.",
+      "examples": [
+        "Nimm einen kompletten IELTS-Teil 2 auf: eine Minute Vorbereitung, zwei Minuten Sprechen; bitte um Feedback zu Kohärenz und Themenwortschatz und wiederhole den Prompt ohne Notizen.",
+        "Simuliere den DELE-B1-Monolog nach dem offiziellen Themenkatalog ohne Pausen oder Hilfen und frage, wo die Argumentation brach lag, nicht nur die Grammatik."
+      ],
+      "sections": [
+        {
+          "id": "exam-formats",
+          "title": "Was jede mündliche Prüfung verlangt",
+          "body": "IELTS Speaking hat drei Teile: kurzes Interview, vorbereiteter längerer Vortrag und Diskussion; er dauert elf bis vierzehn Minuten. Das mündliche DELE variiert je nach Niveau und kombiniert Monolog mit Interaktion in Paaren oder mit der Prüfungsperson. Lies vor dem Üben das aktuelle Format auf der offiziellen Seite deines Exams: Zeiten, Aufgaben und Kriterien ändern sich öfter als gedacht."
+        },
+        {
+          "id": "ai-mock-setup",
+          "title": "Eine faire Simulation aufbauen",
+          "body": "Eine Simulation ehrt das Examen, wenn sie drei Bedingungen achtet: die echten Zeiten jedes Teils, die Aufgaben genau wie im Examen und keine Wiederholung innerhalb desselben Teils. Nimm alles auf, auch die Pausen. Fordere die Korrektur erst nach dem Ende an; mitten im Satz abbrechen, um ihn zu reparieren, macht aus der Simulation eine Stunde und nimmt den Druck, der sie nützlich macht."
+        },
+        {
+          "id": "score-with-rubric",
+          "title": "Bewerte dich mit dem offiziellen Raster",
+          "body": "Fordere eine Bewertung je Kriterium an: bei IELTS Flüssigkeit, Wortschatz, Grammatik und Aussprache; bei DELE Kohärenz, Umfang, Korrektheit und Interaktion. Verlange das kippende Kriterium und den Grund, mit wörtlichem Zitat aus deiner Aufnahme. Eine Note je Kriterium sagt genau, welchen Teil du wiederholen sollst; ein allgemeines „klingt gut“ entscheidet nichts."
+        },
+        {
+          "id": "limits",
+          "title": "Was KI nicht liefert",
+          "body": "Eine menschliche Prüfungsperson unterbricht, wechselt ohne Vorwarnung das Thema und stellt mehrdeutige Fragen; KI ist meist freundlicher und berechenbarer. Sie beurteilt Aussprache auch nicht mit dem offiziellen Ohr des Exams und reproduziert die Prüfungsnervosität nicht. Der kluge Plan mischt: häufige KI-Simulationen für Umfang und Raster, gelegentliche Sitzungen mit Menschen für Unterbrechungen und unbequeme Fragen."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Wer DELE oder IELTS vorbereitet, will Simulationen mit echten Zeiten und Aufgaben sowie eine Rückmeldung, die den offiziellen Kriteriumstreffer oder -fehler benennt.",
+      "practicePrompt": "Mach eine vollständige Simulation: bei IELTS Teil 1 vier Minuten, Teil 2 eine Minute Vorbereitung und zwei Minuten Sprechen, Teil 3 fünf Minuten; bei DELE B1 Monolog und Interaktion nach dem Themenkatalog. Bitte um eine Note je Kriterium und wiederhole den schwächsten Teil.",
+      "takeaways": [
+        "Simuliere echte Zeiten und Aufgaben, bevor du die Sprache polierst.",
+        "Lass dich mit dem offiziellen Raster deines Exams bewerten.",
+        "Behalte menschliche Übung für Nuancen und echte Prüfungsnervosität bei."
+      ],
+      "faq": [
+        [
+          "Kann KI eine echte Prüfungsperson ersetzen?",
+          "Nicht für die Endnote: Nur die Prüfungsperson entscheidet. Aber sie deckt den Großteil des Trainings ab: zeitgemessenes Volumen und Rasterkorrektur. Nutze sie, um mit Dutzenden aufgenommener vollständiger Teile ins Examen zu gehen."
+        ],
+        [
+          "Wie viele Simulationen sind sinnvoll?",
+          "Fünf vollständige, gerasterbewertete Simulationen lehren mehr als zwanzig verstreute Minisitzungen. Verteile sie auf die letzten Wochen und wiederhole vor jeder neuen Simulation den Teil mit dem schwächsten Kriterium."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "ja": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 製品ページ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa の編集方針",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "DELE 公式ページ（セルバンテス文化センター）",
+          "url": "https://cervantes.org/es/examenes/dele"
+        },
+        {
+          "title": "ブリティッシュ・カウンシルの Take IELTS",
+          "url": "https://takeielts.britishcouncil.org/take-ielts"
+        }
+      ],
+      "query": "DELE と IELTS のスピーキング対策を AI で",
+      "title": "DELE と IELTS のスピーキングを AI で模試",
+      "description": "AI で本番形式の模試を作る方法。実時間、パート別の課題、公式の採点基準に沿った評価まで。人間と練習すべき点も整理します。",
+      "answer": "AI は、実際の形式を再現したときに DELE や IELTS のスピーキング対策で力になります。時間制限のある各パート、追い打ちの質問、再挑戦なし。各パートを公式の採点基準で評価してもらい、AI が再現できない細かい部分は人間との練習に残します。",
+      "examples": [
+        "IELTS Part 2 を準備1分+スピーチ2分で丸ごと録音し、一貫性とテーマ語彙のフィードバックをもらいます。同じ課題をメモなしでもう一度。",
+        "DELE B1 のモノローグを公式のテーマ一覧から一つ選び、中断も助けもなしで行い、文法だけでなく論の展開が崩れた箇所を指摘してもらいます。"
+      ],
+      "sections": [
+        {
+          "id": "exam-formats",
+          "title": "それぞれのスピーキング試験が求めるもの",
+          "body": "IELTS Speaking は3パート構成です。短い面接、準備のあるロングターン、ディスカッション。所要は11〜14分。DELE の口頭試験は級によって形が変わり、モノローグと、受験者同士または試験官とのインタラクションを組み合わせます。練習前に、受験する試験の公式ページで現在の形式を確認してください。時間、課題、基準は思う以上に変わります。"
+        },
+        {
+          "id": "ai-mock-setup",
+          "title": "公平な模試の作り方",
+          "body": "模試が本番に忠実であるための3条件。各パートの実際の時間、本番どおりの課題、そして同じパート内でのやり直しをしないこと。沈黙も含めて全部録音します。終わってから採点を求めます。途中で止めて文を直すと、模試が授業になり、模試を役立たせる緊張感が消えます。"
+        },
+        {
+          "id": "score-with-rubric",
+          "title": "公式基準で自分を採点する",
+          "body": "基準ごとの評価を求めます。IELTS なら流暢さ、語彙、文法、発音。DELE なら一貫性、表現範囲、正確さ、インタラクション。崩れた基準とその理由、さらに録音からの逐語的な引用まで要求します。基準別の点数が、どのパートをやり直すべきかをはっきり示します。「いい感じに聞こえる」では判断できません。"
+        },
+        {
+          "id": "limits",
+          "title": "AI が与えてくれないもの",
+          "body": "人間の試験官は遮り、予告なく話題を変え、曖昧な質問を投げます。AI は概して優しく予測可能です。公式の耳で発音を判定することも、本番の緊張を再現することもできません。賢い計画は併用です。AI で頻繁に模試をし、音声量と基準に沿った採点を積み、たまに人間と練習して遮断や意地悪な質問に慣れます。"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "DELE や IELTS を受ける人は、本番どおりの時間と課題で模試をし、各回答が公式基準のどれを満たし落としたかを指摘してほしいと考えています。",
+      "practicePrompt": "模試を一式行います。IELTS なら Part 1 を4分、Part 2 を準備1分+スピーチ2分、Part 3 を5分。DELE B1 ならテーマ一覧からモノローグとインタラクション。パートごとに基準別の採点をもらい、最も弱い部分を繰り返します。",
+      "takeaways": [
+        "言語を磨く前に、本番の時間と課題をそのまま再現します。",
+        "受験する試験の公式採点基準で評価してもらいます。",
+        "細部と本番の緊張は、人間との練習で補います。"
+      ],
+      "faq": [
+        [
+          "AI は試験官の代わりになりますか。",
+          "最終判定は試験官だけが下すので、代わりにはなりません。ただし訓練の大半、つまり時間を守った発話量と基準に沿った採点は AI で賄えます。完全なパートを数十回録音した状態で本番へ向かうために使いましょう。"
+        ],
+        [
+          "模試は何回やるべきですか。",
+          "基準別採点つきの完全な模試を5回やる方が、細切れの20回より学びが大きいです。最終週に分散させ、次の模試の前に必ず最も弱い基準のパートをやり直します。"
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "zh": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 产品页面",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 编辑方法",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "DELE 官方页面（塞万提斯学院）",
+          "url": "https://cervantes.org/es/examenes/dele"
+        },
+        {
+          "title": "British Council 的 Take IELTS",
+          "url": "https://takeielts.britishcouncil.org/take-ielts"
+        }
+      ],
+      "query": "用 AI 练 DELE 和 IELTS 口语",
+      "title": "用 AI 练 DELE 与 IELTS 口语：一次公平的模考",
+      "description": "用 AI 搭一场公平的 DELE 或 IELTS 口语模考：真实计时、逐部分任务，并按官方评分标准打分。",
+      "answer": "当 AI 模拟真实考试形式时，才对 DELE 或 IELTS 口语备考有用：各部分限时、有追问、不给第二次机会。每部分都按所选考试的官方评分标准打分，AI 无法复现的细节留给真人练习。",
+      "examples": [
+        "完整录一次 IELTS 第 2 部分：准备 1 分钟、陈述 2 分钟；要反馈连贯性与主题词汇，然后不看笔记重做同一题。",
+        "从 DELE B1 官方题目里选一个做独白，不暂停、不求助，让它指出论证在哪里塌掉，而不只是语法。"
+      ],
+      "sections": [
+        {
+          "id": "exam-formats",
+          "title": "每种口语考试要求什么",
+          "body": "IELTS Speaking 分三部分：短访谈、有准备的独白和讨论，总时长十一到十四分钟。DELE 口语按级别不同，把独白和两两互动或与考官互动结合起来。练习之前，先在你所考项目的官网读一遍现行格式：时长、任务和评分标准的变化比想象中频繁。"
+        },
+        {
+          "id": "ai-mock-setup",
+          "title": "搭一场公平的模考",
+          "body": "模考要忠于考试，需满足三个条件：各部分的真实时长、与真题一致的题目、同一部分内不许重做。把包括沉默在内的一切都录下来。结束后才要点评；中途停下来改句子，模考就变成了上课，把它变得有用的那点压力也没了。"
+        },
+        {
+          "id": "score-with-rubric",
+          "title": "按官方标准给自己打分",
+          "body": "要求逐项评分：IELTS 看流利度、词汇、语法和发音；DELE 看连贯、广度、准确和互动。逼它说清掉分的是哪条标准、为什么，并引用你录音里的原话。逐项给分才能告诉你该重做哪部分；一句泛泛的'听起来不错'决定不了任何事。"
+        },
+        {
+          "id": "limits",
+          "title": "AI 给不了你的东西",
+          "body": "真人考官会打断你、毫无预告地换话题、问出歧义问题；AI 往往更友善也更可预测。它也不会用考试官方的耳朵评判发音，更复现不了考试日的紧张。聪明的安排是混着来：高频 AI 模考刷量和标准，偶尔和真人练习，习惯被打断和被刁难。"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "备考 DELE 或 IELTS 的人想要尊重真实时长和题目的模考，并且反馈能指出每个回答满足了或丢了哪条官方标准。",
+      "practicePrompt": "完整模考一次：IELTS 第 1 部分 4 分钟，第 2 部分准备 1 分钟加陈述 2 分钟，第 3 部分 5 分钟；DELE B1 按考试大纲做一段独白和一次互动。要求按标准逐项打分，并重做最弱的部分。",
+      "takeaways": [
+        "先按真实时长和题目模拟，再打磨语言。",
+        "要求按所选考试的官方评分标准打分。",
+        "真人练习留给细微差别和考场上的紧张感。"
+      ],
+      "faq": [
+        [
+          "AI 能代替真考官吗？",
+          "不能替代最终评分：只有考官打分。但它覆盖训练的大头——限时开口量和按标准的纠错。用它练到带着几十段完整录音进考场。"
+        ],
+        [
+          "模考要做多少次？",
+          "五次按标准逐项打分的完整模考，比二十次零散小练更能说明问题。安排在最后几周，每次模考前重做最弱的那项。"
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "ko": {
+      "state": "published",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 제품 페이지",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 편집 방법론",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "DELE 공식 페이지(세르반테스 연구소)",
+          "url": "https://cervantes.org/es/examenes/dele"
+        },
+        {
+          "title": "영국문화원 Take IELTS",
+          "url": "https://takeielts.britishcouncil.org/take-ielts"
+        }
+      ],
+      "query": "AI로 DELE IELTS 스피킹 연습",
+      "title": "DELE·IELTS 스피킹을 AI로 모의고사",
+      "description": "AI로 공정한 DELE 또는 IELTS 스피킹 모의고사를 만드는 방법. 실제 시간, 파트별 과제, 공식 채점 기준에 따른 평가까지.",
+      "answer": "AI는 실제 형식을 재현할 때 DELE나 IELTS 스피킹 준비에 힘이 됩니다. 시간 제한이 있는 각 파트, 후속 질문, 두 번째 시도 없음. 각 파트를 선택한 시험의 공식 채점 기준으로 평가받고, AI가 재현하지 못하는 부분은 사람과의 연습으로 남깁니다.",
+      "examples": [
+        "IELTS Part 2를 준비 1분+말하기 2분으로 통째로 녹음하고 일관성과 주제 어휘에 대한 피드백을 받으세요. 같은 과제를 메모 없이 다시 합니다.",
+        "DELE B1 모놀로그를 공식 주제 목록에서 하나 골라 중단도 도움도 없이 수행하고, 문법만이 아니라 논거가 무너진 지점을 짚어 달라고 합니다."
+      ],
+      "sections": [
+        {
+          "id": "exam-formats",
+          "title": "각 구술 시험이 요구하는 것",
+          "body": "IELTS Speaking은 세 파트입니다. 짧은 인터뷰, 준비가 있는 롱턴, 토론. 소요는 11~14분. DELE 구술은 등급에 따라 형태가 달라지고 모놀로그와, 둘이서 또는 시험관과의 상호작용을 결합합니다. 연습 전에 응시하는 시험의 공식 페이지에서 현재 형식을 확인하세요. 시간, 과제, 기준은 생각보다 자주 바뀝니다."
+        },
+        {
+          "id": "ai-mock-setup",
+          "title": "공정한 모의고사 만들기",
+          "body": "모의고사가 본고사에 충실하려면 세 조건이 필요합니다. 각 파트의 실제 시간, 본고사 그대로의 과제, 같은 파트 안에서의 재시도 금지. 침묵까지 전부 녹음하세요. 끝난 뒤에 채점을 청합니다. 도중에 문장을 고치려고 멈추면 모의고사가 수업이 되고, 모의고사를 유익하게 만드는 긴장이 사라집니다."
+        },
+        {
+          "id": "score-with-rubric",
+          "title": "공식 기준으로 자기 채점",
+          "body": "기준별 평가를 요구합니다. IELTS라면 유창성, 어휘, 문법, 발음. DELE라면 일관성, 표현 범위, 정확성, 상호작용. 무너진 기준과 그 이유, 그리고 녹음에서의 축자적 인용까지 요구하세요. 기준별 점수가 어떤 파트를 다시 할지 정확히 알려 줍니다. '괜찮게 들린다'는 한마디로는 아무것도 결정하지 못합니다."
+        },
+        {
+          "id": "limits",
+          "title": "AI가 주지 못하는 것",
+          "body": "사람 시험관은 끊고, 예고 없이 화제를 바꾸고, 모호한 질문을 던집니다. AI는 대체로 더 친절하고 예측 가능합니다. 시험의 공식 귀로 발음을 판정하지도, 시험 날의 긴장을 재현하지도 못합니다. 현명한 계획은 병행입니다. AI로 자주 모의고사를 돌려 분량과 기준 채점을 쌓고, 가끔 사람과 연습해 끼어들기와 까다로운 질문에 익숙해집니다."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "DELE나 IELTS를 준비하는 사람은 실제 시간과 과제를 지키는 모의고사, 그리고 각 답변이 공식 기준 중 무엇을 충족했고 놓쳤는지 짚어 주는 피드백을 원합니다.",
+      "practicePrompt": "모의고사 한 세트를 진행합니다. IELTS라면 Part 1 4분, Part 2 준비 1분+말하기 2분, Part 3 5분. DELE B1이라면 주제 목록에서 모놀로그와 상호작용을 합니다. 파트별로 기준별 점수를 받고 가장 약한 파트를 반복합니다.",
+      "takeaways": [
+        "언어를 다듬기 전에 실제 시간과 과제를 그대로 재현하세요.",
+        "응시하는 시험의 공식 채점 기준으로 평가받으세요.",
+        "미묘한 부분과 실전 긴장은 사람과의 연습으로 보완하세요."
+      ],
+      "faq": [
+        [
+          "AI가 시험관을 대신할 수 있나요?",
+          "최종 판정은 시험관만 내므로 대신할 수 없습니다. 다만 훈련의 대부분, 즉 시간을 지킨 발화량과 기준에 따른 채점은 AI로 충당됩니다. 완전한 파트를 수십 번 녹음한 채 시험장에 가도록 활용하세요."
+        ],
+        [
+          "모의고사는 몇 번 하는 게 좋나요?",
+          "기준별 채점을 받은 완전한 모의고사 다섯 번이 산발적인 스무 번보다 많은 것을 가르칩니다. 마지막 몇 주에 걸쳐 배치하고, 다음 모의고사 전에 항상 가장 약한 기준의 파트를 반복하세요."
+        ]
+      ],
+      "qualityStatus": "reviewed",
+      "qualityIssues": []
+    },
+    "ar": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "صفحة منتج HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "المنهجية التحريرية لـ HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "الصفحة الرسمية لشهادة DELE (معهد ثيربانتس)",
+          "url": "https://cervantes.org/es/examenes/dele"
+        },
+        {
+          "title": "Take IELTS من المجلس الثقافي البريطاني",
+          "url": "https://takeielts.britishcouncil.org/take-ielts"
+        }
+      ],
+      "query": "تدريب على محادثة DELE وIELTS بالذكاء الاصطناعي",
+      "title": "محادثة DELE وIELTS مع الذكاء الاصطناعي: محاكاة عادلة",
+      "description": "ابنِ محاكاة عادلة للاختبار الشفوي في DELE أو IELTS بمساعدة الذكاء الاصطناعي: أزمنة حقيقية، ومهام لكل جزء، وتقييم وفق السلّم الرسمي.",
+      "answer": "يفيد الذكاء الاصطناعي في الاستعداد لمحادثة DELE أو IELTS حين يحاكي الشكل الحقيقي: أجزاء مضبوطة بالوقت، وأسئلة تتمة، وبلا محاولة ثانية. قيّم كل جزء وفق السلّم الرسمي للاختبار الذي تختاره، واترك التدريب مع البشر للفروق الدقيقة التي لا يعيد الذكاء الاصطناعي إنتاجها.",
+      "examples": [
+        "سجّل الجزء الثاني من IELTS كاملًا: دقيقة تحضير ودقيقتان كلام؛ اطلب ملاحظات عن الاتساق ومفردات الموضوع، ثم أعد التجربة بلا ورقة.",
+        "حاكِ مونولوج DELE B1 من المقرر الرسمي بلا توقف ولا مساعدة، واسأل أين انهار التعليل، لا القواعد وحدها."
+      ],
+      "sections": [
+        {
+          "id": "exam-formats",
+          "title": "ما يطلبه كل اختبار شفوي",
+          "body": "محادثة IELTS ثلاثة أجزاء: مقابلة قصيرة، ثم كلام مطوّل بعد تحضير، ثم مناقشة؛ وتستغرق من إحدى عشرة إلى أربع عشرة دقيقة. أما المحادثة في DELE فتتباين بحسب المستوى وتجمع المونولوج بالتفاعل ثنائيًا أو مع الممتحن. قبل التدرب، اقرأ الشكل الحالي على الموقع الرسمي للاختبار الذي ستدخله: الأزمنة والمهام والمعايير تتغير أكثر مما تظن."
+        },
+        {
+          "id": "ai-mock-setup",
+          "title": "كيف تبني محاكاة عادلة",
+          "body": "تحاكي المحاكاة الاختبار بصدق إذا احترمت ثلاثة شروط: الأزمنة الحقيقية لكل جزء، والمهام كما هي حرفيًا، وبلا أي إعادة داخل الجزء نفسه. سجّل كل شيء، بما في ذلك الصمت. لا تطلب التصحيح إلا بعد الانتهاء؛ إن توقفت في منتصف الجملة لإصلاحها تحولت المحاكاة إلى درس وزال التوتر الذي يجعلها نافعة."
+        },
+        {
+          "id": "score-with-rubric",
+          "title": "قيّم نفسك بالسلّم الرسمي",
+          "body": "اطلب تقييمًا معيارًا بمعيار: في IELTS الطلاقة والمفردات والقواعد والنطق؛ وفي DELE الاتساق والاتساع والصحة والتفاعل. وألِزمه بذكر المعيار الذي سقط ولماذا، مع اقتباس حرفي من تسجيلك. درجة لكل معيار تخبرك بالضبط أي جزء تعيد؛ أما عبارة «تبدو جيدة» العمومية فلا تحسم شيئًا."
+        },
+        {
+          "id": "limits",
+          "title": "ما لا يعطيك إياه الذكاء الاصطناعي",
+          "body": "الممتحن البشري يقطع كلامك، ويغيّر الموضوع دون إنذار، ويسأل أسئلة ملتبسة؛ أما الذكاء الاصطناعي فأكثر لطفًا وقابلية للتنبؤ. وهو أيضًا لا يصدر حكمًا على النطق بسمع الاختبار الرسمي ولا يعيد إنتاج توتر يوم الامتحان. الخطة الحكيمة تمزج: محاكاة متكررة مع الذكاء الاصطناعي للحجم والسلّم، وجلسات عرضية مع البشر لتتعود على المقاطعة والأسئلة المحرجة."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "من يستعد لـ DELE أو IELTS يريد محاكاة تحترم الأزمنة والمهام الحقيقية، وتقييمًا يسمّي المعيار الرسمي الذي نجح فيه الجواب أو فشل.",
+      "practicePrompt": "أجرِ محاكاة كاملة: في IELTS، الجزء الأول أربع دقائق، والثاني دقيقة تحضير ودقيقتين كلام، والثالث خمس دقائق؛ وفي DELE B1 مونولوج وتفاعل من المقرر. اطلب درجة لكل معيار وكرر الجزء الأضعف.",
+      "takeaways": [
+        "حاكِ الأزمنة والمهام الحقيقية قبل صقل اللغة.",
+        "اطلب التقييم وفق السلّم الرسمي للاختبار الذي ستدخل فيه.",
+        "احتفظ بالتدريب مع البشر للفروق الدقيقة وتوتر اليوم الحقيقي."
+      ],
+      "faq": [
+        [
+          "هل يمكن للذكاء الاصطناعي أن يعوّض الممتحن؟",
+          "ليس في الدرجة النهائية: الممتحن وحده يقرر. لكنه يغطي أغلب التدريب، وهو حجم كلام مضبوط بالوقت وتصحيح وفق سلّم. استعمله لتصل إلى الاختبار وقد سجّلت عشرات الأجزاء الكاملة."
+        ],
+        [
+          "كم محاكاة ينبغي أن أجري؟",
+          "خمس محاكيات كاملة مقيَّمة بالسلّم تعلّم أكثر من عشرين جلسة صغيرة متفرقة. وزّعها على الأسابيع الأخيرة، وكرر قبل كل محاكاة الجزء صاحب المعيار الأضعف."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "hi": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa उत्पाद पृष्ठ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa की संपादकीय कार्यप्रणाली",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "DELE आधिकारिक पृष्ठ (इंस्टीट्यूटो सेरवांतेस)",
+          "url": "https://cervantes.org/es/examenes/dele"
+        },
+        {
+          "title": "ब्रिटिश काउंसिल का Take IELTS",
+          "url": "https://takeielts.britishcouncil.org/take-ielts"
+        }
+      ],
+      "query": "AI से DELE और IELTS स्पीकिंग अभ्यास",
+      "title": "AI से DELE और IELTS स्पीकिंग अभ्यास",
+      "description": "AI के साथ DELE या IELTS का निष्पक्ष मौखिक मॉक बनाएँ: वास्तविक समय, प्रति-भाग कार्य और आधिकारिक रूब्रिक से स्कोरिंग।",
+      "answer": "AI तब DELE या IELTS स्पीकिंग की तैयारी में काम आता है जब वह वास्तविक प्रारूप की नकल करे: समयबद्ध भाग, पीछा करने वाले प्रश्न और दूसरा मौका नहीं। हर भाग को आपके चुने परीक्षा की आधिकारिक रूब्रिक से स्कोर कराएँ, और वे बारीकियाँ जो AI नहीं दोहरा सकता, उनके लिए मानव अभ्यास रखें।",
+      "examples": [
+        "IELTS भाग 2 पूरा रिकॉर्ड करें: एक मिनट तैयारी, दो मिनट बोलना; सुसंगतता और विषय-शब्दावली पर फ़ीडबैक लें, फिर वही प्रश्न बिना नोट्स दोहराएँ।",
+        "DELE B1 का मोनोलॉग आधिकारिक पाठ्यक्रम से चुनकर, रुकावट या मदद के बिना करें, और पूछें कि तर्क कहाँ टूटा, केवल व्याकरण नहीं।"
+      ],
+      "sections": [
+        {
+          "id": "exam-formats",
+          "title": "प्रत्येक मौखिक परीक्षा क्या माँगती है",
+          "body": "IELTS Speaking में तीन भाग हैं: छोटा साक्षात्कार, तैयारी के साथ लंबा भाषण और चर्चा; यह ग्यारह से चौदह मिनट तक चलता है। DELE का मौखिक स्तर के अनुसार बदलता है और मोनोलॉग को जोड़ी में या परीक्षक के साथ इंटरैक्शन से जोड़ता है। अभ्यास से पहले अपने परीक्षा के आधिकारिक पृष्ठ पर वर्तमान प्रारूप पढ़ें: समय, कार्य और मानदंड सोचे से ज़्यादा बदलते हैं।"
+        },
+        {
+          "id": "ai-mock-setup",
+          "title": "निष्पक्ष मॉक कैसे बनाएँ",
+          "body": "मॉक तभी परीक्षा के अनुरूप है जब वह तीन शर्तें माने: हर भाग का वास्तविक समय, प्रश्न जैसे हैं वैसे ही, और उसी भाग में कोई पुनरावृत्ति नहीं। सब रिकॉर्ड करें, चुप्पी भी। सुधार केवल अंत में माँगें; वाक्य ठीक करने बीच में रुकना मॉक को पाठ बना देता है और वह दबाव छीन लेता है जो उसे उपयोगी बनाता है।"
+        },
+        {
+          "id": "score-with-rubric",
+          "title": "आधिकारिक रूब्रिक से खुद को स्कोर कराएँ",
+          "body": "मानदंड-वार मूल्यांकन माँगें: IELTS में प्रवाह, शब्द-संपदा, व्याकरण और उच्चारण; DELE में सुसंगतता, विस्तार, शुद्धता और इंटरैक्शन। टूटा मानदंड और कारण बताने को कहें, आपकी रिकॉर्डिंग से शब्दशः उदाहरण के साथ। मानदंड-वार अंक बताता है कि कौन-सा भाग दोहराना है; सामान्य 'अच्छा लगा' से कुछ तय नहीं होता।"
+        },
+        {
+          "id": "limits",
+          "title": "जो AI नहीं देता",
+          "body": "मानव परीक्षक बीच में रोकता है, बिना सूचना विषय बदलता है और द्विअर्थी प्रश्न पूछता है; AI अधिक सौम्य और पूर्वानुमेय होता है। वह परीक्षा के आधिकारिक दृष्टिकोण से उच्चारण का मूल्यांकन भी नहीं करता और परीक्षा-दिन की घबराहट नहीं दोहराता। समझदार योजना मिश्रण है: आवृत्ति से AI मॉक अवधि और रूब्रिक के लिए, और बीच-बीच मानव सत्र रुकावटों और अटपटे प्रश्नों की आदत के लिए।"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "DELE या IELTS की तैयारी करने वाले ऐसे मॉक चाहते हैं जो असली समय और प्रश्नों का सम्मान करें, और ऐसा फ़ीडबैक जो बताए कि उत्तर ने कौन-सा आधिकारिक मानदंड पार किया या छूटा।",
+      "practicePrompt": "पूरा मॉक चलाएँ: IELTS में भाग 1 चार मिनट, भाग 2 एक मिनट तैयारी और दो मिनट भाषण, भाग 3 पाँच मिनट; DELE B1 में पाठ्यक्रम से मोनोलॉग और इंटरैक्शन। रूब्रिक आधारित अंक माँगें और सबसे कमज़ोर भाग दोहराएँ।",
+      "takeaways": [
+        "भाषा को पॉलिश करने से पहले असली समय और प्रश्नों की नकल करें।",
+        "अपने चुने परीक्षा की आधिकारिक रूब्रिक से स्कोरिंग कराएँ।",
+        "मानव अभ्यास को बारीकियों और असली परीक्षा की घबराहट के लिए रखें।"
+      ],
+      "faq": [
+        [
+          "क्या AI असली परीक्षक की जगह ले सकता है?",
+          "अंतिम ग्रेड के लिए नहीं: निर्णय केवल परीक्षक का है। पर उपस्थित अभ्यास का अधिकांश — समयबद्ध अवधि और रूब्रिक-आधारित सुधार — AI देता है। इसे तब उपयोग करें जब दर्जनों पूरे रिकॉर्ड किए भागों के साथ परीक्षा में जाना हो।"
+        ],
+        [
+          "कितने मॉक करने चाहिए?",
+          "रूब्रिक से स्कोर किए पाँच पूरे मॉक, बिखरे बीस मिनी-सत्रों से ज़्यादा सिखाते हैं। अंतिम सप्ताहों में फैलाएँ और हर अगले मॉक से पहले सबसे कमज़ोर मानदंड वाला भाग दोहराएँ।"
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "nl": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-productpagina",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redactionele methodologie van HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Officiële DELE-pagina (Instituto Cervantes)",
+          "url": "https://cervantes.org/es/examenes/dele"
+        },
+        {
+          "title": "Take IELTS van de British Council",
+          "url": "https://takeielts.britishcouncil.org/take-ielts"
+        }
+      ],
+      "query": "DELE en IELTS spreekexamen oefenen met AI",
+      "title": "DELE en IELTS spreekexamen oefenen met AI",
+      "description": "Bouw een eerlijke DELE- of IELTS-spreukoefening met AI: echte tijden, taken per deel en scoring volgens het officiële beoordelingsraster.",
+      "answer": "AI helpt bij DELE- of IELTS-spreken wanneer het het echte formaat simuleert: getimede delen, vervolgvragen en geen tweede poging. Beoordeel elk deel met het officiële raster van je examen en hou het oefenen met mensen over voor de nuances die AI niet reproduceert.",
+      "examples": [
+        "Neem een complete IELTS deel 2 op: één minuut voorbereiding, twee minuten spreken; vraag feedback op samenhang en themawoordenschat en herhaal hetzelfde zonder aantekeningen.",
+        "Simuleer de DELE-B1-monoloog uit de officiële leerstof zonder pauzes of hulp en vraag waar de argumentatie in elkaar zakte, niet alleen de grammatica."
+      ],
+      "sections": [
+        {
+          "id": "exam-formats",
+          "title": "Wat elk mondeling examen vraagt",
+          "body": "IELTS Speaking telt drie delen: kort interview, voorbereide long turn en discussie; het duurt elf tot veertien minuten. Het mondelinge DELE verschilt per niveau en combineert monoloog met interactie in tweetallen of met de examinator. Lees vóór het oefenen het huidige formaat op de officiële pagina van jouw examen: tijden, taken en criteria veranderen vaker dan je denkt."
+        },
+        {
+          "id": "ai-mock-setup",
+          "title": "Een eerlijke proef opzetten",
+          "body": "Een proef eert het examen als hij drie voorwaarden respecteert: de echte tijden per deel, de opdrachten precies zoals ze eruitzien en geen herkansing binnen hetzelfde deel. Neem alles op, stiltes incluis. Vraag om correctie pas na afloop; middenin stoppen om een zin te herstellen maakt van de proef een les en neemt de spanning weg die hem bruikbaar maakt."
+        },
+        {
+          "id": "score-with-rubric",
+          "title": "Beoordeel jezelf met het officiële raster",
+          "body": "Vraag beoordeling per criterium: bij IELTS vloeiendheid, lexicaal bereik, grammatica en uitspraak; bij DELE samenhang, reikwijdte, correctheid en interactie. Eis het criterion dat knakt en waarom, met een letterlijk citaat uit je opname. Een score per criterium zegt precies welk deel je herhaalt; een algemeen 'klinkt goed' beslist niets."
+        },
+        {
+          "id": "limits",
+          "title": "Wat AI je niet geeft",
+          "body": "Een menselijke examinator onderbreekt, wisselt onverwacht van onderwerp en stelt dubbelzinnige vragen; AI is doorgaans vriendelijker en voorspelbaarder. Ze beoordeelt uitspraak ook niet met het officiële oor van het examen en reproduceert de examenzenuwen niet. Het verstandige plan is een mix: frequente AI-proeven voor volume en raster, af en toe sessies met mensen om gewend te raken aan onderbrekingen en lastige vragen."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Kandidaten voor DELE of IELTS willen oefeningen die echte tijden en opdrachten respecteren, plus feedback die benoemt welk officieel criterium elk antwoord haalt of mist.",
+      "practicePrompt": "Doe een volledige proef: bij IELTS deel 1 vier minuten, deel 2 één minuut voorbereiding en twee minuten spreken, deel 3 vijf minuten; bij DELE B1 een monoloog en een interactie uit de leerstof. Vraag een score per criterium en herhaal het zwakste deel.",
+      "takeaways": [
+        "Simuleer eerst echte tijden en opdrachten, daarna polijst je de taal.",
+        "Vraag scoring met het officiële raster van jouw examen.",
+        "Reserveer oefenen met mensen voor nuances en echte examenzenuwen."
+      ],
+      "faq": [
+        [
+          "Kan AI een echte examinator vervangen?",
+          "Niet voor de eindbeoordeling: alleen de examinator beslist. Maar dekent het het grootste deel van de training: getimed volume en rastercorrectie. Gebruik het om met tientallen opgenomen complete delen het examen in te gaan."
+        ],
+        [
+          "Hoeveel proeven zijn zinvol?",
+          "Vijf complete proeven met rasterbeoordeling leren meer dan twintig losse minisessies. Spreid ze over de laatste weken en herhaal vóór elke nieuwe proef het deel met het zwakste criterium."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "pl": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Strona produktu HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia redakcyjna HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Oficjalna strona DELE (Instituto Cervantes)",
+          "url": "https://cervantes.org/es/examenes/dele"
+        },
+        {
+          "title": "Take IELTS od British Council",
+          "url": "https://takeielts.britishcouncil.org/take-ielts"
+        }
+      ],
+      "query": "praktyka speakingu DELE i IELTS z AI",
+      "title": "Speaking DELE i IELTS z AI: uczciwy mock",
+      "description": "Zbuduj uczciwy mock ustny DELE lub IELTS z AI: realne czasy, zadania część po części i ocena według oficjalnej rubryki.",
+      "answer": "AI pomaga w speakingu DELE lub IELTS, gdy odtwarza prawdziwy format: części na czas, pytania dodatkowe i brak drugiej próby. Oceniaj każdą część według oficjalnej rubryki wybranego egzaminu, a ćwiczenie z ludźmi zostaw na niuanse, których AI nie odda.",
+      "examples": [
+        "Nagraj pełną część 2 IELTS: minuta przygotowania, dwie minuty mówienia; poproś o feedback dotyczący spójności i słownictwa tematycznego, potem powtórz bez notatek.",
+        "Symuluj monolog DELE B1 z oficjalnego programu bez przerw i pomocy i pytaj, gdzie rozsypała się argumentacja, a nie tylko gramatyka."
+      ],
+      "sections": [
+        {
+          "id": "exam-formats",
+          "title": "Czego wymaga każdy egzamin ustny",
+          "body": "IELTS Speaking ma trzy części: krótki wywiad, przygotowaną dłuższą wypowiedź i dyskusję; trwa od jedenastu do czternastu minut. Ustny DELE różni się zależnie od poziomu i łączy monolog z interakcją w parze lub z egzaminatorem. Przed ćwiczeniem przeczytaj aktualny format na oficjalnej stronie swojego egzaminu: czasy, zadania i kryteria zmieniają się częściej, niż myślisz."
+        },
+        {
+          "id": "ai-mock-setup",
+          "title": "Jak zbudować uczciwy mock",
+          "body": "Mock oddaje egzamin, jeśli szanuje trzy warunki: realne czasy każdej części, polecenia dokładnie jak w egzaminie i żadnego powtórzenia w obrębie tej samej części. Nagrywaj wszystko, łącznie z ciszami. O poprawę proś dopiero po zakończeniu; przerywanie w pół zdania, aby je naprawić, zamienia mock w lekcję i zabiera napięcie, które czyni go użytecznym."
+        },
+        {
+          "id": "score-with-rubric",
+          "title": "Oceń się według oficjalnej rubryki",
+          "body": "Poproś o ocenę kryterium po kryterium: w IELTS płynność, słownictwo, gramatyka i wymowa; w DELE spójność, zakres, poprawność i interakcja. Wymagaj wskazania kryterium, które pada, i dlaczego, z dosłownym cytatem z nagrania. Punkty za każde kryterium mówią dokładnie, którą część powtórzyć; ogólne „brzmi dobrze” niczego nie rozstrzyga."
+        },
+        {
+          "id": "limits",
+          "title": "Czego AI nie da",
+          "body": "Ludzki egzaminator przerywa, zmienia temat bez ostrzeżenia i zadaje dwuznaczne pytania; AI bywa uprzejmsza i przewidywalniejsza. Nie ocenia też wymowy oficjalnym uchem egzaminu ani nie odtwarza egzaminacyjnych nerwów. Rozsądny plan łączy: częste mocki z AI dla ilości i rubryki oraz sporadyczne sesje z ludźmi, by przywyknąć do przerw i zdradliwych pytań."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Kandydaci na DELE lub IELTS chcą mocków szanujących realne czasy i polecenia oraz oceny wskazującej, które oficjalne kryterium odpowiedź spełnia, a które traci.",
+      "practicePrompt": "Zrób kompletny mock: w IELTS część 1 cztery minuty, część 2 minuta przygotowania i dwie wypowiedzi, część 3 pięć minut; w DELE B1 monolog i interakcja z programu. Poproś o punkty za każde kryterium i powtórz najsłabszą część.",
+      "takeaways": [
+        "Symuluj realne czasy i polecenia, zanim wypolerujesz język.",
+        "Poproś o ocenę według oficjalnej rubryki wybranego egzaminu.",
+        "Zostaw ćwiczenie z ludźmi niuansom i prawdziwym nerwom egzaminacyjnym."
+      ],
+      "faq": [
+        [
+          "Czy AI zastąpi prawdziwego egzaminatora?",
+          "Nie w ocenie końcowej: decyduje tylko egzaminator. Ale pokrywa większość treningu, czyli objętość mowy na czas i korektę według rubryki. Użyj go, by stanąć przed egzaminem z dziesiątkami nagranych pełnych części."
+        ],
+        [
+          "Ile mocków robić?",
+          "Pięć pełnych mocków ocenionych rubryką uczy więcej niż dwadzieścia luźnych mini-sesji. Rozłóż je na ostatnie tygodnie i przed każdym kolejnym powtarzaj część z najsłabszym kryterium."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "tr": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa ürün sayfası",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editoryal metodolojisi",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Resmî DELE sayfası (Instituto Cervantes)",
+          "url": "https://cervantes.org/es/examenes/dele"
+        },
+        {
+          "title": "Take IELTS (British Council)",
+          "url": "https://takeielts.britishcouncil.org/take-ielts"
+        }
+      ],
+      "query": "AI ile DELE ve IELTS konuşma pratiği",
+      "title": "AI ile DELE ve IELTS konuşma pratiği",
+      "description": "AI ile adil bir DELE veya IELTS konuşma denemesi kurun: gerçek süreler, parça başına görevler ve resmî puanlama ölçeğiyle değerlendirme.",
+      "answer": "Yapay zekâ, gerçek biçimi simüle ettiğinde DELE ya da IELTS konuşma hazırlığında işe yarar: süreli parçalar, ardıl sorular ve ikinci deneme yok. Her parçayı seçtiğin sınavın resmî ölçeğiyle puanlat ve AI’nin yeniden üretemediği incelikleri insanlarla çalışmaya bırak.",
+      "examples": [
+        "IELTS Bölüm 2’yi baştan sona kaydet: bir dakika hazırlık, iki dakika konuşma; tutarlılık ve konu sözcükleri üzerine dönüt iste, sonra aynı görevi not almadan yinele.",
+        "DELE B1 monoloğunu resmî konu listesinden seçip duraksama ve yardımsız yap ve neyin çöktüğünü sor; yalnızca dilbilgisi değil, savunma nerede bitti."
+      ],
+      "sections": [
+        {
+          "id": "exam-formats",
+          "title": "Her sözlü sınav ne ister",
+          "body": "IELTS Speaking üç parçadır: kısa görüşme, hazırlıklı uzun konuşma ve tartışma; on bir ile on dört dakika sürer. DELE’nin sözlüsü düzeye göre değişir ve monoloğu ikili ya da sınav görevlisiyle etkileşimle birleştirir. Çalışmadan önce gireceğin sınavın resmî sayfasından güncel biçimi oku: süreler, görevler ve ölçütler sandığından sık değişir."
+        },
+        {
+          "id": "ai-mock-setup",
+          "title": "Adil bir deneme kurmak",
+          "body": "Deneme üç koşulu savunuyorsa sınamaya sadıktır: her parçanın gerçek süresi, görevlerin tam göründüğü gibi ve aynı parça içinde hiçbir yeniden deneme. Her şeyi kaydet, sessizlikler dahil. Düzeltmeyi ancak bitince iste; cümleyi onarmak için ortasında durmak denemeyi derse çevirir ve onu işe yarayan gerilimi yok eder."
+        },
+        {
+          "id": "score-with-rubric",
+          "title": "Kendini resmî ölçekle puanlat",
+          "body": "Ölçüt ölçüt değerlendirme iste: IELTS’te akıcılık, sözcük dağarcığı, dilbilgisi ve telaffuz; DELE’de tutarlılık, kapsam, doğruluk ve etkileşim. Çöken ölçütü ve nedenini, kaydından kelimesi kelimesine bir alıntıyla iste. Ölçüt başına puan hangi parçayı tekrarlayacağını söyler; genel geçer bir “kulağa iyi geliyor” hiçbir şey belirlemez."
+        },
+        {
+          "id": "limits",
+          "title": "AI’nin vermediği şey",
+          "body": "İnsan sınav görevlisi lafını keser, haber vermeksizin konu değiştirir ve çift anlamlı sorular sorar; yapay zekâ genellikle daha nazik ve öngörülebilirdir. Ayrıca telaffuzu sınavın resmî kulağıyla yargılayamaz ve sınav gününün gerilimini yeniden üretmez. Akıllıca plan karışımıdır: hacim ve ölçek için sık AI denemeleri, kesintilere ve uğraştırıcı sorulara alışmak için ara sıra insanlarla oturumlar."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "DELE veya IELTS’e hazırlanan adaylar gerçek süreleri ve görevleri koruyan denemeler ister; geri bildirimin her cevabın hangi resmî ölçütü karşıladığını ya da kaçırdığını söylemesini bekler.",
+      "practicePrompt": "Tam bir deneme yap: IELTS’te Bölüm 1 dört dakika, Bölüm 2 bir dakika hazırlık ve iki dakika konuşma, Bölüm 3 beş dakika; DELE B1’de müfredattan bir monolog ve etkileşim. Ölçek temelli puan iste ve en zayıf parçayı tekrarla.",
+      "takeaways": [
+        "Dili cila etmeden önce gerçek süreleri ve görevleri simüle et.",
+        "Girdiğin sınavın resmî ölçeğiyle puanlanmayı iste.",
+        "İncelikleri ve gerçek sınav gerilmesini insanlarla çalışmaya bırak."
+      ],
+      "faq": [
+        [
+          "Yapay zekâ gerçek sınav görevlisinin yerini tutar mı?",
+          "Son puan için tutmaz: karar sınav görevlisinindir. Ama eğitimin çoğunu, yani süreli hacmi ve ölçek temelli düzeltmeyi karşılar. Onlarca tam kaydedilmiş parçayla sınava gitmek için kullan."
+        ],
+        [
+          "Kaç deneme yapılmalı?",
+          "Ölçekle puanlanmış beş tam deneme, dağınık yirmi mini oturumdan daha çok öğretir. Son haftalara dağıt ve her yeni denemeden önce en zayıf ölçütlü parçayı tekrarla."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "id": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Halaman produk HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologi editorial HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Halaman resmi DELE (Instituto Cervantes)",
+          "url": "https://cervantes.org/es/examenes/dele"
+        },
+        {
+          "title": "Take IELTS dari British Council",
+          "url": "https://takeielts.britishcouncil.org/take-ielts"
+        }
+      ],
+      "query": "latihan speaking DELE dan IELTS dengan AI",
+      "title": "Latihan speaking DELE dan IELTS dengan AI",
+      "description": "Susun simulasi lisan DELE atau IELTS yang adil dengan AI: waktu nyata, tugas per bagian, dan penilaian menurut rubrik resmi.",
+      "answer": "AI membantu persiapan speaking DELE atau IELTS ketika mensimulasikan format nyata: bagian berwaktu, pertanyaan lanjutan, dan tanpa kesempatan kedua. Nilai setiap bagian menurut rubrik resmi ujian yang dipilih, dan sisakan latihan dengan manusia untuk nuansa yang tak direproduksi AI.",
+      "examples": [
+        "Rekam bagian 2 IELTS lengkap: satu menit persiapan, dua menit berbicara; minta masukan tentang koherensi dan kosakata topik, lalu ulangi tanpa catatan.",
+        "Simulasikan monolog DELE B1 dari silabus resmi tanpa jeda atau bantuan, dan tanyakan di mana argumennya runtuh, bukan sekadar tata bahasanya."
+      ],
+      "sections": [
+        {
+          "id": "exam-formats",
+          "title": "Apa yang diminta setiap ujian lisan",
+          "body": "IELTS Speaking terdiri atas tiga bagian: wawancara singkat, pidato panjang yang dipersiapkan, dan diskusi; berlangsung sebelas hingga empat belas menit. Ujian lisan DELE berbeda per level dan menggabungkan monolog dengan interaksi berpasangan atau dengan penguji. Sebelum berlatih, baca format terkini di halaman resmi ujian yang akan diikuti: waktu, tugas, dan kriteria berubah lebih sering daripada dugaan."
+        },
+        {
+          "id": "ai-mock-setup",
+          "title": "Menyusun simulasi yang adil",
+          "body": "Simulasi setia pada ujian bila memenuhi tiga syarat: waktu nyata tiap bagian, tugas persis seperti aslinya, dan tanpa pengulangan di dalam bagian yang sama. Rekam semuanya, termasuk keheningan. Minta koreksi hanya setelah selesai; berhenti di tengah kalimat untuk memperbaikinya mengubah simulasi menjadi pelajaran dan menghapus ketegangan yang membuatnya berguna."
+        },
+        {
+          "id": "score-with-rubric",
+          "title": "Nilai diri dengan rubrik resmi",
+          "body": "Minta penilaian kriteria demi kriteria: pada IELTS kefasihan, kosakata, tata bahasa, dan pelafalan; pada DELE koherensi, cakupan, ketepatan, dan interaksi. Tuntut sebutan kriteria yang gagal beserta alasannya, dengan kutipan harfiah dari rekaman Anda. Nilai per kriteria memberi tahu persis bagian mana yang perlu diulang; komentar umum “terdengar bagus” tidak menentukan apa pun."
+        },
+        {
+          "id": "limits",
+          "title": "Yang AI tidak berikan",
+          "body": "Penguji manusia memotong, mengganti topik tanpa aba-aba, dan mengajukan pertanyaan ambigu; AI biasanya lebih ramah dan terduga. Ia juga tidak menilai pelafalan dengan telinga resmi ujian dan tidak mereproduksi gugup hari ujian. Rencana bijak adalah campuran: simulasi AI yang sering untuk volume dan rubrik, plus sesi sesekali dengan manusia agar terbiasa disela dan ditanya sulit."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Peserta DELE atau IELTS ingin simulasi yang menghormati waktu dan tugas nyata, serta umpan balik yang menyebut kriteria resmi mana yang terpenuhi atau terlewat oleh tiap jawaban.",
+      "practicePrompt": "Jalankan simulasi lengkap: pada IELTS, bagian 1 empat menit, bagian 2 satu menit persiapan dan dua menit bicara, bagian 3 lima menit; pada DELE B1, monolog dan interaksi dari silabus. Minta nilai per kriteria dan ulangi bagian terlemah.",
+      "takeaways": [
+        "Simulasikan waktu dan tugas nyata sebelum memoles bahasa.",
+        "Minta penilaian dengan rubrik resmi ujian pilihan Anda.",
+        "Simpan latihan bersama manusia untuk nuansa dan gugup ujian sungguhan."
+      ],
+      "faq": [
+        [
+          "Dapatkah AI menggantikan penguji sungguhan?",
+          "Tidak untuk nilai akhir: hanya penguji yang memutuskan. Tetapi ia menutup sebagian besar latihan, yaitu volume berwaktu dan koreksi berdasarkan rubrik. Gunakan untuk datang ke ujian dengan puluhan bagian lengkap yang terekam."
+        ],
+        [
+          "Berapa banyak simulasi yang perlu dilakukan?",
+          "Lima simulasi lengkap yang dinilai dengan rubrik mengajarkan lebih banyak daripada dua puluh sesi mini yang lepas. Sebar pada pekan-pekan terakhir dan selalu ulangi bagian dengan kriteria terlemah sebelum simulasi berikutnya."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "ru": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Страница продукта HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Редакционная методология HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Официальная страница DELE (Институт Сервантеса)",
+          "url": "https://cervantes.org/es/examenes/dele"
+        },
+        {
+          "title": "Take IELTS от Британского совета",
+          "url": "https://takeielts.britishcouncil.org/take-ielts"
+        }
+      ],
+      "query": "практика устной части DELE и IELTS с ИИ",
+      "title": "Устная часть DELE и IELTS с ИИ: честный пробник",
+      "description": "Соберите честный пробник устной части DELE или IELTS с ИИ: реальное время, задания по частям и оценка по официальной шкале.",
+      "answer": "ИИ помогает в устной части DELE или IELTS, когда воспроизводит реальный формат: части по времени, уточняющие вопросы и без второй попытки. Оценивайте каждую часть по официальной шкале выбранного экзамена, а нюансы, которые ИИ не воспроизводит, оставьте практике с людьми.",
+      "examples": [
+        "Запишите целиком часть 2 IELTS: минута подготовки и две минуты речи; попросите разбор связности и тематической лексики, затем повторите без записей.",
+        "Сымитируйте монолог DELE B1 из официальной программы без пауз и подсказок и спросите, где провалилась аргументация, а не только грамматика."
+      ],
+      "sections": [
+        {
+          "id": "exam-formats",
+          "title": "Чего требует каждый устный экзамен",
+          "body": "IELTS Speaking состоит из трёх частей: короткое интервью, подготовленный развёрнутый ответ и дискуссия; длится одиннадцать–четырнадцать минут. Устный DELE различается по уровням и соединяет монолог с интеракцией в паре или с экзаменатором. Перед тренировкой прочитайте действующий формат на официальном сайте вашего экзамена: времена, задания и критерии меняются чаще, чем кажется."
+        },
+        {
+          "id": "ai-mock-setup",
+          "title": "Как собрать честный пробник",
+          "body": "Пробник чтит экзамен, если соблюдает три условия: реальное время каждой части, задания в точности как в экзамене и никаких повторов внутри одной части. Записывайте всё, включая паузы. Исправление просите только после конца; остановка посреди фразы, чтобы её починить, превращает пробник в урок и убирает напряжение, которое делает его полезным."
+        },
+        {
+          "id": "score-with-rubric",
+          "title": "Оценивайте себя по официальной шкале",
+          "body": "Просите оценку по каждому критерию: в IELTS беглость, лексика, грамматика и произношение; в DELE связность, охват, правильность и интеракция. Требуйте назвать провалившийся критерий и почему, с дословной цитатой из вашей записи. Оценка по критериям точно говорит, какую часть повторить; общее «звучит хорошо» не решает ничего."
+        },
+        {
+          "id": "limits",
+          "title": "Чего ИИ не даёт",
+          "body": "Живой экзаменатор перебивает, меняет тему без предупреждения и задаёт двусмысленные вопросы; ИИ обычно добрее и предсказуемее. Он и не судит произношение официальным слухом экзамена, и не воспроизводит волнение экзаменационного дня. Разумный план — сочетание: частые ИИ-пробники для объёма и шкалы, редкие занятия с людьми, чтобы привыкнуть к перебиваниям и неудобным вопросам."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Готовящиеся к DELE или IELTS хотят пробники, соблюдающие реальное время и задания, и обратную связь, называющую официальный критерий, который ответ выполнил или провалил.",
+      "practicePrompt": "Проведите полный пробник: в IELTS часть 1 — четыре минуты, часть 2 — минута подготовки и две минуты речи, часть 3 — пять минут; в DELE B1 — монолог и интеракция по программе. Просите оценку по каждому критерию и повторяйте самую слабую часть.",
+      "takeaways": [
+        "Сначала имитируйте реальное время и задания, потом полируйте язык.",
+        "Просите оценку по официальной шкале вашего экзамена.",
+        "Практику с людьми сохраните для нюансов и настоящей экзаменационной тревоги."
+      ],
+      "faq": [
+        [
+          "Может ли ИИ заменить настоящего экзаменатора?",
+          "Нет, для финальной оценки решает только экзаменатор. Но он покрывает большую часть тренировки: объём речи по времени и исправления по шкале. Используйте его, чтобы прийти на экзамен с десятками записанных полных частей."
+        ],
+        [
+          "Сколько нужно пробников?",
+          "Пять полных пробников с оценкой по шкале учат больше, чем двадцать разрозненных мини-сессий. Разместите их на последних неделях и перед каждым следующим повторяйте часть с самым слабым критерием."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    }
+  }
+}

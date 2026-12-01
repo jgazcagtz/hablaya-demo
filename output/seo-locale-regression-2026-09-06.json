@@ -1,0 +1,55 @@
+{
+  "case": "Navigation display locale versus explicit saved preference and learning target",
+  "status": "passed_local_verification",
+  "verifiedAtUtc": "2026-09-06T02:09:05Z",
+  "clientBuildId": "build-ed69bf9185c9",
+  "baseGitCommit": "edb14398e",
+  "sourceChanges": [
+    "app/language-resolver.js",
+    "script.js",
+    "app/boot.js",
+    "tests/language-resolver.test.js",
+    "tests/frontend-responsive-render.test.js"
+  ],
+  "findings": [
+    "The existing resolver persisted URL lang into both habla.lang and selectedLanguage. Newly localized public CTA URLs therefore could replace a saved display preference.",
+    "An explicit selector choice could be undone by the unchanged URL lang on the next resolver call.",
+    "Keeping navigation language nonpersistent required carrying it in app URL search so hash route changes and reloads retained the current reading locale.",
+    "Talk, chat and voice2 hash lang can select the learning target, so it must remain separate from display-language resolution and selector updates."
+  ],
+  "verifiedBehavior": [
+    "A valid URL language controls the current navigation without writing either durable preference key, including first visits.",
+    "Returning to a bare route restores the saved preference or existing browser/document fallback.",
+    "An explicit selector persists the preference and aligns an existing display URL override, preventing reversal after re-resolution or reload.",
+    "Signup and ordinary signin carry the current display locale in app URL search; target and practice stay separate.",
+    "Legacy onboarding and today display hash locales are promoted into app search before SPA hash navigation.",
+    "Selecting French display on a Talk, chat or voice2 hash containing an English learning target leaves that target and native language untouched.",
+    "Storage and history exceptions are handled without throwing."
+  ],
+  "sourceTests": {
+    "command": "node node_modules/vitest/vitest.mjs run tests/language-resolver.test.js tests/landing-i18n.test.js tests/acquisition-foundation-load-labels.test.js tests/activation-retention-ui-contract.test.js --maxWorkers=1",
+    "suitesPassed": 4,
+    "testsPassed": 38,
+    "durationSeconds": 71.59,
+    "exitCode": 0
+  },
+  "renderedTests": {
+    "command": "node node_modules/vitest/vitest.mjs run tests/frontend-responsive-render.test.js -t locale-regression --maxWorkers=1",
+    "suitesPassed": 1,
+    "testsPassed": 2,
+    "unselectedTests": 37,
+    "durationSeconds": 43.28,
+    "exitCode": 0,
+    "environment": "Fresh temporary headless Chrome profile and local dist static server; GA hosts blocked; no auth credentials or emulators",
+    "flows": [
+      "URL, storage, navigator and legacy preference resolution across landing and signed-out app routes, including Arabic RTL.",
+      "Saved Spanish -> German URL -> bare-root Spanish -> German URL plus actual delegated English selector action -> full reload stays English, while Korean target, UTM source and hash route remain unchanged."
+    ],
+    "browserCleanup": "Repository test teardown closed the temporary browser and local server before successful exit."
+  },
+  "limits": [
+    "The user's actual saved browser language could not be inspected during this review; the specific stored value and navigation that produced it are not attributed.",
+    "This artifact verifies the local rebuilt client and controlled browser tests. Production deployment and live asset proof are recorded separately by the release owner.",
+    "The change preserves existing saved values rather than guessing which language a returning user intended."
+  ]
+}

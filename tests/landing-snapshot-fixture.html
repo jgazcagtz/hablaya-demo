@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HablaYa landing snapshot fixture</title>
+  <link rel="stylesheet" href="/tailwind.min.css">
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/style.min.css">
+  <style>
+    :root {
+      color-scheme: light;
+      --snapshot-bg: #eef4ff;
+      --snapshot-ink: #102033;
+      --snapshot-muted: #637083;
+      --snapshot-card: #ffffff;
+      --snapshot-line: rgba(38, 55, 80, 0.12);
+      --snapshot-blue: #3657d8;
+      --snapshot-teal: #0f8b8d;
+      --snapshot-pink: #f72585;
+      --snapshot-green: #18a058;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 32px;
+      background: #dfe9f7;
+      color: var(--snapshot-ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    .snapshot-grid {
+      display: grid;
+      gap: 32px;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .landing-snapshot-frame {
+      width: 960px;
+      height: 600px;
+      overflow: hidden;
+      border: 1px solid var(--snapshot-line);
+      border-radius: 28px;
+      background:
+        radial-gradient(circle at 88% 12%, rgba(247, 37, 133, 0.18), transparent 26%),
+        radial-gradient(circle at 12% 88%, rgba(15, 139, 141, 0.18), transparent 28%),
+        linear-gradient(135deg, #f8fbff 0%, var(--snapshot-bg) 100%);
+      box-shadow: 0 34px 90px rgba(33, 48, 78, 0.24);
+    }
+
+    .snapshot-shell {
+      display: grid;
+      grid-template-columns: 178px minmax(0, 1fr);
+      width: 100%;
+      height: 100%;
+    }
+
+    .snapshot-sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 24px 18px;
+      border-right: 1px solid var(--snapshot-line);
+      background: rgba(255, 255, 255, 0.68);
+    }
+
+    .snapshot-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+      font-weight: 900;
+      letter-spacing: 0;
+    }
+
+    .snapshot-logo-mark {
+      display: inline-grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--snapshot-blue), var(--snapshot-teal));
+      color: #fff;
+    }
+
+    .snapshot-nav-item {
+      min-height: 40px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0 12px;
+      border-radius: 10px;
+      color: var(--snapshot-muted);
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .snapshot-nav-item.is-active {
+      background: rgba(54, 87, 216, 0.11);
+      color: var(--snapshot-blue);
+    }
+
+    .snapshot-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    .snapshot-main {
+      min-width: 0;
+      padding: 28px;
+    }
+
+    .snapshot-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 24px;
+    }
+
+    .snapshot-kicker {
+      margin: 0 0 8px;
+      color: var(--snapshot-blue);
+      font-size: 12px;
+      font-weight: 950;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .snapshot-title {
+      margin: 0;
+      font-size: 30px;
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+
+    .snapshot-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 34px;
+      padding: 0 12px;
+      border: 1px solid rgba(54, 87, 216, 0.18);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.76);
+      color: var(--snapshot-blue);
+      font-weight: 900;
+      font-size: 13px;
+    }
+
+    .snapshot-content-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) 250px;
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .snapshot-panel {
+      min-width: 0;
+      border: 1px solid var(--snapshot-line);
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.82);
+      box-shadow: 0 18px 55px rgba(33, 48, 78, 0.13);
+    }
+
+    .snapshot-voice-card {
+      min-height: 392px;
+      padding: 26px;
+      display: grid;
+      align-content: center;
+      gap: 22px;
+      text-align: center;
+    }
+
+    .snapshot-mic {
+      width: 96px;
+      height: 96px;
+      display: grid;
+      place-items: center;
+      margin: 0 auto;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--snapshot-blue), var(--snapshot-pink));
+      color: #fff;
+      font-size: 44px;
+      box-shadow: 0 22px 45px rgba(54, 87, 216, 0.32);
+    }
+
+    .snapshot-wave {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      height: 78px;
+    }
+
+    .snapshot-wave span {
+      width: 9px;
+      height: var(--h);
+      border-radius: 999px;
+      background: linear-gradient(180deg, var(--snapshot-blue), var(--snapshot-teal));
+    }
+
+    .snapshot-score-card {
+      padding: 18px;
+      display: grid;
+      gap: 18px;
+    }
+
+    .snapshot-score {
+      display: grid;
+      place-items: center;
+      width: 136px;
+      height: 136px;
+      margin: 6px auto;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle, #fff 56%, transparent 57%),
+        conic-gradient(var(--snapshot-green) 0 82%, rgba(24, 160, 88, 0.13) 82% 100%);
+      color: var(--snapshot-green);
+      font-size: 34px;
+      font-weight: 950;
+    }
+
+    .snapshot-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .snapshot-list-row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 12px;
+      padding: 11px 12px;
+      border-radius: 12px;
+      background: rgba(54, 87, 216, 0.07);
+      color: var(--snapshot-muted);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .snapshot-chat-window {
+      min-height: 392px;
+      padding: 20px;
+      display: grid;
+      grid-template-rows: 1fr auto;
+      gap: 16px;
+    }
+
+    .snapshot-bubbles {
+      display: grid;
+      align-content: start;
+      gap: 14px;
+    }
+
+    .snapshot-bubble {
+      max-width: 78%;
+      padding: 14px 16px;
+      border-radius: 18px;
+      background: #f0f4ff;
+      color: var(--snapshot-ink);
+      font-size: 15px;
+      font-weight: 750;
+      line-height: 1.35;
+    }
+
+    .snapshot-bubble.is-user {
+      justify-self: end;
+      background: linear-gradient(135deg, var(--snapshot-blue), #6d78ff);
+      color: #fff;
+    }
+
+    .snapshot-input {
+      min-height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 0 8px 0 16px;
+      border: 1px solid rgba(54, 87, 216, 0.16);
+      border-radius: 999px;
+      background: #fff;
+      color: var(--snapshot-muted);
+      font-weight: 800;
+    }
+
+    .snapshot-send {
+      display: grid;
+      place-items: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--snapshot-blue);
+      color: #fff;
+      font-weight: 900;
+    }
+
+    .snapshot-coach-card {
+      padding: 18px;
+      display: grid;
+      gap: 14px;
+      align-content: start;
+    }
+
+    .snapshot-meter {
+      height: 10px;
+      overflow: hidden;
+      border-radius: 999px;
+      background: rgba(54, 87, 216, 0.12);
+    }
+
+    .snapshot-meter span {
+      display: block;
+      width: var(--w);
+      height: 100%;
+      border-radius: inherit;
+      background: linear-gradient(90deg, var(--snapshot-blue), var(--snapshot-teal));
+    }
+
+    .snapshot-game-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      padding: 20px;
+      min-height: 392px;
+    }
+
+    .snapshot-game-tile {
+      display: grid;
+      place-items: center;
+      gap: 8px;
+      min-height: 108px;
+      padding: 12px;
+      border: 1px solid rgba(54, 87, 216, 0.13);
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.86);
+      text-align: center;
+      font-weight: 900;
+      color: var(--snapshot-ink);
+    }
+
+    .snapshot-game-icon {
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(54, 87, 216, 0.95), rgba(15, 139, 141, 0.95));
+      color: #fff;
+      font-size: 20px;
+    }
+
+    .snapshot-streak-card {
+      padding: 18px;
+      display: grid;
+      gap: 14px;
+      align-content: start;
+    }
+
+    .snapshot-streak-days {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+    }
+
+    .snapshot-streak-days span {
+      display: grid;
+      place-items: center;
+      aspect-ratio: 1;
+      border-radius: 11px;
+      background: rgba(15, 139, 141, 0.12);
+      color: var(--snapshot-teal);
+      font-weight: 950;
+    }
+
+    .snapshot-practice-list {
+      min-height: 392px;
+      padding: 20px;
+      display: grid;
+      gap: 14px;
+      align-content: start;
+    }
+
+    .snapshot-drill {
+      display: grid;
+      grid-template-columns: 48px 1fr auto;
+      gap: 14px;
+      align-items: center;
+      padding: 14px;
+      border: 1px solid rgba(54, 87, 216, 0.13);
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.84);
+    }
+
+    .snapshot-drill-icon {
+      display: grid;
+      place-items: center;
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: rgba(54, 87, 216, 0.1);
+      color: var(--snapshot-blue);
+      font-size: 20px;
+      font-weight: 900;
+    }
+
+    .snapshot-drill h3,
+    .snapshot-coach-card h3,
+    .snapshot-streak-card h3,
+    .snapshot-score-card h3 {
+      margin: 0;
+      font-size: 17px;
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+
+    .snapshot-drill p,
+    .snapshot-coach-card p,
+    .snapshot-streak-card p,
+    .snapshot-score-card p {
+      margin: 5px 0 0;
+      color: var(--snapshot-muted);
+      font-size: 13px;
+      line-height: 1.35;
+      font-weight: 720;
+    }
+
+    .snapshot-check {
+      color: var(--snapshot-green);
+      font-weight: 950;
+    }
+
+    .snapshot-flashcard {
+      padding: 18px;
+      display: grid;
+      gap: 16px;
+      align-content: start;
+    }
+
+    .snapshot-word {
+      padding: 18px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, rgba(54, 87, 216, 0.11), rgba(15, 139, 141, 0.11));
+      font-size: 24px;
+      font-weight: 950;
+    }
+  </style>
+</head>
+<body>
+  <main class="snapshot-grid" aria-label="HablaYa product screenshot fixtures">
+    <section class="landing-snapshot-frame" data-snapshot="voice" aria-label="Voice mode screenshot">
+      <div class="snapshot-shell">
+        <aside class="snapshot-sidebar">
+          <div class="snapshot-logo"><span class="snapshot-logo-mark">H</span>HablaYa</div>
+          <div class="snapshot-nav-item is-active"><span class="snapshot-dot"></span>Voice</div>
+          <div class="snapshot-nav-item"><span class="snapshot-dot"></span>Chat</div>
+          <div class="snapshot-nav-item"><span class="snapshot-dot"></span>Practice</div>
+          <div class="snapshot-nav-item"><span class="snapshot-dot"></span>Games</div>
+        </aside>
+        <div class="snapshot-main">
+          <div class="snapshot-topbar">
+            <div>
+              <p class="snapshot-kicker">Voice mode</p>
+              <h1 class="snapshot-title">Speak, hear feedback, repeat.</h1>
+            </div>
+            <span class="snapshot-pill">Spanish B1</span>
+          </div>
+          <div class="snapshot-content-grid">
+            <section class="snapshot-panel snapshot-voice-card">
+              <div class="snapshot-mic">REC</div>
+              <div class="snapshot-wave" aria-hidden="true">
+                <span style="--h:28px"></span><span style="--h:52px"></span><span style="--h:74px"></span><span style="--h:42px"></span><span style="--h:66px"></span><span style="--h:34px"></span><span style="--h:58px"></span>
+              </div>
+              <span class="snapshot-pill">Listening now</span>
+            </section>
+            <aside class="snapshot-panel snapshot-score-card">
+              <h3>Pronunciation</h3>
+              <div class="snapshot-score">82</div>
+              <div class="snapshot-list">
+                <div class="snapshot-list-row"><span>R sound</span><strong>Try again</strong></div>
+                <div class="snapshot-list-row"><span>Rhythm</span><strong>Good</strong></div>
+                <div class="snapshot-list-row"><span>Fluency</span><strong>+12%</strong></div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-snapshot-frame" data-snapshot="chat" aria-label="Chat mode screenshot">
+      <div class="snapshot-shell">
+        <aside class="snapshot-sidebar">
+          <div class="snapshot-logo"><span class="snapshot-logo-mark">H</span>HablaYa</div>
+          <div class="snapshot-nav-item"><span class="snapshot-dot"></span>Voice</div>
+          <div class="snapshot-nav-item is-active"><span class="snapshot-dot"></span>Chat</div>
+          <div class="snapshot-nav-item"><span class="snapshot-dot"></span>Practice</div>
+          <div class="snapshot-nav-item"><span class="snapshot-dot"></span>Games</div>
+        </aside>
+        <div class="snapshot-main">
+          <div class="snapshot-topbar">
+            <div>
+              <p class="snapshot-kicker">Chat mode</p>
+              <h1 class="snapshot-title">Real conversation with gentle corrections.</h1>
+            </div>
+            <span class="snapshot-pill">Travel goal</span>
+          </div>
+          <div class="snapshot-content-grid">
+            <section class="snapshot-panel snapshot-chat-window">
+              <div class="snapshot-bubbles">
+                <div class="snapshot-bubble">Tell me what you want to order at the cafe.</div>
+                <div class="snapshot-bubble is-user">Quiero un cafe y algo dulce, por favor.</div>
+                <div class="snapshot-bubble">Great. More natural: "Me gustaria un cafe y algo dulce, por favor."</div>
+              </div>
+              <div class="snapshot-input"><span>Type or hold to speak...</span><span class="snapshot-send">&rarr;</span></div>
+            </section>
+            <aside class="snapshot-panel snapshot-coach-card">
+              <h3>Coach notes</h3>
+              <p>One correction per turn keeps the chat moving.</p>
+              <div class="snapshot-list">
+                <div class="snapshot-list-row"><span>Confidence</span><strong>High</strong></div>
+                <div class="snapshot-list-row"><span>New vocab</span><strong>4</strong></div>
+              </div>
+              <div class="snapshot-meter"><span style="--w:72%"></span></div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-snapshot-frame" data-snapshot="games" aria-label="Games screenshot">
+      <div class="snapshot-shell">
+        <aside class="snapshot-sidebar">
+          <div class="snapshot-logo"><span class="snapshot-logo-mark">H</span>HablaYa</div>
+          <div class="snapshot-nav-item"><span class="snapshot-dot"></span>Voice</div>
+          <div class="snapshot-nav-item"><span class="snapshot-dot"></span>Chat</div>
+          <div class="snapshot-nav-item"><span class="snapshot-dot"></span>Practice</div>
+          <div class="snapshot-nav-item is-active"><span class="snapshot-dot"></span>Games</div>
+        </aside>
+        <div class="snapshot-main">
+          <div class="snapshot-topbar">
+            <div>
+              <p class="snapshot-kicker">Games</p>
+              <h1 class="snapshot-title">Fast practice when you have three minutes.</h1>
+            </div>
+            <span class="snapshot-pill">Daily streak 6</span>
+          </div>
+          <div class="snapshot-content-grid">
+            <section class="snapshot-panel snapshot-game-grid">
+              <div class="snapshot-game-tile"><span class="snapshot-game-icon">A/B</span>Match</div>
+              <div class="snapshot-game-tile"><span class="snapshot-game-icon">?</span>Fill</div>
+              <div class="snapshot-game-tile"><span class="snapshot-game-icon">HI</span>Listen</div>
+              <div class="snapshot-game-tile"><span class="snapshot-game-icon">OK</span>Recall</div>
+              <div class="snapshot-game-tile"><span class="snapshot-game-icon">6</span>Streak</div>
+              <div class="snapshot-game-tile"><span class="snapshot-game-icon">GO</span>Review</div>
+            </section>
+            <aside class="snapshot-panel snapshot-streak-card">
+              <h3>This week</h3>
+              <p>Games pull from the words you actually missed.</p>
+              <div class="snapshot-streak-days"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span></div>
+              <div class="snapshot-meter"><span style="--w:86%"></span></div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-snapshot-frame" data-snapshot="practice" aria-label="Practice mode screenshot">
+      <div class="snapshot-shell">
+        <aside class="snapshot-sidebar">
+          <div class="snapshot-logo"><span class="snapshot-logo-mark">H</span>HablaYa</div>
+          <div class="snapshot-nav-item"><span class="snapshot-dot"></span>Voice</div>
+          <div class="snapshot-nav-item"><span class="snapshot-dot"></span>Chat</div>
+          <div class="snapshot-nav-item is-active"><span class="snapshot-dot"></span>Practice</div>
+          <div class="snapshot-nav-item"><span class="snapshot-dot"></span>Games</div>
+        </aside>
+        <div class="snapshot-main">
+          <div class="snapshot-topbar">
+            <div>
+              <p class="snapshot-kicker">Practice</p>
+              <h1 class="snapshot-title">Guided drills that remember what matters.</h1>
+            </div>
+            <span class="snapshot-pill">A2 to B1</span>
+          </div>
+          <div class="snapshot-content-grid">
+            <section class="snapshot-panel snapshot-practice-list">
+              <div class="snapshot-drill">
+                <span class="snapshot-drill-icon">1</span>
+                <div><h3>Warm-up phrases</h3><p>Short prompts for today&apos;s conversation.</p></div>
+                <span class="snapshot-check">Done</span>
+              </div>
+              <div class="snapshot-drill">
+                <span class="snapshot-drill-icon">2</span>
+                <div><h3>Pronunciation replay</h3><p>Repeat the sounds that need attention.</p></div>
+                <span class="snapshot-check">Now</span>
+              </div>
+              <div class="snapshot-drill">
+                <span class="snapshot-drill-icon">3</span>
+                <div><h3>Saved vocab</h3><p>Review words from your real chats.</p></div>
+                <span class="snapshot-check">Next</span>
+              </div>
+            </section>
+            <aside class="snapshot-panel snapshot-flashcard">
+              <h3>Vocabulary focus</h3>
+              <div class="snapshot-word">Me gustaria</div>
+              <p>Use it for polite requests in cafes, hotels, and meetings.</p>
+              <div class="snapshot-meter"><span style="--w:64%"></span></div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

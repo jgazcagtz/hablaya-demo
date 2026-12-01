@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 48" role="img" aria-label="Turkish flag">
+  <rect width="72" height="48" fill="#e30a17"/>
+  <circle cx="29" cy="24" r="12" fill="#fff"/>
+  <circle cx="33.5" cy="24" r="9.5" fill="#e30a17"/>
+  <path fill="#fff" d="m47.5 16.9 2.2 5.1 5.5.5-4.2 3.6 1.3 5.4-4.8-2.8-4.8 2.8 1.3-5.4-4.2-3.6 5.5-.5 2.2-5.1Z"/>
+</svg>

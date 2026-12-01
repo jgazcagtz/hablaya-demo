@@ -1,0 +1,246 @@
+{
+  "generatedAt": "2026-09-08T01:18:08.741Z",
+  "buildId": "build-f2430112b575",
+  "assets": [
+    {
+      "name": "shared CSS",
+      "url": "/assets/shared-bd6b0a68007b.css",
+      "gzipBytes": 7556,
+      "budgetBytes": 15360,
+      "pass": true
+    },
+    {
+      "name": "public CSS",
+      "url": "/assets/public-aed371e6953d.css",
+      "gzipBytes": 31062,
+      "budgetBytes": 76800,
+      "pass": true
+    },
+    {
+      "name": "learner-app CSS",
+      "url": "/assets/app-1cb7f4a91151.css",
+      "gzipBytes": 43974,
+      "budgetBytes": 79872,
+      "pass": true
+    },
+    {
+      "name": "app bootstrap",
+      "url": "/assets/app/boot-GRS2UVXB.js",
+      "gzipBytes": 9636,
+      "budgetBytes": 46080,
+      "pass": true
+    }
+  ],
+  "cssDelivery": {
+    "initialLearnerCssBytes": 52175,
+    "initialLearnerCssBudgetBytes": 61440,
+    "initialLearnerCssPass": true,
+    "routes": [
+      {
+        "name": "today route CSS",
+        "url": "/assets/today-f7672ec9cd65.css",
+        "gzipBytes": 7656,
+        "budgetBytes": 20480,
+        "pass": true
+      },
+      {
+        "name": "learn route CSS",
+        "url": "/assets/learn-dc7d31e8331d.css",
+        "gzipBytes": 3693,
+        "budgetBytes": 20480,
+        "pass": true
+      },
+      {
+        "name": "lesson route CSS",
+        "url": "/assets/lesson-fb932f666bc2.css",
+        "gzipBytes": 3351,
+        "budgetBytes": 20480,
+        "pass": true
+      },
+      {
+        "name": "talk route CSS",
+        "url": "/assets/talk-38e5a60cca91.css",
+        "gzipBytes": 1387,
+        "budgetBytes": 20480,
+        "pass": true
+      },
+      {
+        "name": "practice route CSS",
+        "url": "/assets/practice-17de9db920be.css",
+        "gzipBytes": 10716,
+        "budgetBytes": 20480,
+        "pass": true
+      },
+      {
+        "name": "games route CSS",
+        "url": "/assets/games-e3b0c44298fc.css",
+        "gzipBytes": 20,
+        "budgetBytes": 20480,
+        "pass": true
+      },
+      {
+        "name": "vocab route CSS",
+        "url": "/assets/vocab-d84bf7d639a0.css",
+        "gzipBytes": 3015,
+        "budgetBytes": 20480,
+        "pass": true
+      },
+      {
+        "name": "you route CSS",
+        "url": "/assets/you-a34ab649bdb4.css",
+        "gzipBytes": 5489,
+        "budgetBytes": 20480,
+        "pass": true
+      },
+      {
+        "name": "onboarding route CSS",
+        "url": "/assets/onboarding-89b1bfd14a9e.css",
+        "gzipBytes": 3405,
+        "budgetBytes": 20480,
+        "pass": true
+      }
+    ],
+    "modes": [
+      {
+        "name": "talk:text mode CSS",
+        "url": "/assets/talk-text-6024135998e3.css",
+        "gzipBytes": 10961,
+        "budgetBytes": 20480,
+        "pass": true
+      },
+      {
+        "name": "talk:voice mode CSS",
+        "url": "/assets/talk-voice-2c9e90ac6a98.css",
+        "gzipBytes": 18428,
+        "budgetBytes": 20480,
+        "pass": true
+      }
+    ]
+  },
+  "serviceWorker": {
+    "entries": 26,
+    "compressedBytes": 178672,
+    "budgetBytes": 768000,
+    "pass": true
+  },
+  "startup": {
+    "landingInitialBytes": 232166,
+    "compactLocaleGzipBytes": 9913,
+    "landingBudgetBytes": 256000,
+    "landingPass": true,
+    "signedOutJsRequests": 7,
+    "signedOutJsRequestBudget": 7,
+    "jsRequestPass": true,
+    "signedOutTransferBytes": 232411,
+    "signedOutTransferBudgetBytes": 256000,
+    "signedOutTransferPass": true,
+    "routeChunks": 129,
+    "localizedShellBytes": 312737,
+    "localizedShellBudgetBytes": 327680,
+    "locales": [
+      {
+        "locale": "ar",
+        "gzipBytes": 73290
+      },
+      {
+        "locale": "de",
+        "gzipBytes": 71679
+      },
+      {
+        "locale": "en",
+        "gzipBytes": 34356
+      },
+      {
+        "locale": "es",
+        "gzipBytes": 72217
+      },
+      {
+        "locale": "fr",
+        "gzipBytes": 71690
+      },
+      {
+        "locale": "hi",
+        "gzipBytes": 78760
+      },
+      {
+        "locale": "id",
+        "gzipBytes": 70526
+      },
+      {
+        "locale": "it",
+        "gzipBytes": 70207
+      },
+      {
+        "locale": "ja",
+        "gzipBytes": 73881
+      },
+      {
+        "locale": "ko",
+        "gzipBytes": 72272
+      },
+      {
+        "locale": "nl",
+        "gzipBytes": 72082
+      },
+      {
+        "locale": "pl",
+        "gzipBytes": 74465
+      },
+      {
+        "locale": "pt",
+        "gzipBytes": 70431
+      },
+      {
+        "locale": "ru",
+        "gzipBytes": 80326
+      },
+      {
+        "locale": "tr",
+        "gzipBytes": 72945
+      },
+      {
+        "locale": "zh",
+        "gzipBytes": 71510
+      }
+    ],
+    "authenticatedRoutes": [
+      {
+        "mode": "voice",
+        "javascriptBytes": 204708,
+        "javascriptBudgetBytes": 225280,
+        "javascriptRequests": 40,
+        "cssBytes": 71990,
+        "maximumLocaleBytes": 80326,
+        "pass": true
+      },
+      {
+        "mode": "text",
+        "javascriptBytes": 182189,
+        "javascriptBudgetBytes": 225280,
+        "javascriptRequests": 44,
+        "cssBytes": 64523,
+        "maximumLocaleBytes": 80326,
+        "pass": true
+      }
+    ]
+  },
+  "interactionBudgets": {
+    "evidence": "Targets only; byte checks do not measure interaction latency.",
+    "clickFeedbackP95Ms": 100,
+    "overlayPaintP95Ms": 200,
+    "warmRouteShellP95Ms": 300,
+    "inpP75Ms": 200,
+    "lcpP75Ms": 2500,
+    "clsP75": 0.1
+  },
+  "externalFonts": {
+    "pass": true,
+    "files": []
+  },
+  "assetReferences": {
+    "pass": true,
+    "missing": []
+  },
+  "pass": true,
+  "failures": []
+}

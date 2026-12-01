@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mounted beginner Learn fixture</title>
+  <script src="/app/language-resolver.js"></script>
+  <link rel="stylesheet" href="/fonts.css">
+  <link rel="stylesheet" href="/icons.css">
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/course-v3.css">
+  <link rel="stylesheet" href="/experience.css">
+  <script type="importmap">{"imports":{
+    "/app/api.js":"/tests/learn-beginner-runtime-stub.js",
+    "/app/router.js":"/tests/learn-beginner-runtime-stub.js",
+    "/app/lib/profilePrefs.js":"/tests/learn-beginner-runtime-stub.js",
+    "/app/lib/analytics.js":"/tests/learn-beginner-runtime-stub.js",
+    "/app/lib/supporter.js":"/tests/learn-beginner-runtime-stub.js"
+  }}</script>
+</head>
+<body class="app-shell">
+  <main class="app-main" data-active-view="learn"><section class="view" data-view="learn" id="fixture-root"></section></main>
+  <script type="module">
+    import { initI18n, setLang } from '/i18n/index.js';
+    import { mount } from '/app/views/learn.js';
+    import { mount as mountPlan } from '/app/views/plan.js';
+    const params = new URLSearchParams(location.search);
+    const native = params.get('lang') === 'es' ? 'es' : 'en';
+    document.documentElement.dataset.theme = params.get('theme') === 'dark' ? 'dark' : 'light';
+    if (params.get('experience') === 'next') document.documentElement.dataset.experience = 'next';
+    window.__learnFixture = { target: native === 'es' ? 'en' : 'es', native, calls: [], navigations: [], route: params.get('route') || 'learn' };
+    try {
+      if (params.get('css') === 'dist') {
+        const manifest = await fetch('/dist/asset-manifest.json').then((response) => response.json());
+        const assets = manifest.assets || manifest;
+        const route = window.__learnFixture.route === 'plan' ? 'lesson' : 'learn';
+        const paths = [assets.fontsCss, assets.iconsCss, assets.sharedCss, assets.appCss, assets.routeCss?.[route]].filter(Boolean);
+        if (paths.length < 5) throw new Error('Missing generated learner CSS');
+        document.querySelectorAll('link[rel="stylesheet"]').forEach((link) => link.remove());
+        await Promise.all(paths.map((path) => new Promise((resolve, reject) => {
+          const link = document.createElement('link'); link.rel = 'stylesheet'; link.href = `/dist${path}`;
+          link.onload = resolve; link.onerror = reject; document.head.append(link);
+        })));
+      }
+      await initI18n(); await setLang(native);
+      const root = document.querySelector('#fixture-root');
+      if (window.__learnFixture.route === 'plan') {
+        root.dataset.view = 'plan'; root.parentElement.dataset.activeView = 'plan';
+        await mountPlan(root);
+      } else await mount(root, { level: 'A0' });
+      await document.fonts.ready;
+      document.documentElement.dataset.fixtureReady = 'true';
+    } catch (error) { document.documentElement.dataset.fixtureError = error.message; }
+  </script>
+</body>
+</html>

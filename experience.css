@@ -1,0 +1,512 @@
+/* Experience v3 has one style owner. The release gate keeps the prior design
+   available for rollback; all production rules still use surface/mode splitting. */
+
+/* @surface:app:start */
+html[data-experience="next"] body.app-shell {
+  background: var(--hy-color-canvas);
+  color: var(--hy-color-text);
+  font-family: var(--hy-font-body);
+  line-height: var(--hy-type-body-leading);
+}
+
+html[data-experience="next"] body.app-shell .gradient-mesh { display: none; }
+html[data-experience="next"] body.app-shell::before,
+html[data-experience="next"] body.app-shell::after { display: none; }
+html[data-experience="next"] body.app-shell :is(.glass, .ui-card, .card) {
+  background: var(--hy-color-surface);
+  color: var(--hy-color-text);
+  border-color: var(--hy-color-border);
+  border-radius: var(--hy-radius-card);
+  box-shadow: none;
+  backdrop-filter: none;
+}
+html[data-experience="next"] body.app-shell :is(h1, h2, h3) {
+  color: var(--hy-color-text);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+html[data-experience="next"] body.app-shell :is(.muted, .settings-eyebrow, .home-greeting-sub) { color: var(--hy-color-text-muted); }
+html[data-experience="next"] body.app-shell :is(button, a, input, textarea, select):focus-visible {
+  outline: var(--hy-focus-width) solid var(--hy-focus-color);
+  outline-offset: 3px;
+}
+html[data-experience="next"] body.app-shell :is(.btn, .chip-btn, .icon-btn, .ui-button, .settings-field select) {
+  min-block-size: var(--hy-control-min-size);
+  border-radius: var(--hy-radius-control);
+  box-shadow: none;
+}
+html[data-experience="next"] body.app-shell :is(.btn-primary, .btn-next-primary, .learn-resume-cta, .word-practice, .phrase-cta) {
+  background: var(--hy-color-action);
+  color: var(--hy-color-on-action);
+  border-color: var(--hy-color-action);
+}
+@media (hover: hover) {
+  html[data-experience="next"] body.app-shell :is(.btn-primary, .btn-next-primary, .learn-resume-cta, .word-practice, .phrase-cta):hover:not(:disabled):not([aria-disabled="true"]) {
+    background: var(--hy-color-action-hover);
+    border-color: var(--hy-color-action-hover);
+  }
+}
+html[data-experience="next"] body.app-shell :is(input, textarea, select) {
+  color: var(--hy-color-text);
+  background-color: var(--hy-color-surface-muted);
+  border-color: var(--hy-color-border-strong);
+  font: inherit;
+}
+html[data-experience="next"] body.app-shell :is(.app-topbar, .app-sidenav, .app-bottombar) {
+  background: var(--hy-color-surface);
+  border-color: var(--hy-color-border);
+  backdrop-filter: none;
+  box-shadow: none;
+}
+html[data-experience="next"] body.app-shell .app-brand {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+html[data-experience="next"] body.app-shell .app-sidenav ul { gap: 0.5rem; }
+html[data-experience="next"] body.app-shell .app-sidenav a {
+  color: var(--hy-color-text-muted);
+  border-radius: 12px;
+  min-block-size: 48px;
+  background: transparent;
+  box-shadow: none;
+}
+html[data-experience="next"] body.app-shell .app-sidenav a.active {
+  background: var(--hy-experience-accent-soft);
+  color: var(--hy-color-brand);
+}
+html[data-experience="next"] body.app-shell .app-sidenav a[data-view="talk"] { font-weight: 700; }
+html[data-experience="next"] body.app-shell .app-main { padding-block: clamp(16px, 3vw, 32px); }
+html[data-experience="next"] body.app-shell :is(.home-shell, .practice-shell, .games-shell, .settings-shell, .vocab-shell, .you-shell, .learn-v3-shell, .onboarding-shell) {
+  gap: clamp(16px, 2vw, 24px);
+}
+html[data-experience="next"] body.app-shell :is(.home-greeting, .home-next, .practice-hero, .games-hero, .learn-v3-hero) {
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid var(--hy-color-border);
+  border-radius: var(--hy-radius-card);
+  background: var(--hy-color-surface);
+  box-shadow: none;
+}
+html[data-experience="next"] body.app-shell :is(.home-greeting, .home-next, .practice-hero, .games-hero, .learn-v3-hero)::before,
+html[data-experience="next"] body.app-shell :is(.home-greeting, .home-next, .practice-hero, .games-hero, .learn-v3-hero)::after { display: none; }
+html[data-experience="next"] body.app-shell :is(.loop-cell, .home-card, .learn-chapter, .learn-library-card, .learn-lesson-card) {
+  background: var(--hy-color-surface);
+  border: 1px solid var(--hy-color-border);
+  border-radius: var(--hy-radius-card);
+  box-shadow: none;
+}
+html[data-experience="next"] body.app-shell :is(.settings-form, .settings-group) { gap: 20px; }
+html[data-experience="next"] body.app-shell :is(.settings-shell .card, .onboarding-shell .card) { padding: clamp(20px, 3vw, 28px); }
+html[data-experience="next"] body.app-shell :is(.settings-section-nav, .you-tabs, .learn-v3-tabs, .talk-mode-toggle) {
+  background: var(--hy-color-surface-muted);
+  border: 1px solid var(--hy-color-border);
+  box-shadow: none;
+  padding: 5px;
+  gap: 4px;
+  border-radius: 16px;
+}
+html[data-experience="next"] body.app-shell :is(.talk-mode-btn.is-active, .you-tab.is-active, .learn-v3-tab.is-active) {
+  background: var(--hy-color-surface);
+  color: var(--hy-color-brand);
+  box-shadow: none;
+  border-radius: 11px;
+}
+html[data-experience="next"] body.app-shell .talk-mode-toggle { max-inline-size: 340px; margin-block-end: 16px; }
+html[data-experience="next"] body.app-shell .talk-shell { max-inline-size: 1120px; margin-inline: auto; }
+body.app-shell .voice2-model-reveal > summary {
+  display: flex;
+  align-items: center;
+  min-block-size: 44px;
+  padding: 8px 12px;
+  cursor: pointer;
+  border: 1px solid var(--hy-color-border-strong);
+  border-radius: var(--hy-radius-control);
+}
+
+/* Focused Voice: portrait is an orientation cue; speech is the main content. */
+body.app-shell .voice2-shell .voice2-audio-recovery:not([hidden]) {
+  position: absolute;
+  z-index: 60;
+  inset-inline: 12px;
+  inset-block-end: calc(112px + var(--hy-safe-bottom));
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  inline-size: min(520px, calc(100% - 24px));
+  max-block-size: min(240px, 50dvh);
+  margin-inline: auto;
+  padding: 12px;
+  overflow-y: auto;
+  border: 1px solid var(--hy-color-border-strong);
+  border-radius: var(--hy-radius-card);
+  color: var(--hy-color-text);
+  background: var(--hy-color-surface-elevated);
+  box-shadow: var(--hy-elevation-overlay);
+}
+body.app-shell .voice2-audio-recovery[hidden] { display: none; }
+body.app-shell .voice2-audio-display-note[hidden] { display: none; }
+body.app-shell .voice2-shell .voice2-audio-display-note:not([hidden]) {
+  position: absolute;
+  z-index: 59;
+  inset-inline: 12px;
+  inset-block-end: calc(80px + var(--hy-safe-bottom));
+  inline-size: min(520px, calc(100% - 24px));
+  margin: 0 auto;
+  padding: 4px 10px;
+  border-radius: var(--hy-radius-control);
+  color: var(--hy-color-text-muted);
+  background: var(--hy-color-surface-elevated);
+  font: 500 0.8125rem/1.4 var(--hy-font-body);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+body.app-shell .voice2-audio-recovery p { flex: 1 1 180px; margin: 0; font: 500 0.9rem/1.5 var(--hy-font-body); }
+body.app-shell .voice2-audio-recovery [data-act="voice-resume-audio"] { flex: 1 1 180px; min-block-size: 44px; white-space: normal; }
+html[data-experience="next"] body.app-shell .voice2-focused .voice2-audio-recovery:not([hidden]) {
+  position: static;
+  flex: 0 0 auto;
+  inline-size: min(100%, 520px);
+  max-block-size: none;
+  box-shadow: none;
+}
+html[data-experience="next"] body.app-shell .voice2-focused .voice2-audio-display-note:not([hidden]) {
+  position: static;
+  flex: 0 0 auto;
+  inline-size: min(100%, 520px);
+}
+
+html[data-experience="next"] body.app-shell .app-main[data-active-view="talk"][data-talk-mode="voice"],
+html[data-experience="next"] body.app-shell .app-main[data-active-view="talk"][data-talk-mode="voice"] .view[data-view="talk"],
+html[data-experience="next"] body.app-shell .app-main[data-active-view="talk"][data-talk-mode="voice"] :is(.talk-shell, .talk-host) {
+  block-size: auto;
+  max-block-size: none;
+  overflow: visible;
+}
+html[data-experience="next"] body.app-shell .app-main[data-active-view="talk"][data-talk-mode="voice"] .view[data-view="talk"] { padding: 0; margin: 0; }
+html[data-experience="next"] body.app-shell .app-main[data-active-view="talk"][data-talk-mode="voice"] .view[data-view="talk"] .talk-shell .voice2-shell.cinema.voice2-shell-2026.voice2-focused { block-size: auto; max-block-size: none; overflow: visible; }
+html[data-experience="next"] body.app-shell .voice2-shell.cinema.voice2-shell-2026.voice2-focused {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 20px;
+  position: relative;
+  isolation: isolate;
+  inline-size: 100%;
+  block-size: auto;
+  min-block-size: min(620px, calc(100dvh - 200px));
+  max-block-size: none;
+  padding: clamp(16px, 3vw, 32px);
+  border: 1px solid var(--hy-color-border);
+  border-radius: 24px;
+  background: var(--hy-color-surface);
+  box-shadow: none;
+  overflow: visible;
+}
+html[data-experience="next"] body.app-shell .voice2-focused :is(.cinema-backdrop, .cinema-ambient, .cinema-aura, .cinema-rim, .cinema-spotlight, .cinema-waveform, .cinema-listening-ring, .voice2-tap-hint) { display: none; }
+html[data-experience="next"] body.app-shell .voice2-focused::before,
+html[data-experience="next"] body.app-shell .voice2-focused::after { display: none; }
+html[data-experience="next"] body.app-shell .talk-shell .voice2-shell.cinema.voice2-shell-2026.voice2-focused .voice2-header.glass.minimal {
+  position: static;
+  transform: none;
+  inline-size: 100%;
+  max-inline-size: none;
+  padding: 0 0 16px;
+  margin: 0;
+  border: 0;
+  border-block-end: 1px solid var(--hy-color-border);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+html[data-experience="next"] body.app-shell .voice2-focused .voice2-header .voice2-back { color: var(--hy-color-text); min-inline-size: 44px; min-block-size: 44px; background: transparent; box-shadow: none; }
+html[data-experience="next"] body.app-shell .voice2-focused .voice2-header-mid { align-items: flex-start; text-align: start; }
+html[data-experience="next"] body.app-shell .voice2-focused .voice2-pair { color: var(--hy-color-text); font: 600 0.9rem/1.5 var(--hy-font-body); letter-spacing: 0; }
+html[data-experience="next"] body.app-shell .voice2-focused .voice2-status { font: 500 0.8rem/1.5 var(--hy-font-body); }
+html[data-experience="next"] body.app-shell .voice2-shell.cinema.voice2-shell-2026.voice2-focused .cinema-stage:not(.is-summary-mode) {
+  position: relative;
+  inset: auto;
+  transform: none;
+  flex: 0 0 72px;
+  inline-size: 72px;
+  block-size: 72px;
+  min-block-size: 72px;
+  max-inline-size: 72px;
+  margin: 0 auto;
+  border-radius: 50%;
+  overflow: hidden;
+}
+/* The completed session replaces the portrait with a full-width summary. */
+html[data-experience="next"] body.app-shell .talk-shell .voice2-shell.cinema.voice2-shell-2026.voice2-focused .cinema-stage.is-summary-mode {
+  display: block;
+  position: relative;
+  inset: auto;
+  transform: none;
+  flex: 0 0 auto;
+  inline-size: 100%;
+  max-inline-size: none;
+  block-size: auto;
+  min-block-size: 0;
+  max-block-size: none;
+  margin: 0 auto;
+  padding: 0;
+  border-radius: 0;
+  overflow: visible;
+}
+html[data-experience="next"] body.app-shell .talk-shell .voice2-focused .cinema-stage.is-summary-mode .session-summary {
+  inline-size: 100%;
+  max-inline-size: 840px;
+  block-size: auto;
+  max-block-size: none;
+  margin: 0 auto;
+  overflow: visible;
+}
+html[data-experience="next"] body.app-shell .voice2-focused .cinema-portrait-wrap,
+html[data-experience="next"] body.app-shell .voice2-focused .cinema-portrait {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  max-inline-size: none;
+  max-block-size: none;
+  border-radius: 50%;
+  transform: none;
+  animation: none;
+}
+html[data-experience="next"] body.app-shell .voice2-focused .voice2-compact-portrait { display: grid; place-items: center; inline-size: 72px; block-size: 72px; padding: 8px; border: 0; border-radius: 50%; background: var(--hy-experience-accent-soft); overflow: hidden; }
+html[data-experience="next"] body.app-shell .talk-shell .voice2-shell.cinema.voice2-shell-2026.voice2-focused[data-density="ultra-minimal"] .caption-stream:not([hidden]) {
+  position: relative;
+  inset: auto;
+  transform: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  flex: 1 0 auto;
+  inline-size: 100%;
+  max-inline-size: 760px;
+  min-block-size: 160px;
+  block-size: auto;
+  max-block-size: none;
+  padding: 12px 0;
+  margin: 0 auto;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+  text-align: start;
+}
+html[data-experience="next"] body.app-shell .voice2-focused :is(.caption-now, .caption-prev, .caption-translation) {
+  font-family: var(--hy-font-body);
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: normal;
+  text-shadow: none;
+  overflow-wrap: anywhere;
+  opacity: 1;
+  filter: none;
+  max-block-size: none;
+  overflow: visible;
+}
+html[data-experience="next"] body.app-shell .voice2-focused .caption-now { color: var(--hy-color-text); font-size: clamp(1.15rem, 2.1vw, 1.65rem); }
+html[data-experience="next"] body.app-shell .voice2-focused :is(.caption-prev, .caption-translation) { color: var(--hy-color-text-muted); font-size: 1rem; }
+html[data-experience="next"] body.app-shell .voice2-focused .caption-now .word-token { color: inherit; }
+html[data-experience="next"] body.app-shell .voice2-focused .caption-now .word-token.active { color: var(--hy-color-brand); background: var(--hy-experience-accent-soft); border-radius: 5px; }
+html[data-experience="next"] body.app-shell .voice2-focused .voice2-conversation-controls { display: flex; flex-direction: column; gap: 12px; align-items: center; padding: 0; margin: 0; }
+html[data-experience="next"] body.app-shell .voice2-focused .voice2-learner-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); inline-size: min(100%, 520px); gap: 8px; }
+html[data-experience="next"] body.app-shell .voice2-focused :is(.voice2-learner-actions, [data-act="voice-hold"])[hidden] { display: none; }
+html[data-experience="next"] body.app-shell .voice2-focused .voice2-learner-actions button {
+  min-block-size: 44px;
+  padding: 10px 16px;
+  font: 500 0.875rem/1.4 var(--hy-font-body);
+  color: var(--hy-color-text);
+  background: var(--hy-color-surface-muted);
+  border: 1px solid var(--hy-color-border);
+  border-radius: 12px;
+}
+html[data-experience="next"] body.app-shell .voice2-focused .voice2-conversation-controls button:disabled { opacity: 0.48; cursor: default; }
+html[data-experience="next"] body.app-shell .voice2-focused .voice2-conversation-controls > [data-act="voice-hold"] { min-block-size: 48px; inline-size: min(100%, 520px); padding: 12px; border-radius: 12px; background: var(--hy-color-action); color: var(--hy-color-on-action); font: 600 0.95rem/1.4 var(--hy-font-body); border: 0; }
+html[data-experience="next"] body.app-shell .voice2-focused .voice2-comfort-settings { inline-size: min(100%, 520px); }
+html[data-experience="next"] body.app-shell .voice2-focused .voice2-comfort-settings summary { min-block-size: 44px; padding: 12px; color: var(--hy-color-text-muted); cursor: pointer; font: 500 0.9rem/1.5 var(--hy-font-body); }
+html[data-experience="next"] body.app-shell .voice2-focused .voice2-comfort-settings :is(label, [data-act="voice-reset-preferences"]) { display: block; margin-block: 8px; color: var(--hy-color-text); font: 500 0.9rem/1.5 var(--hy-font-body); }
+html[data-experience="next"] body.app-shell .voice2-focused .voice2-comfort-settings :is(select, button) { min-block-size: 44px; padding: 10px 12px; border: 1px solid var(--hy-color-border); border-radius: 12px; color: var(--hy-color-text); background: var(--hy-color-surface); font: inherit; }
+html[data-experience="next"] body.app-shell .voice2-focused .voice2-comfort-settings select { display: block; inline-size: 100%; margin-block-start: 6px; }
+html[data-experience="next"] body.app-shell .voice2-shell.cinema.voice2-shell-2026.voice2-focused .voice2-dock-2026.floating {
+  position: relative;
+  inset: auto;
+  transform: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  inline-size: min(100%, 520px);
+  max-inline-size: 100%;
+  min-block-size: 64px;
+  margin: auto auto 0;
+  padding: 8px;
+  border: 1px solid var(--hy-color-border);
+  border-radius: 20px;
+  background: var(--hy-color-surface);
+  box-shadow: none;
+}
+html[data-experience="next"] body.app-shell .talk-shell .voice2-shell.cinema.voice2-shell-2026.voice2-focused .voice2-dock.voice2-dock-2026.floating .dock-cta.dock-connect {
+  flex: 1;
+  min-inline-size: 0;
+  min-block-size: 48px;
+  max-inline-size: 360px;
+  color: var(--hy-color-on-action);
+  background: var(--hy-color-action);
+  border: 0;
+  border-radius: 14px;
+  box-shadow: none;
+}
+html[data-experience="next"] body.app-shell .voice2-focused .voice2-dock .dock-cta::before,
+html[data-experience="next"] body.app-shell .voice2-focused .voice2-dock .dock-cta::after { display: none; }
+html[data-experience="next"] body.app-shell .voice2-focused :is(.dock-cta-aura, .dock-cta-ring) { display: none; }
+html[data-experience="next"] body.app-shell .voice2-focused .voice2-hint { position: static; color: var(--hy-color-text-muted); font-size: 0.8rem; text-align: center; }
+
+/* Chat shares the same readable surface and stable control dock. */
+body.app-shell .app-main[data-talk-mode="text"] .chat-shell-2026b[data-keyboard-open="true"] .chat-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 4px;
+}
+body.app-shell .app-main[data-talk-mode="text"] .chat-shell-2026b[data-keyboard-open="true"] .chat-topbar { flex: 0 0 auto; min-block-size: 44px; padding: 0 4px; }
+body.app-shell .app-main[data-talk-mode="text"] .chat-shell-2026b[data-keyboard-open="true"] .chat-mode-bar { flex: 0 0 auto; min-block-size: 44px; }
+body.app-shell .app-main[data-talk-mode="text"] .chat-shell-2026b[data-keyboard-open="true"] :is(.chat-lesson-banner, .chat-prompt-strip) {
+  flex: 0 1 auto;
+  min-block-size: 0;
+  max-block-size: 35%;
+  overflow-y: auto;
+}
+body.app-shell .app-main[data-talk-mode="text"] .chat-shell-2026b[data-keyboard-open="true"] :is(.chat-lesson-banner, .chat-prompt-strip) > * { flex-shrink: 0; }
+body.app-shell .app-main[data-talk-mode="text"] .chat-shell-2026b[data-keyboard-open="true"] .message-stream { flex: 1 1 0; min-block-size: 0; padding: 4px; }
+body.app-shell .app-main[data-talk-mode="text"] .chat-shell-2026b[data-keyboard-open="true"] .chat-composer-host { flex: 0 0 auto; min-block-size: 56px; padding: 4px; z-index: 60; }
+body.app-shell .app-main[data-talk-mode="text"] .chat-shell-2026b[data-keyboard-open="true"] .quick-actions { max-block-size: max(44px, calc(var(--chat-visible-height) - 100px)); }
+html[data-experience="next"] body.app-shell .chat-shell.chat-shell-2026.chat-shell-2026b {
+  border: 1px solid var(--hy-color-border);
+  border-radius: 24px;
+  background: var(--hy-color-surface);
+  box-shadow: none;
+}
+html[data-experience="next"] body.app-shell .chat-shell :is(.chat-main, .message-stream, .chat-mode-bar) { background: transparent; box-shadow: none; }
+html[data-experience="next"] body.app-shell .chat-shell .chat-topbar {
+  border: 0;
+  border-block-end: 1px solid var(--hy-color-border);
+  border-radius: 0;
+  padding: 12px 20px;
+  background: transparent;
+}
+html[data-experience="next"] body.app-shell .chat-shell .message-stream { padding: 24px; gap: 24px; }
+html[data-experience="next"] body.app-shell .chat-shell .bubble-body {
+  border: 0;
+  background: var(--hy-color-surface-muted);
+  border-radius: 18px;
+  box-shadow: none;
+  padding: 16px 20px;
+  font: 400 1rem/1.65 var(--hy-font-body);
+}
+html[data-experience="next"] body.app-shell .chat-shell .bubble-user {
+  color: var(--hy-color-text);
+  background: var(--hy-experience-accent-soft);
+}
+html[data-experience="next"] body.app-shell .chat-shell .bubble-content { color: inherit; font: inherit; overflow-wrap: anywhere; }
+html[data-experience="next"] body.app-shell .chat-shell .bubble-footer { color: var(--hy-color-text-subtle); margin-block-start: 8px; }
+html[data-experience="next"] body.app-shell .chat-shell .chat-composer-host {
+  background: var(--hy-color-surface);
+  border-block-start: 1px solid var(--hy-color-border);
+  padding: 12px 20px;
+  box-shadow: none;
+}
+html[data-experience="next"] body.app-shell .chat-shell .composer { border-radius: 16px; box-shadow: none; background: var(--hy-color-surface-muted); }
+html[data-experience="next"] body.app-shell .chat-shell .composer :is(.send-btn, .composer-actions-btn, .mic-btn) { border-radius: 12px; min-inline-size: 44px; min-block-size: 44px; box-shadow: none; transform: none; background: var(--hy-color-surface); color: var(--hy-color-text); }
+html[data-experience="next"] body.app-shell .chat-shell .composer .send-btn { background: var(--hy-color-action); color: var(--hy-color-on-action); }
+html[data-experience="next"] body.app-shell .chat-shell .composer .composer-input { border-radius: 12px; background: transparent; border: 1px solid var(--hy-color-border-strong); box-shadow: none; }
+html[data-experience="next"] body.app-shell .chat-shell .composer .composer-input:focus { outline: 2px solid var(--hy-focus-color); outline-offset: 2px; box-shadow: none; }
+/* Actions expand inside their message, so short transcripts and mobile
+   scroll containers cannot clip an absolutely positioned menu. */
+html[data-experience="next"] body.app-shell .chat-shell-2026b[data-density="ultra-minimal"] .bubble.bubble-actions-open .bubble-footer { flex-wrap: wrap; }
+html[data-experience="next"] body.app-shell .chat-shell-2026b[data-density="ultra-minimal"] .bubble .bubble-actions {
+  position: static; inset: auto; display: none; flex-basis: 100%; inline-size: 100%; max-inline-size: 100%; padding: 8px 0; border: 0; background: transparent; box-shadow: none; clip-path: none; transition: none;
+}
+html[data-experience="next"] body.app-shell .chat-shell-2026b[data-density="ultra-minimal"] .bubble.bubble-actions-open .bubble-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+html[data-experience="next"] body.app-shell .chat-shell-2026b[data-density="ultra-minimal"] .bubble .bubble-actions button {
+  display: flex; align-items: center; justify-content: start; gap: 8px; inline-size: auto; max-inline-size: 100%; min-inline-size: 44px; min-block-size: 44px; padding: 10px 12px; border: 1px solid var(--hy-color-border); border-radius: 12px; opacity: 1; transform: none; transition: none; background: var(--hy-color-surface); color: var(--hy-color-text); text-align: start; white-space: normal;
+}
+html[data-experience="next"] body.app-shell .chat-shell-2026b[data-density="ultra-minimal"] .bubble .bubble-actions button::after { content: attr(aria-label); font: 400 0.85rem/1.4 var(--hy-font-body); overflow-wrap: anywhere; }
+
+/* Functional assistance is usable even while the visual release is gated. */
+body.app-shell .message-help { margin-block-start: 16px; padding: 14px; border: 1px solid var(--hy-color-border); border-radius: 12px; color: var(--hy-color-text); background: var(--hy-color-surface); }
+body.app-shell .message-help-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+body.app-shell .message-help-header button { min-inline-size: 44px; min-block-size: 44px; }
+body.app-shell .message-help-body { white-space: pre-wrap; overflow-wrap: anywhere; font: 400 0.95rem/1.65 var(--hy-font-body); }
+body.app-shell .message-help-status { color: var(--hy-color-text-muted); }
+body.app-shell .chat-jump-latest { align-self: center; position: relative; z-index: 2; min-block-size: 44px; margin: 4px auto; padding: 10px 20px; color: var(--hy-color-brand); background: var(--hy-color-surface); border: 1px solid var(--hy-color-border); border-radius: 999px; cursor: pointer; }
+body.app-shell .chat-setting-select { inline-size: 100%; min-block-size: 44px; padding: 10px 12px; border: 1px solid var(--hy-color-border); border-radius: 12px; background: var(--hy-color-surface); color: var(--hy-color-text); font: inherit; }
+body.app-shell :is(wa-dialog, wa-drawer, wa-dropdown)[data-ui-implementation="native"] { display: contents; }
+body.app-shell .ui-native-dialog { inline-size: min(92vw, 42rem); max-block-size: 85dvh; overflow: auto; overscroll-behavior: contain; padding: 24px; color: var(--hy-color-text); background: var(--hy-color-surface); border: 1px solid var(--hy-color-border); border-radius: var(--hy-radius-overlay); box-shadow: var(--hy-elevation-overlay); }
+body.app-shell .ui-native-dialog::backdrop { background: color-mix(in srgb, var(--hy-color-canvas) 75%, transparent); }
+body.app-shell .ui-native-menu { padding: 8px; max-inline-size: min(92vw, 360px); max-block-size: 70dvh; overflow: auto; color: var(--hy-color-text); background: var(--hy-color-surface); border: 1px solid var(--hy-color-border); border-radius: var(--hy-radius-control); box-shadow: var(--hy-elevation-overlay); }
+body.app-shell .ui-native-menu :is(wa-dropdown-item, button, [role="menuitem"]) { display: block; min-block-size: 44px; padding: 10px 12px; border-radius: 8px; color: inherit; cursor: pointer; }
+body.app-shell .ui-native-menu :is(wa-dropdown-item, button, [role="menuitem"]):focus-visible { outline: 2px solid var(--hy-focus-color); outline-offset: -2px; }
+
+@media (max-width: 767px) {
+  html[data-experience="next"] body.app-shell .app-main { padding-inline: 12px; padding-block-start: 12px; }
+  /* Focused Voice runs document-flow above the fixed bottom bar; without this
+     clearance the bar covers the dock and in-call actions on phones. */
+  html[data-experience="next"] body.app-shell .app-main[data-active-view="talk"][data-talk-mode="voice"] { padding-block-end: calc(84px + env(safe-area-inset-bottom)); }
+  html[data-experience="next"] body.app-shell .app-bottombar { border-radius: 20px 20px 0 0; padding-block-start: 8px; }
+  html[data-experience="next"] body.app-shell .talk-mode-toggle { margin-block-end: 12px; }
+  html[data-experience="next"] body.app-shell .voice2-shell.cinema.voice2-shell-2026.voice2-focused { padding: 16px; gap: 16px; min-block-size: min(540px, calc(100dvh - 220px)); border-radius: 20px; }
+  html[data-experience="next"] body.app-shell .talk-shell .voice2-shell.cinema.voice2-shell-2026.voice2-focused[data-state="idle"]:not(.is-live) { gap: 8px; padding-block: 12px; }
+  html[data-experience="next"] body.app-shell .talk-shell .voice2-shell.cinema.voice2-shell-2026.voice2-focused[data-state="idle"]:not(.is-live) .cinema-stage:not(.is-summary-mode) { flex-basis: 56px; inline-size: 56px; block-size: 56px; min-block-size: 56px; }
+  html[data-experience="next"] body.app-shell .voice2-focused[data-state="idle"]:not(.is-live) .voice2-compact-portrait { inline-size: 56px; block-size: 56px; padding: 0; }
+  html[data-experience="next"] body.app-shell .talk-shell .voice2-shell.cinema.voice2-shell-2026.voice2-focused[data-state="idle"]:not(.is-live) .caption-stream:not([hidden]) { min-block-size: 80px; padding-block: 4px; }
+  html[data-experience="next"] body.app-shell .talk-shell .voice2-shell.cinema.voice2-shell-2026.voice2-focused .caption-now[data-role="hint"] { font-style: normal; font-weight: 400; font-size: 1rem; line-height: 1.5; }
+  html[data-experience="next"] body.app-shell .chat-shell .message-stream { padding: 16px 12px; gap: 18px; }
+  html[data-experience="next"] body.app-shell .chat-shell .bubble-body { padding: 12px 14px; }
+  html[data-experience="next"] body.app-shell .chat-shell :is(.chat-topbar, .chat-composer-host) { padding: 10px 12px; }
+  html[data-experience="next"] body.app-shell .chat-shell .chat-persona-meta { display: flex; }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  html[data-experience="next"] body.app-shell .voice2-shell.cinema.voice2-shell-2026.voice2-focused { min-block-size: 0; gap: 8px; }
+  html[data-experience="next"] body.app-shell .voice2-shell.cinema.voice2-shell-2026.voice2-focused .cinema-stage:not(.is-summary-mode) { display: none; }
+  html[data-experience="next"] body.app-shell .voice2-shell.cinema.voice2-shell-2026.voice2-focused .caption-stream { min-block-size: 80px; }
+}
+/* @surface:app:end */
+
+/* @surface:public:start */
+.experience-voice-preview { display: none; }
+html[data-experience="next"] body:not(.app-shell) .hero-visual :is(.hero-chat-card, .hero-orb, .hero-floater, .hero-human-media) { display: none; }
+html[data-experience="next"] body:not(.app-shell) .experience-voice-preview { display: flex; flex-direction: column; position: relative; inline-size: min(100%, 480px); min-block-size: 380px; gap: 24px; padding: 24px; border: 1px solid var(--hy-color-border); border-radius: 24px; background: var(--hy-color-surface); color: var(--hy-color-text); box-shadow: var(--hy-elevation-card); font-family: var(--hy-font-body); text-align: start; }
+.experience-preview-header { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.experience-preview-avatar { display: grid; place-items: center; inline-size: 48px; block-size: 48px; border-radius: 50%; background: var(--hy-experience-accent-soft); color: var(--hy-color-brand); font-weight: 700; }
+.experience-preview-header strong { display: block; font-size: 1rem; }
+.experience-preview-header div > span { display: block; font-size: 0.85rem; color: var(--hy-color-text-muted); }
+.experience-preview-status { margin-inline-start: auto; font-size: 0.8rem; color: var(--hy-color-text-muted); }
+.experience-preview-conversation { flex: 1; display: grid; align-content: center; gap: 12px; }
+.experience-preview-conversation p { margin: 0; font-size: clamp(1.25rem, 2.5vw, 1.8rem); font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
+.experience-preview-conversation p + p { font-size: 1rem; font-weight: 400; color: var(--hy-color-text-muted); }
+.experience-preview-assist { display: flex; flex-wrap: wrap; gap: 8px; }
+.experience-preview-assist > span { display: grid; align-items: center; min-block-size: 44px; padding: 10px 12px; border: 1px solid var(--hy-color-border); border-radius: 12px; font-size: 0.85rem; }
+.experience-preview-dock { display: flex; align-items: center; justify-content: center; gap: 10px; min-block-size: 48px; padding: 12px; border-radius: 14px; background: var(--hy-color-action); color: var(--hy-color-on-action); font-weight: 600; }
+.experience-preview-dock svg { inline-size: 20px; block-size: 20px; }
+html[data-experience="next"] body:not(.app-shell) { background: var(--hy-color-canvas); color: var(--hy-color-text); font-family: var(--hy-font-body); }
+html[data-experience="next"] body:not(.app-shell) .gradient-mesh { display: none; }
+html[data-experience="next"] body:not(.app-shell) :is(.main-nav, .mobile-menu, .modal-content, .auth-modal-content) { background: var(--hy-color-surface); color: var(--hy-color-text); border-color: var(--hy-color-border); box-shadow: var(--hy-elevation-card); backdrop-filter: none; }
+html[data-experience="next"] body:not(.app-shell) .hero-2026 { background: transparent; }
+html[data-experience="next"] body:not(.app-shell) .hero-title { letter-spacing: -0.04em; line-height: 1.08; }
+html[data-experience="next"] body:not(.app-shell) :is(.subtitle, .section-description) { color: var(--hy-color-text-muted); font-family: var(--hy-font-body); line-height: 1.7; }
+html[data-experience="next"] body:not(.app-shell) :is(.btn.primary, .btn-primary, #auth-signin-btn, #auth-signup-btn) { background: var(--hy-color-action); color: var(--hy-color-on-action); border-radius: 14px; box-shadow: none; min-block-size: 48px; }
+html[data-experience="next"] body:not(.app-shell) :is(.btn.secondary, .btn-secondary, #auth-google-btn) { border-radius: 14px; min-block-size: 48px; box-shadow: none; }
+html[data-experience="next"] body:not(.app-shell) #auth-signup-btn { color: var(--hy-color-brand); background: var(--hy-color-surface); border: 1px solid var(--hy-color-border); }
+html[data-experience="next"] body:not(.app-shell) :is(.hero-chat-card, .bento-card, .lang-card, .faq-item, .auth-modal-content, #auth-modal .modal-content) { background: var(--hy-color-surface); border: 1px solid var(--hy-color-border); border-radius: 24px; box-shadow: none; backdrop-filter: none; }
+html[data-experience="next"] body:not(.app-shell) #auth-modal input { min-block-size: 48px; padding: 12px 14px; border-radius: 12px; background: var(--hy-color-surface-muted); color: var(--hy-color-text); font: inherit; }
+html[data-experience="next"] body:not(.app-shell) #auth-modal :is(button, input, a):focus-visible { outline: 3px solid var(--hy-focus-color); outline-offset: 3px; }
+html[data-experience="next"] body:not(.app-shell) .hero-trust { gap: 12px; }
+html[data-experience="next"] body:not(.app-shell) .hero-trust li { color: var(--hy-color-text-muted); background: transparent; border: 0; }
+html[data-experience="next"] body:not(.app-shell) .final-cta { border-radius: 24px; background: var(--hy-experience-accent-soft); }
+/* @surface:public:end */

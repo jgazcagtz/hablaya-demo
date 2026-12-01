@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "cohort": "seo-qualified-growth-2026-09-v1",
+  "status": "pending-human-review",
+  "entries": [
+    {
+      "url": "/blog/en/best-free-ai-language-tutor/",
+      "locale": "en",
+      "kind": "article",
+      "practiceId": "en-grocery-a2-v1",
+      "patch": {
+        "practicePrompt": "Ask for a six-turn A2 English grocery-store roleplay. Say “Yesterday I go to the market and buy apples.” Request one brief correction, retry the corrected sentence, and continue shopping.",
+        "examples": [
+          "Ask for a six-turn A2 English grocery-store roleplay. Say “Yesterday I go to the market and buy apples.” Request one brief correction, retry the corrected sentence, and continue shopping.",
+          "For a B1 English check, explain that you missed a train and need a replacement ticket. Ask for one correction and use it in a retry."
+        ],
+        "sections": [
+          {
+            "id": "define-free",
+            "title": "First decide what “free” must include",
+            "body": "A useful free option should let you finish at least one complete learning loop, not merely watch a demo. Check whether a card is required, which practice features work before payment, whether daily limits are stated, and whether you can leave or delete your account without friction."
+          },
+          {
+            "id": "scorecard",
+            "title": "Score the learning loop, not the feature list",
+            "body": "Give zero, one, or two points for level fit, conversational continuity, correction specificity, a clear chance to retry, learner control, pronunciation support, return-session continuity, privacy clarity, and honest free-access boundaries. A long feature list cannot compensate for a broken practice loop."
+          },
+          {
+            "id": "feedback-quality",
+            "title": "Look for corrections you can use immediately",
+            "body": "Useful feedback identifies the part that needs work, offers a natural alternative, and lets you say or type the sentence again in context. Be cautious when a tutor rewrites everything, gives only a score, treats one accent as the only correct model, or interrupts every turn."
+          },
+          {
+            "id": "privacy-access",
+            "title": "Check access, privacy, and learner control",
+            "body": "Before sharing personal stories or voice recordings, read what the service stores and what controls it provides. Confirm that you can switch topics, request a simpler explanation, stop recording, review saved material, and understand any usage or language-switching limits."
+          },
+          {
+            "id": "comparison-limits",
+            "title": "Know what this comparison cannot prove",
+            "body": "One short session can reveal usability and feedback behavior, but it cannot prove long-term fluency gains. Results also change with prompts, model updates, microphones, speech recognition, network conditions, accent, and the learner’s starting level, so repeat the strongest candidates before deciding."
+          },
+          {
+            "id": "timed-protocol",
+            "title": "Run the same 15-minute practice check",
+            "body": "Use A2 English and the same grocery scenario in each tool. This is a reusable method; no comparative winner or observed score is claimed.",
+            "bullets": [
+              "Minutes 0–2: record the device, access terms and time needed to reach practice.",
+              "Minutes 2–8: complete six turns and include the deliberate past-tense error.",
+              "Minutes 8–12: ask for one correction, retry it, and continue the same scene.",
+              "Minutes 12–15: check learner controls, free-access boundaries and privacy information. Test next-day continuity separately."
+            ]
+          },
+          {
+            "id": "blank-scorecard",
+            "title": "Record what happened before assigning a score",
+            "body": "For each criterion, record the actual response or behavior. Use 0 for absent, 1 for partial and 2 for clear support. Leave untested cells blank.",
+            "bullets": [
+              "Level fit: replies remain understandable at the requested A2 level.",
+              "Continuity: the tutor follows the grocery task after a correction.",
+              "Correction specificity: feedback identifies the past-tense issue.",
+              "Retry: the learner can use the correction and continue.",
+              "Learner control: a request to slow down or simplify is respected.",
+              "Voice support: record only behavior actually heard or observed.",
+              "Next-day continuity: test after 24 hours, outside this timed check.",
+              "Privacy clarity: storage and deletion information is discoverable.",
+              "Access: record whether the loop finishes before a card or payment is required."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "url": "/blog/en/ai-speaking-partner/",
+      "locale": "en",
+      "kind": "article",
+      "practiceId": "en-hotel-b1-v1",
+      "patch": {
+        "practicePrompt": "Act as a hotel receptionist for an eight-turn B1 English check-in. I will say “I have reserve a room for two nights.” Give one brief correction, let me retry, then continue in role.",
+        "examples": [
+          "For an A2 café roleplay, order with “I want two coffee and a sandwich.” Continue for eight turns and note whether the partner corrects coffees naturally, lets you repeat the order, and still acts like the server instead of ending the scene.",
+          "For a B1 planning conversation, propose an outdoor weekend event, ask the partner to disagree, pause for five seconds, and change the plan when rain is mentioned. Record whether it tolerates the pause, follows your change, and asks a relevant next question."
+        ],
+        "sections": [
+          {
+            "id": "conversation-script",
+            "title": "Start with an eight-turn speaking script",
+            "body": "Choose one everyday goal, name the target language and approximate level, and ask the partner to stay in role for eight turns. Include one deliberate mistake, one request to slow down, and one change of direction so the session tests more than cheerful agreement."
+          },
+          {
+            "id": "correction-control",
+            "title": "Keep corrections useful and under learner control",
+            "body": "Decide whether you want immediate corrections, a short review after several turns, or help only when meaning breaks down. Useful feedback quotes the relevant phrase, explains one change briefly, invites a retry, and then returns the conversation to the learner."
+          },
+          {
+            "id": "return-session",
+            "title": "Test continuity on a second day",
+            "body": "Return with the same goal and ask to continue. Record what context is retained, what must be stated again, whether the level remains appropriate, and whether you can redirect or end the scene. Do not assume that a friendly response means the system remembers earlier sessions."
+          },
+          {
+            "id": "access-privacy",
+            "title": "Verify free access, privacy, and safe boundaries",
+            "body": "Check whether a card is required, which speaking features work in the free language, and what usage limits apply. Use fictional details in roleplays, avoid sensitive personal information, and review controls for microphone permission, stored conversations, exported data, and account deletion."
+          },
+          {
+            "id": "partner-limits",
+            "title": "Recognize what an AI partner cannot prove",
+            "body": "Speech recognition, accent, microphone quality, connection delay, prompts, and model updates affect each exchange. A smooth roleplay is not evidence of human-level understanding, cultural judgment, or lasting fluency. Combine AI sessions with authentic listening and human conversation when possible."
+          },
+          {
+            "id": "roleplay-instructions",
+            "title": "Start a hotel check-in that leaves room for a retry",
+            "body": "Copy the prompt above. Use fictional booking details, ask for a slower reply if needed, and change one detail after the correction. Choose immediate feedback or a short review at the end.",
+            "bullets": [
+              "Illustrative learner error: “I have reserve a room for two nights.”",
+              "Possible correction: “I have reserved a room for two nights.” This is an example, not an observed product response.",
+              "Say the revised sentence, then ask whether breakfast is included.",
+              "After a pause, change the booking to three nights and check that the conversation follows."
+            ]
+          },
+          {
+            "id": "second-session-check",
+            "title": "Check the next session separately",
+            "body": "Return after 24 hours with the same level and goal. Record what the partner recalls, what you must restate, and whether you can redirect or end the roleplay. A friendly reply alone does not demonstrate memory."
+          }
+        ]
+      }
+    },
+    {
+      "url": "/blog/en/ai-pronunciation-feedback/",
+      "locale": "en",
+      "kind": "article",
+      "practiceId": "en-pronunciation-v1",
+      "patch": {
+        "practicePrompt": "Use voice to record “The ship will leave at six” three times at a normal pace with the same microphone position. Compare the transcript and feedback, then retry one suggested change.",
+        "examples": [
+          "To test the Spanish r contrast, record “Quiero un perro, pero pequeño” three times from the same distance. Note whether the tool distinguishes perro from pero, identifies the sound, provides a model, and invites another attempt.",
+          "To test English final consonants, record “I worked late last night” once in a quiet room and once with ordinary fan noise. Compare the transcript, the sound named in the feedback, and whether the suggested retry stays useful in context."
+        ],
+        "sections": [
+          {
+            "id": "useful-feedback",
+            "title": "What useful pronunciation feedback contains",
+            "body": "A useful response identifies a specific sound, stress pattern, or contrast; shows what the system heard; provides an understandable model; and offers an immediate retry in context. A single percentage without an explanation gives the learner very little to act on."
+          },
+          {
+            "id": "controlled-recording",
+            "title": "Run a controlled three-recording check",
+            "body": "Choose one short sentence and keep the room, microphone, speaking distance, pace, and volume stable for three attempts. Then change only one condition, such as normal background noise, so you can tell whether the feedback reacts to pronunciation or to the recording setup."
+          },
+          {
+            "id": "pronunciation-scorecard",
+            "title": "Use a scorecard instead of trusting one score",
+            "body": "Compare specificity, consistency across repetitions, transcript accuracy, model clarity, retry quality, useful context, uncertainty disclosure, device robustness, privacy controls, and free-access boundaries. Record the actual wording of the feedback so a changing number does not hide inconsistent advice."
+          },
+          {
+            "id": "accent-fairness",
+            "title": "Separate intelligibility from accent imitation",
+            "body": "Pronunciation practice should help a listener understand the intended words; it should not imply that one regional accent is the only valid target. Look for tools that explain uncertainty, accept legitimate language varieties, and let the learner choose a model that fits the situation."
+          },
+          {
+            "id": "pronunciation-limits",
+            "title": "Understand the limits and privacy tradeoffs",
+            "body": "Automatic feedback can change with speech-recognition updates, microphone quality, noise, accent, language variety, speaking rate, and prompt design. It is not a clinical assessment or proof of improvement. Before recording personal material, check whether audio is stored and what deletion controls exist."
+          },
+          {
+            "id": "voice-observations",
+            "title": "Use voice and record the actual feedback",
+            "body": "Typed text cannot reveal how you pronounced a sentence. Use the voice flow for this check. If a microphone is unavailable, read the method and return when you can record.",
+            "bullets": [
+              "Attempt 1: record the transcript, specific feedback and any uncertainty.",
+              "Attempts 2 and 3: keep distance, volume and pace steady; compare whether the same issue is identified.",
+              "Optional fourth attempt: change only ordinary background noise and note whether the transcript or advice changes.",
+              "Retry one actionable suggestion in the same sentence. Record an unavailable feature as unavailable."
+            ]
+          },
+          {
+            "id": "interpret-results",
+            "title": "Separate recognition from pronunciation",
+            "body": "A wrong transcript can come from speech recognition or recording conditions. It does not prove a pronunciation error. Product scores are practice guidance, not a certified assessment of accent, clinical speech or improvement. The observation table remains unfilled until an actual run is recorded."
+          }
+        ]
+      }
+    },
+    {
+      "url": "/learn/en/",
+      "locale": "en",
+      "kind": "learn",
+      "practiceId": "en-weekend-v1",
+      "patch": {
+        "treatment": {
+          "directAnswer": "Practice English in a short conversation, receive one useful correction, and retry it in context. Choose a level that feels comfortable. One selected target language is free without a credit card. AI feedback can be mistaken and does not certify fluency.",
+          "testTitle": "Try a three-minute English weekend conversation",
+          "testIntro": "Talk about your weekend in three sentences. Ask for one brief correction and use it in a reply.",
+          "testSteps": [
+            "Start with your own three sentences about a fictional weekend.",
+            "Ask for one useful correction and repeat the improved sentence.",
+            "Continue with a follow-up question; record any confusing or unavailable feedback."
+          ],
+          "accessLimit": "AI practice is free in one selected target language. A one-time contribution of US$1 or more unlocks switching practice tools among 16 languages."
+        },
+        "relatedSlugs": [
+          "ai-speaking-partner",
+          "ai-pronunciation-feedback"
+        ]
+      }
+    },
+    {
+      "url": "/learn/fr/",
+      "locale": "fr",
+      "kind": "learn",
+      "practiceId": "fr-cafe-v1",
+      "patch": {
+        "treatment": {
+          "directAnswer": "Pratiquez le français dans une courte conversation, demandez une correction utile et réutilisez-la. Choisissez un niveau adapté à votre aisance. Une langue cible est gratuite, sans carte bancaire. Les conseils de l’IA peuvent être inexacts et ne constituent pas une certification.",
+          "testTitle": "Essayez une conversation de trois minutes au café",
+          "testIntro": "Commandez une boisson dans un café imaginaire. Demandez une correction brève, puis reformulez votre commande.",
+          "testSteps": [
+            "Choisissez une boisson et demandez son prix.",
+            "Demandez une correction utile, puis répétez votre phrase.",
+            "Posez une question supplémentaire et notez les limites rencontrées."
+          ],
+          "accessLimit": "La pratique avec l’IA est gratuite dans une langue cible. Une contribution unique de 1 $ US ou plus permet de changer de langue parmi les 16 proposées."
+        },
+        "relatedSlugs": [
+          "ai-speaking-partner",
+          "ai-pronunciation-feedback"
+        ]
+      }
+    },
+    {
+      "url": "/learn/ko/",
+      "locale": "ko",
+      "kind": "learn",
+      "practiceId": "ko-restaurant-v1",
+      "patch": {
+        "treatment": {
+          "directAnswer": "짧은 한국어 대화를 연습하고, 유용한 교정 하나를 받은 뒤 다시 말해 보세요. 편안한 수준을 선택하세요. 선택한 학습 언어 하나는 카드 등록 없이 무료로 연습할 수 있습니다. AI의 설명은 틀릴 수 있으며 공인 평가가 아닙니다.",
+          "testTitle": "식당에서 주문하는 3분 대화를 연습해 보세요",
+          "testIntro": "가상의 식당에서 음식을 주문하세요. 짧은 교정을 요청한 뒤 고친 문장으로 다시 주문해 보세요.",
+          "testSteps": [
+            "음식 한 가지를 고르고 가격을 물어보세요.",
+            "유용한 교정 하나를 요청하고 고친 문장을 다시 말해 보세요.",
+            "추가 질문으로 대화를 이어 가며 혼란스럽거나 사용할 수 없는 기능을 기록하세요."
+          ],
+          "accessLimit": "AI 연습은 선택한 학습 언어 하나에서 무료입니다. 미화 1달러 이상의 일회성 후원으로 16개 언어 사이에서 연습 언어를 바꿀 수 있습니다."
+        },
+        "relatedSlugs": [
+          "ai-speaking-partner",
+          "ai-pronunciation-feedback"
+        ]
+      }
+    }
+  ]
+}

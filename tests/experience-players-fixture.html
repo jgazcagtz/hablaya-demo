@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Experience players layout fixture</title>
+  <link rel="stylesheet" href="/fonts.css">
+  <link rel="stylesheet" href="/icons.css">
+  <link rel="stylesheet" href="/tailwind.min.css">
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/course-v3.css?v=3">
+  <style>
+    body.app-shell { min-height: 100dvh; }
+    .players-fixture-note { padding: 8px 12px; font-size: 0.72rem; opacity: 0.6; }
+  </style>
+</head>
+<body class="app-shell">
+  <header class="app-topbar" role="banner">
+    <a href="#today" class="app-brand" aria-label="HablaYa! home">
+      <img class="brand-logo-img app-brand-logo" src="/icons/hablaya-logo-light.png" alt="HablaYa!" width="118" height="38">
+    </a>
+  </header>
+
+  <main id="main" class="app-main" tabindex="-1">
+    <p class="players-fixture-note">Responsive coverage for surfaces the dashboard suite never mounted: legacy Plan, Missions, and the story / cafe / karaoke / mirror players.</p>
+
+    <section class="plan-shell tw:mx-auto tw:w-full tw:max-w-6xl tw:min-w-0" data-fixture-surface="plan" aria-label="Legacy plan">
+      <header class="plan-header glass">
+        <div>
+          <span class="plan-eyebrow"><i class="fa-solid fa-list-check" aria-hidden="true"></i>Your plan</span>
+          <h1 class="plan-title">B1 Spanish — this week</h1>
+          <p class="muted">20 minutes a day, five days a week.</p>
+        </div>
+        <button type="button" class="btn btn-primary ui-ripple">Adjust plan</button>
+      </header>
+      <div class="plan-grid">
+        <article class="plan-card glass">
+          <strong>Listening</strong><span>12 min</span>
+          <button type="button" class="btn btn-ghost-light ui-ripple">Start</button>
+        </article>
+        <article class="plan-card glass">
+          <strong>Speaking</strong><span>8 min</span>
+          <button type="button" class="btn btn-ghost-light ui-ripple">Start</button>
+        </article>
+      </div>
+    </section>
+
+    <section data-fixture-surface="missions" aria-label="Missions">
+      <h2 class="story-eyebrow"><i class="fa-solid fa-target" aria-hidden="true"></i> Missions</h2>
+      <div class="missions-list">
+        <button type="button" class="mission-card ui-card glass ui-ripple is-active" data-mission-id="daily-order">
+          <span class="mission-card-icon" aria-hidden="true"><i class="fa-solid fa-mug-hot"></i></span>
+          <span class="mission-card-copy">
+            <span class="mission-card-meta"><strong>A2</strong><span>10 min</span></span>
+            <strong>Order at a café in Mexico City</strong>
+            <span class="mission-card-skills"><span>Listening</span><span>Speaking</span></span>
+          </span>
+          <span class="mission-card-cta">Resume<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        </button>
+        <button type="button" class="mission-card ui-card glass ui-ripple" data-mission-id="airport-run" disabled aria-disabled="true">
+          <span class="mission-card-icon" aria-hidden="true"><i class="fa-solid fa-plane"></i></span>
+          <span class="mission-card-copy">
+            <span class="mission-card-meta"><strong>B1</strong><span>15 min</span></span>
+            <strong>Handle a gate change at the airport</strong>
+            <span class="mission-card-skills"><span>Vocabulary</span></span>
+          </span>
+          <span class="mission-card-cta">Finish the active mission first</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="story-player tw:mx-auto tw:w-full tw:max-w-6xl tw:min-w-0" data-fixture-surface="story" aria-label="Story player">
+      <header class="story-player-head">
+        <span class="story-eyebrow"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Story Mode</span>
+        <h1 class="story-player-title">El mercado de San Telmo</h1>
+        <span class="story-player-progress">1 / 6</span>
+      </header>
+      <div class="story-stage glass">
+        <p class="story-line" dir="auto" lang="es">«Buenas, ¿qué le pongo? Tenemos duraznos recién llegados.»</p>
+        <div class="story-choices">
+          <button type="button" class="btn btn-primary ui-ripple">Preguntar el precio</button>
+          <button type="button" class="btn btn-ghost-light ui-ripple">Pedir una recomendación</button>
+        </div>
+      </div>
+      <footer class="story-player-foot">
+        <button type="button" class="btn btn-ghost-light ui-ripple">Back</button>
+        <button type="button" class="btn btn-primary ui-ripple">Continue</button>
+      </footer>
+    </section>
+
+    <section class="cafe-shell tw:mx-auto tw:w-full tw:max-w-6xl tw:min-w-0" data-fixture-surface="cafe" aria-label="Cafe practice">
+      <header class="cafe-head glass">
+        <h1 class="story-h1">Conversation café</h1>
+        <p class="muted">Pick a topic and practice with your tutor.</p>
+      </header>
+      <div class="cafe-topic-grid" data-slot="topics">
+        <button type="button" class="cafe-topic" data-act="pick-topic">
+          <span class="cafe-topic-icon" aria-hidden="true"><i class="fa-solid fa-comments"></i></span>
+          <span class="cafe-topic-name">First meeting</span>
+        </button>
+        <button type="button" class="cafe-topic" data-act="pick-topic">
+          <span class="cafe-topic-icon" aria-hidden="true"><i class="fa-solid fa-utensils"></i></span>
+          <span class="cafe-topic-name">At the restaurant</span>
+        </button>
+        <button type="button" class="cafe-topic" data-act="pick-topic">
+          <span class="cafe-topic-icon" aria-hidden="true"><i class="fa-solid fa-suitcase"></i></span>
+          <span class="cafe-topic-name">Travel plans</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="kara-shell tw:mx-auto tw:w-full tw:max-w-6xl tw:min-w-0" data-fixture-surface="karaoke" aria-label="Karaoke player">
+      <section class="kara-stage glass" data-slot="stage">
+        <p class="kara-line" dir="auto" lang="es">«La vida es un carnaval»</p>
+        <div class="kara-controls">
+          <button type="button" class="btn btn-primary ui-ripple"><i class="fa-solid fa-play" aria-hidden="true"></i><span>Play line</span></button>
+          <button type="button" class="btn btn-ghost-light ui-ripple">Record</button>
+        </div>
+      </section>
+    </section>
+
+    <section class="mirror-shell tw:mx-auto tw:w-full tw:max-w-5xl tw:min-w-0" data-fixture-surface="mirror" aria-label="Mirror player">
+      <section class="mirror-stage glass" data-slot="stage">
+        <p class="mirror-prompt" dir="auto" lang="es">Repite: «¿Me trae la cuenta, por favor?»</p>
+        <div class="mirror-controls">
+          <button type="button" class="btn btn-primary ui-ripple">Start mirror</button>
+          <button type="button" class="btn btn-ghost-light ui-ripple">Slow down</button>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

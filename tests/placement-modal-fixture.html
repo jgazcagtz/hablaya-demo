@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es" data-theme="dark" data-lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Placement prompt modal fixture</title>
+  <link rel="stylesheet" href="/icons.css">
+  <link rel="stylesheet" href="/tailwind.min.css">
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/style.min.css">
+  <style>
+    body.app-shell { min-height: 100dvh; }
+    dialog.modal[open] { display: grid; }
+  </style>
+</head>
+<body class="app-shell">
+  <main id="main" class="app-main" tabindex="-1">
+    <section class="view active" data-view="today" aria-label="Today">
+      <div class="home-shell tw:mx-auto tw:w-full tw:max-w-5xl">
+        <h1>Hoy</h1>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="modal" open aria-labelledby="placement-modal-title" aria-describedby="placement-modal-body">
+    <form method="dialog" class="modal-form glass">
+      <button type="button" class="modal-close" aria-label="Cerrar" data-modal-close>&times;</button>
+      <h2 class="modal-title" id="placement-modal-title">Test de nivel</h2>
+      <div class="modal-body" id="placement-modal-body">
+        <div class="placement-prompt-modal">
+          <p>Haz el test de nivel de 6 minutos para un plan m&aacute;s preciso.</p>
+          <p class="muted">Actualiza tu nivel - adaptamos tu plan y tutor.</p>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary">Hacer el test</button>
+        <button type="button" class="btn btn-ghost">&iquest;Qu&eacute; idioma quieres aprender?</button>
+        <button type="button" class="btn btn-ghost">Ahora no</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

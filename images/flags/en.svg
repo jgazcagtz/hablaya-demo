@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 48" role="img" aria-label="English flag">
+  <rect width="72" height="48" fill="#fff"/>
+  <g fill="#b22234">
+    <rect width="72" height="3.7" y="0"/>
+    <rect width="72" height="3.7" y="7.4"/>
+    <rect width="72" height="3.7" y="14.8"/>
+    <rect width="72" height="3.7" y="22.2"/>
+    <rect width="72" height="3.7" y="29.6"/>
+    <rect width="72" height="3.7" y="37"/>
+    <rect width="72" height="3.7" y="44.4"/>
+  </g>
+  <rect width="31" height="26" fill="#3c3b6e"/>
+  <g fill="#fff">
+    <circle cx="4.7" cy="4.3" r="1.1"/>
+    <circle cx="10.9" cy="4.3" r="1.1"/>
+    <circle cx="17.1" cy="4.3" r="1.1"/>
+    <circle cx="23.3" cy="4.3" r="1.1"/>
+    <circle cx="7.8" cy="9" r="1.1"/>
+    <circle cx="14" cy="9" r="1.1"/>
+    <circle cx="20.2" cy="9" r="1.1"/>
+    <circle cx="26.4" cy="9" r="1.1"/>
+    <circle cx="4.7" cy="13.7" r="1.1"/>
+    <circle cx="10.9" cy="13.7" r="1.1"/>
+    <circle cx="17.1" cy="13.7" r="1.1"/>
+    <circle cx="23.3" cy="13.7" r="1.1"/>
+    <circle cx="7.8" cy="18.4" r="1.1"/>
+    <circle cx="14" cy="18.4" r="1.1"/>
+    <circle cx="20.2" cy="18.4" r="1.1"/>
+    <circle cx="26.4" cy="18.4" r="1.1"/>
+  </g>
+</svg>

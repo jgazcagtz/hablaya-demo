@@ -1,0 +1,1368 @@
+{
+  "schemaVersion": 1,
+  "slug": "spanish-ser-estar-speaking-practice",
+  "state": "published",
+  "cornerstone": true,
+  "locales": {
+    "es": {
+      "state": "published",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página del producto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodología editorial de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Instituto Cervantes: recursos de lengua española",
+          "url": "https://www.cervantes.es/default.htm"
+        },
+        {
+          "title": "DLE de la RAE: entradas de ser y estar",
+          "url": "https://dle.rae.es/"
+        }
+      ],
+      "query": "práctica oral de ser y estar",
+      "title": "Ser y estar al hablar: la prueba de las dos frases",
+      "description": "Elige entre ser y estar al hablar con una prueba de dos frases, un ejercicio de descripción doble y la lista de errores que delatan al estudiante.",
+      "answer": "Para elegir entre ser y estar en la conversación, pregúntate si la frase define algo (identidad, origen, oficio, rasgo estable) con ser, o describe un estado, una condición o el lugar en este momento con estar. Entrena la decisión hablando: describe la misma escena dos veces, una con rasgos y otra con estados, y corrige cada error al oírlo.",
+      "examples": [
+        "Di “El café es tranquilo y es de barrio” y luego “Hoy está lleno y la terraza está cerrada”. La primera frase define el lugar; la segunda describe cómo está hoy.",
+        "Practica con un adjetivo ambiguo: “Es listo” (es inteligente) frente a “Está listo” (está preparado). Cambia el verbo y pide que te confirmen el matiz."
+      ],
+      "sections": [
+        {
+          "id": "two-questions",
+          "title": "Dos preguntas para elegir el verbo",
+          "body": "Antes de hablar, hazte dos preguntas muy rápidas. Primera: ¿estoy diciendo qué es esta cosa o persona por definición? Entonces es ser: “Mi hermana es médica”. Segunda: ¿estoy diciendo cómo está ahora o dónde está? Entonces es estar: “Mi hermana está cansada y está en casa”. La regla no reemplaza al oído, pero ordena la decisión en pleno discurso."
+        },
+        {
+          "id": "speaking-drill",
+          "title": "El ejercicio de la descripción doble",
+          "body": "Elige una escena que conozcas, como tu cocina o tu parada de autobús, y descríbela dos veces en voz alta. En el primer turno usa solo frases con ser: qué es el sitio, cómo es, de dónde es cada cosa. En el segundo turno usa solo estar: qué está abierto, cómo está hoy, dónde está cada objeto. Esta doble mirada entrena exactamente la decisión que falla en conversación real."
+        },
+        {
+          "id": "adjective-shift",
+          "title": "Adjetivos que cambian de sentido",
+          "body": "Con algunos adjetivos, el verbo cambia el significado por completo. “Ser aburrido” es ser una persona pesada; “estar aburrido” es sentir aburrimiento. “Ser bueno” habla del carácter; “estar bueno” en muchos países habla de la comida o del aspecto físico. No memorices listas infinitas: practica en voz alta con cinco pares clásicos y pide que te corrijan cuando el matiz se pierda."
+        },
+        {
+          "id": "common-errors",
+          "title": "Errores que delatan al estudiante",
+          "body": "Tres errores aparecen una y otra vez al hablar: usar ser con estados pasajeros (“soy cansado” en lugar de “estoy cansado”), usar estar con rasgos permanentes (“está alto” para describir a alguien alto de nacimiento) y olvidar estar para la ubicación de personas (“es en casa” en lugar de “está en casa”). Corrígelos en el mismo turno en que los cometes; ese refuerzo inmediato es el que fija la elección."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Quien practica ser y estar en voz alta no quiere otra tabla de reglas, sino una forma rápida de decidir el verbo mientras habla y de corregir el error en el momento.",
+      "practicePrompt": "Describe un café en dos turnos: primero con ser (qué es, de qué zona es, cómo es el local) y después con estar (qué está abierto, cómo está la terraza, dónde están las mesas). Pide una corrección por frase.",
+      "takeaways": [
+        "Ser define: identidad, origen, oficio, horario y rasgos estables.",
+        "Estar sitúa: estado actual, condición momentánea y ubicación.",
+        "Corrige en voz alta la frase mal elegida en el mismo turno, no después."
+      ],
+      "faq": [
+        [
+          "¿Cómo practico ser y estar si no tengo con quién hablar?",
+          "Habla con un tutor de IA por voz y usa el ejercicio de descripción doble: la misma escena una vez con ser y otra con estar. Pide que te señale solo los errores de verbo y repite la frase correcta al momento. Diez turnos bastan para notar la diferencia."
+        ],
+        [
+          "¿Hay casos donde las dos opciones son válidas?",
+          "Sí, y no significan lo mismo. “Es listo” y “está listo”, “es rico” y “está rico” son ejemplos válidos con sentidos distintos. La práctica útil no es decidir cuál es correcta en abstracto, sino saber qué estás afirmando en cada frase."
+        ]
+      ],
+      "qualityStatus": "reviewed",
+      "qualityIssues": []
+    },
+    "en": {
+      "state": "published",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa product surface",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editorial methodology",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Instituto Cervantes Spanish language resources",
+          "url": "https://www.cervantes.es/default.htm"
+        },
+        {
+          "title": "RAE Spanish dictionary entries for ser and estar",
+          "url": "https://dle.rae.es/"
+        }
+      ],
+      "query": "ser and estar speaking practice",
+      "title": "Ser and estar speaking practice: the two-sentence test",
+      "description": "Choose between ser and estar while speaking with a two-sentence test, a double-description drill, and the errors that mark a learner.",
+      "answer": "To choose between ser and estar in conversation, ask whether the sentence defines something (identity, origin, profession, stable trait) with ser, or describes a state, condition, or location right now with estar. Train the decision out loud: describe the same scene twice, once with traits and once with states, and fix each error as you hear it.",
+      "examples": [
+        "Say “El café es tranquilo y es de barrio” and then “Hoy está lleno y la terraza está cerrada”. The first sentence defines the place; the second describes how it is today.",
+        "Practice with an ambiguous adjective: “Es listo” (he is clever) versus “Está listo” (he is ready). Swap the verb and ask to confirm the shift in meaning."
+      ],
+      "sections": [
+        {
+          "id": "two-questions",
+          "title": "Two questions that pick the verb",
+          "body": "Before speaking, ask yourself two very quick questions. First: am I saying what this thing or person is by definition? Then use ser: “Mi hermana es médica”. Second: am I saying how it is right now or where it is? Then use estar: “Mi hermana está cansada y está en casa”. The rule does not replace your ear, but it orders the decision in real time."
+        },
+        {
+          "id": "speaking-drill",
+          "title": "The double-description drill",
+          "body": "Pick a scene you know well, like your kitchen or your bus stop, and describe it twice out loud. In the first turn use only ser: what the place is, what it is like, where everything is from. In the second turn use only estar: what is open, how it is today, where each object is. This double view trains exactly the decision that fails in real conversation."
+        },
+        {
+          "id": "adjective-shift",
+          "title": "Adjectives that change meaning",
+          "body": "With some adjectives, the verb changes the meaning completely. “Ser aburrido” means to be a boring person; “estar aburrido” means to feel bored. “Ser bueno” speaks of character; “estar bueno” in many countries refers to food or looks. Do not memorize endless lists: practice out loud with five classic pairs and ask for corrections whenever the nuance is lost."
+        },
+        {
+          "id": "common-errors",
+          "title": "Errors that mark a learner",
+          "body": "Three mistakes appear again and again in speech: using ser with temporary states (“soy cansado” instead of “estoy cansado”), using estar with permanent traits (“está alto” to describe someone tall by nature), and forgetting estar for the location of people (“es en casa” instead of “está en casa”). Fix them in the same turn you commit them; that immediate reinforcement is what locks the choice in."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Learners practicing ser and estar out loud usually want a fast way to pick the verb mid-sentence and correct themselves in the moment, not another rules table.",
+      "practicePrompt": "Describe a café in two turns: first with ser (what it is, which area it is from, what the place is like), then with estar (what is open, how the terrace is today, where the tables are). Ask for one correction per sentence.",
+      "takeaways": [
+        "Ser defines: identity, origin, profession, schedule, and stable traits.",
+        "Estar situates: current state, momentary condition, and location.",
+        "Correct the wrong-verb sentence out loud in the same turn, not later."
+      ],
+      "faq": [
+        [
+          "How can I practice ser and estar without a speaking partner?",
+          "Talk with an AI tutor by voice and use the double-description drill: the same scene once with ser and once with estar. Ask it to flag only verb errors and repeat the corrected sentence immediately. Ten turns are enough to feel the difference."
+        ],
+        [
+          "Are there cases where both verbs are valid?",
+          "Yes, and they mean different things. “Es listo” and “está listo”, “es rico” and “está rico” are both valid with distinct meanings. The useful skill is not deciding which is correct in the abstract, but knowing what you are asserting in each sentence."
+        ]
+      ],
+      "qualityStatus": "reviewed",
+      "qualityIssues": []
+    },
+    "pt": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página do produto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editorial da HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Recursos de língua espanhola do Instituto Cervantes",
+          "url": "https://www.cervantes.es/default.htm"
+        },
+        {
+          "title": "Verbetes de ser e estar no dicionário da RAE",
+          "url": "https://dle.rae.es/"
+        }
+      ],
+      "query": "prática oral de ser e estar",
+      "title": "Ser e estar ao falar: o teste das duas frases",
+      "description": "Escolha entre ser e estar ao falar com um teste de duas frases, um exercício de descrição dupla e a lista de erros que entregam o estudante.",
+      "answer": "Para escolher entre ser e estar na conversa, pergunte-se se a frase define algo (identidade, origem, profissão, traço estável) com ser, ou descreve um estado, uma condição ou o lugar neste momento com estar. Treine a decisão falando: descreva a mesma cena duas vezes, uma com traços e outra com estados, e corrija cada erro ao ouvi-lo.",
+      "examples": [
+        "Diga “El café es tranquilo y es de barrio” e depois “Hoy está lleno y la terraza está cerrada”. A primeira frase define o lugar; a segunda descreve como ele está hoje.",
+        "Pratique com um adjetivo ambíguo: “Es listo” (é inteligente) diante de “Está listo” (está pronto). Troque o verbo e peça que confirmem a mudança de sentido."
+      ],
+      "sections": [
+        {
+          "id": "two-questions",
+          "title": "Duas perguntas para escolher o verbo",
+          "body": "Antes de falar, faça duas perguntas muito rápidas. Primeira: estou dizendo o que essa coisa ou pessoa é por definição? Então é ser: “Mi hermana es médica”. Segunda: estou dizendo como está agora ou onde está? Então é estar: “Mi hermana está cansada y está en casa”. A regra não substitui o ouvido, mas organiza a decisão no meio da fala."
+        },
+        {
+          "id": "speaking-drill",
+          "title": "O exercício da descrição dupla",
+          "body": "Escolha uma cena que você conhece, como a sua cozinha ou o seu ponto de ônibus, e descreva duas vezes em voz alta. No primeiro turno use só frases com ser: o que o lugar é, como é, de onde é cada coisa. No segundo turno use só estar: o que está aberto, como está hoje, onde está cada objeto. Esse olhar duplo treina exatamente a decisão que falha na conversa real."
+        },
+        {
+          "id": "adjective-shift",
+          "title": "Adjetivos que mudam de sentido",
+          "body": "Com alguns adjetivos, o verbo muda o significado por completo. “Ser aburrido” é ser uma pessoa chata; “estar aburrido” é sentir tédio. “Ser bueno” fala do caráter; “estar bueno” em muitos países se refere à comida ou à aparência. Não memorize listas infinitas: pratique em voz alta com cinco pares clássicos e peça correção sempre que a nuance se perder."
+        },
+        {
+          "id": "common-errors",
+          "title": "Erros que entregam o estudante",
+          "body": "Três erros aparecem o tempo todo ao falar: usar ser com estados passageiros (“soy cansado” em vez de “estoy cansado”), usar estar com traços permanentes (“está alto” para descrever alguém alto por natureza) e esquecer estar na localização de pessoas (“es en casa” em vez de “está en casa”). Corrija-os no mesmo turno em que comete; esse reforço imediato é o que fixa a escolha."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Quem pratica ser e estar em voz alta não quer outra tabela de regras, e sim um jeito rápido de decidir o verbo enquanto fala e corrigir o erro na hora.",
+      "practicePrompt": "Descreva um café em dois turnos: primeiro com ser (o que é, de que zona é, como é o lugar) e depois com estar (o que está aberto, como está a sacada hoje, onde estão as mesas). Peça uma correção por frase.",
+      "takeaways": [
+        "Ser define: identidade, origem, profissão, horário e traços estáveis.",
+        "Estar situa: estado atual, condição momentânea e localização.",
+        "Corrija em voz alta a frase com o verbo errado no mesmo turno, não depois."
+      ],
+      "faq": [
+        [
+          "Como praticar ser e estar sem parceiro de conversa?",
+          "Fale com um tutor de IA por voz e use o exercício de descrição dupla: a mesma cena uma vez com ser e outra com estar. Peça que aponte apenas os erros de verbo e repita a frase correta na hora. Dez turnos bastam para sentir a diferença."
+        ],
+        [
+          "Há casos em que os dois verbos são válidos?",
+          "Sim, e os sentidos são diferentes. “Es listo” e “está listo”, “es rico” e “está rico” são exemplos válidos com sentidos distintos. A habilidade útil não é decidir qual é correto no abstrato, e sim saber o que você está afirmando em cada frase."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "fr": {
+      "state": "published",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Page du produit HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Méthodologie éditoriale de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Ressources de langue espagnole de l’Institut Cervantès",
+          "url": "https://www.cervantes.es/default.htm"
+        },
+        {
+          "title": "Articles ser et estar du dictionnaire de la RAE",
+          "url": "https://dle.rae.es/"
+        }
+      ],
+      "query": "pratique orale de ser et estar",
+      "title": "Ser et estar à l’oral : le test des deux phrases",
+      "description": "Choisissez entre ser et estar à l’oral avec un test en deux phrases, un exercice de double description et les erreurs typiques de l’apprenant.",
+      "answer": "Pour choisir entre ser et estar en conversation, demandez-vous si la phrase définit quelque chose (identité, origine, métier, trait stable) avec ser, ou décrit un état, une condition ou le lieu à cet instant avec estar. Entraînez la décision à voix haute : décrivez deux fois la même scène, une fois avec des traits, une fois avec des états, et corrigez chaque erreur dès que vous l’entendez.",
+      "examples": [
+        "Dites « El café es tranquilo y es de barrio » puis « Hoy está lleno y la terraza está cerrada ». La première phrase définit le lieu ; la deuxième décrit comment il est aujourd’hui.",
+        "Entraînez-vous avec un adjectif ambigu : « Es listo » (c’est intelligent) face à « Está listo » (il est prêt). Changez de verbe et demandez confirmation du changement de sens."
+      ],
+      "sections": [
+        {
+          "id": "two-questions",
+          "title": "Deux questions pour choisir le verbe",
+          "body": "Avant de parler, posez-vous deux questions très rapides. Première : suis-je en train de dire ce que cette chose ou personne est par définition ? Alors c’est ser : « Mi hermana es médica ». Deuxième : suis-je en train de dire comment c’est maintenant ou où c’est ? Alors c’est estar : « Mi hermana está cansada y está en casa ». La règle ne remplace pas l’oreille, mais elle ordonne la décision en plein discours."
+        },
+        {
+          "id": "speaking-drill",
+          "title": "L’exercice de la double description",
+          "body": "Choisissez une scène que vous connaissez, comme votre cuisine ou votre arrêt de bus, et décrivez-la deux fois à voix haute. Au premier tour, n’utilisez que ser : ce qu’est le lieu, comment il est, d’où vient chaque chose. Au deuxième tour, n’utilisez que estar : ce qui est ouvert, comment c’est aujourd’hui, où se trouve chaque objet. Ce double regard entraîne exactement la décision qui lâche en conversation réelle."
+        },
+        {
+          "id": "adjective-shift",
+          "title": "Des adjectifs qui changent de sens",
+          "body": "Avec certains adjectifs, le verbe change complètement le sens. « Ser aburrido », c’est être une personne ennuyeuse ; « estar aburrido », c’est s’ennuyer. « Ser bueno » parle du caractère ; « estar bueno » dans beaucoup de pays évoque la nourriture ou l’apparence. N’apprenez pas des listes sans fin : pratiquez à voix haute avec cinq paires classiques et faites-vous corriger dès que la nuance se perd."
+        },
+        {
+          "id": "common-errors",
+          "title": "Les erreurs qui trahissent l’apprenant",
+          "body": "Trois fautes reviennent sans cesse à l’oral : employer ser avec des états passagers (« soy cansado » au lieu de « estoy cansado »), employer estar avec des traits permanents (« está alto » pour décrire quelqu’un de grand par nature) et oublier estar pour la localisation des personnes (« es en casa » au lieu de « está en casa »). Corrigez-les dans le tour même où vous les commettez ; ce renforcement immédiat fixe le choix."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Celui qui pratique ser et estar à voix haute ne veut pas une nouvelle table de règles, mais un moyen rapide de choisir le verbe pendant qu’il parle et de corriger l’erreur sur le vif.",
+      "practicePrompt": "Décrivez un café en deux tours : d’abord avec ser (ce que c’est, de quel quartier ça vient, comment c’est le lieu), puis avec estar (ce qui est ouvert, comment est la terrasse aujourd’hui, où sont les tables). Demandez une correction par phrase.",
+      "takeaways": [
+        "Ser définit : identité, origine, métier, horaires et traits stables.",
+        "Estar situe : état actuel, condition passagère et emplacement.",
+        "Corrigez à voix haute la phrase au mauvais verbe dans le même tour, pas plus tard."
+      ],
+      "faq": [
+        [
+          "Comment pratiquer ser et estar sans partenaire de conversation ?",
+          "Parlez avec un tuteur IA en voix et utilisez l’exercice de double description : la même scène une fois avec ser, une fois avec estar. Demandez-lui de signaler uniquement les erreurs de verbe et répétez aussitôt la phrase corrigée. Dix tours suffisent pour sentir la différence."
+        ],
+        [
+          "Existe-t-il des cas où les deux verbes sont valables ?",
+          "Oui, et les sens diffèrent. « Es listo » et « está listo », « es rico » et « está rico » sont valables avec des significations distinctes. La compétence utile n’est pas de décider lequel est correct en abstrait, mais de savoir ce que vous affirmez dans chaque phrase."
+        ]
+      ],
+      "qualityStatus": "reviewed",
+      "qualityIssues": []
+    },
+    "it": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Pagina del prodotto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editoriale di HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Risorse di lingua spagnola dell’Istituto Cervantes",
+          "url": "https://www.cervantes.es/default.htm"
+        },
+        {
+          "title": "Voci ser ed estar nel dizionario della RAE",
+          "url": "https://dle.rae.es/"
+        }
+      ],
+      "query": "pratica orale di ser e estar",
+      "title": "Ser e estar a voce: la prova delle due frasi",
+      "description": "Scegli tra ser e estar mentre parli con una prova di due frasi, un esercizio di doppia descrizione e gli errori che smascherano lo studente.",
+      "answer": "Per scegliere tra ser e estar nella conversazione, chiediti se la frase definisce qualcosa (identità, origine, mestiere, tratto stabile) con ser, o descrive uno stato, una condizione o il luogo in questo momento con estar. Allena la decisione a voce alta: descrivi due volte la stessa scena, una con i tratti e una con gli stati, e correggi ogni errore appena lo senti.",
+      "examples": [
+        "Di' “El café es tranquilo y es de barrio” e poi “Hoy está lleno y la terraza está cerrada”. La prima frase definisce il posto; la seconda descrive com’è oggi.",
+        "Prova con un aggettivo ambiguo: “Es listo” (è furbo) contro “Está listo” (è pronto). Cambia il verbo e fatti confermare il cambio di significato."
+      ],
+      "sections": [
+        {
+          "id": "two-questions",
+          "title": "Due domande per scegliere il verbo",
+          "body": "Prima di parlare, fatti due domande molto rapide. Prima: sto dicendo che cosa è questa cosa o persona per definizione? Allora è ser: “Mi hermana es médica”. Seconda: sto dicendo com’è adesso o dov’è? Allora è estar: “Mi hermana está cansada y está en casa”. La regola non sostituisce l’orecchio, ma ordina la decisione nel pieno del discorso."
+        },
+        {
+          "id": "speaking-drill",
+          "title": "L’esercizio della doppia descrizione",
+          "body": "Scegli una scena che conosci, come la tua cucina o la tua fermata dell’autobus, e descrivila due volte a voce alta. Nel primo turno usa solo ser: che cos’è il posto, com’è, da dove viene ogni cosa. Nel secondo turno usa solo estar: che cosa è aperto, com’è oggi, dov’è ogni oggetto. Questo doppio sguardo allena esattamente la decisione che manca nella conversazione vera."
+        },
+        {
+          "id": "adjective-shift",
+          "title": "Aggettivi che cambiano senso",
+          "body": "Con certi aggettivi, il verbo cambia completamente il significato. “Ser aburrido” è essere una persona noiosa; “estar aburrido” è annoiarsi. “Ser bueno” riguarda il carattere; “estar bueno” in molti paesi riguarda il cibo o l’aspetto fisico. Non memorizzare liste infinite: esercitati a voce alta con cinque coppie classiche e fatti correggere ogni volta che la sfumatura si perde."
+        },
+        {
+          "id": "common-errors",
+          "title": "Errori che smascherano lo studente",
+          "body": "Tre errori ricompaiono di continuo nel parlato: usare ser con stati passeggeri (“soy cansado” invece di “estoy cansado”), usare estar con tratti permanenti (“está alto” per descrivere qualcuno di alto per natura) e dimenticare estar per la posizione delle persone (“es en casa” invece di “está en casa”). Correggili nello stesso turno in cui li commetti; quel rinforzo immediato fissa la scelta."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Chi pratica ser e estar a voce alta non vuole un’altra tabella di regole, ma un modo rapido di scegliere il verbo mentre parla e di correggere l’errore sul momento.",
+      "practicePrompt": "Descrivi un caffè in due turni: prima con ser (che cos’è, da che zona viene, com’è il locale), poi con estar (cosa è aperto, com’è la terrazza oggi, dove sono i tavoli). Chiedi una correzione per frase.",
+      "takeaways": [
+        "Ser definisce: identità, origine, mestiere, orari e tratti stabili.",
+        "Estar colloca: stato attuale, condizione momentanea e posizione.",
+        "Correggi a voce alta la frase col verbo sbagliato nello stesso turno, non dopo."
+      ],
+      "faq": [
+        [
+          "Come pratico ser e estar senza un partner di conversazione?",
+          "Parla con un tutor IA a voce e usa l’esercizio di doppia descrizione: la stessa scena una volta con ser e una con estar. Chiedigli di segnalare solo gli errori di verbo e ripeti subito la frase corretta. Dieci turni bastano per sentire la differenza."
+        ],
+        [
+          "Esistono casi in cui entrambi i verbi sono validi?",
+          "Sì, e i significati cambiano. “Es listo” e “está listo”, “es rico” e “está rico” sono validi con sensi distinti. L’abilità utile non è decidere quale sia corretto in astratto, ma sapere cosa stai affermando in ogni frase."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "de": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-Produktseite",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redaktionsmethodik von HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Sprachressourcen des Instituto Cervantes",
+          "url": "https://www.cervantes.es/default.htm"
+        },
+        {
+          "title": "Einträge ser und estar im Wörterbuch der RAE",
+          "url": "https://dle.rae.es/"
+        }
+      ],
+      "query": "ser und estar sprechübung",
+      "title": "Ser und estar im Gespräch: der Zwei-Sätze-Test",
+      "description": "Entscheide beim Sprechen zwischen ser und estar mit einem Zwei-Sätze-Test, einer Doppelbeschreibungsübung und den Fehlern, die Lernende verraten.",
+      "answer": "Um im Gespräch zwischen ser und estar zu wählen, frage dich, ob der Satz etwas definiert (Identität, Herkunft, Beruf, stabile Eigenschaft) mit ser, oder einen Zustand, eine momentane Bedingung oder den Ort beschreibt mit estar. Trainiere die Entscheidung laut: beschreibe dieselbe Szene zweimal, einmal mit Merkmalen und einmal mit Zuständen, und korrigiere jeden Fehler sofort.",
+      "examples": [
+        "Sag „El café es tranquilo y es de barrio“ und danach „Hoy está lleno y la terraza está cerrada“. Der erste Satz definiert den Ort; der zweite beschreibt, wie er heute ist.",
+        "Übe mit einem mehrdeutigen Adjektiv: „Es listo“ (er ist schlau) gegenüber „Está listo“ (er ist bereit). Wechsle das Verb und lass die Bedeutungsverschiebung bestätigen."
+      ],
+      "sections": [
+        {
+          "id": "two-questions",
+          "title": "Zwei Fragen, die das Verb wählen",
+          "body": "Stelle dir vor dem Sprechen zwei sehr schnelle Fragen. Erste: Sage ich, was diese Sache oder Person per Definition ist? Dann ser: „Mi hermana es médica“. Zweite: Sage ich, wie es gerade ist oder wo es ist? Dann estar: „Mi hermana está cansada y está en casa“. Die Regel ersetzt das Gehör nicht, ordnet aber die Entscheidung mitten im Redefluss."
+        },
+        {
+          "id": "speaking-drill",
+          "title": "Die Übung mit der Doppelbeschreibung",
+          "body": "Wähle eine Szene, die du kennst, etwa deine Küche oder deine Bushaltestelle, und beschreibe sie zweimal laut. In der ersten Runde nutze nur ser: was der Ort ist, wie er ist, woher alles stammt. In der zweiten Runde nur estar: was geöffnet ist, wie es heute ist, wo jedes Ding liegt. Dieser Doppelblick trainiert genau die Entscheidung, die in echten Gesprächen scheitert."
+        },
+        {
+          "id": "adjective-shift",
+          "title": "Adjektive, die die Bedeutung drehen",
+          "body": "Bei manchen Adjektiven ändert das Verb die Bedeutung komplett. „Ser aburrido“ heißt, eine langweilige Person zu sein; „estar aburrido“ heißt, sich zu langweilen. „Ser bueno“ betrifft den Charakter; „estar bueno“ meint in vielen Ländern Essen oder Aussehen. Memorisiere keine endlosen Listen: übe laut mit fünf klassischen Paaren und lass dich korrigieren, sobald die Nuance verloren geht."
+        },
+        {
+          "id": "common-errors",
+          "title": "Fehler, die Lernende verraten",
+          "body": "Drei Fehler tauchen im Sprechen immer wieder auf: ser bei vorübergehenden Zuständen („soy cansado“ statt „estoy cansado“), estar bei permanenten Eigenschaften („está alto“ für jemanden, der von Natur groß ist) und das vergessene estar bei der Lage von Personen („es en casa“ statt „está en casa“). Korrigiere sie genau in der Runde, in der sie passieren; diese sofortige Rückmeldung verankert die Wahl."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Wer ser und estar laut übt, will keine weitere Regelabelle, sondern einen schnellen Weg, mitten im Satz das richtige Verb zu wählen und den Fehler im Moment zu korrigieren.",
+      "practicePrompt": "Beschreibe ein Café in zwei Runden: erst mit ser (was es ist, aus welchem Viertel es stammt, wie der Ort ist), dann mit estar (was geöffnet ist, wie die Terrasse heute aussieht, wo die Tische stehen). Bitte um eine Korrektur pro Satz.",
+      "takeaways": [
+        "Ser definiert: Identität, Herkunft, Beruf, Zeiten und stabile Eigenschaften.",
+        "Estar verortet: aktueller Zustand, momentane Bedingung und Lage.",
+        "Korrigiere den Satz mit dem falschen Verb laut in derselben Runde, nicht später."
+      ],
+      "faq": [
+        [
+          "Wie übe ich ser und estar ohne Gesprächspartner?",
+          "Sprich per Stimme mit einem KI-Tutor und nutze die Doppelbeschreibung: dieselbe Szene einmal mit ser, einmal mit estar. Lass nur Verbfehler markieren und wiederhole den korrigierten Satz sofort. Zehn Runden genügen, um den Unterschied zu spüren."
+        ],
+        [
+          "Gibt es Fälle, in denen beide Verben gelten?",
+          "Ja, mit unterschiedlicher Bedeutung. „Es listo“ und „está listo“, „es rico“ und „está rico“ sind beide korrekt, sagen aber Verschiedenes. Die nützliche Fähigkeit ist nicht, abstrakt das richtige Verb zu bestimmen, sondern zu wissen, was du in jedem Satz behauptest."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "ja": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 製品ページ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa の編集方針",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "セルバンテス文化センターのスペイン語資料",
+          "url": "https://www.cervantes.es/default.htm"
+        },
+        {
+          "title": "RAE 辞書の ser と estar の項目",
+          "url": "https://dle.rae.es/"
+        }
+      ],
+      "query": "ser と estar の会話練習",
+      "title": "ser と estar を話す練習：2文テスト",
+      "description": "2文テストと「二重描写」の練習で、話しながら ser と estar を選べるようにする方法。学習者だと分かる典型ミスの直し方も紹介します。",
+      "answer": "会話で ser と estar を選ぶには、その文が何かを定義している（身分・出身・職業・安定した性質）なら ser、今の状態・一時的な状況・場所を述べているなら estar です。同じ場面を2回、一度は性質、一度は状態で声に出して描写し、間違いに気づいたらその場で直す。この訓練で判断が身につきます。",
+      "examples": [
+        "「El café es tranquilo y es de barrio」と言ってから「Hoy está lleno y la terraza está cerrada」と言います。前者は店を定義し、後者は今日の様子を述べます。",
+        "曖昧な形容詞で練習：「Es listo」（頭が良い）と「Está listo」（準備ができている）。動詞を入れ替え、意味の変化を確認してもらいます。"
+      ],
+      "sections": [
+        {
+          "id": "two-questions",
+          "title": "動詞を選ぶ2つの質問",
+          "body": "話す前に、短い質問を自分に2つ投げます。1つ目：これは定義を述べていますか。なら ser です（Mi hermana es médica）。2つ目：今の様子や場所を述べていますか。なら estar です（Mi hermana está cansada y está en casa）。規則は耳の代わりにはなりませんが、話の中の判断を整えてくれます。"
+        },
+        {
+          "id": "speaking-drill",
+          "title": "二重描写のドリル",
+          "body": "自分の知っている場面、例えば台所やバス停を選び、声に出して2回描写します。最初のターンは ser だけ（そこが何で、どんな場所か）。次のターンは estar だけ（何が開いていて、今日の調子、物がどこにあるか）。この二重の視点こそ、実会話で抜け落ちる判断を鍛える訓練です。"
+        },
+        {
+          "id": "adjective-shift",
+          "title": "意味が変わる形容詞",
+          "body": "一部の形容詞は、動詞によって意味が完全に変わります。「Ser aburrido」は退屈な人であること、「estar aburrido」は退屈していること。「Ser bueno」は性格について、「estar bueno」は多くの国で料理や見た目について使います。無限のリストを暗記するのではなく、定番の5組を声に出して練習し、ニュアンスが消えたら訂正を求めましょう。"
+        },
+        {
+          "id": "common-errors",
+          "title": "学習者だと分かる3つの誤り",
+          "body": "話し言葉で繰り返される誤りは3つです。一時的な状態に ser を使う（estoy cansado のところを soy cansado）。恒常的な性質に estar を使う（生まれつき背が高い人に está alto）。人の位置に estar を忘れる（está en casa のところを es en casa）。間違えたそのターンで直すこと。この即時のフィードバックが選択を固定します。"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "ser と estar を声に出して練習したい学習者は、規則表ではなく、話している途中で動詞を素早く決め、その場で誤りを直す方法を求めています。",
+      "practicePrompt": "カフェを2ターンで描写します。最初は ser だけで（何であり、どの地区で、どんな店か）、次は estar だけで（何が開いていて、テラスの調子はどうか、席はどこか）。1文につき1つの訂正をもらいます。",
+      "takeaways": [
+        "ser は定義：身分、出身、職業、営業時間、安定した性質。",
+        "estar は状態と位置：今の調子、一時的な状況、どこにあるか。",
+        "動詞を間違えた文は、後ではなく同じターンで声に出して直す。"
+      ],
+      "faq": [
+        [
+          "話し相手がいなくても ser と estar を練習できますか。",
+          "AIチューターと音声で話し、二重描写のドリルを使います。同じ場面を ser で一度、estar でもう一度。動詞の誤りだけ指摘してもらい、直った文をすぐ復唱します。10ターンで違いがつかめます。"
+        ],
+        [
+          "両方の動詞が正しい場合はありますか。",
+          "ありますが、意味が違います。「Es listo」と「está listo」、「es rico」と「está rico」はどちらも正しい別の意味です。抽象的にどちらが正しいか考えるのではなく、各文で自分が何を述べているかを知ることが実力です。"
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "zh": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 产品页面",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 编辑方法",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "塞万提斯学院的西班牙语资源",
+          "url": "https://www.cervantes.es/default.htm"
+        },
+        {
+          "title": "西班牙皇家学院词典的 ser 与 estar 词条",
+          "url": "https://dle.rae.es/"
+        }
+      ],
+      "query": "ser 和 estar 口语练习",
+      "title": "ser 和 estar 口语练习：两句话测试",
+      "description": "用两句话测试、双重描写练习和典型错误清单，练出说话时在 ser 和 estar 之间快速选择的能力。",
+      "answer": "在对话里选 ser 还是 estar，先问一句：这句话是在定义什么（身份、来源、职业、稳定特征）用 ser，还是在说此刻的状态、临时情形或位置用 estar。出声训练这个决定：把同一场景讲两遍，一遍讲性质，一遍讲状态，听到错误当场改。",
+      "examples": [
+        "先说 “El café es tranquilo y es de barrio”，再说 “Hoy está lleno y la terraza está cerrada”。前一句定义这家店，后一句描述它今天的状态。",
+        "用有歧义的形容词练：'Es listo'（聪明）对 'Está listo'（准备好了）。换个动词，请对方确认意思的变化。"
+      ],
+      "sections": [
+        {
+          "id": "two-questions",
+          "title": "选出动词的两个问题",
+          "body": "开口前先问自己两个很快的问题。第一：我是在说这个东西或人按定义是什么吗？那就用 ser：'Mi hermana es médica'。第二：我是在说它现在怎么样或者在哪里吗？那就用 estar：'Mi hermana está cansada y está en casa'。规则代替不了语感，但能把说话中的决定理顺。"
+        },
+        {
+          "id": "speaking-drill",
+          "title": "双重描写练习",
+          "body": "选一个你熟悉的场景，比如厨房或公交站，出声描述两遍。第一回合只用 ser：这地方是什么、什么样、东西都是哪来的。第二回合只用 estar：什么开着、今天怎么样、每样东西在哪里。这个双重视角练的正是真实对话里会掉链子的那个决定。"
+        },
+        {
+          "id": "adjective-shift",
+          "title": "换动词就换意思的形容词",
+          "body": "有些形容词，动词一换意思就全变。'Ser aburrido' 是指人无趣；'estar aburrido' 是觉得无聊。'Ser bueno' 说的是品性；'estar bueno' 在很多国家说的是食物好吃或气色好。不要死记无穷清单：出声练五组经典配对，语义跑偏就请对方纠正。"
+        },
+        {
+          "id": "common-errors",
+          "title": "暴露学习者身份的错误",
+          "body": "口语里有三种错误反复出现：临时状态用了 ser（把 'estoy cansado' 说成 'soy cansado'）；天生特征用了 estar（用 'está alto' 描述天生个子高）；说人的位置忘了 estar（把 'está en casa' 说成 'es en casa'）。犯错的那一回合就改，即时反馈才能把选择钉牢。"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "练 ser 和 estar 口语的人，要的不是又一张规则表，而是说话中途快速选定动词、当场纠正错误的办法。",
+      "practicePrompt": "用两个回合描述一家咖啡馆：第一回合只用 ser（它是什么、来自哪个街区、店是什么样的），第二回合只用 estar（什么开着、露台今天怎样、桌子在哪里）。每句要一个纠正。",
+      "takeaways": [
+        "ser 用来定义：身份、来源、职业、时间安排、稳定特征。",
+        "estar 用来定位：当前状态、临时情形和所在位置。",
+        "动词选错的句子要在同一回合里出声改掉，不要拖到以后。"
+      ],
+      "faq": [
+        [
+          "没有对话伙伴怎么练 ser 和 estar？",
+          "用语音和 AI 导师对话，做双重描写练习：同一场景先 ser 后 estar 各来一次。让它只标动词错误，纠正后的句子马上复述。十个回合就能感到差别。"
+        ],
+        [
+          "有没有两个动词都对的情况？",
+          "有，但意思不同。'Es listo' 和 'está listo'、'es rico' 和 'está rico' 都成立，含义却不一样。有用的能力不是抽象判断哪个正确，而是清楚每句话自己到底在断言什么。"
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "ko": {
+      "state": "published",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 제품 페이지",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 편집 방법론",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "세르반테스 연구소 스페인어 자료",
+          "url": "https://www.cervantes.es/default.htm"
+        },
+        {
+          "title": "RAE 사전의 ser와 estar 항목",
+          "url": "https://dle.rae.es/"
+        }
+      ],
+      "query": "ser estar 말하기 연습",
+      "title": "ser와 estar 말하기 연습: 두 문장 테스트",
+      "description": "두 문장 테스트, 이중 묘사 훈련, 학습자를 드러내는 전형적 오류 목록으로 말하는 도중에 ser와 estar를 고르는 연습을 합니다.",
+      "answer": "대화에서 ser와 estar를 고르려면 그 문장이 무언가를 정의하는지(신분, 출신, 직업, 안정적 특성) ser를 쓸지, 지금의 상태·일시적 조건·위치를 말하는지 estar를 쓸지 묻습니다. 소리 내어 훈련하세요. 같은 장면을 성질로 한 번, 상태로 한 번 묘사하고 틀린 순간에 바로 고칩니다.",
+      "examples": [
+        "“El café es tranquilo y es de barrio”라고 말한 뒤 “Hoy está lleno y la terraza está cerrada”라고 말해 보세요. 첫 문장은 장소를 정의하고, 둘째 문장은 오늘 상태를 묘사합니다.",
+        "모호한 형용사로 연습하세요: “Es listo”(머리가 좋다)와 “Está listo”(준비됐다). 동사를 바꿔 의미 변화를 확인받으세요."
+      ],
+      "sections": [
+        {
+          "id": "two-questions",
+          "title": "동사를 고르는 두 질문",
+          "body": "말하기 전에 아주 빠른 두 질문을 스스로에게 던집니다. 첫째, 정의를 말하고 있나요? 그럼 ser입니다(Mi hermana es médica). 둘째, 지금 상태나 위치를 말하고 있나요? 그럼 estar입니다(Mi hermana está cansada y está en casa). 규칙이 귀를 대신하지는 않지만 말의 흐름 속 판단을 정리해 줍니다."
+        },
+        {
+          "id": "speaking-drill",
+          "title": "이중 묘사 훈련",
+          "body": "자기가 아는 장면, 예컨대 부엌이나 버스 정류장을 골라 소리 내어 두 번 묘사합니다. 첫 턴은 ser만: 그곳이 무엇이고 어떤 곳인지. 둘째 턴은 estar만: 무엇이 열려 있고 오늘 상태는 어떤지, 물건들이 어디 있는지. 이 이중 시선이 실제 대화에서 무너지는 바로 그 판단을 훈련합니다."
+        },
+        {
+          "id": "adjective-shift",
+          "title": "동사에 따라 뜻이 바뀌는 형용사",
+          "body": "일부 형용사는 동사가 바뀌면 의미가 완전히 달라집니다. 'Ser aburrido'는 지루한 사람이라는 뜻이고 'estar aburrido'는 지루함을 느끼는 것입니다. 'Ser bueno'는 성격을 말하고 'estar bueno'는 여러 나라에서 음식이나 외모를 말합니다. 무한한 목록을 외우지 말고 정전 5쌍을 소리 내어 연습하며 뉘앙스가 무너지면 교정을 받으세요."
+        },
+        {
+          "id": "common-errors",
+          "title": "학습자임을 드러내는 오류",
+          "body": "구어에서 반복되는 오류는 세 가지입니다. 일시적 상태에 ser를 쓰기(estoy cansado 대신 soy cansado). 타고난 특성에 estar를 쓰기(본래 키가 큰 사람에게 está alto). 사람의 위치에 estar를 잊기(está en casa 대신 es en casa). 저지른 그 턴에서 바로 고치세요. 즉각 피드백이 선택을 고정합니다."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "ser와 estar를 소리 내어 연습하려는 학습자는 규칙 표가 아니라 말하는 도중에 동사를 빠르게 정하고 그 자리에서 오류를 고치는 방법을 찾습니다.",
+      "practicePrompt": "카페를 두 턴으로 묘사하세요. 첫 턴은 ser만으로(무엇이고, 어느 지역이고, 어떤 곳인지), 둘째 턴은 estar만으로(무엇이 열려 있고, 테라스 오늘 상태는 어떤지, 테이블이 어디 있는지). 문장마다 교정 하나를 받으세요.",
+      "takeaways": [
+        "ser는 정의: 신분, 출신, 직업, 운영 시간, 안정적 특성.",
+        "estar는 상태와 위치: 지금 상태, 일시적 조건, 어디에 있는지.",
+        "동사를 잘못 고른 문장은 나중이 아니라 같은 턴에서 소리 내어 고치세요."
+      ],
+      "faq": [
+        [
+          "대화 상대 없이 ser와 estar를 연습하려면?",
+          "AI 튜터와 음성으로 말하며 이중 묘사 훈련을 하세요. 같은 장면을 ser로 한 번, estar로 한 번. 동사 오류만 짚어 달라고 하고 교정된 문장을 바로 복창합니다. 열 턴이면 차이가 잡힙니다."
+        ],
+        [
+          "두 동사 모두 맞는 경우도 있나요?",
+          "있습니다. 의미가 다를 뿐입니다. 'Es listo'와 'está listo', 'es rico'와 'está rico'는 모두 유효하지만 뜻이 다릅니다. 추상적으로 어느 쪽이 옳은지 따지기보다 각 문장에서 내가 무엇을 단언하는지 아는 것이 실력입니다."
+        ]
+      ],
+      "qualityStatus": "reviewed",
+      "qualityIssues": []
+    },
+    "ar": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "صفحة منتج HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "المنهجية التحريرية لـ HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "موارد اللغة الإسبانية في معهد ثيربانتس",
+          "url": "https://www.cervantes.es/default.htm"
+        },
+        {
+          "title": "مُدخلا ser وestar في قاموس الأكاديمية الملكية الإسبانية",
+          "url": "https://dle.rae.es/"
+        }
+      ],
+      "query": "تدريب محادثة على ser وestar",
+      "title": "ser وestar في الكلام: اختبار الجملتين",
+      "description": "اختر بين ser وestar أثناء الكلام باختبار الجملتين، وتمرين الوصف المزدوج، وقائمة الأخطاء التي تكشف المتعلم.",
+      "answer": "للاختيار بين ser وestar في الحوار، اسأل نفسك: هل الجملة تعرّف بشيء (هوية، أصل، مهنة، صفة ثابتة) فتكون ser، أم تصف حالة أو وضعاً لحظياً أو مكاناً في هذه اللحظة فتكون estar؟ درّب القرار بصوت عالٍ: صِف المشهد نفسه مرتين، مرة بالصفات ومرة بالحالات، وصحح كل خطأ بمجرد سماعه.",
+      "examples": [
+        "قل “El café es tranquilo y es de barrio” ثم “Hoy está lleno y la terraza está cerrada”. الجملة الأولى تعرّف بالمكان، والثانية تصف حالته اليوم.",
+        "تدرّب على صفة غامضة: “Es listo” (ذكي) مقابل “Está listo” (مستعد). بدّل الفعل واطلب تأكيد تغيّر المعنى."
+      ],
+      "sections": [
+        {
+          "id": "two-questions",
+          "title": "سؤالان يختاران الفعل",
+          "body": "قبل أن تتكلم، اطرح على نفسك سؤالين سريعين جداً. الأول: هل أقول ما هو هذا الشيء أو الشخص تعريفاً؟ حينها ser: “Mi hermana es médica”. الثاني: هل أصف كيف هو الآن أو أين هو؟ حينها estar: “Mi hermana está cansada y está en casa”. القاعدة لا تعوّض الأذن، لكنها تنظم القرار وسط الكلام."
+        },
+        {
+          "id": "speaking-drill",
+          "title": "تمرين الوصف المزدوج",
+          "body": "اختر مشهدًا تعرفه، كمطبخك أو موقف الحافلة، وصِفه مرتين بصوت عالٍ. في الدور الأول استخدم ser وحده: ما هو المكان، وكيف هو، من أين كل شيء. في الدور الثاني استخدم estar وحده: ما المفتوح، وكيف الحال اليوم، وأين كل عنصر. هذه النظرة المزدوجة تدرّب بالضبط على القرار الذي ينهار في محادثة حقيقية."
+        },
+        {
+          "id": "adjective-shift",
+          "title": "صفات يغيّرها الفعل",
+          "body": "مع بعض الصفات يقلب الفعل المعنى تماماً. “Ser aburrido” أن تكون شخصاً مملاً؛ و“estar aburrido” أن تشعر بالملل. “Ser bueno” عن الأخلاق؛ و“estar bueno” في كثير من البلدان عن الطعام أو المظهر. لا تحفظ قوائم لا تنتهي: تدرّب صوتياً على خمسة أزواج كلاسيكية واطلب التصحيح كلما ضاع التفريق."
+        },
+        {
+          "id": "common-errors",
+          "title": "أخطاء تكشف المتعلم",
+          "body": "ثلاثة أخطاء تتكرر في الكلام: استخدام ser مع الحالات العابرة (“soy cansado” بدل “estoy cansado”)، واستخدام estar مع الصفات الثابتة (“está alto” لوصف طويل القامة بطبعه)، ونسيانestar لموقع الأشخاص (“es en casa” بدل “está en casa”). صحّحها في الدور نفسه الذي تقع فيه؛ هذا التعزيز الفوري هو ما يثبّت الاختيار."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "من يتدرب على ser وestar بصوت عالٍ لا يريد جدول قواعد جديداً، بل طريقة سريعة لاختيار الفعل أثناء الكلام وتصحيح الخطأ في لحظته.",
+      "practicePrompt": "صِف مقهى في دورين: أولاً بـ ser (ما هو، من أي حي، كيف هو المكان)، ثم بـ estar (ما المفتوح، كيف التراس اليوم، أين الطاولات). اطلب تصحيحاً واحداً لكل جملة.",
+      "takeaways": [
+        "ser للتعريف: الهوية والأصل والمهنة والمواعيد والصفات الثابتة.",
+        "estar للحالة والمكان: الحالة الراهنة والوضع اللحظي والموقع.",
+        "صحّح الجملة بالفعل الخاطئ بصوت عالٍ في الدور نفسه، لا لاحقاً."
+      ],
+      "faq": [
+        [
+          "كيف أتدرب على ser وestar بلا شريك محادثة؟",
+          "تحدث مع مدرّس ذكاء اصطناعي بالصوت واستخدم تمرين الوصف المزدوج: المشهد نفسه مرة بـ ser ومرة بـ estar. اطلب منه إبراز أخطاء الأفعال فقط وكرر الجملة المصححة فوراً. عشرة أدوار تكفي لتشعر بالفرق."
+        ],
+        [
+          "هل توجد حالات يصح فيها الفعلان؟",
+          "نعم، والمعاني مختلفة. “Es listo” و“está listo”، و“es rico” و“estar rico” كلها صحيحة بمعانٍ متباينة. المهارة المفيدة ليست الحكم المجرد على الأصح، بل معرفة ما تنص عليه في كل جملة."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "hi": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa उत्पाद पृष्ठ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa की संपादकीय कार्यप्रणाली",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "इंस्टीट्यूटो सेरवांतेस के स्पेनिश भाषा संसाधन",
+          "url": "https://www.cervantes.es/default.htm"
+        },
+        {
+          "title": "RAE शब्दकोश में ser और estar प्रविष्टियाँ",
+          "url": "https://dle.rae.es/"
+        }
+      ],
+      "query": "ser और estar बोलने का अभ्यास",
+      "title": "ser और estar बोलचाल: दो वाक्य परीक्षण",
+      "description": "दो वाक्य परीक्षण, दोहरे वर्णन का अभ्यास और शिक्षार्थी को बता देने वाली गलतियों की सूची के साथ बोलते समय ser औरestar में से चुनना सीखें।",
+      "answer": "बातचीत में ser और estar में से चुनने के लिए पूछें: क्या वाक्य किसी चीज़ को परिभाषित कर रहा है (पहचान, मूल, पेशा, स्थायी गुण) तो ser; या इस पल की अवस्था, क्षणिक स्थिति या स्थान बता रहा है तो estar। निर्णय का अभ्यास ऊँची आवाज़ में करें: उसी दृश्य को दो बार वर्णित करें, एक बार गुणों से और एक बार अवस्थाओं से, और हर गलती सुनते ही ठीक करें।",
+      "examples": [
+        "“El café es tranquilo y es de barrio” कहें, फिर “Hoy está lleno y la terraza está cerrada”। पहला वाक्य जगह को परिभाषित करता है; दूसरा बताता है कि आज उसकी हालत क्या है।",
+        "दो-अर्थ वाले विशेषण से अभ्यास करें: “Es listo” (चतुर है) और “Está listo” (तैयार है)। क्रिया बदलें और अर्थ के बदलाव की पुष्टि कराएँ।"
+      ],
+      "sections": [
+        {
+          "id": "two-questions",
+          "title": "क्रिया चुनने वाले दो प्रश्न",
+          "body": "बोलने से पहले खुद से दो बहुत तेज़ सवाल पूछें। पहला: क्या मैं कह रहा हूँ कि यह चीज़ या व्यक्ति परिभाषा से क्या है? तब ser: “Mi hermana es médica”। दूसरा: क्या मैं बता रहा हूँ कि अभी कैसा है या कहाँ है? तब estar: “Mi hermana está cansada y está en casa”। नियम कान की जगह नहीं लेता, पर बोलते बीच के निर्णय को व्यवस्थित करता है।"
+        },
+        {
+          "id": "speaking-drill",
+          "title": "दोहरे वर्णन का अभ्यास",
+          "body": "कोई परिचित दृश्य चुनें, जैसे आपकी रसोई या बस स्टॉप, और उसे ऊँची आवाज़ में दो बार वर्णित करें। पहले चरण में केवल ser: वह जगह क्या है, कैसी है, हर चीज़ कहाँ की है। दूसरे चरण में केवल estar: क्या खुला है, आज कैसा है, हर वस्तु कहाँ है। यह दोहरा दृष्टिकोण वही निर्णय तैयार करता है जो असली बातचीत में टूट जाता है।"
+        },
+        {
+          "id": "adjective-shift",
+          "title": "विशेषण जिनका अर्थ बदल जाता है",
+          "body": "कुछ विशेषणों के साथ क्रिया बदलते ही अर्थ पूरी तरह बदल जाता है। “Ser aburrido” उबाऊ व्यक्ति होना है; “estar aburrido” ऊब महसूस करना। “Ser bueno” चरित्र की बात करता है; “estar bueno” कई देशों में भोजन या रूप-रंग की। अनंत सूचियाँ रटें नहीं: पाँच क्लासिक जोड़ियों से ऊँची आवाज़ में अभ्यास करें और जिस क्षण सूक्ष्म अंतर छूट जाए, सुधार माँगें।"
+        },
+        {
+          "id": "common-errors",
+          "title": "शिक्षार्थी को बता देने वाली गलतियाँ",
+          "body": "बोलते समय तीन गलतियाँ बार-बार दिखती हैं: क्षणिक अवस्थाओं के साथ ser (estoy cansado की जगह soy cansado), स्थायी गुणों के साथ estar (जन्मजात लंबे व्यक्ति के लिए está alto), और लोगों के स्थान के लिए estar भूल जाना (está en casa की जगह es en casa)। उसी चरण में सुधारें जिसमें गलती हो; यही तुरंत सुदृढ़ीकरण चुनाव को स्थिर करता है।"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "ser औरestar बोलकर अभ्यास करने वाले शिक्षार्थी नियमों की एक और तालिका नहीं, बल्कि बोलते हुए क्रिया जल्दी चुनने और गलती उसी क्षण सुधारने का तरीका चाहते हैं।",
+      "practicePrompt": "एक कैफ़े को दो चरणों में वर्णित करें: पहले केवल ser से (वह क्या है, किस इलाक़े का है, जगह कैसी है), फिर केवल estar से (क्या खुला है, आज छत की हालत कैसी है, मेज़ें कहाँ हैं)। हर वाक्य पर एक सुधार माँगें।",
+      "takeaways": [
+        "ser परिभाषा देता है: पहचान, मूल, पेशा, समय और स्थायी गुण।",
+        "estar स्थिति बताता है: वर्तमान अवस्था, क्षणिक दशा और स्थान।",
+        "गलत क्रिया वाला वाक्य बाद में नहीं, उसी चरण में ऊँची आवाज़ में सुधारें।"
+      ],
+      "faq": [
+        [
+          "बिना साथी ser और estar का अभ्यास कैसे करें?",
+          "AI ट्यूटर से आवाज़ में बात करें और दोहरे वर्णन का अभ्यास लें: वही दृश्य एक बार ser से, एक बार estar से। केवल क्रिया की गलतियाँ चिह्नित करने को कहें और सुधरा वाक्य तुरंत दोहराएँ। दस चरणों में फ़र्क़ महसूस होने लगता है।"
+        ],
+        [
+          "क्या ऐसे प्रसंग भी हैं जहाँ दोनों क्रियाएँ सही हों?",
+          "हाँ, और अर्थ अलग-अलग होते हैं। “Es listo” और “está listo”, “es rico” और “está rico” सभी सही हैं, पर अर्थ भिन्न हैं। उपयोगी कौशल है यह जानना कि प्रत्येक वाक्य में आप वास्तव में क्या कह रहे हैं, न कि अमूर्त रूप से यह तय करना कि कौन सही है।"
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "nl": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-productpagina",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redactionele methodologie van HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Spaanse taalbronnen van Instituto Cervantes",
+          "url": "https://www.cervantes.es/default.htm"
+        },
+        {
+          "title": "Lemma’s ser en estar in het woordenboek van de RAE",
+          "url": "https://dle.rae.es/"
+        }
+      ],
+      "query": "ser en estar spreekoefening",
+      "title": "Ser en estar in gesprek: de test van twee zinnen",
+      "description": "Kies tijdens het spreken tussen ser en estar met een test van twee zinnen, een dubbelbeschrijvingsoefening en de fouten die een leerling verraden.",
+      "answer": "Om in gesprek tussen ser en estar te kiezen, vraag je af of de zin iets definieert (identiteit, herkomst, beroep, stabiel kenmerk) met ser, of een toestand, momentane conditie of locatie op dit moment beschrijft met estar. Train de beslissing hardop: beschrijf dezelfde scène tweemaal, eenmaal met kenmerken en eenmaal met toestanden, en verbeter elke fout zodra je hem hoort.",
+      "examples": [
+        "Zeg “El café es tranquilo y es de barrio” en daarna “Hoy está lleno y la terraza está cerrada”. De eerste zin definieert de zaak; de tweede beschrijft hoe hij vandaag is.",
+        "Oefen met een dubbelzinnig bijvoeglijk naamwoord: “Es listo” (hij is slim) tegenover “Está listo” (hij is klaar). Wissel van werkwoord en laat de betekenisverschuiving bevestigen."
+      ],
+      "sections": [
+        {
+          "id": "two-questions",
+          "title": "Twee vragen die het werkwoord kiezen",
+          "body": "Stel jezelf voor het spreken twee heel korte vragen. Eerste: zeg ik wat deze zaak of persoon per definitie is? Dan ser: “Mi hermana es médica”. Tweede: zeg ik hoe het nu is of waar het is? Dan estar: “Mi hermana está cansada y está en casa”. De regel vervangt je gehoor niet, maar ordent de beslissing middenin je betoog."
+        },
+        {
+          "id": "speaking-drill",
+          "title": "De oefening met dubbele beschrijving",
+          "body": "Kies een scène die je kent, zoals je keuken of je bushalte, en beschrijf haar tweemaal hardop. In de eerste beurt gebruik je alleen ser: wat de plek is, hoe hij is, waar alles vandaan komt. In de tweede beurt alleen estar: wat er open is, hoe het er vandaag voorstaat, waar elk voorwerp ligt. Deze dubbele blik traint precies de beslissing die in echt gesprek breekt."
+        },
+        {
+          "id": "adjective-shift",
+          "title": "Bijvoeglijke naamwoorden die van betekenis wisselen",
+          "body": "Bij sommige bijvoeglijke naamwoorden keert het werkwoord de betekenis volledig om. “Ser aburrido” is een saai persoon zijn; “estar aburrido” is je vervelen. “Ser bueno” gaat over karakter; “estar bueno” gaat in veel landen over eten of uiterlijk. Leer geen eindeloze lijsten: oefen hardop met vijf klassieke paren en vraag correctie zodra de nuance verdwijnt."
+        },
+        {
+          "id": "common-errors",
+          "title": "Fouten die een leerling verraden",
+          "body": "Drie fouten keren steeds terug in de spreektaal: ser bij tijdelijke toestanden (“soy cansado” in plaats van “estoy cansado”), estar bij blijvende kenmerken (“está alto” voor iemand die van nature groot is) en het vergeten van estar bij de locatie van personen (“es en casa” in plaats van “está en casa”). Herstel ze in dezelfde beurt waarin ze gebeuren; die directe versterking zet de keuze vast."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Wie ser en estar hardop oefent wil geen nieuwe regeltabel, maar een snelle manier om midden in de zin het werkwoord te kiezen en de fout ter plekke te herstellen.",
+      "practicePrompt": "Beschrijf een café in twee beurten: eerst met ser (wat het is, uit welke buurt het komt, hoe de zaak is), daarna met estar (wat er open is, hoe het terras er vandaag bij ligt, waar de tafels staan). Vraag per zin één correctie.",
+      "takeaways": [
+        "Ser definieert: identiteit, herkomst, beroep, tijden en stabiele kenmerken.",
+        "Estar situeert: huidige toestand, momentane conditie en locatie.",
+        "Herstel de zin met het verkeerde werkwoord hardop in dezelfde beurt, niet later."
+      ],
+      "faq": [
+        [
+          "Hoe oefen ik ser en estar zonder spreekpartner?",
+          "Praat per stem met een AI-tutor en gebruik de dubbelbeschrijving: dezelfde scène eenmaal met ser, eenmaal met estar. Vraag om uitsluitend werkwoordfouten te markeren en herhaal de gecorrigeerde zin meteen. Tien beurten genoeg om het verschil te voelen."
+        ],
+        [
+          "Bestaan er gevallen waarin beide werkwoorden kloppen?",
+          "Ja, met verschillende betekenis. “Es listo” en “está listo”, “es rico” en “está rico” zijn beide juist maar zeggen iets anders. De nuttige vaardigheid is niet abstract bepalen welke juist is, maar weten wat je in elke zin beweert."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "pl": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Strona produktu HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia redakcyjna HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Zasoby języka hiszpańskiego Instituto Cervantes",
+          "url": "https://www.cervantes.es/default.htm"
+        },
+        {
+          "title": "Hasła ser i estar w słowniku RAE",
+          "url": "https://dle.rae.es/"
+        }
+      ],
+      "query": "praktyka mówiona ser i estar",
+      "title": "Ser i estar w mowie: test dwóch zdań",
+      "description": "Wybieraj między ser i estar w mówieniu dzięki testowi dwóch zdań, ćwiczeniu podwójnego opisu i liście błędów zdradzających uczącego się.",
+      "answer": "Aby wybrać między ser i estar w rozmowie, zapytaj, czy zdanie definiuje coś (tożsamość, pochodzenie, zawód, stałą cechę) przez ser, czy opisuje stan, chwilową kondycję lub miejsce w tej chwili przez estar. Trenuj decyzję na głos: opisz tę samą scenę dwa razy, raz cechami, raz stanami, i popraw każdy błąd, gdy go usłyszysz.",
+      "examples": [
+        "Powiedz „El café es tranquilo y es de barrio”, a potem „Hoy está lleno y la terraza está cerrada”. Pierwsze zdanie definiuje miejsce; drugie opisuje, jak wygląda dziś.",
+        "Ćwicz na dwuznacznym przymiotniku: „Es listo” (jest sprytny) wobec „Está listo” (jest gotowy). Zmień czasownik i poproś o potwierdzenie zmiany sensu."
+      ],
+      "sections": [
+        {
+          "id": "two-questions",
+          "title": "Dwa pytania, które wybierają czasownik",
+          "body": "Przed mówieniem zadaj sobie dwa bardzo szybkie pytania. Pierwsze: czy mówię, czym ta rzecz lub osoba jest z definicji? Wtedy ser: „Mi hermana es médica”. Drugie: czy mówię, jak jest teraz albo gdzie jest? Wtedy estar: „Mi hermana está cansada y está en casa”. Reguła nie zastępuje ucha, ale porządkuje decyzję w środku wypowiedzi."
+        },
+        {
+          "id": "speaking-drill",
+          "title": "Ćwiczenie podwójnego opisu",
+          "body": "Wybierz scenę, którą znasz, na przykład swoją kuchnię albo przystanek, i opisz ją dwa razy na głos. W pierwszej turze używaj tylko ser: czym jest miejsce, jakie jest, skąd pochodzi każda rzecz. W drugiej turze tylko estar: co jest otwarte, jak wygląda dzisiaj, gdzie leży każdy przedmiot. Ten podwójny rzut oka trenuje dokładnie tę decyzję, która zawodzi w prawdziwej rozmowie."
+        },
+        {
+          "id": "adjective-shift",
+          "title": "Przymiotniki zmieniające znaczenie",
+          "body": "Przy niektórych przymiotnikach czasownik zmienia sens całkowicie. „Ser aburrido” to być nudną osobą; „estar aburrido” to się nudzić. „Ser bueno” mówi o charakterze; „estar bueno” w wielu krajach o jedzeniu lub wyglądzie. Nie ucz się nieskończonych list: ćwicz na głos pięć klasycznych par i proś o korektę, gdy tylko znika niuans."
+        },
+        {
+          "id": "common-errors",
+          "title": "Błędy zdradzające uczącego się",
+          "body": "Trzy błędy wracają w mowie bez końca: ser przy stanach przejściowych („soy cansado” zamiast „estoy cansado”), estar przy cechach stałych („está alto” o kimś wysokim z natury) i zapominanie estar przy położeniu osób („es en casa” zamiast „está en casa”). Poprawiaj je w tej samej turze, w której popełniasz; to natychmiastowe wzmocnienie utrwala wybór."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Kto ćwiczy ser i estar na głos, zwykle nie chce kolejnej tabeli reguł, lecz szybki sposób na wybranie czasownika w trakcie mówienia i poprawienie błędu na miejscu.",
+      "practicePrompt": "Opisz kawiarnię w dwóch turach: najpierw tylko przez ser (co jest, z jakiej dzielnicy, jakie jest to miejsce), potem tylko przez estar (co jest otwarte, jak wygląda taras dziś, gdzie stoją stoły). Poproś o jedną korektę na zdanie.",
+      "takeaways": [
+        "Ser definiuje: tożsamość, pochodzenie, zawód, godziny i stałe cechy.",
+        "Estar lokalizuje: stan bieżący, stan chwilowy i położenie.",
+        "Zdanie ze złym czasownikiem popraw na głos w tej samej turze, nie później."
+      ],
+      "faq": [
+        [
+          "Jak ćwiczyć ser i estar bez partnera do rozmowy?",
+          "Rozmawiaj głosem z tutorem AI i stosuj ćwiczenie podwójnego opisu: ta sama scena raz z ser, raz z estar. Poproś, by wskazywał wyłącznie błędy czasownikowe, i od razu powtórz poprawione zdanie. Dziesięć tur wystarczy, by poczuć różnicę."
+        ],
+        [
+          "Czy zdarzają się przypadki, gdy oba czasowniki są poprawne?",
+          "Tak, i znaczą co innego. „Es listo” i „está listo”, „es rico” i „está rico” są poprawne o odmiennych sensach. Użyteczna umiejętność to nie abstrakcyjne rozstrzyganie, który jest właściwy, lecz wiedza, co twierdzisz w każdym zdaniu."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "tr": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa ürün sayfası",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editoryal metodolojisi",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Instituto Cervantes İspanyolca kaynakları",
+          "url": "https://www.cervantes.es/default.htm"
+        },
+        {
+          "title": "RAE sözlüğünde ser ve estar maddeleri",
+          "url": "https://dle.rae.es/"
+        }
+      ],
+      "query": "ser estar konuşma pratiği",
+      "title": "Ser ve estar konuşması: iki cümle testi",
+      "description": "İki cümlelik test, çift tanım alıştırması ve öğrenciyi ele veren hata listesiyle konuşurken ser ile estar arasında seçim yapın.",
+      "answer": "Konuşurken ser ile estar arasında seçmek için cümlenin bir şeyi tanımlayıp tanımlamadığını sorun (kimlik, köken, meslek, kalıcı özellik) — o zaman ser; şu andaki durumu, geçici bir koşulu ya da yeri anlatıyorsa estar. Kararı sesli çalışın: aynı sahneyi iki kez tanımlayın, bir kez niteliklerle bir kez durumlarla, ve her hatayı duyar duymaz düzeltin.",
+      "examples": [
+        "“El café es tranquilo y es de barrio” deyin, ardından “Hoy está lleno y la terraza está cerrada”. İlk cümle mekânı tanımlar; ikincisi bugünkü halini anlatır.",
+        "Çift anlamlı bir sıfatla çalışın: “Es listo” (zekidir) karşısında “Está listo” (hazırdır). Fiili değiştirin ve anlam kaymasını doğrulatın."
+      ],
+      "sections": [
+        {
+          "id": "two-questions",
+          "title": "Fiili seçen iki soru",
+          "body": "Konuşmadan önce kendinize çok hızlı iki sorun sorun. Birincisi: bu şeyin ya da kişinin tanım gereği ne olduğunu mu söylüyorum? O halde ser: “Mi hermana es médica”. İkincisi: şu an nasıl olduğunu ya da nerede olduğunu mu? O halde estar: “Mi hermana está cansada y está en casa”. Kural kulağın yerini tutmaz ama konuşmanın ortasındaki kararı düzenler."
+        },
+        {
+          "id": "speaking-drill",
+          "title": "Çift tanım alıştırması",
+          "body": "Bildiğiniz bir sahne seçin, mutfak ya da otobüs durağınız gibi, ve sesli olarak iki kez tanımlayın. İlk turda yalnızca ser: yerin ne olduğu, nasıl olduğu, her şeyin nereden olduğu. İkinci turda yalnızca estar: neyin açık olduğu, bugün nasıl olduğu, her nesnenin nerede olduğu. Bu çift bakış, gerçek konuşmada çöken kararı birebir çalıştırır."
+        },
+        {
+          "id": "adjective-shift",
+          "title": "Anlamı değiştiren sıfatlar",
+          "body": "Bazı sıfatlarda fiil anlamı tümüyle değiştirir. “Ser aburrido” sıkıcı bir kişi olmak; “estar aburrido” sıkılmaktır. “Ser bueno” karakteri anlatır; “estar bueno” birçok ülkede yemeği ya da görünümü anlatır. Sonsuz liste ezberlemeyin: beş klasik çiftle sesli çalışın ve ince ayrıntı kaybolduğunda düzeltme isteyin."
+        },
+        {
+          "id": "common-errors",
+          "title": "Öğrenciyi ele veren hatalar",
+          "body": "Konuşmada sürekli dönen üç hata: geçici durumlarla ser kullanmak (estoy cansado yerine soy cansado), kalıcı özelliklerle estar kullanmak (doğuştan uzun biri için está alto) ve kişilerin konumunda estarı unutmak (está en casa yerine es en casa). Hataları işlediğiniz turda düzeltin; bu anında pekiştirme seçimi kalıcılaştırır."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Ser ve estarı sesli çalışan öğrenciler yeni bir kural tablosu değil, cümlenin ortasında fiili hızla seçip hatayı anında düzeltmenin yolunu arar.",
+      "practicePrompt": "Bir kafeyi iki turda tanımlayın: önce yalnızca ser ile (nedir, hangi semttendir, mekan nasıldır), sonra yalnızca estar ile (ne açıktır, teras bugün nasıldır, masalar nerededir). Cümle başına bir düzeltme isteyin.",
+      "takeaways": [
+        "Ser tanımlar: kimlik, köken, meslek, saatler ve kalıcı özellikler.",
+        "Estar konumlar: şu anki durum, anlık koşul ve yer.",
+        "Yanlış fiilli cümleyi sonra değil, aynı turda sesli düzeltin."
+      ],
+      "faq": [
+        [
+          "Konuşma arkadaşı olmadan ser ve estar nasıl çalışılır?",
+          "Bir yapay zekâ öğretmeniyle sesli konuşun ve çift tanım alıştırmasını kullanın: aynı sahne bir kez ser ile, bir kez estar ile. Yalnızca fiil hatalarını işaretlemesini isteyin ve düzeltilmiş cümleyi hemen tekrar edin. On tur farkı hissettirir."
+        ],
+        [
+          "Her iki fiilin de doğru olduğu durumlar var mı?",
+          "Var, anlamları farklıdır. “Es listo” ve “está listo”, “es rico” ve “está rico” ikisi de doğrudur ama ayrı şeyler söyler. Yararlı beceri hangisinin soyut olarak doğru olduğuna karar vermek değil, her cümlede neyi savunduğunuzu bilmektir."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "id": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Halaman produk HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologi editorial HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Sumber bahasa Spanyol Instituto Cervantes",
+          "url": "https://www.cervantes.es/default.htm"
+        },
+        {
+          "title": "Entri ser dan estar dalam kamus RAE",
+          "url": "https://dle.rae.es/"
+        }
+      ],
+      "query": "latihan bicara ser dan estar",
+      "title": "Ser dan estar saat berbicara: uji dua kalimat",
+      "description": "Pilih antara ser dan estar saat bicara dengan uji dua kalimat, latihan deskripsi ganda, dan daftar kesalahan yang menandai seorang pebelajar.",
+      "answer": "Untuk memilih antara ser dan estar dalam percakapan, tanyakan apakah kalimat mendefinisikan sesuatu (identitas, asal, profesi, sifat tetap) dengan ser, atau menggambarkan keadaan, kondisi sesaat, atau lokasi saat ini dengan estar. Latih keputusan dengan suara nyaring: gambarkan adegan yang sama dua kali, sekali dengan sifat dan sekali dengan keadaan, dan perbaiki setiap kesalahan begitu terdengar.",
+      "examples": [
+        "Katakan “El café es tranquilo y es de barrio” lalu “Hoy está lleno y la terraza está cerrada”. Kalimat pertama mendefinisikan tempat; kalimat kedua menggambarkan keadaannya hari ini.",
+        "Berlatih dengan kata sifat ambigu: “Es listo” (pintar) berhadapan dengan “Está listo” (siap). Ganti kata kerjanya dan minta konfirmasi pergeseran makna."
+      ],
+      "sections": [
+        {
+          "id": "two-questions",
+          "title": "Dua pertanyaan yang memilih kata kerja",
+          "body": "Sebelum berbicara, ajukan dua pertanyaan sangat singkat kepada diri sendiri. Pertama: apakah saya sedang mengatakan apa sesuatu atau seseorang menurut definisi? Maka ser: “Mi hermana es médica”. Kedua: apakah saya sedang mengatakan bagaimana keadaannya sekarang atau di mana letaknya? Maka estar: “Mi hermana está cansada y está en casa”. Aturan tidak menggantikan telinga, tetapi menata keputusan di tengah ucapan."
+        },
+        {
+          "id": "speaking-drill",
+          "title": "Latihan deskripsi ganda",
+          "body": "Pilih adegan yang Anda kenal, seperti dapur atau halte bus Anda, dan gambarkan dua kali dengan nyaring. Pada giliran pertama gunakan hanya ser: apa tempat itu, seperti apa, dari mana setiap hal. Pada giliran kedua hanya estar: apa yang buka, bagaimana keadaan hari ini, di mana tiap benda. Pandangan ganda ini melatih persis keputusan yang runtuh dalam percakapan nyata."
+        },
+        {
+          "id": "adjective-shift",
+          "title": "Kata sifat yang berganti makna",
+          "body": "Pada beberapa kata sifat, kata kerja mengubah makna sepenuhnya. “Ser aburrido” berarti menjadi orang yang membosankan; “estar aburrido” berarti merasa bosan. “Ser bueno” menyangkut watak; “estar bueno” di banyak negara menyangkut makanan atau penampilan. Jangan hafalkan daftar tanpa akhir: berlatihlah nyaring dengan lima pasangan klasik dan minta koreksi setiap kali nuansanya hilang."
+        },
+        {
+          "id": "common-errors",
+          "title": "Kesalahan yang menandai pebelajar",
+          "body": "Tiga kesalahan terus-menerus muncul dalam bicara: memakai ser pada keadaan sementara (“soy cansado” alih-alih “estoy cansado”), memakai estar pada sifat permanen (“está alto” untuk orang yang memang tinggi), dan melupakan estar untuk lokasi orang (“es en casa” alih-alih “está en casa”). Perbaiki pada giliran yang sama saat terjadi; penguatan seketika inilah yang mengunci pilihan."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Yang berlatih ser dan estar keras-keras biasanya tidak menginginkan tabel aturan baru, melainkan cara cepat memilih kata kerja di tengah kalimat dan memperbaiki kesalahan saat itu juga.",
+      "practicePrompt": "Gambarkan sebuah kafe dalam dua giliran: pertama hanya dengan ser (apa itu, dari kawasan mana, seperti apa tempatnya), lalu hanya dengan estar (apa yang buka, bagaimana terasnya hari ini, di mana meja-meja). Minta satu koreksi per kalimat.",
+      "takeaways": [
+        "Ser mendefinisikan: identitas, asal, profesi, jam, dan sifat tetap.",
+        "Estar menempatkan: keadaan saat ini, kondisi sesaat, dan lokasi.",
+        "Perbaiki kalimat dengan kata kerja yang salah secara nyaring pada giliran yang sama, bukan belakangan."
+      ],
+      "faq": [
+        [
+          "Bagaimana berlatih ser dan estar tanpa mitra bicara?",
+          "Bicaralah dengan tutor AI lewat suara dan gunakan latihan deskripsi ganda: adegan yang sama sekali dengan ser, sekali dengan estar. Minta hanya kesalahan kata kerja yang ditandai dan ulangi kalimat yang dikoreksi segera. Sepuluh giliran cukup untuk merasakan bedanya."
+        ],
+        [
+          "Adakah kasus ketika kedua kata kerja sah?",
+          "Ada, dengan makna berbeda. “Es listo” dan “está listo”, “es rico” dan “está rico” keduanya sah dengan arti berlainan. Keterampilan yang berguna bukan memutuskan mana yang benar secara abstrak, melainkan tahu apa yang Anda nyatakan pada setiap kalimat."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "ru": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Страница продукта HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Редакционная методология HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Ресурсы испанского языка Института Сервантеса",
+          "url": "https://www.cervantes.es/default.htm"
+        },
+        {
+          "title": "Словарные статьи ser и estar в словаре RAE",
+          "url": "https://dle.rae.es/"
+        }
+      ],
+      "query": "устная практика ser и estar",
+      "title": "Ser и estar в речи: тест двух фраз",
+      "description": "Выбирайте между ser и estar в разговоре с помощью теста двух фраз, упражнения с двойным описанием и списка ошибок, выдающих ученика.",
+      "answer": "Чтобы выбрать между ser и estar в разговоре, спросите себя: фраза определяет что-то (личность, происхождение, профессию, постоянный признак) — это ser, или описывает состояние, временную ситуацию или место сейчас — это estar. Тренируйте решение вслух: опишите одну и ту же сцену дважды, раз признаками, раз состояниями, и исправляйте каждую ошибку, как только услышите.",
+      "examples": [
+        "Скажите «El café es tranquilo y es de barrio», затем «Hoy está lleno y la terraza está cerrada». Первая фраза определяет место; вторая описывает, каково оно сегодня.",
+        "Потренируйтесь на двусмысленном прилагательном: «Es listo» (умён) против «Está listo» (готов). Поменяйте глагол и попросите подтвердить сдвиг смысла."
+      ],
+      "sections": [
+        {
+          "id": "two-questions",
+          "title": "Два вопроса, выбирающие глагол",
+          "body": "Перед разговором задайте себе два очень быстрых вопроса. Первый: я говорю, чем эта вещь или человек является по определению? Тогда ser: «Mi hermana es médica». Второй: я говорю, каково это сейчас или где это? Тогда estar: «Mi hermana está cansada y está en casa». Правило не заменяет слух, но упорядочивает решение прямо в речи."
+        },
+        {
+          "id": "speaking-drill",
+          "title": "Упражнение с двойным описанием",
+          "body": "Выберите знакомую сцену — например, кухню или остановку — и опишите её дважды вслух. В первом ходе только ser: что это за место, какое оно, откуда каждая вещь. Во втором ходе только estar: что открыто, каково оно сегодня, где лежит каждый предмет. Такой двойной взгляд тренирует ровно то решение, которое проваливается в живом разговоре."
+        },
+        {
+          "id": "adjective-shift",
+          "title": "Прилагательные, меняющие смысл",
+          "body": "С некоторыми прилагательными глагол меняет значение полностью. «Ser aburrido» — быть скучным человеком; «estar aburrido» — скучать. «Ser bueno» о характере; «estar bueno» во многих странах о еде или внешности. Не заучивайте бесконечные списки: отрабатывайте вслух пять классических пар и просите исправление, как только нюанс теряется."
+        },
+        {
+          "id": "common-errors",
+          "title": "Ошибки, выдающие ученика",
+          "body": "Три ошибки постоянно звучат в речи: ser с временными состояниями («soy cansado» вместо «estoy cansado»), estar с постоянными признаками («está alto» о человеке, высоком от природы) и забытый estar при местонахождении людей («es en casa» вместо «está en casa»). Исправляйте их в том же ходе, где они возникли; именно это мгновенное подкрепление закрепляет выбор."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Кто тренирует ser и estar вслух, обычно хочет не новую таблицу правил, а способ быстро выбрать глагол на ходу и исправить ошибку в тот же момент.",
+      "practicePrompt": "Опишите кафе в два хода: сначала только через ser (что это, из какого района, какое это место), потом только через estar (что открыто, как сегодня терраса, где столы). Просите одну правку на фразу.",
+      "takeaways": [
+        "Ser определяет: личность, происхождение, профессию, расписание, постоянные признаки.",
+        "Estar помещает: текущее состояние, минутную ситуацию и местоположение.",
+        "Фразу с неверным глаголом исправляйте вслух в том же ходе, а не потом."
+      ],
+      "faq": [
+        [
+          "Как практиковать ser и estar без собеседника?",
+          "Говорите голосом с ИИ-наставником и применяйте двойное описание: та же сцена раз с ser, раз с estar. Попросите отмечать только ошибки глагола и сразу повторяйте исправленную фразу. Десяти ходов хватает, чтобы почувствовать разницу."
+        ],
+        [
+          "Бывают ли случаи, когда верны оба глагола?",
+          "Да, с разными смыслами. «Es listo» и «está listo», «es rico» и «está rico» оба верны, но говорят разное. Полезное умение — не абстрактно решать, какой правилен, а знать, что именно вы утверждаете в каждой фразе."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    }
+  }
+}

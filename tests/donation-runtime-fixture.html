@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Donation interaction fixture</title>
+  <script src="/app/language-resolver.js"></script>
+  <link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/icons.css">
+  <link rel="stylesheet" href="/design-tokens.css"><link rel="stylesheet" href="/style.min.css">
+  <script type="importmap">{"imports":{
+    "/app/api.js":"/tests/stubs/donation-runtime.js",
+    "/app/auth.js":"/tests/stubs/donation-runtime.js",
+    "/app/lib/analytics.js":"/tests/stubs/donation-runtime.js"
+  }}</script>
+</head>
+<body class="app-shell">
+  <main class="app-main"><button type="button" class="btn btn-primary" id="donate">Donar</button></main>
+  <script type="module">
+    import { initI18n, setLang } from '/i18n/index.js';
+    import { openDonationModal } from '/app/lib/supporter.js';
+    const params = new URLSearchParams(location.search);
+    window.__donationFixture = { calls: [], mounts: 0, destroyed: 0, defer: params.has('defer'), failOnce: params.has('failOnce') };
+    window.__habla = { config: { stripe: { publishableKey: 'pk_test_fixture', donationMinCents: 100, donationMaxCents: 50000 } } };
+    window.Stripe = () => ({ initEmbeddedCheckout: async () => ({
+      mount: (target) => { window.__donationFixture.mounts += 1; target.textContent = 'Stripe Checkout — simulated fixture'; },
+      destroy: () => { window.__donationFixture.destroyed += 1; },
+    }) });
+    await initI18n(); await setLang(params.get('lang') || 'es');
+    document.querySelector('#donate').addEventListener('click', () => openDonationModal('fixture'));
+    document.documentElement.dataset.fixtureReady = 'true';
+  </script>
+</body>
+</html>

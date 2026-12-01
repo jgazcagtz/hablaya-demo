@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "cohort": "retention-ramp-2026-11-15-v1",
+  "status": "active",
+  "supersedes": null,
+  "preparedOn": "2026-11-15",
+  "purpose": "Reference cohort for the 2026-11 retention workstreams and the Course V3 exposure state. Prepared before deployment, deployment fields filled from the first production build of this cohort (2026-11-16).",
+  "courseExposureReality": {
+    "liveSince": "2026-07-28",
+    "state": "Course V3 has been live in public ai-beta at 100% exposure since 2026-07-28 (env HABLAYA_COURSE_RELEASE=1, en+es reciprocal overlays, tier ai_beta, public-beta authorized). The cohort therefore starts with the course fully on — HABLAYA_COURSE_RELEASE_ROLLOUT_PERCENT is deliberately NOT set; it exists as an instant throttle and as the staged lever for future language releases. Do not 'ramp up' what is already at 100.",
+    "editorialGate": "Review ledger at cohort start: 0/184 scopes approved (linguistReviewedBy/publishedBy empty); packs ride the automated_pass + ai_authored_beta channel, which is the designed public-beta path. The published tier remains blocked on the same 240 native-speaker audio reviews (see below)."
+  },
+  "deployment": {
+    "gitSha": "036205b2d764afe4b7990a5bc849b008b48d1101",
+    "vercelDeploymentId": "dpl_9hgKmhwqpbjhYQempMZY5sod39uv",
+    "vercelDeploymentUrl": "https://hablayaia-1mrs7ypyi-jorges-projects-d707efc3.vercel.app",
+    "productionAlias": "https://hablaya.cloud",
+    "buildId": "build-eeec259572c9",
+    "deployedAtUtc": "2026-11-16T16:12:41.972Z",
+    "aliasesVerified": ["hablaya.cloud", "hablayaia.vercel.app"]
+  },
+  "evidence": {
+    "productionSmokeAtUtc": "2026-11-16T16:19:15Z",
+    "productionSmokeChecks": {
+      "adminSdkInitialized": "GET /api/me -> 401 {\"error\":\"missing_token\"}",
+      "courseFailsClosedConfig": "GET /api/config courseV3 = release/ai_beta, requiresManifestAttestation true, rolloutPercent 100",
+      "courseManifestReleaseReady": "GET /course-v3/manifest.json mode=release enabled=true releaseReady=true",
+      "assetManifestBuildId": "build-eeec259572c9 matches deployment"
+    },
+    "searchConsoleExportedAtUtc": null,
+    "analyticsExportedAtUtc": null,
+    "minimumReportedCohortUsers": 100,
+    "localBuildIsProductionEvidence": false,
+    "ownerActionsRemaining": [
+      "14-day checkpoint (2026-11-29): export the cohort counts that fill objectives.* — cannot run via `vercel env run` (the Firebase Admin PEM is not injectable), but the service-account JSONs on the owner machine work directly. Exact pulls: (a) Firestore event counts for app_open / experiment_exposure / streak_break_detected / streak_freeze_auto_burned since 2026-11-15 via collectionGroup('events') filtered on type with a service account (pattern: output/ws1-tts-error-triage.mjs); (b) GA4 28-day export of app_open + new-user counts from the GA4 Explore > Firebase events view (or BigQuery export if linked) to cross-check the Firestore numbers; (c) cohort D1/D7 from the existing report:acquisition:production cohort window. Paste the numbers into objectives.* — null means not yet baselined, never zero.",
+      "Push channel: verify Firebase Console Cloud Messaging API is enabled for the project, then set PUSH_DISPATCH_ENABLED=1 in production to activate retention-step pushes + the weekly league digest",
+      "Audio import: 0/240 native-speaker reviews complete; ledger at 0/184 approved scopes — import remains blocked",
+      "Mission-2026-11-16 discrepancy (documented, repo wins): the mission asked to set HABLAYA_COURSE_RELEASE_ROLLOUT_PERCENT=5 and 'start the ramp', but the course has been live at 100% since 2026-07-28 — setting 5 now would throttle 95% of learners off a stable surface with no regression signal, which rampPlan.rule forbids. The flag stays unset as an instant throttle; when the next language release ships, start IT at 5 via: vercel env add HABLAYA_COURSE_RELEASE_ROLLOUT_PERCENT production (value 5), then redeploy and verify GET /api/config courseV3.rolloutPercent=5."
+    ]
+  },
+  "measurement": {
+    "newEvents": [
+      "app_open",
+      "experiment_exposure",
+      "streak_break_detected",
+      "streak_freeze_auto_burned"
+    ],
+    "exposureFlags": [
+      "experience_v3",
+      "course_v3_rollout"
+    ],
+    "note": "experiment_exposure fires for course_v3_rollout only while a sub-100 rollout percent is engaged; at the current 100% the course cohort is everyone and reads are period-over-period."
+  },
+  "objectives": {
+    "day1Return": null,
+    "day7Return": null,
+    "day30Return": null,
+    "streakBreakRecoveryWithin7d": null,
+    "comebackBonusClaimRate": null,
+    "note": "Owner fills numeric targets from the 14-day checkpoint export; null means not yet baselined, not zero."
+  },
+  "checkpointsDays": [
+    14,
+    28,
+    56
+  ],
+  "rampPlan": {
+    "flag": "HABLAYA_COURSE_RELEASE_ROLLOUT_PERCENT",
+    "startingState": "course live at 100% since 2026-07-28; flag unset",
+    "stages": [5, 25, 50, 100],
+    "rule": "Stages apply to FUTURE language releases (start each new language at 5) or as a throttle if a checkpoint regresses; never reduce the long-live 100% cohort without a regression signal."
+  },
+  "closedOn": null,
+  "closureReason": null
+}

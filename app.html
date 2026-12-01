@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es" data-theme-preference="system" data-theme="dark" data-lang="es">
+<head>
+    <script src="/app/language-resolver.js"></script>
+    <script src="/app/head-app.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#121c1b">
+    <meta name="color-scheme" content="dark light">
+    <title>HablaYa! · AI Language Tutor — Practice 16 Languages</title>
+    <meta name="description" content="Practice voice, text, pronunciation, vocabulary, games, and progress with AI in 16 languages.">
+    <meta name="robots" content="noindex,follow">
+
+    <link rel="icon" href="/icons/icon-192.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/icons/icon-192.svg">
+    <link rel="manifest" href="/manifest.json">
+
+
+    <!-- Critical-path preloads. Boot.js + router.js are imported synchronously
+         on first paint; modulepreload primes the parser so they don't block on
+         the network round-trip after the HTML parser finishes. -->
+    <link rel="preload" href="/tailwind.min.css" as="style">
+    <link rel="preload" href="/style.min.css" as="style">
+    <link rel="modulepreload" href="/app/boot.js">
+    <link rel="modulepreload" href="/app/router.js">
+    <link rel="modulepreload" href="/app/auth.js">
+    <link rel="modulepreload" href="/app/api.js">
+
+    <!-- Match the landing page font loading so the public shell and
+         authenticated app resolve the same Bricolage face. -->
+    <link rel="stylesheet" href="/fonts.css">
+    <link rel="stylesheet" href="/icons.css">
+    <link rel="stylesheet" href="/tailwind.min.css">
+    <link rel="stylesheet" href="/design-tokens.css">
+    <link rel="stylesheet" href="/style.min.css">
+    <link rel="stylesheet" href="/course-v3.css?v=3">
+</head>
+<body class="app-shell tw:min-h-dvh tw:bg-hy-canvas tw:text-hy-text tw:antialiased"
+      data-course-v3="disabled">
+    <a class="skip-link" href="#main" data-i18n="a11y.skipToContent">Skip to content</a>
+
+    <div class="gradient-mesh" aria-hidden="true">
+        <span class="blob-shape blob-1"></span>
+        <span class="blob-shape blob-2"></span>
+        <span class="blob-shape blob-3"></span>
+    </div>
+
+    <header class="app-topbar tw:sticky tw:top-0 tw:z-40" role="banner">
+        <a href="#today" class="app-brand ui-ripple ui-haptic-press" aria-label="HablaYa! home" data-i18n-aria="a11y.home">
+            <img class="brand-logo-img app-brand-logo" src="/icons/responsive/hablaya-logo-light-256.webp" srcset="/icons/responsive/hablaya-logo-light-512.webp 2x" alt="HablaYa!" width="118" height="38" loading="eager" decoding="async" fetchpriority="high">
+        </a>
+        <div class="topbar-actions">
+            <wa-dropdown id="user-menu-dropdown" class="user-menu-wrap user-menu-dropdown" data-component="user-menu" data-ui-overlay="user-menu" data-overlay-state="closed" placement="bottom-end" distance="8" hidden>
+                <button slot="trigger" type="button" class="user-chip user-chip-btn ui-ripple ui-haptic-press" data-action="open-user-menu" data-component="user-chip" aria-label="You" data-i18n-aria="nav.you" aria-haspopup="menu" aria-expanded="false">
+                    <span class="avatar" data-bind="initial" aria-hidden="true">·</span>
+                    <span class="user-name" data-bind="name">…</span>
+                    <span class="supporter-chip-badge" data-supporter-chip hidden aria-label="Supporter" data-i18n-aria="support.menuSupporter"><i class="fa-solid fa-mug-hot" aria-hidden="true"></i></span>
+                    <i class="fa-solid fa-chevron-down user-chip-caret" aria-hidden="true"></i>
+                </button>
+                <div class="user-menu-supporter-badge" data-supporter-badge hidden role="presentation">
+                    <i class="fa-solid fa-credit-card" aria-hidden="true"></i>
+                    <span data-i18n="support.menuSupporter">Supporter</span>
+                </div>
+                <wa-dropdown-item class="user-menu-item" value="settings" data-action="open-settings">
+                    <i slot="icon" class="fa-solid fa-sliders" aria-hidden="true"></i>
+                    <span data-i18n="nav.settings">Ajustes</span>
+                </wa-dropdown-item>
+                <wa-dropdown-item class="user-menu-item" value="support" data-action="support-hablaya" data-supporter-hidden>
+                    <i slot="icon" class="fa-solid fa-mug-hot" aria-hidden="true"></i>
+                    <span data-i18n="support.menuDonate">Apoya HablaYa!</span>
+                </wa-dropdown-item>
+                <wa-dropdown-item class="user-menu-item" value="theme" data-action="theme-toggle" aria-label="Change theme" title="Change theme" data-i18n-aria="a11y.changeTheme" data-i18n-attr="title:a11y.changeTheme">
+                    <i slot="icon" class="fa-solid fa-moon" aria-hidden="true"></i>
+                    <span data-i18n="settings.theme">Tema</span>
+                    <span class="user-menu-theme-state" data-theme-state>System</span>
+                </wa-dropdown-item>
+                <div class="user-menu-divider" role="separator" aria-hidden="true"></div>
+                <wa-dropdown-item class="user-menu-item user-menu-danger" value="signout" variant="danger" data-action="signout">
+                    <i slot="icon" class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i>
+                    <span data-i18n="settings.signOut">Cerrar sesión</span>
+                </wa-dropdown-item>
+            </wa-dropdown>
+        </div>
+    </header>
+
+    <nav class="app-sidenav app-sidenav-2026 tw:z-30" aria-label="Primary" data-i18n-aria="a11y.primaryNavigation">
+        <button type="button" class="app-sidenav-toggle ui-ripple ui-haptic-press" data-action="sidenav-toggle" aria-label="Collapse sidebar" title="Collapse sidebar" data-i18n-aria="a11y.collapseSidebar" data-i18n-attr="title:a11y.collapseSidebar" aria-pressed="false">
+            <i class="fa-solid fa-angles-left" aria-hidden="true"></i>
+        </button>
+        <ul>
+            <li><a class="ui-ripple" href="#talk"     data-view="talk">     <i class="fa-solid fa-comments" aria-hidden="true"></i>       <span data-i18n="nav.talk">Hablar</span></a></li>
+            <li><a class="ui-ripple" href="#today"    data-view="today">    <i class="fa-solid fa-sun" aria-hidden="true"></i>            <span data-i18n="nav.today">Hoy</span></a></li>
+            <li data-course-v3-nav="enabled" hidden><a class="ui-ripple" href="#learn" data-view="learn"> <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> <span data-i18n="nav.learn">Aprender</span></a></li>
+            <li><a class="ui-ripple" href="#practice" data-view="practice"> <i class="fa-solid fa-gamepad" aria-hidden="true"></i>   <span data-i18n="nav.practice">Play</span></a></li>
+            <li><a class="ui-ripple" href="#you?tab=progress" data-view="you"> <i class="fa-solid fa-chart-line" aria-hidden="true"></i> <span data-i18n="nav.progress">Progreso</span></a></li>
+        </ul>
+    </nav>
+
+<main id="main" class="app-main tw:min-w-0" tabindex="-1" data-dashboard-refresh="v232" data-active-view="loader">
+        <div id="api-down-banner" class="api-down-banner" hidden role="alert" aria-live="assertive">
+            <span class="api-down-icon" aria-hidden="true"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i></span>
+            <span class="api-down-text" data-i18n="errors.apiDownText">We're having trouble reaching the server. Working on it.</span>
+            <button type="button" class="api-down-retry ui-ripple ui-haptic-press" data-action="api-down-retry" data-i18n="errors.apiDownRetry">Retry</button>
+        </div>
+        <section class="view" data-view="loader" hidden>
+            <div class="loader-orb" aria-hidden="true"></div>
+            <p class="loader-text" data-i18n="loader.boot">Iniciando…</p>
+        </section>
+
+        <section class="view" data-view="signin" hidden>
+            <div class="signin-card glass">
+                <h1 data-i18n="signin.title">Inicia sesión para continuar</h1>
+                <p data-i18n="signin.body">Tu progreso, plan y conversaciones se guardan en tu cuenta.</p>
+                <a class="btn btn-primary ui-ripple ui-haptic-press" href="/index.html#signin" data-i18n="signin.cta">Iniciar sesión</a>
+            </div>
+        </section>
+
+        <!-- Six desktop learner destinations plus secondary deep-link routes
+             and the non-navigation lesson player.
+             Legacy hashes are translated by the router into these canonical
+             surfaces; their existing modules still load through wrappers. -->
+        <section class="view" data-view="today" hidden></section>
+        <section class="view" data-view="learn" hidden></section>
+        <section class="view" data-view="plan" hidden></section>
+        <section class="view" data-view="talk" hidden></section>
+        <section class="view" data-view="practice" hidden></section>
+        <section class="view" data-view="games" hidden></section>
+        <section class="view" data-view="vocab" hidden></section>
+        <section class="view" data-view="you" hidden></section>
+        <section class="view" data-view="lesson" hidden></section>
+        <section class="view" data-view="onboarding" hidden></section>
+    </main>
+
+    <!-- The compact mobile hierarchy keeps Talk centered. Quick games and
+         vocabulary remain deep-linkable from Play, Today, and Progress. -->
+    <nav class="app-bottombar app-bottombar-2026 tw:z-50" role="navigation" aria-label="Mobile primary"
+         data-i18n-aria="a11y.mobileNavigation" data-nav-layout="converged">
+        <a class="bb-tab ui-ripple" href="#today" data-view="today" aria-label="Hoy" data-i18n-aria="nav.today">
+            <i class="fa-solid fa-sun" aria-hidden="true"></i>
+            <span data-i18n="nav.todayShort">Hoy</span>
+        </a>
+        <a class="bb-tab ui-ripple" href="#learn" data-view="learn" aria-label="Aprender" data-i18n-aria="nav.learn"
+           data-course-v3-nav="enabled" hidden>
+            <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+            <span data-i18n="nav.learnShort">Aprender</span>
+        </a>
+        <a class="bb-fab ui-haptic-press" href="#talk" data-view="talk" aria-label="Hablar"
+           data-i18n-aria="nav.talk">
+            <span class="bb-fab-glow" aria-hidden="true"></span>
+            <i class="fa-solid fa-microphone" aria-hidden="true"></i>
+            <span class="bb-fab-label" data-i18n="nav.talkShort">Hablar</span>
+        </a>
+        <a class="bb-tab ui-ripple" href="#practice" data-view="practice" aria-label="Play" data-i18n-aria="nav.practice">
+            <i class="fa-solid fa-gamepad" aria-hidden="true"></i>
+            <span data-i18n="nav.practiceShort">Play</span>
+        </a>
+        <a class="bb-tab ui-ripple" href="#you?tab=progress" data-view="you" aria-label="Progreso" data-i18n-aria="nav.progress">
+            <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+            <span data-i18n="nav.progress">Progreso</span>
+        </a>
+    </nav>
+
+    <div class="sr-only" aria-live="polite" aria-atomic="true" data-route-announcer></div>
+    <div id="toast-root" aria-live="polite" aria-atomic="true"></div>
+
+    <script type="module" src="/app/boot.js"></script>
+</body>
+</html>

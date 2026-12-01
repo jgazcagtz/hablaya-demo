@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modal pending-action fixture</title>
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/style.min.css">
+</head>
+<body class="app-shell">
+  <main id="main" tabindex="-1">
+    <button type="button" class="btn btn-primary" data-open-modal>Open protected action</button>
+  </main>
+  <script type="module">
+    import { openModal } from '/app/components/modal.js';
+
+    const opener = document.querySelector('[data-open-modal]');
+    let settleAction = null;
+    let actionCalls = 0;
+    opener.addEventListener('click', () => {
+      const body = document.createElement('p');
+      body.textContent = 'The protected request is pending.';
+      openModal({
+        title: 'Protected action',
+        body,
+        actions: [
+          { label: 'Cancel', kind: 'ghost' },
+          {
+            label: 'Run action',
+            kind: 'danger',
+            close: false,
+            lockDismissalWhilePending: true,
+            onClick: async () => {
+              actionCalls += 1;
+              document.documentElement.dataset.actionCalls = String(actionCalls);
+              await new Promise((resolveAction) => { settleAction = resolveAction; });
+            },
+          },
+        ],
+      });
+    });
+    window.__settleModalAction = () => settleAction?.();
+    document.documentElement.dataset.fixtureReady = 'true';
+  </script>
+</body>
+</html>

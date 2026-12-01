@@ -1,0 +1,46 @@
+{
+  "evidence": "isolated_emulator_browser_account_read_only",
+  "checkedAtUtc": "2026-09-05T23:25:22.799Z",
+  "signupAttributionAcknowledgementPresent": true,
+  "qualifiedReceiptCount": 2,
+  "textReceipts": 2,
+  "voiceReceipts": 0,
+  "firstMilestonePresent": true,
+  "firstReferencesExistingReceipt": true,
+  "publicHotelRuns": [
+    {
+      "surface": "voice",
+      "status": "superseded",
+      "levelIsA0": true
+    },
+    {
+      "surface": "text",
+      "status": "started",
+      "levelIsA0": true
+    }
+  ],
+  "pendingQualifiedQueueCount": 0,
+  "pendingQualifiedExternalRefCount": 0,
+  "pairs": [
+    {
+      "validOwnedReferences": true,
+      "learnerPersisted": true,
+      "tutorPersisted": true,
+      "sourceIsChat": true,
+      "qualifiedAtMatchesPairCreation": true,
+      "originPracticeIsHotel": false,
+      "levelIsA0": true,
+      "provider": "cerebras"
+    },
+    {
+      "validOwnedReferences": true,
+      "learnerPersisted": true,
+      "tutorPersisted": true,
+      "sourceIsChat": true,
+      "qualifiedAtMatchesPairCreation": true,
+      "originPracticeIsHotel": false,
+      "levelIsA0": true,
+      "provider": "cerebras"
+    }
+  ]
+}

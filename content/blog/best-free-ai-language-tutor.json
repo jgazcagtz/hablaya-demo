@@ -1,0 +1,925 @@
+{
+  "schemaVersion": 1,
+  "slug": "best-free-ai-language-tutor",
+  "state": "published",
+  "cornerstone": false,
+  "locales": {
+    "es": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página del producto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodología editorial de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Pruebas del producto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "mejor tutor de idiomas con IA gratis",
+      "title": "Mejor tutor de idiomas con IA gratis: qué buscar antes de elegir",
+      "description": "Cómo evaluar un tutor de idiomas con IA gratis por conversación, adaptación, feedback y acceso real.",
+      "answer": "Un buen tutor de IA no solo responde: adapta el nivel, recuerda el contexto de aprendizaje y convierte errores en práctica.",
+      "examples": [
+        "Usa «mejor tutor de idiomas con IA gratis» como tarea. Completa cinco turnos en el idioma objetivo, guarda la primera corrección específica y vuelve a decir la frase corregida.",
+        "Repite la misma tarea 24 horas después con el mismo dispositivo y nivel. Compara el tiempo de inicio, la claridad de la corrección, la utilidad para la pronunciación y si el siguiente turno mantiene «mejor tutor de idiomas con IA gratis»."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Prueba controlada de cinco turnos",
+          "body": "Para probar «mejor tutor de idiomas con IA gratis», mantén iguales el idioma objetivo, el nivel CEFR, el dispositivo, la situación y los cinco turnos. Registra el tiempo de inicio y la primera corrección concreta en lugar de confiar en una impresión general."
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 2,
+        "averagePosition": 9.5
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "en": {
+      "state": "published",
+      "published": "2026-06-14",
+      "modified": "2026-09-05",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa product surface",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editorial methodology",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa product testing",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "best free AI language tutor",
+      "title": "Best free AI language tutor? Use this 15-minute test",
+      "description": "Compare free AI language tutors with a repeatable test for speaking, corrections, level fit, privacy, and access before you create an account.",
+      "answer": "The best free AI language tutor is the one that lets you complete a useful practice loop: respond, receive a specific correction, retry, and continue at your level. Test the same task in each tool and judge the evidence, not the feature list.",
+      "examples": [
+        "For an A2 Spanish check, say “Ayer voy al mercado y compro manzanas,” ask for one correction, repeat the corrected sentence, and continue a six-turn grocery-store roleplay. Note whether the tutor explains the tense without taking over the conversation.",
+        "For a B1 English check, explain that you missed a train and need a new ticket. Ask the tutor to slow down, challenge one suggestion, and return the next day to the same goal. Record what context survives and what you must explain again."
+      ],
+      "sections": [
+        {
+          "id": "define-free",
+          "title": "First decide what “free” must include",
+          "body": "A useful free option should let you finish at least one complete learning loop, not merely watch a demo. Check whether a card is required, which practice features work before payment, whether daily limits are stated, and whether you can leave or delete your account without friction."
+        },
+        {
+          "id": "fifteen-minute-test",
+          "title": "Run the same 15-minute task in every tutor",
+          "body": "Keep the target language, CEFR level, device, scenario, and deliberate mistake identical. Time how quickly meaningful practice begins, complete six turns, request one explanation, retry the corrected sentence, and save only the observations needed for comparison."
+        },
+        {
+          "id": "scorecard",
+          "title": "Score the learning loop, not the feature list",
+          "body": "Give zero, one, or two points for level fit, conversational continuity, correction specificity, a clear chance to retry, learner control, pronunciation support, return-session continuity, privacy clarity, and honest free-access boundaries. A long feature list cannot compensate for a broken practice loop."
+        },
+        {
+          "id": "feedback-quality",
+          "title": "Look for corrections you can use immediately",
+          "body": "Useful feedback identifies the part that needs work, offers a natural alternative, and lets you say or type the sentence again in context. Be cautious when a tutor rewrites everything, gives only a score, treats one accent as the only correct model, or interrupts every turn."
+        },
+        {
+          "id": "privacy-access",
+          "title": "Check access, privacy, and learner control",
+          "body": "Before sharing personal stories or voice recordings, read what the service stores and what controls it provides. Confirm that you can switch topics, request a simpler explanation, stop recording, review saved material, and understand any usage or language-switching limits."
+        },
+        {
+          "id": "comparison-limits",
+          "title": "Know what this comparison cannot prove",
+          "body": "One short session can reveal usability and feedback behavior, but it cannot prove long-term fluency gains. Results also change with prompts, model updates, microphones, speech recognition, network conditions, accent, and the learner’s starting level, so repeat the strongest candidates before deciding."
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-31",
+        "clicks": 19,
+        "impressions": 532,
+        "ctr": 3.57,
+        "averagePosition": 8.87
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "People looking for the best free AI language tutor need a trustworthy way to compare real practice, not another ranked list. The useful question is whether a tutor supports a complete, level-appropriate learning loop with clear corrections, a retry, learner control, transparent access, and sensible privacy choices.",
+      "practicePrompt": "Set the tutor to A2 Spanish. Say “Ayer voy al mercado y compro manzanas.” Ask for one correction, repeat the corrected sentence, and continue a six-turn grocery-store roleplay. Then score level fit, continuity, correction specificity, retry quality, learner control, access, and privacy clarity.",
+      "takeaways": [
+        "A useful free tier lets you complete a real practice loop before asking for payment or a card.",
+        "Comparable results require the same language, level, scenario, deliberate error, device, and number of turns.",
+        "Prefer specific corrections, an immediate retry, learner control, transparent limits, and clear privacy choices over a long feature list."
+      ],
+      "faq": [
+        [
+          "What is the best free AI language tutor?",
+          "There is no universal winner. The best fit is the tutor that reliably matches your level, keeps a useful conversation moving, gives specific corrections, lets you retry, and provides enough free access for a real practice routine. Use the same short test across tools before choosing."
+        ],
+        [
+          "Is HablaYa free, and does it require a credit card?",
+          "HablaYa’s AI voice, text, pronunciation, vocabulary, games, and progress practice is free in one selected target language without a credit card. A one-time US$1 or greater supporter contribution unlocks switching those practice tools among all 16 languages; usage and anti-abuse limits may still apply."
+        ],
+        [
+          "Should a free AI tutor correct every mistake?",
+          "Usually not. Constant interruption can damage conversational flow. A better setting prioritizes errors that block meaning or match your current goal, explains one useful change, and gives you an immediate chance to use the corrected form."
+        ],
+        [
+          "Can a 15-minute test prove that an AI tutor improves fluency?",
+          "No. It can compare access, usability, feedback, and conversation behavior under controlled conditions. Fluency improvement requires repeated practice and longer-term evidence, and may also benefit from teachers, human partners, listening, reading, and structured study."
+        ]
+      ]
+    },
+    "pt": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página do produto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editorial da HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Testes do produto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "melhor tutor de idiomas com IA grátis",
+      "title": "Melhor tutor de idiomas com IA grátis: o que procurar antes de escolher",
+      "description": "Como avaliar um tutor de idiomas com IA grátis por conversa, adaptação, feedback e acesso real.",
+      "answer": "Um bom tutor de IA faz mais que responder: adapta o nível, lembra o contexto e transforma erros em prática.",
+      "examples": [
+        "Use «melhor tutor de idiomas com IA grátis» como tarefa. Complete cinco turnos no idioma-alvo, salve a primeira correção específica e diga novamente a frase corrigida.",
+        "Repita a mesma tarefa após 24 horas no mesmo dispositivo e nível. Compare o tempo para começar, a clareza da correção, a utilidade para pronúncia e se o próximo turno ainda atende a «melhor tutor de idiomas com IA grátis»."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Teste controlado de cinco turnos",
+          "body": "Para testar «melhor tutor de idiomas com IA grátis», mantenha iguais o idioma-alvo, o nível CEFR, o dispositivo, a situação e os cinco turnos. Registre o tempo para começar e a primeira correção concreta, sem depender de uma impressão geral."
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 1,
+        "averagePosition": 10
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "fr": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Page du produit HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Méthodologie éditoriale de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Tests du produit HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "meilleur tuteur de langues IA gratuit",
+      "title": "Meilleur tuteur de langues IA gratuit : que vérifier avant de choisir",
+      "description": "Comment évaluer un tuteur IA gratuit par la conversation, l’adaptation, le feedback et l’accès réel.",
+      "answer": "Un bon tuteur IA ne répond pas seulement : il adapte le niveau, garde le contexte et transforme les erreurs en pratique.",
+      "examples": [
+        "Utilisez « meilleur tuteur de langues IA gratuit » comme tâche. Effectuez cinq tours dans la langue cible, conservez la première correction précise puis répétez la phrase corrigée.",
+        "Refaites la même tâche 24 heures plus tard avec le même appareil et le même niveau. Comparez le délai de démarrage, la clarté de la correction, l'aide à la prononciation et la continuité de « meilleur tuteur de langues IA gratuit »."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Test contrôlé en cinq tours",
+          "body": "Pour tester « meilleur tuteur de langues IA gratuit », gardez la langue cible, le niveau CECR, l'appareil, la situation et cinq tours identiques. Notez le délai de démarrage et la première correction concrète plutôt qu'une impression générale."
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 1,
+        "averagePosition": 10
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "it": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Pagina del prodotto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editoriale di HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Test del prodotto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "miglior tutor di lingue con IA gratis",
+      "title": "Miglior tutor di lingue con IA gratis: cosa cercare prima di scegliere",
+      "description": "Come valutare un tutor IA gratuito per conversazione, adattamento, feedback e accesso reale.",
+      "answer": "Un buon tutor IA non risponde soltanto: adatta il livello, mantiene il contesto e trasforma gli errori in pratica.",
+      "examples": [
+        "Usa «miglior tutor di lingue con IA gratis» come compito. Completa cinque turni nella lingua obiettivo, salva la prima correzione specifica e ripeti la frase corretta.",
+        "Ripeti lo stesso compito dopo 24 ore con lo stesso dispositivo e livello. Confronta il tempo di avvio, la chiarezza della correzione, l'utilità per la pronuncia e la continuità di «miglior tutor di lingue con IA gratis»."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Verifica controllata in cinque turni",
+          "body": "Per verificare «miglior tutor di lingue con IA gratis», mantieni uguali lingua obiettivo, livello QCER, dispositivo, situazione e cinque turni. Registra il tempo di avvio e la prima correzione concreta invece di affidarti a un'impressione generale."
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 3,
+        "averagePosition": 10.33
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "de": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-Produktseite",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redaktionsmethodik von HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Produkttests von HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "bester kostenloser KI-Sprachtutor",
+      "title": "Bester kostenloser KI-Sprachtutor: worauf du achten solltest",
+      "description": "So bewertest du einen kostenlosen KI-Sprachtutor nach Konversation, Anpassung, Feedback und Zugang.",
+      "answer": "Ein guter KI-Tutor antwortet nicht nur: Er passt das Niveau an, behält Lernkontext und macht Fehler zu Übung.",
+      "examples": [
+        "Nutze „bester kostenloser KI-Sprachtutor“ als Aufgabe. Führe fünf Runden in der Zielsprache durch, speichere die erste konkrete Korrektur und sprich den verbesserten Satz erneut.",
+        "Wiederhole dieselbe Aufgabe nach 24 Stunden auf demselben Gerät und Niveau. Vergleiche Startzeit, Klarheit der Korrektur, Nutzen für die Aussprache und ob die nächste Runde „bester kostenloser KI-Sprachtutor“ weiterverfolgt."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Kontrollierter Test mit fünf Runden",
+          "body": "Teste „bester kostenloser KI-Sprachtutor“ mit gleicher Zielsprache, gleichem GER-Niveau, Gerät, Szenario und fünf Runden. Notiere die Startzeit und die erste konkrete Korrektur, statt dich auf einen allgemeinen Eindruck zu verlassen."
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 3,
+        "averagePosition": 5.33
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "ja": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 製品ページ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa の編集方針",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa の製品テスト",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "無料AI語学チューター",
+      "title": "無料AI語学チューターの選び方",
+      "description": "会話、適応、フィードバック、実際のアクセスで無料AI語学チューターを評価する方法。",
+      "answer": "良いAIチューターは返答するだけでなく、レベルを調整し、学習文脈を保ち、間違いを練習に変えます。",
+      "examples": [
+        "「無料AI語学チューター」を課題にして、対象言語で5ターン続け、最初の具体的な訂正を保存してから、直した文をもう一度発話します。",
+        "24時間後に同じ端末とレベルで同じ課題を繰り返し、開始時間、訂正の明確さ、発音への有用性、次のターンが「無料AI語学チューター」を保つかを比べます。"
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "5ターンの統制テスト",
+          "body": "「無料AI語学チューター」を試すときは、対象言語、CEFRレベル、端末、場面、5ターンという条件をそろえます。全体的な印象ではなく、開始までの時間と最初の具体的な訂正を記録します。"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "zh": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 产品页面",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 编辑方法",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa 产品测试",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "最好的免费 AI 语言导师",
+      "title": "如何选择最好的免费 AI 语言导师",
+      "description": "从对话、适应性、反馈和真实可用性评估免费 AI 语言导师。",
+      "answer": "好的 AI 导师不只是回答，还会调整水平、保留学习语境，并把错误变成练习。",
+      "examples": [
+        "把“最好的免费 AI 语言导师”设为任务，用目标语言完成五轮对话，保存第一条具体纠正，并再次说出修改后的句子。",
+        "24小时后在相同设备和级别下重复同一任务，比较启动时间、纠正是否清晰、发音帮助是否有用，以及下一轮是否继续围绕“最好的免费 AI 语言导师”。"
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "五轮受控测试",
+          "body": "测试“最好的免费 AI 语言导师”时，保持目标语言、CEFR级别、设备、场景和五轮对话完全一致。记录启动时间和第一条具体纠正，不要只依赖笼统印象。"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "ko": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 제품 페이지",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 편집 방법론",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa 제품 테스트",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "최고의 무료 AI 언어 튜터",
+      "title": "최고의 무료 AI 언어 튜터를 고르는 법",
+      "description": "대화, 적응, 피드백, 실제 접근성으로 무료 AI 언어 튜터를 평가하는 방법.",
+      "answer": "좋은 AI 튜터는 답변만 하지 않고 수준을 맞추고 학습 맥락을 유지하며 실수를 연습으로 바꿉니다.",
+      "examples": [
+        "“최고의 무료 AI 언어 튜터”를 과제로 정하고 목표 언어로 다섯 차례 대화한 뒤, 첫 번째 구체적 교정을 저장하고 수정한 문장을 다시 말하세요.",
+        "24시간 뒤 같은 기기와 수준에서 같은 과제를 반복하세요. 시작 시간, 교정의 명확성, 발음 도움의 유용성, 다음 대화가 “최고의 무료 AI 언어 튜터”를 이어 가는지 비교하세요."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "5회 통제 테스트",
+          "body": "“최고의 무료 AI 언어 튜터”를 시험할 때 목표 언어, CEFR 수준, 기기, 상황, 다섯 차례 대화 조건을 같게 유지하세요. 막연한 인상 대신 시작 시간과 첫 번째 구체적 교정을 기록하세요."
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 1,
+        "impressions": 2,
+        "averagePosition": 5.5
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "ar": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "صفحة منتج HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "المنهجية التحريرية لـ HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "اختبار منتج HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "أفضل مدرس لغة مجاني بالذكاء الاصطناعي",
+      "title": "أفضل مدرس لغة مجاني بالذكاء الاصطناعي: ما الذي تبحث عنه",
+      "description": "كيف تقيّم مدرس لغة مجاني بالذكاء الاصطناعي من خلال المحادثة والتكيف والملاحظات والوصول الحقيقي.",
+      "answer": "المدرس الجيد بالذكاء الاصطناعي لا يجيب فقط، بل يكيف المستوى ويحفظ سياق التعلم ويحوّل الأخطاء إلى تدريب.",
+      "examples": [
+        "استخدم «أفضل مدرس لغة مجاني بالذكاء الاصطناعي» كمهمة. أكمل خمس جولات باللغة المستهدفة، واحفظ أول تصحيح محدد، ثم قل الجملة المصححة مرة أخرى.",
+        "كرر المهمة نفسها بعد 24 ساعة على الجهاز والمستوى نفسيهما. قارن وقت البدء ووضوح التصحيح وفائدته للنطق وما إذا كانت الجولة التالية تواصل «أفضل مدرس لغة مجاني بالذكاء الاصطناعي»."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "اختبار مضبوط من خمس جولات",
+          "body": "لاختبار «أفضل مدرس لغة مجاني بالذكاء الاصطناعي»، ثبّت اللغة المستهدفة ومستوى CEFR والجهاز والموقف وعدد الجولات الخمس. سجّل وقت البدء وأول تصحيح ملموس بدلاً من الاعتماد على انطباع عام."
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 1,
+        "averagePosition": 4
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "hi": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa उत्पाद पृष्ठ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa की संपादकीय कार्यप्रणाली",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa उत्पाद परीक्षण",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "सबसे अच्छा मुफ्त AI भाषा शिक्षक",
+      "title": "सबसे अच्छा मुफ्त AI भाषा शिक्षक: चुनने से पहले क्या देखें",
+      "description": "सबसे अच्छा मुफ्त AI भाषा शिक्षक का मूल्यांकन वास्तविक बातचीत, उच्चारण प्रतिक्रिया, अनुकूलन और मुफ्त पहुंच के आधार पर करने की व्यावहारिक मार्गदर्शिका।",
+      "answer": "सबसे अच्छा मुफ्त AI भाषा शिक्षक को परखने का सबसे अच्छा तरीका एक वास्तविक बोलने का दृश्य चलाना, सुधार की गुणवत्ता देखना और यह जांचना है कि मुफ्त अभ्यास सचमुच उपलब्ध है।",
+      "examples": [
+        "“सबसे अच्छा मुफ्त AI भाषा शिक्षक” को कार्य बनाएं। लक्ष्य भाषा में पाँच दौर पूरे करें, पहला ठोस सुधार सुरक्षित करें और सुधारा हुआ वाक्य दोबारा बोलें।",
+        "24 घंटे बाद उसी डिवाइस और स्तर पर वही कार्य दोहराएं। शुरू होने का समय, सुधार की स्पष्टता, उच्चारण में उपयोगिता और अगला दौर “सबसे अच्छा मुफ्त AI भाषा शिक्षक” पर बना रहता है या नहीं, इसकी तुलना करें।"
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "पाँच दौर की नियंत्रित जाँच",
+          "body": "“सबसे अच्छा मुफ्त AI भाषा शिक्षक” की जाँच करते समय लक्ष्य भाषा, CEFR स्तर, डिवाइस, परिस्थिति और पाँच दौर समान रखें। सामान्य धारणा के बजाय शुरू होने का समय और पहला ठोस सुधार दर्ज करें।"
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 1,
+        "averagePosition": 20
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "nl": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-productpagina",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redactionele methodologie van HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Producttests van HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "beste gratis AI-taaldocent",
+      "title": "Beste gratis AI-taaldocent: waar je op moet letten",
+      "description": "Praktische gids om beste gratis AI-taaldocent te beoordelen op echte gesprekken, uitspraakfeedback, aanpassing en gratis toegang.",
+      "answer": "De beste manier om beste gratis AI-taaldocent te beoordelen is een echte spreekscène te testen, de kwaliteit van correcties te controleren en na te gaan of gratis oefenen werkelijk beschikbaar is.",
+      "examples": [
+        "Gebruik ‘beste gratis AI-taaldocent’ als opdracht. Rond vijf beurten af in de doeltaal, bewaar de eerste concrete correctie en spreek de verbeterde zin opnieuw uit.",
+        "Herhaal dezelfde opdracht na 24 uur op hetzelfde apparaat en niveau. Vergelijk de starttijd, duidelijkheid van de correctie, hulp bij uitspraak en of de volgende beurt ‘beste gratis AI-taaldocent’ blijft volgen."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Gecontroleerde test van vijf beurten",
+          "body": "Test ‘beste gratis AI-taaldocent’ met dezelfde doeltaal, hetzelfde ERK-niveau, apparaat, scenario en vijf beurten. Noteer de starttijd en de eerste concrete correctie in plaats van op een algemene indruk te vertrouwen."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "pl": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Strona produktu HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia redakcyjna HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Testy produktu HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "najlepszy darmowy nauczyciel języka AI",
+      "title": "Najlepszy darmowy nauczyciel języka AI: na co zwrócić uwagę",
+      "description": "Praktyczny przewodnik po ocenie najlepszy darmowy nauczyciel języka AI pod kątem prawdziwej rozmowy, informacji o wymowie, dostosowania i bezpłatnego dostępu.",
+      "answer": "Najlepiej ocenić najlepszy darmowy nauczyciel języka AI, testując prawdziwą scenę rozmowy, jakość poprawek i to, czy bezpłatna praktyka jest rzeczywiście dostępna.",
+      "examples": [
+        "Użyj „najlepszy darmowy nauczyciel języka AI” jako zadania. Wykonaj pięć tur w języku docelowym, zapisz pierwszą konkretną poprawkę i ponownie wypowiedz poprawione zdanie.",
+        "Powtórz to samo zadanie po 24 godzinach na tym samym urządzeniu i poziomie. Porównaj czas rozpoczęcia, jasność poprawki, pomoc w wymowie i to, czy kolejna tura nadal realizuje „najlepszy darmowy nauczyciel języka AI”."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Kontrolowany test pięciu tur",
+          "body": "Aby sprawdzić „najlepszy darmowy nauczyciel języka AI”, zachowaj ten sam język docelowy, poziom CEFR, urządzenie, sytuację i pięć tur. Zapisz czas rozpoczęcia oraz pierwszą konkretną poprawkę zamiast polegać na ogólnym wrażeniu."
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 2,
+        "averagePosition": 6
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "tr": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa ürün sayfası",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editoryal metodolojisi",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa ürün testleri",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "en iyi ücretsiz AI dil öğretmeni",
+      "title": "En iyi ücretsiz AI dil öğretmeni: nelere bakmalı",
+      "description": "en iyi ücretsiz AI dil öğretmeni seçeneğini gerçek konuşma, telaffuz geri bildirimi, uyarlama ve ücretsiz erişim açısından değerlendirmek için pratik rehber.",
+      "answer": "en iyi ücretsiz AI dil öğretmeni seçeneğini değerlendirmenin en iyi yolu gerçek bir konuşma sahnesini denemek, düzeltmelerin kalitesini görmek ve ücretsiz pratiğin gerçekten erişilebilir olup olmadığını kontrol etmektir.",
+      "examples": [
+        "“en iyi ücretsiz AI dil öğretmeni” konusunu görev olarak kullanın. Hedef dilde beş tur tamamlayın, ilk somut düzeltmeyi kaydedin ve düzeltilen cümleyi yeniden söyleyin.",
+        "Aynı görevi 24 saat sonra aynı cihaz ve düzeyde tekrarlayın. Başlama süresini, düzeltmenin açıklığını, telaffuz yararını ve sonraki turun “en iyi ücretsiz AI dil öğretmeni” amacını sürdürüp sürdürmediğini karşılaştırın."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Beş turluk kontrollü test",
+          "body": "“en iyi ücretsiz AI dil öğretmeni” konusunu test ederken hedef dili, CEFR düzeyini, cihazı, senaryoyu ve beş turu aynı tutun. Genel izlenim yerine başlama süresini ve ilk somut düzeltmeyi kaydedin."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "id": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Halaman produk HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologi editorial HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Pengujian produk HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "tutor bahasa AI gratis terbaik",
+      "title": "Tutor bahasa AI gratis terbaik: hal yang perlu diperiksa",
+      "description": "Panduan praktis untuk menilai tutor bahasa AI gratis terbaik berdasarkan percakapan nyata, umpan balik pengucapan, penyesuaian, dan akses gratis.",
+      "answer": "Cara terbaik menilai tutor bahasa AI gratis terbaik adalah mencoba adegan berbicara yang nyata, memeriksa kualitas koreksi, dan memastikan latihan gratis benar-benar tersedia.",
+      "examples": [
+        "Gunakan “tutor bahasa AI gratis terbaik” sebagai tugas. Selesaikan lima giliran dalam bahasa target, simpan koreksi spesifik pertama, lalu ucapkan kembali kalimat yang sudah diperbaiki.",
+        "Ulangi tugas yang sama setelah 24 jam dengan perangkat dan tingkat yang sama. Bandingkan waktu mulai, kejelasan koreksi, manfaat untuk pelafalan, dan apakah giliran berikutnya tetap mendukung “tutor bahasa AI gratis terbaik”."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Uji terkontrol lima giliran",
+          "body": "Untuk menguji “tutor bahasa AI gratis terbaik”, pertahankan bahasa target, tingkat CEFR, perangkat, situasi, dan lima giliran yang sama. Catat waktu mulai serta koreksi konkret pertama, bukan hanya kesan umum."
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 5,
+        "averagePosition": 8
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "ru": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Страница продукта HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Редакционная методология HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Тестирование продукта HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "лучший бесплатный AI-репетитор по языку",
+      "title": "Лучший бесплатный AI-репетитор по языку: что проверить",
+      "description": "Практическое руководство по оценке лучший бесплатный AI-репетитор по языку: реальные разговоры, обратная связь по произношению, адаптация и бесплатный доступ.",
+      "answer": "Лучший способ оценить лучший бесплатный AI-репетитор по языку — проверить реальную разговорную сцену, качество исправлений и убедиться, что бесплатная практика действительно доступна.",
+      "examples": [
+        "Используйте «лучший бесплатный AI-репетитор по языку» как задание. Выполните пять реплик на изучаемом языке, сохраните первое конкретное исправление и снова произнесите исправленную фразу.",
+        "Повторите то же задание через 24 часа на том же устройстве и уровне. Сравните время запуска, ясность исправления, пользу для произношения и то, продолжает ли следующая реплика задачу «лучший бесплатный AI-репетитор по языку»."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Контролируемая проверка из пяти реплик",
+          "body": "Чтобы проверить «лучший бесплатный AI-репетитор по языку», сохраните один язык, уровень CEFR, устройство, ситуацию и пять реплик. Запишите время запуска и первое конкретное исправление вместо общей субъективной оценки."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    }
+  }
+}

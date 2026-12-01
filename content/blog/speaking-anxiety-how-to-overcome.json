@@ -1,0 +1,1368 @@
+{
+  "schemaVersion": 1,
+  "slug": "speaking-anxiety-how-to-overcome",
+  "state": "published",
+  "cornerstone": true,
+  "locales": {
+    "es": {
+      "state": "published",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página del producto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodología editorial de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "APA: recursos sobre la ansiedad",
+          "url": "https://www.apa.org/topics/anxiety"
+        },
+        {
+          "title": "LearnEnglish del British Council",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "cómo superar la ansiedad al hablar otro idioma",
+      "title": "Ansiedad al hablar otro idioma: una escalera de cuatro peldaños",
+      "description": "Baja la ansiedad al hablar con una escalera de exposición, frases de arranque preparadas y permiso para las pausas; sin promesas de fluidez instantánea.",
+      "answer": "La ansiedad al hablar otro idioma baja con exposición graduada, no con voluntad: sube una escalera de cuatro peldaños que va de leer en voz alta a charlas breves con personas, prepara frases de arranque para los primeros segundos y concede derecho a la pausa. Un compañero de IA es el peldaño intermedio ideal porque el error no cuesta nada.",
+      "examples": [
+        "Prepara tres arranques: “Tengo una pregunta rápida”, “No estoy seguro de la palabra, pero…”, “Dame un segundo para pensar”. Úsalos en tu próxima conversación y nota si el bloqueo baja.",
+        "Haz el mismo roleplay de café con la IA tres días seguidos; al tercer día cronometra cuánto tardas en soltar la primera frase y compáralo con el primero."
+      ],
+      "sections": [
+        {
+          "id": "why-it-happens",
+          "title": "Por qué se congela la lengua",
+          "body": "Hablar otro idioma expone dos miedos a la vez: el miedo a equivocarse y el miedo a ser juzgado. El cerebro trata la conversación como amenaza social y reserva recursos para huir, justo cuando los necesitas para recordar palabras. Por eso la solución no es saber más vocabulario, sino bajar la apuesta: situaciones donde el error no tenga precio y la exposición crezca poco a poco."
+        },
+        {
+          "id": "the-ladder",
+          "title": "La escalera de cuatro peldaños",
+          "body": "Peldaño uno: leer en voz alta dos minutos al día, sin audiencia. Peldaño dos: hablar contigo mismo con un guion de tres frases sobre tu día. Peldaño tres: roleplays breves con un compañero de IA, donde equivocarse no cuesta nada y puedes repetir. Peldaño cuatro: intercambios reales de dos frases con personas: un saludo, una pregunta, un agradecimiento. Sube un peldaño por semana y baja al anterior cuando un día se tuerza."
+        },
+        {
+          "id": "in-the-moment",
+          "title": "Qué hacer en el momento",
+          "body": "Antes de abrir la boca, exhala largo una vez; la respiración corta alimenta el pánico. Deja que exista la pausa: en una conversación real, dos segundos de silencio parecen eternos para ti y normales para el otro. Ten frases de arranque aprendidas para ganar los primeros cinco segundos, y una frase de rescate: “permíteme pensarlo un momento”. Nadie evalúa tu pausa tanto como tu propio miedo."
+        },
+        {
+          "id": "measure-courage",
+          "title": "Mide el coraje, no la perfección",
+          "body": "La métrica útil es cuántas veces hablaste, no cuántas palabras fallaron. Apunta cada día el número de veces que iniciaste una frase en el idioma, aunque fuera corta. Cuando la cifra suba dos semanas seguidas, la ansiedad está cediendo aunque la gramática siga igual; el coraje se entrena con repeticiones, y la fluidez llega detrás."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Quien sufre ansiedad al hablar busca un plan concreto para empezar a hablar sin vergüenza, no una explicación teórica del miedo ni promesas de fluidez mágica.",
+      "practicePrompt": "Escalera de hoy: lee en voz alta dos minutos, habla solo un guion de tres frases, haz un roleplay breve con IA sobre un tema tuyo y cierra con un saludo real de dos frases a una persona. Apunta qué peldaño costó más.",
+      "takeaways": [
+        "Exposición graduada: cada peldaño un poco más incómodo que el anterior.",
+        "Prepara frases de arranque; el bloqueo vive en los primeros cinco segundos.",
+        "La meta semanal es hablar más veces, no hablar perfecto."
+      ],
+      "faq": [
+        [
+          "¿Practicar con una IA de verdad reduce la ansiedad?",
+          "Reduce la ansiedad del primer paso: decir palabras sin ser juzgado. No sustituye a las personas, pero sí rompe el ciclo de posponer el hablar. Úsala como peldaño intermedio y sube a conversaciones reales en cuanto los roleplays te salgan sin guion."
+        ],
+        [
+          "¿Qué hago si me bloqueo en una conversación real?",
+          "Respira largo, usa una frase de rescate aprendida y baja la meta de la frase: no busques la idea perfecta, busca una corta y verdadera. Nadie recuerda tu pausa; tú recuerdas haber continuado. Esa es la victoria que reentrena el miedo."
+        ]
+      ],
+      "qualityStatus": "reviewed",
+      "qualityIssues": []
+    },
+    "en": {
+      "state": "published",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa product surface",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editorial methodology",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "APA resources on anxiety",
+          "url": "https://www.apa.org/topics/anxiety"
+        },
+        {
+          "title": "British Council LearnEnglish",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "how to overcome speaking anxiety in a foreign language",
+      "title": "Speaking anxiety: a four-rung ladder that works",
+      "description": "Lower speaking anxiety with graduated exposure, prepared opening lines, and permission to pause; no promises of instant fluency.",
+      "answer": "Speaking anxiety drops with graduated exposure, not willpower: climb a four-rung ladder from reading aloud to short talks with people, prepare opening lines for the first five seconds, and grant yourself the right to pause. An AI partner is the ideal middle rung because mistakes cost nothing.",
+      "examples": [
+        "Prepare three openers: “Quick question”, “I’m not sure of the word, but…”, “Give me a second to think.” Use them in your next conversation and see whether the freeze loosens.",
+        "Run the same café roleplay with the AI three days in a row; on day three, time how long you take to produce the first sentence and compare it with day one."
+      ],
+      "sections": [
+        {
+          "id": "why-it-happens",
+          "title": "Why the tongue freezes",
+          "body": "Speaking another language exposes two fears at once: fear of making mistakes and fear of being judged. The brain treats the conversation as a social threat and reserves resources for escape exactly when you need them for recall. That is why the fix is not more vocabulary but lower stakes: situations where mistakes cost nothing and exposure grows gradually."
+        },
+        {
+          "id": "the-ladder",
+          "title": "The four-rung ladder",
+          "body": "Rung one: read aloud for two minutes a day, no audience. Rung two: talk yourself through a three-line script about your day. Rung three: short roleplays with an AI partner, where mistakes cost nothing and you can repeat. Rung four: real two-sentence exchanges with people: a greeting, a question, a thanks. Climb one rung a week and step back down whenever a day goes wrong."
+        },
+        {
+          "id": "in-the-moment",
+          "title": "What to do in the moment",
+          "body": "Before you speak, exhale slowly once; shallow breathing feeds panic. Let the pause exist: in a real conversation, two seconds of silence feel endless to you and normal to the other person. Keep learned openers to win the first five seconds, plus one rescue line: “let me think for a second.” Nobody weighs your pause as heavily as your own fear does."
+        },
+        {
+          "id": "measure-courage",
+          "title": "Measure courage, not perfection",
+          "body": "The useful metric is how many times you spoke, not how many words failed. Note daily the number of sentences you started in the language, however short. When the number rises two weeks in a row, anxiety is easing even if grammar is unchanged; courage trains through repetitions, and fluency follows behind."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "People with speaking anxiety want a concrete plan to start talking without shame, not a theory of fear or promises of magical fluency.",
+      "practicePrompt": "Today’s ladder: read aloud for two minutes, talk yourself through a three-line script, run one short AI roleplay on a topic you care about, then close with a real two-sentence greeting to a person. Note which rung cost the most.",
+      "takeaways": [
+        "Graduated exposure: each rung a little more uncomfortable than the last.",
+        "Prepare opening lines; the freeze lives in the first five seconds.",
+        "The weekly goal is more speaking attempts, not perfect speaking."
+      ],
+      "faq": [
+        [
+          "Does practicing with an AI really reduce anxiety?",
+          "It reduces first-step anxiety: saying words without being judged. It does not replace people, but it breaks the cycle of postponing speech. Use it as the middle rung and move to real conversations as soon as roleplays run without a script."
+        ],
+        [
+          "What if I freeze in a real conversation?",
+          "Exhale slowly, use a learned rescue line, and shrink the goal of the sentence: not the perfect idea, just a short true one. Nobody remembers your pause; you remember continuing. That is the win that retrains fear."
+        ]
+      ],
+      "qualityStatus": "reviewed",
+      "qualityIssues": []
+    },
+    "pt": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página do produto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editorial da HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Recursos da APA sobre ansiedade",
+          "url": "https://www.apa.org/topics/anxiety"
+        },
+        {
+          "title": "LearnEnglish do British Council",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "como superar a ansiedade de falar outro idioma",
+      "title": "Ansiedade ao falar outro idioma: escada de quatro degraus",
+      "description": "Reduza a ansiedade de falar com exposição graduada, frases de arranque preparadas e direito à pausa; sem promessas de fluidez instantânea.",
+      "answer": "A ansiedade de falar outro idioma cai com exposição graduada, não com força de vontade: suba uma escada de quatro degraus, da leitura em voz alta a conversas breves com pessoas, prepare frases de arranque para os primeiros segundos e conceda-se o direito à pausa. Um parceiro de IA é o degrau intermediário ideal porque errar não custa nada.",
+      "examples": [
+        "Prepare três aberturas: “Tenho uma pergunta rápida”, “Não sei a palavra, mas…”, “Me dá um segundo para pensar”. Use-as na próxima conversa e veja se o travamento afrouxa.",
+        "Faça o mesmo roleplay de café com a IA por três dias seguidos; no terceiro, cronometre quanto tempo leva para soltar a primeira frase e compare com o primeiro."
+      ],
+      "sections": [
+        {
+          "id": "why-it-happens",
+          "title": "Por que a língua trava",
+          "body": "Falar outro idioma expõe dois medos ao mesmo tempo: medo de errar e medo de ser julgado. O cérebro trata a conversa como ameaça social e reserva recursos para fugir justamente quando você precisa deles para lembrar palavras. Por isso a solução não é mais vocabulário, e sim apostas mais baixas: situações em que errar não custa nada e a exposição cresce aos poucos."
+        },
+        {
+          "id": "the-ladder",
+          "title": "A escada de quatro degraus",
+          "body": "Degrau um: leia em voz alta dois minutos por dia, sem plateia. Degrau dois: fale consigo mesmo um roteiro de três frases sobre o seu dia. Degrau três: roleplays curtos com um parceiro de IA, onde errar não custa nada e dá para repetir. Degrau quatro: trocas reais de duas frases com pessoas: um cumprimento, uma pergunta, um agradecimento. Suba um degrau por semana e desça um quando o dia vier torto."
+        },
+        {
+          "id": "in-the-moment",
+          "title": "O que fazer na hora",
+          "body": "Antes de abrir a boca, expire devagar uma vez; a respiração curta alimenta o pânico. Deixe a pausa existir: numa conversa real, dois segundos de silêncio parecem eternos para você e normais para o outro. Tenha aberturas decoradas para vencer os cinco primeiros segundos e uma frase de resgate: “deixa eu pensar um instante”. Ninguém pesa a sua pausa tanto quanto o seu próprio medo."
+        },
+        {
+          "id": "measure-courage",
+          "title": "Meça coragem, não perfeição",
+          "body": "A métrica útil é quantas vezes você falou, não quantas palavras falharam. Anote todo dia quantas frases você começou no idioma, por mais curtas. Quando o número subir duas semanas seguidas, a ansiedade está cedendo mesmo com a gramática igual; a coragem treina por repetições, e a fluência vem atrás."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Quem sofre de ansiedade ao falar quer um plano concreto para começar a falar sem vergonha, não uma teoria do medo nem promessas de fluidez mágica.",
+      "practicePrompt": "Escada de hoje: leia em voz alta por dois minutos, fale sozinho um roteiro de três frases, faça um roleplay curto com IA sobre um assunto seu e feche com um cumprimento real de duas frases para uma pessoa. Anote qual degrau custou mais.",
+      "takeaways": [
+        "Exposição graduada: cada degrau um pouco mais desconfortável que o anterior.",
+        "Prepare frases de arranque; o travamento mora nos primeiros cinco segundos.",
+        "A meta semanal é falar mais vezes, não falar perfeito."
+      ],
+      "faq": [
+        [
+          "Praticar com uma IA reduz mesmo a ansiedade?",
+          "Reduz a ansiedade do primeiro passo: dizer palavras sem ser julgado. Não substitui pessoas, mas quebra o ciclo de adiar a fala. Use-a como degrau do meio e suba para conversas reais assim que os roleplays saírem sem roteiro."
+        ],
+        [
+          "E se eu travar numa conversa real?",
+          "Expire devagar, use uma frase de resgate decorada e reduza a meta da frase: não a ideia perfeita, apenas uma curta e verdadeira. Ninguém lembra a sua pausa; você lembra de ter continuado. Essa é a vitória que reeduca o medo."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "fr": {
+      "state": "published",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Page du produit HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Méthodologie éditoriale de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Ressources de l’APA sur l’anxiété",
+          "url": "https://www.apa.org/topics/anxiety"
+        },
+        {
+          "title": "LearnEnglish du British Council",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "comment vaincre l’anxiété de parler une langue étrangère",
+      "title": "Anxiété à l’oral : une échelle à quatre barreaux",
+      "description": "Réduisez l’anxiété de parler avec une exposition graduée, des phrases d’ouverture préparées et le droit à la pause ; sans promesse de fluidité instantanée.",
+      "answer": "L’anxiété de parler une langue étrangère baisse avec une exposition graduée, pas avec la volonté : gravissez une échelle à quatre barreaux, de la lecture à voix haute aux brefs échanges avec des gens, préparez des phrases d’ouverture pour les cinq premières secondes et accordez-vous le droit de marquer une pause. Un partenaire IA est le barreau intermédiaire idéal, car l’erreur n’y coûte rien.",
+      "examples": [
+        "Préparez trois amorces : « Petite question », « Je ne suis pas sûr du mot, mais… », « Laissez-moi une seconde pour penser ». Employez-les dans votre prochaine conversation et observez si le blocage se desserre.",
+        "Rejouez le même rôle de café avec l’IA trois jours de suite ; le troisième jour, chronométrez le temps nécessaire à la première phrase et comparez avec le premier jour."
+      ],
+      "sections": [
+        {
+          "id": "why-it-happens",
+          "title": "Pourquoi la langue se bloque",
+          "body": "Parler une autre langue expose deux peurs à la fois : celle de se tromper et celle d’être jugé. Le cerveau traite la conversation comme une menace sociale et réserve des ressources à la fuite juste au moment où vous en avez besoin pour vous souvenir. Voilà pourquoi la solution n’est pas plus de vocabulaire, mais des enjeux plus bas : des situations où l’erreur ne coûte rien et où l’exposition monte doucement."
+        },
+        {
+          "id": "the-ladder",
+          "title": "L’échelle à quatre barreaux",
+          "body": "Barreau un : lisez à voix haute deux minutes par jour, sans public. Barreau deux : parlez-vous avec un script de trois phrases sur votre journée. Barreau trois : de courts jeux de rôle avec un partenaire IA, où l’erreur ne coûte rien et où l’on peut répéter. Barreau quatre : de vrais échanges de deux phrases avec des gens : un salut, une question, un merci. Montez d’un barreau par semaine et redescendez quand la journée tourne mal."
+        },
+        {
+          "id": "in-the-moment",
+          "title": "Que faire sur le moment",
+          "body": "Avant de parler, soufflez lentement une fois ; la respiration courte nourrit la panique. Laissez exister la pause : dans une vraie conversation, deux secondes de silence vous paraissent infinies et paraissent normales à l’autre. Gardez des amorces apprises pour gagner les cinq premières secondes, plus une phrase de secours : « laissez-moi réfléchir une seconde ». Personne ne pèse votre pause autant que votre propre peur."
+        },
+        {
+          "id": "measure-courage",
+          "title": "Mesurez le courage, pas la perfection",
+          "body": "La métrique utile, c’est le nombre de fois où vous avez parlé, pas le nombre de mots ratés. Notez chaque jour combien de phrases vous avez commencées dans la langue, même courtes. Quand le chiffre monte deux semaines de suite, l’anxiété recule même si la grammaire ne bouge pas ; le courage s’entraîne par répétitions, et la fluidité suit."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Qui souffre d’anxiété à l’oral veut un plan concret pour commencer à parler sans honte, pas une théorie de la peur ni des promesses de fluidité magique.",
+      "practicePrompt": "Échelle du jour : lisez à voix haute deux minutes, parlez-vous avec un script de trois phrases, faites un jeu de rôle court avec l’IA sur un sujet qui vous tient à cœur, puis terminez par un vrai salut de deux phrases à une personne. Notez quel barreau a coûté le plus.",
+      "takeaways": [
+        "Exposition graduée : chaque barreau un peu plus inconfortable que le précédent.",
+        "Préparez vos phrases d’ouverture ; le blocage vit dans les cinq premières secondes.",
+        "L’objectif hebdomadaire est de parler plus souvent, pas de parler parfaitement."
+      ],
+      "faq": [
+        [
+          "S’entraîner avec une IA réduit-il vraiment l’anxiété ?",
+          "Il réduit l’anxiété du premier pas : dire des mots sans être jugé. Cela ne remplace pas les gens, mais cela casse le cycle du report de la parole. Utilisez-le comme barreau intermédiaire et passez aux vraies conversations dès que les jeux de rôle se déroulent sans script."
+        ],
+        [
+          "Que faire si je me bloque dans une vraie conversation ?",
+          "Soufflez lentement, utilisez une phrase de secours apprise et réduisez l’objectif de la phrase : pas l’idée parfaite, juste une courte et vraie. Personne ne se souvient de votre pause ; vous, vous vous souvenez d’avoir continué. C’est cette victoire qui rééduque la peur."
+        ]
+      ],
+      "qualityStatus": "reviewed",
+      "qualityIssues": []
+    },
+    "it": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Pagina del prodotto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editoriale di HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Risorse dell’APA sull’ansia",
+          "url": "https://www.apa.org/topics/anxiety"
+        },
+        {
+          "title": "LearnEnglish del British Council",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "come superare l’ansia di parlare una lingua straniera",
+      "title": "Ansia nel parlare: una scala a quattro gradini",
+      "description": "Abbassa l’ansia di parlare con esposizione graduale, frasi di apertura preparate e il diritto alla pausa; senza promesse di fluidità immediata.",
+      "answer": "L’ansia nel parlare un’altra lingua cala con esposizione graduale, non con la volontà: sali una scala a quattro gradini, dalla lettura ad alta voce ai brevi scambi con le persone, prepara frasi di apertura per i primi cinque secondi e concediti il diritto alla pausa. Un partner IA è il gradino intermedio ideale, perché sbagliare non costa nulla.",
+      "examples": [
+        "Prepara tre incipit: “Una domanda veloce”, “Non sono sicuro della parola, ma…”, “Dammi un secondo per pensare”. Usali nella prossima conversazione e vedi se il blocco si scioglie.",
+        "Rifai lo stesso gioco di ruolo del caffè con l’IA per tre giorni di fila; il terzo giorno, cronometra quanto tempo passi prima della prima frase e confrontalo col primo."
+      ],
+      "sections": [
+        {
+          "id": "why-it-happens",
+          "title": "Perché la lingua si blocca",
+          "body": "Parlare un’altra lingua espone due paure insieme: quella di sbagliare e quella di essere giudicati. Il cervello tratta la conversazione come minaccia sociale e riserva risorse alla fuga proprio quando ti servono per ricordare. Ecco perché la soluzione non è più vocabolario ma posta più bassa: situazioni dove sbagliare non costa nulla e l’esposizione cresce per gradi."
+        },
+        {
+          "id": "the-ladder",
+          "title": "La scala a quattro gradini",
+          "body": "Gradino uno: leggi ad alta voce due minuti al giorno, senza pubblico. Gradino due: parlami da solo con uno script di tre frasi sulla tua giornata. Gradino tre: brevi giochi di ruolo con un partner IA, dove sbagliare non costa nulla e puoi ripetere. Gradino quattro: scambi reali di due frasi con le persone: un saluto, una domanda, un ringraziamento. Sali un gradino a settimana e scendi quando la giornata va storta."
+        },
+        {
+          "id": "in-the-moment",
+          "title": "Cosa fare nel momento",
+          "body": "Prima di aprire la bocca, espira lentamente una volta; il respiro corto nutre il panico. Lascia esistere la pausa: in una conversazione vera, due secondi di silenzio ti sembrano infiniti e all’altro sembrano normali. Tieni a mente incipit imparati per vincere i primi cinque secondi e una frase di salvataggio: “dammi un secondo per pensare”. Nessuno pesa la tua pausa quanto il tuo stesso timore."
+        },
+        {
+          "id": "measure-courage",
+          "title": "Misura il coraggio, non la perfezione",
+          "body": "La metrica utile è quante volte hai parlato, non quante parole hai sbagliato. Annota ogni giorno quante frasi hai iniziato nella lingua, per quanto brevi. Quando il numero cresce due settimane di fila, l’ansia sta cedendo anche se la grammatica non cambia; il coraggio si allena con le ripetizioni, e la fluidità arriva dietro."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Chi soffre di ansia nel parlare vuole un piano concreto per iniziare a parlare senza vergogna, non una teoria della paura né promesse di fluidità magica.",
+      "practicePrompt": "Scala di oggi: leggi ad alta voce per due minuti, parlami da solo con uno script di tre frasi, fai un breve gioco di ruolo con l’IA su un tema tuo e chiudi con un saluto reale di due frasi a una persona. Annota quale gradino è costato di più.",
+      "takeaways": [
+        "Esposizione graduale: ogni gradino un po’ più scomodo del precedente.",
+        "Prepara le frasi di apertura; il blocco vive nei primi cinque secondi.",
+        "L’obiettivo settimanale è parlare più volte, non parlare perfetto."
+      ],
+      "faq": [
+        [
+          "Allenarsi con un’IA riduce davvero l’ansia?",
+          "Riduce l’ansia del primo passo: dire parole senza essere giudicati. Non sostituisce le persone, ma rompe il ciclo del rimandare il parlare. Usala come gradino intermedio e passa alle conversazioni reali appena i giochi di ruolo girano senza script."
+        ],
+        [
+          "Cosa faccio se mi blocco in una conversazione vera?",
+          "Espira lentamente, usa una frase di salvataggio imparata e rimpicciolisci l’obiettivo della frase: non l’idea perfetta, una corta e vera. Nessuno ricorda la tua pausa; tu ricordi di essere andato avanti. Quella è la vittoria che rieduca la paura."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "de": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-Produktseite",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redaktionsmethodik von HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "APA-Ressourcen zu Angst",
+          "url": "https://www.apa.org/topics/anxiety"
+        },
+        {
+          "title": "LearnEnglish des British Council",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "wie man sprechangst in einer fremdsprache überwindet",
+      "title": "Sprechangst: eine Leiter mit vier Sprossen",
+      "description": "Senke Sprechangst mit gestufter Konfrontation, vorbereiteten Einstiegssätzen und dem Recht auf Pause; ohne Versprechen sofortiger Flüssigkeit.",
+      "answer": "Sprechangst in einer Fremdsprache sinkt durch gestufte Konfrontation, nicht durch Willenskraft: steige eine Leiter mit vier Sprossen hinauf, vom lauten Lesen bis zu kurzen Gesprächen mit Menschen, bereite Einstiegssätze für die ersten fünf Sekunden vor und erlaube dir die Pause. Ein KI-Partner ist die ideale mittlere Sprosse, weil Fehler nichts kosten.",
+      "examples": [
+        "Bereite drei Einstiege vor: „Kurze Frage“, „Ich kenne das Wort nicht sicher, aber…“, „Gib mir eine Sekunde zum Nachdenken“. Nutze sie im nächsten Gespräch und beobachte, ob das Einfrieren nachlässt.",
+        "Spiele dasselbe Café-Rollenspiel mit der KI drei Tage hintereinander; messe am dritten Tag, wie lange der erste Satz braucht, und vergleiche mit Tag eins."
+      ],
+      "sections": [
+        {
+          "id": "why-it-happens",
+          "title": "Warum die Zunge blockiert",
+          "body": "Fremdsprachiges Sprechen setzt zwei Ängste zugleich aus: die Angst vor Fehlern und die Angst vor Bewertung. Das Gehirn behandelt das Gespräch als soziale Bedrohung und reserviert Ressourcen für die Flucht genau dann, wenn du sie zum Erinnern brauchst. Deshalb ist die Lösung nicht mehr Wortschatz, sondern niedrigere Einsätze: Situationen, in denen Fehler nichts kosten und Konfrontation langsam wächst."
+        },
+        {
+          "id": "the-ladder",
+          "title": "Die Leiter mit vier Sprossen",
+          "body": "Sprosse eins: lies zwei Minuten täglich laut, ohne Publikum. Sprosse zwei: sprich ein Drei-Sätze-Skript über deinen Tag mit dir selbst. Sprosse drei: kurze Rollenspiele mit einem KI-Partner, in denen Fehler nichts kosten und Wiederholen möglich ist. Sprosse vier: echte Zwei-Sätze-Austausche mit Menschen: ein Gruß, eine Frage, ein Dank. Steige eine Sprosse pro Woche und steige herab, wenn ein Tag kippt."
+        },
+        {
+          "id": "in-the-moment",
+          "title": "Was im Moment zu tun ist",
+          "body": "Bevor du sprichst, atme einmal langsam aus; flache Atmung füttert die Panik. Lass die Pause existieren: im echten Gespräch wirken zwei Sekunden Stille für dich endlos und für die andere Person normal. Halte gelernte Einstiegssätze bereit, um die ersten fünf Sekunden zu gewinnen, plus einen Rettungssatz: „lass mich kurz nachdenken“. Niemand wiegt deine Pause so schwer wie deine eigene Angst."
+        },
+        {
+          "id": "measure-courage",
+          "title": "Miss Mut, nicht Perfektion",
+          "body": "Die nützliche Kennzahl ist, wie oft du gesprochen hast, nicht wie viele Wörter scheiterten. Notiere täglich, wie viele Sätze du in der Sprache begonnen hast, so kurz auch. Steigt die Zahl zwei Wochen in Folge, weicht die Angst, selbst wenn die Grammatik gleich bleibt; Mut trainiert sich durch Wiederholungen, und Flüssigkeit folgt."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Wer unter Sprechangst leidet, will einen konkreten Plan, ohne Scham anzufangen zu sprechen, keine Theorie der Angst und keine Versprechen magischer Flüssigkeit.",
+      "practicePrompt": "Leiter von heute: lies zwei Minuten laut, sprich ein Drei-Sätze-Skript mit dir selbst, spiele ein kurzes Rollenspiel mit der KI zu einem Thema, das dir liegt, und schließe mit einem echten Zwei-Sätze-Gruß an eine Person. Notiere, welche Sprosse am teuersten war.",
+      "takeaways": [
+        "Gestufte Konfrontation: jede Sprosse ein wenig unangenehmer als die vorige.",
+        "Bereite Einstiegssätze vor; das Einfrieren wohnt in den ersten fünf Sekunden.",
+        "Das Wochenziel sind mehr Sprechversuche, nicht perfektes Sprechen."
+      ],
+      "faq": [
+        [
+          "Reduziert Üben mit einer KI wirklich Angst?",
+          "Es reduziert die Angst des ersten Schritts: Wörter sagen, ohne bewertet zu werden. Es ersetzt keine Menschen, bricht aber den Kreis des Aufschiebens. Nutze sie als mittlere Sprosse und gehe zu echten Gesprächen über, sobald die Rollenspiele ohne Skript laufen."
+        ],
+        [
+          "Was tun, wenn ich im echten Gespräch blockiere?",
+          "Atme langsam aus, nutze einen gelernten Rettungssatz und verkleinere das Satzziel: nicht die perfekte Idee, sondern eine kurze, wahre. Niemand erinnert sich an deine Pause; du erinnerst dich ans Weiterreden. Genau dieser Sieg trainiert die Angst ab."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "ja": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 製品ページ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa の編集方針",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "APA の不安に関する資料",
+          "url": "https://www.apa.org/topics/anxiety"
+        },
+        {
+          "title": "ブリティッシュ・カウンシルの LearnEnglish",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "外国語を話すときの不安の乗り越え方",
+      "title": "話す不安：4段の階段で慣らす",
+      "description": "段階的な慣れ、用意した切り出し文、沈黙の許可で話す不安を下げる方法。即効の流暢さの約束はしません。",
+      "answer": "外国語を話す不安は、意志の力ではなく段階的な慣れで下がります。音読から人との短いやりとりまで4段の階段を上り、最初の5秒のための切り出し文を用意し、そして「間」を持つ権利を自分に与えます。AI との会話は、間違いの代償がない中間の段として最適です。",
+      "examples": [
+        "切り出し文を3つ用意します：「すぐ質問です」「その単語が確信できなくて…」「少し考えさせて」。次の会話で使い、固まりが緩むか確かめます。",
+        "カフェのロールプレイを AI と3日続けます。3日目に最初の一文が出るまでの秒数を測り、1日目と比べます。"
+      ],
+      "sections": [
+        {
+          "id": "why-it-happens",
+          "title": "なぜ言葉が出なくなるのか",
+          "body": "外国語を話す場面には、間違える恐怖と評価される恐怖が同時に現れます。脳は会話を社会的な脅威として扱い、言葉を思い出すのに必要なときに限って、逃走のための資源を確保してしまいます。だから解決策は語彙の追加ではなく、賭け金を下げること。間違いに代償がなく、慣れが少しずつ進む場面をつくります。"
+        },
+        {
+          "id": "the-ladder",
+          "title": "4段の階段",
+          "body": "段1：毎日2分、誰もいないところで音読。段2：その日のことを3文の台本で独り言にします。段3：AI との短いロールプレイ。間違いに代償がなく、繰り返せます。段4：人との2文の実際のやりとり。あいさつ、質問、お礼。週に1段ずつ上り、うまくいかない日は一段戻ります。"
+        },
+        {
+          "id": "in-the-moment",
+          "title": "その場でできること",
+          "body": "話す前に一度、ゆっくり吐息。浅い呼吸は慌てを増やします。間を恐れないでください。実際の会話で2秒の沈黙は、自分には永遠に、相手には普通に聞こえます。最初の5秒を勝ち取る切り出し文と、「少し考えさせて」の一言を用意します。あなたの間をそんなに重く見るのは、あなた自身の恐怖だけです。"
+        },
+        {
+          "id": "measure-courage",
+          "title": "完璧ではなく勇気を測る",
+          "body": "役に立つ指標は、どのくらい言葉に失敗したかではなく、何回話しかけたか。毎日、その言語で切り出した文の数を記録します。2週連続で数字が増えれば、文法が変わらなくても不安は引いています。勇気は繰り返しで鍛えられ、流暢さはその後からついてきます。"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "話す不安を抱える人は、恐怖の理論でも魔法の流暢さの約束でもなく、恥ずかしさなしに話し始めるための具体的な手順を求めています。",
+      "practicePrompt": "今日の階段：2分音読、3文の台本を独り言として話す、好きな話題で AI と短いロールプレイ、最後に人に2文のあいさつ。どの段が一番重かったか記録します。",
+      "takeaways": [
+        "段階的な慣れ：各段は前より少しだけ居心地が悪い。",
+        "切り出し文を用意する。固まるのは最初の5秒。",
+        "週の目標は完璧な発話ではなく、発話の回数。"
+      ],
+      "faq": [
+        [
+          "AI との練習で不安は本当に減りますか。",
+          "最初の一歩の不安、つまり評価されずに言葉を発する不安は減ります。人間の代わりにはなりませんが、話すのを先送りする循環を断ちます。中間の段として使い、ロールプレイが台本なしで回るようになったら実際の会話へ進みます。"
+        ],
+        [
+          "実際の会話で固まってしまったら。",
+          "ゆっくり吐息、覚えた救出文、そして文の目標を縮めます。完璧な考えではなく、短くて真実な一言でいい。あなたの間を覚えている人はいません。続けたことを覚えているのは自分だけ。その勝利が恐怖を再教育します。"
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "zh": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 产品页面",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 编辑方法",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "APA 关于焦虑的资源",
+          "url": "https://www.apa.org/topics/anxiety"
+        },
+        {
+          "title": "British Council 的 LearnEnglish",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "如何克服说外语的紧张",
+      "title": "说外语的紧张：四级阶梯练习法",
+      "description": "用循序渐进的暴露、准备好的开场句和允许停顿来降低开口的紧张；不承诺立刻流利。",
+      "answer": "说外语的紧张靠循序渐进的暴露来降低，而不是靠意志力：爬四级阶梯，从大声朗读到与真人简短交谈；为最初的五秒准备开场句；并允许自己停顿。AI 伙伴是理想的中段阶梯，因为说错没有任何代价。",
+      "examples": [
+        "准备三个开场句：“问个小事”“那个词我不太确定，不过……”“让我想一秒”。在下一次对话里用上，看看卡壳是否松动。",
+        "连续三天和 AI 玩同一个咖啡店角色扮演；第三天计时说出第一句话花了多久，和第一天对比。"
+      ],
+      "sections": [
+        {
+          "id": "why-it-happens",
+          "title": "舌头为什么会卡住",
+          "body": "说外语同时暴露两种恐惧：怕出错和怕被评判。大脑把对话当成社交威胁，偏偏在你需要记词的时候把资源留给逃跑。所以解决办法不是更多词汇，而是把赌注放低：找那些说错没有代价、暴露程度慢慢加码的场景。"
+        },
+        {
+          "id": "the-ladder",
+          "title": "四级阶梯",
+          "body": "第一级：每天朗读两分钟，没有听众。第二级：用三句话的脚本讲讲自己的一天。第三级：和 AI 伙伴短角色扮演，说错零成本，可以重来。第四级：和真人做两句的真实交流：一句问候、一个问题、一声感谢。每周升一级，哪天不顺就退回上一级。"
+        },
+        {
+          "id": "in-the-moment",
+          "title": "当场怎么办",
+          "body": "开口前先缓缓吐一口气；浅呼吸喂养恐慌。允许停顿存在：真实对话里，两秒沉默对你像永恒，对对方却很正常。备好背熟的开场句赢下最初五秒，再加一句救援语：“让我想一下”。没有人像你自己的恐惧那样掂量你的停顿。"
+        },
+        {
+          "id": "measure-courage",
+          "title": "量勇气，不量完美",
+          "body": "有用的指标是开口的次数，不是错词的数量。每天记下你用目标语言开了多少个头，多短都算。当数字连续两周上升，即使语法没变，紧张也在退；勇气靠重复练出来，流利随后就到。"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "有开口紧张的人想要一份能不羞愧地开始说话的具体计划，而不是恐惧的理论或魔法流利的承诺。",
+      "practicePrompt": "今天的阶梯：朗读两分钟，用三句话的脚本自言自语，就一个你在乎的话题和 AI 短暂角色扮演一次，最后向真人说两句真实的问候。记下哪一级最难。",
+      "takeaways": [
+        "循序渐进：每一级都比上一级稍微不舒服一点。",
+        "准备开场句；卡壳住在最初的五秒里。",
+        "每周的目标是多开口几次，不是开口完美。"
+      ],
+      "faq": [
+        [
+          "和 AI 练习真的能减少紧张吗？",
+          "它能减少第一步的紧张：不被评判地说出单词。它不能代替真人，但能打破拖延开口的循环。把它当中段阶梯用，角色扮演能脱稿跑起来之后，就去真实对话。"
+        ],
+        [
+          "在真实对话里卡住了怎么办？",
+          "缓缓吐气，用背好的救援句，把这句话的目标缩小：不要完美的想法，只要一句短而真。没有人记得你的停顿；你记得的是自己继续说了下去。这才是能重新训练恐惧的胜利。"
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "ko": {
+      "state": "published",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 제품 페이지",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 편집 방법론",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "APA 불안 관련 자료",
+          "url": "https://www.apa.org/topics/anxiety"
+        },
+        {
+          "title": "영국문화원 LearnEnglish",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "외국어 말하기 불안 극복 방법",
+      "title": "말하기 불안: 네 단계 사다리",
+      "description": "단계적 노출, 준비된 시작 문장, 멈춤의 권한으로 말하기 불안을 낮춥니다. 즉각 유창함의 약속은 하지 않습니다.",
+      "answer": "외국어 말하기 불안은 의지력이 아니라 단계적 노출로 낮아집니다. 낭독부터 사람과의 짧은 대화까지 네 단계 사다리를 오르고, 처음 5초를 위한 시작 문장을 준비하며, 멈출 권리를 스스로에게 허락하세요. AI 파트너는 실수에 비용이 없어 중간 단계로 가장 적합합니다.",
+      "examples": [
+        "시작 문장 세 개를 준비합니다: “간단히 질문 하나요”, “그 단어가 확실치 않은데…”, “생각할 시간을 조금 주세요”. 다음 대화에서 써 보고 얼음이 풀리는지 확인합니다.",
+        "같은 카페 롤플레이를 AI와 사흘 연속 합니다. 셋째 날 첫 문장이 나오기까지 걸린 시간을 재고 첫날과 비교합니다."
+      ],
+      "sections": [
+        {
+          "id": "why-it-happens",
+          "title": "혀가 왜 굳는가",
+          "body": "외국어 말하기는 두 가지 공포를 동시에 드러냅니다. 틀릴 공포와 평가받을 공포. 뇌는 대화를 사회적 위협으로 취급해, 단어를 떠올려야 하는 바로 그 순간에 도주용 자원을 비춥니다. 그래서 해법은 어휘 추가가 아니라 판을 낮추는 것. 실수에 비용이 없고 노출이 조금씩 늘어나는 상황을 만드는 것입니다."
+        },
+        {
+          "id": "the-ladder",
+          "title": "네 단계 사다리",
+          "body": "1단계: 매일 2분 낭독, 청중 없이. 2단계: 하루를 세 문장 대본으로 혼잣말합니다. 3단계: AI 파트너와 짧은 롤플레이. 실수에 비용이 없고 반복할 수 있습니다. 4단계: 사람과 두 문장짜리 실제 교환. 인사, 질문, 감사 한 마디. 주당 한 단계씩 오르고, 꼬인 날에는 한 단계 내려옵니다."
+        },
+        {
+          "id": "in-the-moment",
+          "title": "그 순간에 할 일",
+          "body": "말하기 전에 한 번 천천히 내쉽니다. 얕은 호흡은 공황을 키웁니다. 멈춤을 허락하세요. 실제 대화에서 2초의 침묵은 당신에게 영원처럼, 상대에게는 보통처럼 느껴집니다. 처음 5초를 따내려는 시작 문장과 구조 문장 “생각할 시간을 조금 주세요”를 준비하세요. 당신의 멈춤을 그렇게 무겁게 달는 것은 당신 자신의 공포뿐입니다."
+        },
+        {
+          "id": "measure-courage",
+          "title": "완벽이 아니라 용기를 측정",
+          "body": "유용한 지표는 실패한 단어 수가 아니라 말을 꺼낸 횟수입니다. 매일 대상 언어로 시작한 문장 수를 기록하세요. 아무리 짧아도 됩니다. 두 주 연속 숫자가 오르면 문법이 그대로여도 불안은 물러나는 중입니다. 용기는 반복으로 훈련되고, 유창함은 그 뒤를 따릅니다."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "말하기 불안을 겪는 사람은 공포의 이론도 마법의 유창함 약속도 아니라, 부끄러움 없이 말을 시작하는 구체적 절차를 찾습니다.",
+      "practicePrompt": "오늘의 사다리: 2분 낭독, 세 문장 대본 혼잣말, 관심 주제로 AI와 짧은 롤플레이, 마지막으로 사람에게 두 문장 실제 인사. 어느 단계가 가장 무거웠는지 기록합니다.",
+      "takeaways": [
+        "단계적 노출: 각 단계는 이전보다 조금 더 불편합니다.",
+        "시작 문장을 준비하세요. 얼어붙는 건 처음 5초입니다.",
+        "주간 목표는 완벽한 말이 아니라 더 많은 발화 시도입니다."
+      ],
+      "faq": [
+        [
+          "AI와 연습하면 불안이 정말 줄어드나요?",
+          "첫 걸음의 불안, 즉 평가받지 않고 말을 꺼내는 불안을 줄입니다. 사람을 대체하지는 않지만 말하기를 미루는 순환을 끊습니다. 중간 단계로 쓰고, 롤플레이가 대본 없이 굴러가면 실제 대화로 넘어가세요."
+        ],
+        [
+          "실제 대화에서 얼어붙으면 어떻게 하죠?",
+          "천천히 내쉬고, 외운 구조 문장을 쓰고, 문장의 목표를 줄이세요. 완벽한 생각이 아니라 짧고 진실한 한마디면 됩니다. 당신의 멈춤을 기억하는 사람은 없습니다. 계속 말했다는 사실을 기억하는 것은 당신 자신. 그 승리가 공포를 재교육합니다."
+        ]
+      ],
+      "qualityStatus": "reviewed",
+      "qualityIssues": []
+    },
+    "ar": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "صفحة منتج HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "المنهجية التحريرية لـ HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "موارد الجمعية الأمريكية لعلم النفس حول القلق",
+          "url": "https://www.apa.org/topics/anxiety"
+        },
+        {
+          "title": "LearnEnglish من المجلس الثقافي البريطاني",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "كيف تتغلب على قلق التحدث بلغة أخرى",
+      "title": "قلق التحدث: سلّم من أربع درجات",
+      "description": "اخفض قلق التحدث بتعرض متدرّج، وجُمل بداية محفوظة، والحق في التوقف؛ دون وعود بطلاقة فورية.",
+      "answer": "ينخفض قلق التحدث بلغة أخرى بالتعرض المتدرّج لا بقوة الإرادة: اصعد سلّمًا من أربع درجات من القراءة بصوت عالٍ إلى محادثات قصيرة مع الناس، وجهّز جمل بداية لأول خمس ثوان، وامنح نفسك حق التوقف. شريك الذكاء الاصطناعي هو الدرجة الوسطى المثالية لأن الخطأ فيها بلا ثمن.",
+      "examples": [
+        "جهّز ثلاث جمل افتتاح: «سؤال سريع»، «لست واثقًا من الكلمة، لكن…»، «دعني أفكر لحظة». استعملها في محادثتك القادمة ولاحظ هل يرتخي التجمّد.",
+        "نفّذ نفس موقف المقهى مع الذكاء الاصطناعي ثلاثة أيام متتالية؛ في اليوم الثالث، قِس كم يستغرق إخراج الجملة الأولى وقارنه باليوم الأول."
+      ],
+      "sections": [
+        {
+          "id": "why-it-happens",
+          "title": "لماذا يتجمّد اللسان",
+          "body": "التحدث بلغة أخرى يُظهر خوفين معًا: الخوف من الخطأ والخوف من الحكم. يعامل الدماغ المحادثة كتهديد اجتماعي ويحجز موارد للهرب في اللحظة التي تحتاجها فيها للتذكر. لذلك الحل ليس مزيدًا من المفردات بل رهانًا أدنى: مواقف لا يكلف الخطأ فيها شيئًا ويتزايد فيها التعرض بالتدريج."
+        },
+        {
+          "id": "the-ladder",
+          "title": "سلّم من أربع درجات",
+          "body": "الدرجة الأولى: اقرأ بصوت عالٍ دقيقتين يوميًا بلا جمهور. الثانية: حدّث نفسك بنص من ثلاث جمل عن يومك. الثالثة: تمثيل مواقف قصير مع شريك ذكاء اصطناعي، حيث لا يكلف الخطأ شيئًا ويمكن التكرار. الرابعة: تبادل حقيقي من جملتين مع الناس: تحية، سؤال، شكر. اصعد درجة كل أسبوع وانزل واحدة في اليوم السيئ."
+        },
+        {
+          "id": "in-the-moment",
+          "title": "ماذا تفعل في اللحظة",
+          "body": "قبل أن تتكلم، أخرج النفس ببطء مرة؛ التنفس السطحي يغذّي الهلع. اسمح للتوقف أن يوجد: في محادثة حقيقية تبدو ثوانٍ من الصمت أبديًا لك وعادية للآخر. احتفظ بجمل بداية محفوظة لتكسب أول خمس ثوان، وجملة إنقاذ: «دعني أفكر لحظة». لا أحد يزن توقّفك كما يزنه خوفك أنت."
+        },
+        {
+          "id": "measure-courage",
+          "title": "قِس الشجاعة لا الكمال",
+          "body": "المقياس المفيد هو كم مرة تحدثت، لا كم كلمة أخطأت. سجّل يوميًا عدد الجمل التي بدأتها باللغة، مهما كانت قصيرة. حين يرتفع الرقم أسبوعين متتاليين فالقلق يتراجع وإن بقيت القواعد كما هي؛ الشجاعة تُدرَّب بالتكرار، والطلاقة تأتي خلفها."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "من يعاني قلق التحدث يريد خطة محددة لبدء الكلام دون خجل، لا نظرية في الخوف ولا وعودًا بطلاقة سحرية.",
+      "practicePrompt": "سلّم اليوم: اقرأ بصوت عالٍ دقيقتين، وتحدث إلى نفسك بنص من ثلاث جمل، ونفّذ تمثيل موقف قصيرًا مع الذكاء الاصطناعي في موضوع يهمك، ثم اختم بتحية حقيقية من جملتين لشخص. سجّل أي درجة كلّفت أكثر.",
+      "takeaways": [
+        "تعرض متدرّج: كل درجة أكثر إزعاجًا قليلًا من سابقتها.",
+        "جهّز جمل البداية؛ التجمّد يسكن أول خمس ثوان.",
+        "الهدف الأسبوعي مزيد من محاولات الكلام، لا كلام مثالي."
+      ],
+      "faq": [
+        [
+          "هل يخفض التدرب مع ذكاء اصطناعي القلق فعلًا؟",
+          "يخفض قلق الخطوة الأولى: أن تنطق كلمات دون أن تُحاكَم. لا يعوّض البشر، لكنه يقطع دائرة تأجيل الكلام. استعمله درجة وسيطة وانتقل إلى محادثات حقيقية حالما تسير التمثيلات بلا نص."
+        ],
+        [
+          "ماذا أفعل إن تجمّدت في محادثة حقيقية؟",
+          "أخرج النفس ببطء، واستعمل جملة إنقاذ محفوظة، وصغّر هدف الجملة: لا الفكرة المثالية، بل قصيرة صادقة. لا أحد يذكر توقّفك؛ أنت تتذكر أنك واصلت. تلك هي النصر الذي يعيد تعليم الخوف."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "hi": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa उत्पाद पृष्ठ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa की संपादकीय कार्यप्रणाली",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "APA के चिंता संबंधी संसाधन",
+          "url": "https://www.apa.org/topics/anxiety"
+        },
+        {
+          "title": "ब्रिटिश काउंसिल का LearnEnglish",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "दूसरी भाषा बोलने की घबराहट कैसे दूर करें",
+      "title": "बोलने की घबराहट: चार सीढ़ियों की सीढ़ी",
+      "description": "क्रमबद्ध संपर्क, तैयार शुरुआती वाक्य और ठहरने की अनुमति से बोलने की घबराहट घटाएँ; तुरंत धारावाहिकता का वादा नहीं।",
+      "answer": "दूसरी भाषा बोलने की घबराहट इच्छाशक्ति से नहीं, क्रमबद्ध संपर्क से घटती है: ऊँची आवाज़ में पढ़ने से लेकर लोगों से छोटी बातचीत तक चार सीढ़ियों की सीढ़ी चढ़ें, पहले पाँच सेकंड के लिए शुरुआती वाक्य तैयार रखें, और खुद को ठहरने की अनुमति दें। AI साथी बीच की सीढ़ी के लिए आदर्श है, क्योंकि वहाँ गलती का कोई मूल्य नहीं।",
+      "examples": [
+        "तीन शुरुआतें तैयार करें: “एक छोटा सवाल”, “शब्द पक्का नहीं है, पर…”, “सोचने के लिए एक पल दें”। अगली बातचीत में इन्हें इस्तेमाल करें और देखें अटकाव ढीला पड़ता है या नहीं।",
+        "वही कैफ़े रोलप्ले तीन दिन लगातार AI से करें; तीसरे दिन पहला वाक्य बोलने में लगा समय मापें और पहले दिन से तुलना करें।"
+      ],
+      "sections": [
+        {
+          "id": "why-it-happens",
+          "title": "ज़ुबान क्यों जाम होती है",
+          "body": "दूसरी भाषा बोलना दो डर एक साथ खोलता है: गलती का डर और राय बनने का डर। मस्तिष्क बातचीत को सामाजिक ख़तरा मानकर भागने के संसाधन बचा लेता है, ठीक उस समय जब आपको उन्हें याद करने के लिए चाहिए। इसलिए समाधान अधिक शब्दावली नहीं, कम दाँव है: ऐसे मौके जहाँ गलती का मूल्य शून्य हो और संपर्क धीरे-धीरे बढ़े।"
+        },
+        {
+          "id": "the-ladder",
+          "title": "चार सीढ़ियों की सीढ़ी",
+          "body": "सीढ़ी एक: रोज़ दो मिनट ऊँची आवाज़ में पढ़ें, बिना श्रोता। दो: अपने दिन की तीन वाक्य की पटकथा खुद से बोलें। तीन: AI साथी से छोटे रोलप्ले, जहाँ गलती मुफ़्त है और दोहरा सकते हैं। चार: लोगों से दो वाक्य की असली अदला-बदली: अभिवादन, सवाल, धन्यवाद। हफ़्ते में एक सीढ़ी चढ़ें और उलझे दिन में एक नीचे उतरें।"
+        },
+        {
+          "id": "in-the-moment",
+          "title": "उस क्षण में क्या करें",
+          "body": "बोलने से पहले एक बार धीरे से श्वास छोड़ें; उथली साँस घबराहट को खिलाती है। ठहराव को अस्तित्व दें: असली बातचीत में दो सेकंड का मौन आपको अनंत और दूसरे को सामान्य लगता है। पहले पाँच सेकंड जीतने के लिए रटी हुई शुरुआतें और एक बचाव वाक्य रखें: “मुझे सोचने के लिए एक पल दें”। आपके ठहराव को आपके अपने डर जितना कोई नहीं तोलता।"
+        },
+        {
+          "id": "measure-courage",
+          "title": "परिपूर्णता नहीं, साहस मापें",
+          "body": "उपयोगी मापदंड है आपने कितनी बार बोला, न कि कितने शब्द चूके। रोज़ गिनें कि आपने भाषा में कितने वाक्य शुरू किए, चाहे छोटे ही हों। जब संख्या लगातार दो सप्ताह बढ़े, तो व्याकरण वैसा ही होने पर भी घबराहट पीछे हट रही है; साहस पुनरावृत्ति से तैयार होता है, धारावाहिकता पीछे-पीछे आती है।"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "बोलने की घबराहट वाले लोग डर का सिद्धांत या जादुई धारावाहिकता के वादे नहीं, बिना शर्म बोलना शुरू करने की ठोस योजना चाहते हैं।",
+      "practicePrompt": "आज की सीढ़ी: दो मिनट पढ़ें, तीन वाक्य की पटकथा अपने आप से बोलें, अपनी पसंद के विषय पर AI से छोटा रोलप्ले करें, और अंत में किसी व्यक्ति से दो वाक्य की असली नमस्ते कहें। नोट करें कौन-सी सीढ़ी सबसे भारी थी।",
+      "takeaways": [
+        "क्रमबद्ध संपर्क: हर सीढ़ी पिछली से थोड़ी अधिक असहज।",
+        "शुरुआती वाक्य तैयार रखें; अटकाव पहले पाँच सेकंड में रहता है।",
+        "साप्ताहिक लक्ष्य बोलने की अधिक कोशिशें हैं, आदर्श बोलना नहीं।"
+      ],
+      "faq": [
+        [
+          "AI से अभ्यास से घबराहट सचमुच घटती है?",
+          "पहले कदम की घबराहट — बिना राय बनाए शब्द कहना — घटती है। यह लोगों का विकल्प नहीं, पर बोलना टालने के चक्र को तोड़ती है। इसे बीच की सीढ़ी बनाएँ और जैसे ही रोलप्ले पटकथा के बिना चलने लगें, असली बातचीत पर आएँ।"
+        ],
+        [
+          "असली बातचीत में अटक जाऊँ तो?",
+          "धीरे श्वास छोड़ें, रटा हुआ बचाव वाक्य इस्तेमाल करें और वाक्य का लक्ष्य छोटा करें: आदर्श विचार नहीं, एक छोटा सच्चा वाक्य। आपका ठहराव कोई याद नहीं रखता; आप यह याद रखते हैं कि आप आगे बढ़े। यही जीत डर को दोबारा सिखाती है।"
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "nl": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-productpagina",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redactionele methodologie van HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "APA-bronnen over angst",
+          "url": "https://www.apa.org/topics/anxiety"
+        },
+        {
+          "title": "LearnEnglish van de British Council",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "hoe spreekangst in een vreemde taal te overwinnen",
+      "title": "Spreekangst: een ladder met vier sporten",
+      "description": "Verlaag spreekangst met geleidelijke blootstelling, voorbereide openers en toestemming om te pauzeren; zonder beloftes van directe vloeiendheid.",
+      "answer": "Spreekangst in een vreemde taal daalt door geleidelijke blootstelling, niet door wilskracht: klim een ladder van vier sporten op, van hardop lezen tot korte gesprekken met mensen, bereid openers voor de eerste vijf seconden voor en sta jezelf een pauze toe. Een AI-partner is de ideale middensport omdat fouten niets kosten.",
+      "examples": [
+        "Bereid drie openers voor: “Snelle vraag”, “Ik weet het woord niet zeker, maar…”, “Geef me een seconde om te denken”. Gebruik ze in je volgende gesprek en kijk of het bevriezen loslaat.",
+        "Doe hetzelfde caferollenspel drie dagen achter elkaar; tijd op dag drie hoe lang de eerste zin op zich laat wachten en vergelijk met dag één."
+      ],
+      "sections": [
+        {
+          "id": "why-it-happens",
+          "title": "Waarom de tong bevriest",
+          "body": "Vreemde taal spreken stelt twee angsten tegelijk bloot: angst om fouten te maken en angst om beoordeeld te worden. Het brein behandelt het gesprek als sociale dreiging en reserveert middelen voor vlucht precies wanneer je ze nodig hebt om woorden op te halen. Daarom is de oplossing niet meer woordenschat maar lagere inzet: situaties waarin fouten niets kosten en blootstelling langzaam groeit."
+        },
+        {
+          "id": "the-ladder",
+          "title": "De ladder met vier sporten",
+          "body": "Sport één: lees dagelijks twee minuten hardop, zonder publiek. Sport twee: spreek een script van drie zinnen over je dag tot jezelf. Sport drie: korte rollenspellen met een AI-partner, waar fouten niets kosten en herhalen mag. Sport vier: echte tweezinsuitwisselingen met mensen: een groet, een vraag, een dankjewel. Klim één sport per week en stap terug als een dag vastloopt."
+        },
+        {
+          "id": "in-the-moment",
+          "title": "Wat op dat moment te doen",
+          "body": "Adem vóór je spreekt één keer langzaam uit; oppervlakkige ademhaling voedt paniek. Laat de pauze bestaan: in een echt gesprek voelen twee seconden stilte voor jou eindeloos en voor de ander normaal. Houd aangeleerde openers bij om de eerste vijf seconden te winnen, plus één reddingszin: “geef me even om te denken”. Niemand weegt jouw pauze zo zwaar als je eigen angst."
+        },
+        {
+          "id": "measure-courage",
+          "title": "Meet moed, geen perfectie",
+          "body": "De nuttige maat is hoe vaak je sprak, niet hoeveel woorden faalden. Noteer dagelijks hoeveel zinnen je in de taal begon, hoe kort ook. Stijgt het getal twee weken op rij, dan wijkt de angst ook als grammatica gelijk blijft; moed traint door herhaling en vloeiendheid volgt."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Wie spreekangst heeft wil een concreet plan om zonder schaamte te beginnen praten, geen theorie van angst of beloftes van magische vloeiendheid.",
+      "practicePrompt": "Ladder van vandaag: lees twee minuten hardop, spreek een script van drie zinnen tot jezelf, doe één kort rollenspel met de AI over een onderwerp dat je na aan het hart ligt en sluit af met een echte tweezinsgroet aan iemand. Noteer welke sport het zwaarst woog.",
+      "takeaways": [
+        "Geleidelijke blootstelling: elke sport iets ongemakkelijker dan de vorige.",
+        "Bereid openers voor; het bevriezen woont in de eerste vijf seconden.",
+        "Het weekdoel is méér spreekpogingen, niet perfect spreken."
+      ],
+      "faq": [
+        [
+          "Vermindert oefenen met een AI angst echt?",
+          "Het vermindert de angst van de eerste stap: woorden zeggen zonder beoordeeld te worden. Het vervangt geen mensen, maar doorbreekt de cyclus van uitstellen. Gebruik het als middensport en ga naar echte gesprekken zodra rollenspellen zonder script lopen."
+        ],
+        [
+          "Wat als ik bevries in een echt gesprek?",
+          "Adem langzaam uit, gebruik een aangeleerde reddingszin en verklein het doel van de zin: niet het perfecte idee, maar een korte ware. Niemand herinnert zich jouw pauze; jij herinnert je dat je doorging. Dat is de overwinning die angst heropvoedt."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "pl": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Strona produktu HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia redakcyjna HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Materiały APA o lęku",
+          "url": "https://www.apa.org/topics/anxiety"
+        },
+        {
+          "title": "LearnEnglish od British Council",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "jak pokonać lęk przed mówieniem w obcym języku",
+      "title": "Lęk przed mówieniem: drabina o czterech szczeblach",
+      "description": "Obniż lęk przed mówieniem stopniowaną ekspozycją, przygotowanymi zdaniami otwierającymi i prawem do pauzy; bez obietnic natychmiastowej płynności.",
+      "answer": "Lęk przed mówieniem w obcym języku spada dzięki stopniowanej ekspozycji, nie sile woli: wspinaj się po drabinie o czterech szczeblach, od czytania na głos po krótkie rozmowy z ludźmi, przygotuj zdania otwierające na pierwsze pięć sekund i przyznaj sobie prawo do pauzy. Partner AI to idealny środkowy szczebel, bo błąd nic nie kosztuje.",
+      "examples": [
+        "Przygotuj trzy otwarcia: „Szybkie pytanie”, „Nie jestem pewien słowa, ale…”, „Daj mi sekundę na myślenie”. Użyj ich w następnej rozmowie i zobacz, czy zacięcie puszcza.",
+        "Graj tę samą scenkę w kawiarni z AI trzy dni z rzędu; trzeciego dnia zmierz, ile trwa wydanie pierwszego zdania, i porównaj z dniem pierwszym."
+      ],
+      "sections": [
+        {
+          "id": "why-it-happens",
+          "title": "Dlaczego język się zacina",
+          "body": "Mówienie w obcym języku odsłania dwa lęki naraz: lęk przed błędem i lęk przed oceną. Mózg traktuje rozmowę jako zagrożenie społeczne i rezerwuje zasoby na ucieczkę dokładnie wtedy, gdy potrzebujesz ich do przypominania. Dlatego rozwiązaniem nie jest więcej słownictwa, lecz niższa stawka: sytuacje, w których błąd nic nie kosztuje, a ekspozycja rośnie po trochu."
+        },
+        {
+          "id": "the-ladder",
+          "title": "Drabina o czterech szczeblach",
+          "body": "Szczebel pierwszy: czytaj na głos dwie minuty dziennie, bez widowni. Drugi: powiedz sobie trzyzdaniowy skrypt o swoim dniu. Trzeci: krótkie scenki z partnerem AI, gdzie błąd nic nie kosztuje i można powtarzać. Czwarty: prawdziwe dwuzdaniowe wymiany z ludźmi: powitanie, pytanie, podziękowanie. Wchodź o szczebel tygodniowo i schodź, gdy dzień się posypie."
+        },
+        {
+          "id": "in-the-moment",
+          "title": "Co robić w danym momencie",
+          "body": "Zanim zaczniesz mówić, raz wypuść powietrze powoli; płytki oddech karmi panikę. Pozwól pauzie istnieć: w prawdziwej rozmowie dwie sekundy ciszy wydają Ci się wieczne, a rozmówcy normalne. Miej wyuczone otwarcia, by wygrać pierwsze pięć sekund, i jedno zdanie ratunkowe: „daj mi chwilę na myślenie”. Nikt nie waży Twojej pauzy tak mocno jak Twój własny lęk."
+        },
+        {
+          "id": "measure-courage",
+          "title": "Mierz odwagę, nie perfekcję",
+          "body": "Użyteczna miara to ile razy przemówiłeś, nie ile słów zawiodło. Notuj codziennie, ile zdań zaczęłeś w języku, choćby krótkich. Gdy liczba rośnie dwa tygodnie z rzędu, lęk ustępuje, nawet jeśli gramatyka stoi; odwaga trenuje się powtórzeniami, a płynność nadchodzi za nią."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Kto zmaga się z lękiem przed mówieniem, chce konkretnego planu na rozpoczęcie mówienia bez wstydu, nie teorii strachu ani obietnic magicznej płynności.",
+      "practicePrompt": "Drabina na dziś: czytaj na głos dwie minuty, powiedz sobie trzyczęściowy skrypt, zagraj krótką scenkę z AI na temat, który Cię obchodzi, i zamknij prawdziwym dwuzdaniowym powitaniem do człowieka. Zanotuj, który szczebel kosztował najwięcej.",
+      "takeaways": [
+        "Stopniowana ekspozycja: każdy szczebel odrobinę mniej komfortowy niż poprzedni.",
+        "Przygotuj zdania otwierające; zacięcie mieszka w pierwszych pięciu sekundach.",
+        "Cotygodniowy cel to więcej prób mówienia, nie idealne mówienie."
+      ],
+      "faq": [
+        [
+          "Czy ćwiczenia z AI naprawdę zmniejszają lęk?",
+          "Zmniejszają lęk pierwszego kroku: wypowiadania słów bez oceniania. Nie zastępują ludzi, ale przerywają cykl odkładania mówienia. Używaj ich jako środkowego szczebla i przechodź do prawdziwych rozmów, gdy scenki chodzą bez skryptu."
+        ],
+        [
+          "Co zrobić, gdy zamarzę w prawdziwej rozmowie?",
+          "Wypuść powietrze powoli, użyj wyuczonego zdania ratunkowego i zmniejsz cel zdania: nie idealna myśl, tylko krótka i prawdziwa. Nikt nie pamięta Twojej pauzy; Ty pamiętasz, że kontynuowałeś. To zwycięstwo przeucza strach."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "tr": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa ürün sayfası",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editoryal metodolojisi",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "APA kaygı kaynakları",
+          "url": "https://www.apa.org/topics/anxiety"
+        },
+        {
+          "title": "LearnEnglish (British Council)",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "yabancı dilde konuşma kaygısı nasıl aşılır",
+      "title": "Konuşma kaygısı: dört basamaklı merdiven",
+      "description": "Aşamalı maruz kalma, hazırlanmış açılış cümleleri ve durma hakkıyla konuşma kaygısını düşürün; anında akıcılık vaadi olmadan.",
+      "answer": "Yabancı dilde konuşma kaygısı iradeyle değil aşamalı maruz kalmayla düşer: sesli okumadan insanlarla kısa sohbetlere uzanan dört basamaklı merdiveni tırman, ilk beş saniye için açılış cümleleri hazırla ve kendine durma hakkı tanı. Bir yapay zekâ ortağı, hatanın bedelsiz olduğu ideal ara basamaktır.",
+      "examples": [
+        "Üç açılış hazırla: “Kısa bir sorum var”, “Kelimeyi tam bilmiyorum ama…”, “Düşünmek için bir saniye ver”. Sonraki konuşmanda kullan ve donmanın yumuşayıp yumuşamadığına bak.",
+        "Aynı kafe rol yapmasını üç gün üst üste yapay zekâ ile çalış; üçüncü gün ilk cümleyi çıkarmak için geçen süreyi ölç ve birinci günle karşılaştır."
+      ],
+      "sections": [
+        {
+          "id": "why-it-happens",
+          "title": "Dil neden donar",
+          "body": "Yabancı dilde konuşmak iki korkuyu aynı anda açığa çıkarır: hata yapma ve yargılanma korkusu. Beyin konuşmayı sosyal bir tehdit sayar ve hatırlamak için gerek duyduğun anda kaçış için kaynak ayırır. Bu yüzden çözüm daha çok kelime değil, daha düşük bahis: hatanın bedelsiz olduğu ve maruz kalmanın yavaş yavaş arttığı durumlar."
+        },
+        {
+          "id": "the-ladder",
+          "title": "Dört basamaklı merdiven",
+          "body": "Basamak bir: günde iki dakika sesli oku, seyircisiz. İki: gününü anlatan üç cümlelik senaryoyu kendine söyle. Üç: yapay zekâ ortağıyla kısa rol yapmalar; hata bedava, tekrar serbest. Dört: insanlarla iki cümlelik gerçek alışveriş: selam, soru, teşekkür. Haftada bir basamak tırman ve kötü giden günlerde bir basamak in."
+        },
+        {
+          "id": "in-the-moment",
+          "title": "O anda ne yapmalı",
+          "body": "Konuşmadan önce bir kez yavaşça nefes ver; sığ nefes panik besler. Duraklamaya izin ver: gerçek bir konuşmada iki saniyelik sessizlik sana sonsuz, karşı tarafa normal gelir. İlk beş saniyeyi kazanmak için ezberlenmiş açılışlar ve bir kurtarma cümlesi bulundur: “düşünmem için bir saniye ver”. Durakını kendi korkun kadar kimse tartmaz."
+        },
+        {
+          "id": "measure-courage",
+          "title": "Kusursuzluğu değil cesareti ölç",
+          "body": "Yararlı ölçüt kaç kez konuştuğun, kaç kelimenin başarısız olduğu değil. Her gün dilde kaç cümleye başladığını, ne kadar kısa olursa olsun, not et. Sayı üst üste iki hafta artıyorsa dilbilgisi aynı kalsa da kaygı geri çekiliyor; cesaret tekrarla eğitilir, akıcılık arkasından gelir."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Konuşma kaygısı yaşayan kimseler korkunun kuramını ya da sihirli akıcılık vaadini değil, utanmadan konuşmaya başlamanın somut planını arar.",
+      "practicePrompt": "Bugünün merdiveni: iki dakika sesli oku, üç cümlelik bir senaryoyu kendine söyle, ilgilendiğin bir konuda yapay zekâ ile kısa bir rol yapma çalış, sonunda birine gerçek iki cümlelik selam ver. Hangi basamağın en pahalıya geldiğini not et.",
+      "takeaways": [
+        "Aşamalı maruz kalma: her basamak bir öncekinden biraz daha rahatsız edici.",
+        "Açılış cümlelerini hazırla; donma ilk beş saniyede yaşanır.",
+        "Haftalık hedef daha çok konuşma denemesi, kusursuz konuşma değil."
+      ],
+      "faq": [
+        [
+          "Yapay zekâ ile çalışmak kaygıyı gerçekten azaltır mı?",
+          "İlk adımın kaygısını azaltır: yargılanmadan kelime söylemek. İnsanların yerini tutmaz ama konuşmayı erteleme döngüsünü kırar. Ara basamak olarak kullan; rol yapmalar senaryosuz akmaya başlayınca gerçek konuşmalara geç."
+        ],
+        [
+          "Gerçek konuşmada donarsam ne yapmalıyım?",
+          "Yavaşça nefes ver, ezberli kurtarma cümlesini kullan ve cümlenin hedefini küçült: mükemmel fikir değil, kısa ve doğru bir cümle. Durakını kimse hatırlamaz; sen devam ettiğini hatırlarsın. Korkuyu yeniden eğiten zafer budur."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "id": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Halaman produk HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologi editorial HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Sumber kecemasan dari APA",
+          "url": "https://www.apa.org/topics/anxiety"
+        },
+        {
+          "title": "LearnEnglish dari British Council",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "cara mengatasi kecemasan berbicara bahasa asing",
+      "title": "Kecemasan berbicara: tangga empat anak tangga",
+      "description": "Turunkan kecemasan berbicara dengan paparan bertahap, kalimat pembuka yang disiapkan, dan izin untuk berhenti; tanpa janji kefasihan seketika.",
+      "answer": "Kecemasan berbicara bahasa asing turun lewat paparan bertahap, bukan kemauan keras: daki tangga empat anak tangga dari membaca keras ke obrolan singkat dengan orang, siapkan kalimat pembuka untuk lima detik pertama, dan beri diri Anda izin berhenti. Rekan AI adalah anak tangga tengah yang ideal karena salah tak berbiaya.",
+      "examples": [
+        "Siapkan tiga pembuka: “Tanya singkat”, “Aku kurang yakin katanya, tapi…”, “Beri aku sekejap untuk berpikir”. Pakai pada percakapan berikutnya dan lihat apakah kebekuan melunak.",
+        "Mainkan peran kafe yang sama dengan AI tiga hari berturut; pada hari ketiga, ukur berapa lama butuh untuk mengeluarkan kalimat pertama dan bandingkan dengan hari pertama."
+      ],
+      "sections": [
+        {
+          "id": "why-it-happens",
+          "title": "Mengapa lidah membeku",
+          "body": "Berbicara bahasa lain memaparkan dua rasa takut sekaligus: takut salah dan takut dihakimi. Otak memperlakukan percakapan sebagai ancaman sosial dan menyisihkan sumber daya untuk kabur justru saat Anda membutuhkannya untuk mengingat. Karena itu solusinya bukan kosakata lebih banyak melainkan taruhan lebih rendah: situasi di mana salah tak berbiaya dan paparan bertumbuh perlahan."
+        },
+        {
+          "id": "the-ladder",
+          "title": "Tangga empat anak tangga",
+          "body": "Anak tangga satu: baca keras dua menit sehari, tanpa penonton. Dua: ucapkan skrip tiga kalimat tentang hari Anda pada diri sendiri. Tiga: bermain peran singkat dengan rekan AI, di mana salah tak berbiaya dan boleh diulang. Empat: pertukaran nyata dua kalimat dengan orang: sapaan, pertanyaan, ucapan terima kasih. Naik satu anak tangga per pekan dan turun ketika hari berjalan buruk."
+        },
+        {
+          "id": "in-the-moment",
+          "title": "Apa yang dilakukan saat itu",
+          "body": "Sebelum bicara, hembuskan napas perlahan satu kali; napas dangkal memberi makan kepanikan. Biarkan jeda ada: dalam percakapan nyata, dua detik keheningan terasa tanpa akhir bagi Anda dan wajar bagi lawan bicara. Simpan pembuka hafalan untuk memenangkan lima detik pertama, plus satu kalimat penyelamat: “beri aku sekejap berpikir”. Tidak ada yang menimbang jeda Anda seberat ketakutan Anda sendiri."
+        },
+        {
+          "id": "measure-courage",
+          "title": "Ukur keberanian, bukan kesempurnaan",
+          "body": "Ukuran yang berguna adalah berapa kali Anda bicara, bukan berapa kata yang gagal. Catat harian berapa kalimat Anda mulai dalam bahasa target, sesingkat apa pun. Ketika angkanya naik dua pekan berturut, kecemasan sedang mereda meski tata bahasa belum berubah; keberanian dilatih lewat pengulangan, kefasihan menyusul."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Penderita kecemasan berbicara ingin rencana konkret untuk mulai bicara tanpa malu, bukan teori ketakutan atau janji kefasihan ajaib.",
+      "practicePrompt": "Tangga hari ini: baca keras dua menit, ucapkan skrip tiga kalimat pada diri sendiri, mainkan satu bermain peran singkat dengan AI tentang topik yang Anda pedulikan, lalu tutup dengan sapaan nyata dua kalimat kepada seseorang. Catat anak tangga mana yang paling berat.",
+      "takeaways": [
+        "Paparan bertahap: tiap anak tangga sedikit lebih tak nyaman dari sebelumnya.",
+        "Siapkan kalimat pembuka; beku tinggal di lima detik pertama.",
+        "Target mingguan adalah lebih banyak percobaan bicara, bukan bicara sempurna."
+      ],
+      "faq": [
+        [
+          "Apakah berlatih dengan AI sungguhan mengurangi kecemasan?",
+          "Ia mengurangi kecemasan langkah pertama: mengucapkan kata tanpa dihakimi. Tidak menggantikan orang, tetapi memutus lingkaran menunda bicara. Gunakan sebagai anak tangga tengah dan pindah ke percakapan nyata begitu bermain peran berjalan tanpa skrip."
+        ],
+        [
+          "Bagaimana jika saya membeku dalam percakapan nyata?",
+          "Hembuskan napas perlahan, pakai kalimat penyelamat hafalan, dan perkecil target kalimat: bukan ide sempurna, cukup yang pendek dan benar. Tidak ada yang mengingat jeda Anda; Anda mengingat bahwa Anda melanjutkan. Kemenangan itulah yang melatih ulang ketakutan."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "ru": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Страница продукта HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Редакционная методология HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Материалы APA о тревожности",
+          "url": "https://www.apa.org/topics/anxiety"
+        },
+        {
+          "title": "LearnEnglish от Британского совета",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "как преодолеть страх говорить на иностранном языке",
+      "title": "Страх говорить: лестница из четырёх ступеней",
+      "description": "Снизьте страх говорить с помощью поэтапного привыкания, заготовленных первых фраз и права на паузу; без обещаний мгновенной беглости.",
+      "answer": "Страх говорить на иностранном языке снижается поэтапным привыканием, а не силой воли: поднимайтесь по лестнице из четырёх ступеней от чтения вслух до коротких разговоров с людьми, заготовьте первые фразы на первые пять секунд и разрешите себе паузу. ИИ-собеседник — идеальная средняя ступень, потому что ошибка там ничего не стоит.",
+      "examples": [
+        "Заготовьте три зачина: «Быстрый вопрос», «Я не уверен в слове, но…», «Дайте мне секунду подумать». Используйте их в следующем разговоре и посмотрите, отходит ли заморозка.",
+        "Проиграйте тот же сценарий в кафе с ИИ три дня подряд; на третий день засеките, сколько уходит на первую фразу, и сравните с первым днём."
+      ],
+      "sections": [
+        {
+          "id": "why-it-happens",
+          "title": "Почему язык замерзает",
+          "body": "Разговор на другом языке открывает сразу два страха: ошибиться и быть осуждённым. Мозг считает разговор социальной угрозой и резервирует ресурсы для бегства именно тогда, когда они нужны для припоминания. Поэтому решение — не больше словаря, а более низкие ставки: ситуации, где ошибка ничего не стоит, а привыкание растёт постепенно."
+        },
+        {
+          "id": "the-ladder",
+          "title": "Лестница из четырёх ступеней",
+          "body": "Ступень первая: читайте вслух две минуты в день, без публики. Вторая: проговорите себе сценарий из трёх фраз о своём дне. Третья: короткие диалоги с ИИ-собеседником, где ошибка бесплатна и можно повторять. Четвёртая: настоящие двухфразные обмены с людьми: приветствие, вопрос, благодарность. Поднимайтесь на ступень в неделю и спускайтесь, когда день идёт вкось."
+        },
+        {
+          "id": "in-the-moment",
+          "title": "Что делать в моменте",
+          "body": "Прежде чем заговорить, один раз медленно выдохните; поверхностное дыхание кормит панику. Позвольте паузе существовать: в живом разговоре две секунды тишины кажутся вам вечностью, а собеседнику — нормой. Держите выученные зачины, чтобы выиграть первые пять секунд, и одну спасительную фразу: «дайте мне секунду подумать». Никто не взвешивает вашу паузу так тяжело, как ваш собственный страх."
+        },
+        {
+          "id": "measure-courage",
+          "title": "Измеряйте смелость, не совершенство",
+          "body": "Полезная метрика — сколько раз вы заговорили, а не сколько слов провалилось. Ежедневно отмечайте, сколько фраз вы начали на языке, как бы коротки они ни были. Когда число растёт две недели подряд, тревога отступает, даже если грамматика стоит на месте; смелость тренируется повторениями, беглость приходит за ней."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Тот, кто боится говорить, хочет конкретный план, как начать говорить без стыда, а не теорию страха и не обещания волшебной беглости.",
+      "practicePrompt": "Лестница на сегодня: прочитайте вслух две минуты, проговорите себе сценарий из трёх фраз, проиграйте короткий диалог с ИИ на важную для вас тему и завершите настоящим двухфразным приветствием человеку. Отметьте, какая ступень стоила дороже всего.",
+      "takeaways": [
+        "Поэтапное привыкание: каждая ступень чуть менее комфортна, чем предыдущая.",
+        "Заготовьте первые фразы; заморозка живёт в первых пяти секундах.",
+        "Недельная цель — больше попыток говорить, а не идеальная речь."
+      ],
+      "faq": [
+        [
+          "Правда ли занятия с ИИ снижают страх?",
+          "Они снижают страх первого шага: произносить слова, не будучи осуждённым. Они не заменяют людей, но разрывают круг откладывания речи. Используйте их как среднюю ступень и переходите к живым разговорам, как только диалоги идут без сценария."
+        ],
+        [
+          "Что делать, если замер в настоящем разговоре?",
+          "Медленно выдохните, используйте выученную спасительную фразу и уменьшите цель фразы: не идеальная мысль, а короткая и правдивая. Никто не помнит вашу паузу; вы помните, что продолжили. Именно эта победа переучивает страх."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    }
+  }
+}

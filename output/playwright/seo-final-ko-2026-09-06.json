@@ -1,0 +1,70 @@
+{
+  "case": "Korean generated CTA, Google emulator signup, A0 onboarding and restaurant practice after full reload",
+  "startedAtUtc": "2026-09-06T00:02:09Z",
+  "browserCompletedAtUtc": "2026-09-06T00:39:09Z",
+  "clientBuildId": "build-8a1edeb55256",
+  "observedBootAsset": "/assets/app/boot-CTZ74D22.js",
+  "environment": {
+    "origin": "http://127.0.0.1:4310",
+    "firebaseProject": "demo-hablaya-seo",
+    "authProvider": "google.com via local Firebase Auth Emulator UI",
+    "identity": "Fresh synthetic example.test identity; account identifiers omitted",
+    "evidenceType": "Isolated desktop Chromium using the actual built client, local API handlers, demo Firebase and real tutor provider responses",
+    "productionFirebaseWrites": false,
+    "realGoogleLogin": false
+  },
+  "observedJourney": [
+    "Opened /learn/ko/ and clicked its actual generated header CTA: /index.html?entry=onboarding&target=ko&lang=ko&practice=ko-restaurant-v1#signup.",
+    "The Korean signup modal preserved target=ko and lang=ko while capturing and removing the practice query.",
+    "Created a fresh synthetic Google identity through the local Auth Emulator UI and reached /app.html#onboarding?target=ko&lang=ko.",
+    "Selected English as native language, kept Korean as the target, chose A0, the Travel goal, and the default 2 hours per week.",
+    "The Korean roadmap completed successfully and displayed the A0 starting point, closing the earlier undefined optional goal persistence failure.",
+    "Selected Text on the retained public practice card and reached /app.html#talk?mode=text&promptId=public-ko-restaurant-v1.",
+    "Fully reloaded the page before any learner turn. The Korean reading locale, Text mode, and restaurant prompt remained.",
+    "Submitted two ordinary Korean restaurant messages through the visible composer. Both produced actual tutor replies coherent with ordering food and a drink; both /api/chat responses were HTTP 200.",
+    "Dismissed the optional contribution dialog using its visible Not now button after the first reply; the second message succeeded without payment.",
+    "Closed the owned browser session after final evidence capture."
+  ],
+  "browserChecks": {
+    "readingLocaleAfterReload": "ko",
+    "targetLanguageAfterReload": "ko",
+    "promptIdAfterReload": "public-ko-restaurant-v1",
+    "modeAfterReload": "text",
+    "successfulTutorPairsAfterReload": 2,
+    "practiceReadResponseStatus": 200,
+    "chatResponseStatuses": [200, 200],
+    "googleAnalyticsCollectResourceCountAfterReload": 0,
+    "stateBypassUsed": false
+  },
+  "serverEvidence": {
+    "status": "passed_independent_anonymous_emulator_read",
+    "checkedAtUtc": "2026-09-06T00:39:05.785Z",
+    "artifact": "output/seo-growth-final-browser-ko-ledger.json",
+    "ownedPublicPracticeRunCount": 1,
+    "publicPracticeStatus": "completed",
+    "publicPracticeLevel": "A0",
+    "qualifiedTextReceiptCount": 2,
+    "qualifiedVoiceReceiptCount": 0,
+    "firstMilestoneReferencesExistingReceipt": true,
+    "bothDurablePairsLinkOwnedRestaurantRun": true,
+    "bothQualificationClocksMatchImmutablePairCreation": true,
+    "bothQualifiedWithin24HoursOfAuth": true,
+    "pendingQualifiedQueueCount": 0,
+    "pendingQualifiedExternalRefCount": 0,
+    "signupAttributionAcknowledgementPresent": true,
+    "availabilityReceiptSchemaAndClockValid": true,
+    "observedAvailability": "unavailable"
+  },
+  "measurementCompatibility": {
+    "status": "this_build_precedes_final_measurement_corrections",
+    "availabilityPredicateIssue": "The current attribution context remained valid under its established sliding inactivity expiry. This build incorrectly compared expiry with the original start when capturing the new availability marker. The source correction now compares remaining lifetime with 30 minutes and preserves the marker's separate fixed retry TTL; 48 focused tests passed.",
+    "signupAcknowledgmentIssue": "This browser observed repeated /api/track HTTP 409 responses for the fixed signup event. The server REST ALREADY_EXISTS acknowledgment correction is independently owned and will be verified with one fresh signup plus reload after the final build and proxy update.",
+    "finalAvailabilityProofClaimed": false
+  },
+  "limits": [
+    "This is local emulator evidence, not deployed production proof, real Google OAuth verification or a physical microphone test.",
+    "Initial static and API transport failures under measured host memory pressure recovered using visible retry and normal reload; these retries are retained as a QA environment limitation.",
+    "The existing Korean onboarding practice button uses the literal translation 유형 for Type; native editorial review remains appropriate. No new native-review claim or translation was introduced.",
+    "Only sanitized endpoint statuses, locale, asset path and dedicated attribution timing were inspected; no auth tokens, account identifiers or transcripts are stored in this artifact."
+  ]
+}

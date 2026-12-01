@@ -1,0 +1,1400 @@
+{
+  "schemaVersion": 1,
+  "slug": "language-practice-games-vocabulary",
+  "state": "published",
+  "cornerstone": false,
+  "locales": {
+    "es": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página del producto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodología editorial de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Actividades gratuitas de Cambridge English",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "LearnEnglish del British Council",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "juegos para practicar vocabulario de idiomas",
+      "title": "Juegos para practicar vocabulario: tres rondas rápidas",
+      "description": "Tres juegos de vocabulario que obligan a recuperar palabras en voz alta, una regla de reciclado en 48 horas y una forma honesta de llevar la cuenta.",
+      "answer": "Los juegos de vocabulario funcionan cuando obligan a recuperar la palabra y usarla en voz alta, no solo a reconocerla. Tres rondas cortas bastan: categorías con turno contrarreloj, el intruso hablado y el duelo de definiciones. Después, recicla las palabras nuevas en una conversación real dentro de 48 horas para que se queden.",
+      "examples": [
+        "Sortea una categoría, por ejemplo “cocina”, y nombra siete palabras en cuarenta segundos sin repetir; si te trabas, esa palabra entra en la lista de repaso del día siguiente.",
+        "Guarda las cinco palabras más útiles de la partida y úsalas en una conversación real antes de dos días; si una no aparece, vuelve a jugarla en la ronda siguiente."
+      ],
+      "sections": [
+        {
+          "id": "why-games-work",
+          "title": "Por qué funcionan los juegos de vocabulario",
+          "body": "Un juego útil te obliga a recuperar la palabra bajo una presión suave: tiempo corto, turno propio y la necesidad de soltarla en voz alta. La recuperación activa consolida más que releer la lista, y la risa o la prisa del turno añade un contexto memorable. Por eso una partida de cinco minutos rinde más que veinte minutos de fichas pasivas."
+        },
+        {
+          "id": "three-quick-games",
+          "title": "Tres rondas de cinco minutos",
+          "body": "Primera: categorías contrarreloj, sortea un tema y nombra siete palabras sin repetir. Segunda: el intruso hablado, di cuatro palabras de un tema y una ajena, y que tu compañero o la IA adivine cuál sobra. Tercera: duelo de definiciones, explica una palabra sin nombrarla hasta que la adivinen. Las tres se juegan con el vocabulario que ya apareció en tus conversaciones reales."
+        },
+        {
+          "id": "vocabulary-recycling",
+          "title": "Reciclado en 48 horas",
+          "body": "Las palabras que solo viven en el juego se quedan en el juego. Anota las cinco más útiles de cada partida y úsalas en una conversación real antes de dos días: pídelas, cuéntalas o defiéndelas en una frase propia. Si una palabra no aparece en dos reciclados seguidos, probablemente no la necesitas todavía; deja que el uso decida tu lista."
+        },
+        {
+          "id": "keep-score",
+          "title": "Cómo llevar la cuenta sin engañarte",
+          "body": "La puntuación honesta no son puntos, son palabras usadas. Lleva una lista simple: palabras jugadas, palabras recicladas en conversación real y palabras que salieron sin buscarlas. Cuando la tercera columna crece, el método funciona; si no, cambia de juego o de tema. Diez minutos de partida y una conversación corta bastan para mover las tres columnas."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Quien busca juegos de vocabulario quiere partidas cortas que obliguen a hablar, no más fichas para arrastrar; la clave es recuperar la palabra y soltarla en una frase propia.",
+      "practicePrompt": "Juega tres rondas de cinco minutos con el vocabulario de tu última conversación: categorías, intruso hablado y definiciones. Luego abre una conversación real e intenta colar al menos cinco palabras del juego.",
+      "takeaways": [
+        "Elige juegos que te obliguen a decir la palabra, no solo a reconocerla.",
+        "Recicla lo jugado en una conversación real dentro de 48 horas.",
+        "Mide por palabras usadas de verdad, no por puntos o rachas."
+      ],
+      "faq": [
+        [
+          "¿Juego solo o con alguien?",
+          "Las tres rondas funcionan solas o con un tutor de IA que haga de rival: controle el tiempo, adivine el intruso y pida definiciones. Con gente, el turno se pasa más rápido; con IA, dispones de la partida cuando quieras y sin juicios."
+        ],
+        [
+          "¿Cuánto vocabulario necesita un juego para valer la pena?",
+          "Con el vocabulario de una conversación real basta. Si el juego exige palabras que no usarías nunca, estás memorizando material inerte; elige temas que hayan salido en tus últimas conversaciones y la partida se conectará con tu habla."
+        ]
+      ],
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template"
+      ]
+    },
+    "en": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa product surface",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editorial methodology",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Cambridge English free learning activities",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "British Council LearnEnglish",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "language practice games for vocabulary",
+      "title": "Vocabulary practice games: three quick rounds",
+      "description": "Three vocabulary games that force you to say words out loud, a 48-hour recycling rule, and an honest way to keep score.",
+      "answer": "Vocabulary games work when they force retrieval and spoken use, not just recognition. Three short rounds are enough: timed category sprints, a spoken odd-one-out, and definition duels. Then recycle the new words into a real conversation within 48 hours so they stay.",
+      "examples": [
+        "Draw a category such as “kitchen” and name seven words in forty seconds without repeating; any word where you stumble goes on tomorrow’s review list.",
+        "Save the five most useful words from the round and use them in a real conversation within two days; if one never appears, replay it in the next round."
+      ],
+      "sections": [
+        {
+          "id": "why-games-work",
+          "title": "Why vocabulary games work",
+          "body": "A useful game forces retrieval under gentle pressure: short timers, your own turn, and the need to say the word aloud. Active retrieval consolidates more than rereading a list, and the hurry or laughter of the turn adds a memorable context. That is why a five-minute round pays more than twenty minutes of tapping cards."
+        },
+        {
+          "id": "three-quick-games",
+          "title": "Three five-minute rounds",
+          "body": "First, timed categories: draw a topic and name seven words without repeats. Second, spoken odd-one-out: say four words from one topic and one intruder, and let a partner or the AI spot which one does not belong. Third, definition duels: explain a word without naming it until someone guesses it. All three run on vocabulary that already came up in your real conversations."
+        },
+        {
+          "id": "vocabulary-recycling",
+          "title": "Recycling within 48 hours",
+          "body": "Words that only live inside the game stay inside the game. Write down the five most useful words from each round and use them in a real conversation within two days: order them, count them, or defend them in your own sentence. If a word fails to appear in two consecutive recycles, you probably do not need it yet; let usage decide your list."
+        },
+        {
+          "id": "keep-score",
+          "title": "Keeping score without fooling yourself",
+          "body": "The honest scoreboard is not points, it is words used. Keep a simple list: words played, words recycled into real conversation, and words that surfaced on their own. When the third column grows, the method works; if it does not, change the game or the topic. Ten minutes of play plus one short conversation is enough to move all three columns."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "People looking for vocabulary games want short rounds that force speaking, not more cards to tap; the point is retrieving the word and saying it in your own sentence.",
+      "practicePrompt": "Play three five-minute rounds using vocabulary from your last conversation: categories, spoken odd-one-out, and definitions. Then open a real conversation and try to slip in at least five words from the game.",
+      "takeaways": [
+        "Pick games that make you say the word, not just recognize it.",
+        "Recycle what you played into a real conversation within 48 hours.",
+        "Score by words actually used, not by points or streaks."
+      ],
+      "faq": [
+        [
+          "Should I play alone or with someone?",
+          "All three rounds work alone or with an AI tutor as the opponent: it keeps the time, guesses the intruder, and demands definitions. With people the turns move faster; with AI the game is available whenever you want, without judgment."
+        ],
+        [
+          "How much vocabulary does a worthwhile game need?",
+          "The vocabulary of one real conversation is enough. If a game demands words you would never use, you are memorizing inert material; choose topics that showed up in your last conversations and the game will connect to your speech."
+        ]
+      ],
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template"
+      ]
+    },
+    "pt": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página do produto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editorial da HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Atividades gratuitas da Cambridge English",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "LearnEnglish do British Council",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "jogos para praticar vocabulário de idiomas",
+      "title": "Jogos de vocabulário: três rodadas rápidas",
+      "description": "Três jogos de vocabulário que obrigam a falar a palavra em voz alta, uma regra de reciclagem em 48 horas e um jeito honesto de marcar pontos.",
+      "answer": "Jogos de vocabulário funcionam quando obrigam a recuperar a palavra e usá-la em voz alta, não só a reconhecê-la. Três rodadas curtas bastam: categorias contra o relógio, o intruso falado e o duelo de definições. Depois, recicle as palavras novas numa conversa real em até 48 horas para que fiquem.",
+      "examples": [
+        "Sorteie uma categoria como “cozinha” e diga sete palavras em quarenta segundos sem repetir; a palavra em que travar entra na lista de revisão do dia seguinte.",
+        "Guarde as cinco palavras mais úteis da rodada e use-as numa conversa real em dois dias; se uma nunca aparecer, jogue-a de novo na rodada seguinte."
+      ],
+      "sections": [
+        {
+          "id": "why-games-work",
+          "title": "Por que jogos de vocabulário funcionam",
+          "body": "Um jogo útil força a recuperação sob pressão leve: tempo curto, a sua vez e a necessidade de falar a palavra em voz alta. A recuperação ativa fixa mais que reler a lista, e a pressa ou a risada da vez acrescenta um contexto memorável. Por isso cinco minutos de partida rendem mais que vinte minutos arrastando cartões."
+        },
+        {
+          "id": "three-quick-games",
+          "title": "Três rodadas de cinco minutos",
+          "body": "Primeira: categorias cronometradas, sorteie um tema e diga sete palavras sem repetir. Segunda: intruso falado, cite quatro palavras de um tema e uma invasora, e deixe um parceiro ou a IA descobrir qual não pertence. Terceira: duelo de definições, explique uma palavra sem nomeá-la até alguém acertar. As três usam vocabulário que já apareceu nas suas conversas reais."
+        },
+        {
+          "id": "vocabulary-recycling",
+          "title": "Reciclagem em 48 horas",
+          "body": "Palavras que só vivem dentro do jogo ficam no jogo. Anote as cinco mais úteis de cada rodada e use-as numa conversa real em até dois dias: peça-as, conte-as ou defenda-as numa frase sua. Se uma palavra não aparecer em dois reciclos seguidos, provavelmente você ainda não precisa dela; deixe o uso decidir a sua lista."
+        },
+        {
+          "id": "keep-score",
+          "title": "Como marcar sem se enganar",
+          "body": "O placar honesto não é pontos, são palavras usadas. Mantenha uma lista simples: palavras jogadas, palavras recicladas em conversa real e palavras que apareceram sozinhas. Quando a terceira coluna cresce, o método funciona; se não, mude o jogo ou o tema. Dez minutos de partida e uma conversa curta bastam para mexer nas três colunas."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Quem busca jogos de vocabulário quer partidas curtas que obriguem a falar, não mais cartões para arrastar; o ponto é recuperar a palavra e soltá-la numa frase própria.",
+      "practicePrompt": "Jogue três rodadas de cinco minutos com o vocabulário da sua última conversa: categorias, intruso falado e definições. Depois abra uma conversa real e tente encaixar pelo menos cinco palavras do jogo.",
+      "takeaways": [
+        "Escolha jogos que façam você dizer a palavra, não só reconhecê-la.",
+        "Recicle o que jogou numa conversa real dentro de 48 horas.",
+        "Meça por palavras usadas de verdade, não por pontos ou sequências."
+      ],
+      "faq": [
+        [
+          "Jogo sozinho ou com alguém?",
+          "As três rodadas funcionam sozinhas ou com um tutor de IA como adversário: ele controla o tempo, descobre o intruso e pede definições. Com pessoas as vezes passam mais rápido; com IA a partida está disponível quando você quiser, sem julgamento."
+        ],
+        [
+          "De quanto vocabulário um jogo precisa para valer a pena?",
+          "O vocabulário de uma conversa real basta. Se o jogo exige palavras que você nunca usaria, está memorizando material inerte; escolha temas que surgiram nas suas últimas conversas e a partida se conecta com a sua fala."
+        ]
+      ],
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template"
+      ]
+    },
+    "fr": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Page du produit HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Méthodologie éditoriale de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Activités gratuites de Cambridge English",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "LearnEnglish du British Council",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "jeux pour pratiquer le vocabulaire des langues",
+      "title": "Jeux de vocabulaire : trois manches rapides",
+      "description": "Trois jeux de vocabulaire qui obligent à dire les mots à voix haute, une règle de recyclage en 48 heures et une façon honnête de compter les points.",
+      "answer": "Les jeux de vocabulaire fonctionnent quand ils forcent le rappel et l’usage oral, pas seulement la reconnaissance. Trois manches courtes suffisent : catégories chronométrées, intrus parlé et duel de définitions. Ensuite, recyclez les nouveaux mots dans une vraie conversation sous 48 heures pour qu’ils restent.",
+      "examples": [
+        "Tirez une catégorie comme « cuisine » et nommez sept mots en quarante secondes sans répéter ; le mot qui bloque entre dans la liste de révision du lendemain.",
+        "Notez les cinq mots les plus utiles de la manche et servez-vous-en dans une vraie conversation sous deux jours ; si l’un ne sort jamais, rejouez-le à la manche suivante."
+      ],
+      "sections": [
+        {
+          "id": "why-games-work",
+          "title": "Pourquoi les jeux de vocabulaire marchent",
+          "body": "Un jeu utile impose le rappel sous une pression douce : temps court, tour de parole et nécessité de dire le mot à voix haute. Le rappel actif consolide plus que la relecture d’une liste, et la hâte ou le rire du tour ajoute un contexte mémorable. Voilà pourquoi cinq minutes de jeu rapportent plus que vingt minutes de cartes à faire défiler."
+        },
+        {
+          "id": "three-quick-games",
+          "title": "Trois manches de cinq minutes",
+          "body": "Première : catégories chronométrées, tirez un thème et nommez sept mots sans répétition. Deuxième : l’intrus parlé, citez quatre mots d’un thème et un intrus, et laissez un partenaire ou l’IA deviner lequel ne convient pas. Troisième : duel de définitions, expliquez un mot sans le nommer jusqu’à ce qu’on le devine. Les trois se jouent avec le vocabulaire déjà apparu dans vos vraies conversations."
+        },
+        {
+          "id": "vocabulary-recycling",
+          "title": "Recyclage en 48 heures",
+          "body": "Les mots qui ne vivent que dans le jeu restent dans le jeu. Notez les cinq plus utiles de chaque manche et employez-les dans une vraie conversation sous deux jours : demandez-les, comptez-les ou défendez-les dans votre propre phrase. Si un mot n’apparaît pas lors de deux recyclages consécutifs, vous n’en avez probablement pas encore besoin ; laissez l’usage décider de votre liste."
+        },
+        {
+          "id": "keep-score",
+          "title": "Compter sans se mentir",
+          "body": "Le tableau honnête n’affiche pas des points mais des mots utilisés. Tenez une liste simple : mots joués, mots recyclés en conversation réelle, mots revenus tout seuls. Quand la troisième colonne grandit, la méthode fonctionne ; sinon, changez de jeu ou de thème. Dix minutes de jeu et une conversation courte suffisent à faire bouger les trois colonnes."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Qui cherche des jeux de vocabulaire veut des manches courtes qui imposent de parler, pas davantage de cartes à faire glisser ; l’essentiel est de retrouver le mot et de le dire dans sa propre phrase.",
+      "practicePrompt": "Jouez trois manches de cinq minutes avec le vocabulaire de votre dernière conversation : catégories, intrus parlé et définitions. Puis ouvrez une vraie conversation et essayez de glisser au moins cinq mots du jeu.",
+      "takeaways": [
+        "Choisissez des jeux qui vous font dire le mot, pas seulement le reconnaître.",
+        "Recyclez ce que vous avez joué dans une vraie conversation sous 48 heures.",
+        "Comptez en mots réellement utilisés, pas en points ou en séries."
+      ],
+      "faq": [
+        [
+          "Jouer seul ou à plusieurs ?",
+          "Les trois manches fonctionnent seul ou avec un tuteur IA comme adversaire : il tient le temps, devine l’intrus et réclame des définitions. À plusieurs, les tours passent plus vite ; avec l’IA, la partie est disponible à toute heure, sans jugement."
+        ],
+        [
+          "De quel vocabulaire un jeu utile a-t-il besoin ?",
+          "Le vocabulaire d’une vraie conversation suffit. Si le jeu exige des mots que vous n’emploieriez jamais, vous mémorisez du matériau inerte ; choisissez des thèmes sortis de vos dernières conversations et la partie se raccorde à votre parole."
+        ]
+      ],
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template"
+      ]
+    },
+    "it": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Pagina del prodotto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editoriale di HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Attività gratuite di Cambridge English",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "LearnEnglish del British Council",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "giochi per praticare il vocabolario delle lingue",
+      "title": "Giochi di vocabolario: tre manche veloci",
+      "description": "Tre giochi di vocabolario che costringono a dire le parole a voce alta, una regola di riciclo in 48 ore e un modo onesto di tenere il punteggio.",
+      "answer": "I giochi di vocabolario funzionano quando impongono il recupero e l’uso orale della parola, non solo il riconoscimento. Bastano tre manche brevi: categorie a tempo, l’intruso parlato e il duello di definizioni. Poi ricicla le parole nuove in una conversazione vera entro 48 ore perché restino.",
+      "examples": [
+        "Estrai una categoria come “cucina” e nomina sette parole in quaranta secondi senza ripetere; la parola che ti blocca entra nella lista di ripasso del giorno dopo.",
+        "Salva le cinque parole più utili della manche e usale in una conversazione vera entro due giorni; se una non esce mai, rigiocala nella manche successiva."
+      ],
+      "sections": [
+        {
+          "id": "why-games-work",
+          "title": "Perché funzionano i giochi di vocabolario",
+          "body": "Un gioco utile impone il recupero sotto una pressione leggera: timer brevi, il tuo turno e la necessità di dire la parola a voce alta. Il recupero attivo consolida più del rileggere una lista, e la fretta o la risata del turno aggiungono un contesto memorabile. Per questo cinque minuti di partita rendono più di venti minuti di carte fai da te."
+        },
+        {
+          "id": "three-quick-games",
+          "title": "Tre manche da cinque minuti",
+          "body": "Prima: categorie a tempo, estrai un tema e nomina sette parole senza ripetizioni. Seconda: l’intruso parlato, dì quattro parole di un tema e una estranea, e lascia che un compagno o l’IA indovini quale non c’entra. Terza: duello di definizioni, spiega una parola senza nominarla finché qualcuno la indovina. Tutte e tre si giocano con il vocabolario già emerso nelle tue conversazioni vere."
+        },
+        {
+          "id": "vocabulary-recycling",
+          "title": "Riciclo entro 48 ore",
+          "body": "Le parole che vivono solo nel gioco restano nel gioco. Annota le cinque più utili di ogni manche e usale in una conversazione vera entro due giorni: chiedile, contale o difendile in una frase tua. Se una parola non compare in due ricicli di fila, probabilmente non ti serve ancora; lascia che sia l’uso a decidere la tua lista."
+        },
+        {
+          "id": "keep-score",
+          "title": "Tenere il punteggio senza ingannarsi",
+          "body": "Il tabellone onesto non conta punti ma parole usate. Tieni una lista semplice: parole giocate, parole riciclate in conversazione vera, parole ricomparse da sole. Quando la terza colonna cresce, il metodo funziona; altrimenti cambia gioco o tema. Dieci minuti di gioco e una conversazione breve bastano per muovere le tre colonne."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Chi cerca giochi di vocabolario vuole manche corte che obbligano a parlare, non altre carte da scorrere; l’importante è recuperare la parola e la dica in una frase propria.",
+      "practicePrompt": "Gioca tre manche da cinque minuti con il vocabolario della tua ultima conversazione: categorie, intruso parlato e definizioni. Poi apri una conversazione vera e prova a inserire almeno cinque parole del gioco.",
+      "takeaways": [
+        "Scegli giochi che ti fanno dire la parola, non solo riconoscerla.",
+        "Ricicla ciò che hai giocato in una conversazione vera entro 48 ore.",
+        "Conta le parole davvero usate, non i punti o le serie."
+      ],
+      "faq": [
+        [
+          "Gioco da solo o in compagnia?",
+          "Le tre manche funzionano da sole o con un tutor IA come avversario: tiene il tempo, indovina l’intruso e chiede definizioni. Con gente i turni girano più veloci; con l’IA la partita è disponibile quando vuoi, senza giudizio."
+        ],
+        [
+          "Quanto vocabolario serve a un gioco che vale?",
+          "Il vocabolario di una conversazione vera basta. Se il gioco pretende parole che non useresti mai, stai memorizzando materiale inerte; scegli temi usciti nelle tue ultime conversazioni e la partita si collega al tuo parlare."
+        ]
+      ],
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template"
+      ]
+    },
+    "de": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-Produktseite",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redaktionsmethodik von HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Kostenlose Lernaktivitäten von Cambridge English",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "LearnEnglish des British Council",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "spiele zum üben von vokabeln",
+      "title": "Vokabelspiele: drei schnelle Runden",
+      "description": "Drei Vokabelspiele, die dich zwingen, Wörter laut zu sagen, eine 48-Stunden-Recyclingregel und eine ehrliche Art, Punkte zu zählen.",
+      "answer": "Vokabelspiele funktionieren, wenn sie aktiven Abruf und laut gesprochenen Gebrauch erzwingen, nicht nur Wiedererkennen. Drei kurze Runden genügen: Kategorien gegen die Uhr, gesprochenes Odd-one-out und Definitionsduelle. Recyceln Sie die neuen Wörter danach innerhalb von 48 Stunden in einem echten Gespräch, damit sie bleiben.",
+      "examples": [
+        "Ziehe eine Kategorie wie „Küche“ und nenne sieben Wörter in vierzig Sekunden ohne Wiederholung; das Wort, an dem du hängst, kommt auf die Wiederholungsliste des nächsten Tages.",
+        "Notiere die fünf nützlichsten Wörter der Runde und benutze sie innerhalb von zwei Tagen in einem echten Gespräch; taucht eines nie auf, spiele es in der nächsten Runde erneut."
+      ],
+      "sections": [
+        {
+          "id": "why-games-work",
+          "title": "Warum Vokabelspiele wirken",
+          "body": "Ein nützliches Spiel erzwingt den Abruf unter sanftem Druck: kurze Zeit, dein eigener Zug und die Notwendigkeit, das Wort laut zu sagen. Aktiver Abruf festigt mehr als das erneute Lesen einer Liste, und die Eile oder das Lachen des Zuges liefert einen einprägsamen Kontext. Deshalb bringen fünf Spielminuten mehr als zwanzig Minuten Kartentippen."
+        },
+        {
+          "id": "three-quick-games",
+          "title": "Drei Fünf-Minuten-Runden",
+          "body": "Erste: Kategorien gegen die Uhr, ziehe ein Thema und nenne sieben Wörter ohne Wiederholung. Zweite: gesprochenes Odd-one-out, nenne vier Wörter aus einem Thema und einen Eindringling, und lass einen Partner oder die KI erraten, welches nicht passt. Dritte: Definitionsduelle, erkläre ein Wort, ohne es zu nennen, bis es erraten wird. Alle drei laufen mit Wortschatz, der bereits in deinen echten Gesprächen auftauchte."
+        },
+        {
+          "id": "vocabulary-recycling",
+          "title": "Recycling binnen 48 Stunden",
+          "body": "Wörter, die nur im Spiel leben, bleiben im Spiel. Notiere die fünf nützlichsten jeder Runde und verwende sie binnen zwei Tagen in einem echten Gespräch: frage danach, zähle damit oder verteidige sie in einem eigenen Satz. Taucht ein Wort bei zwei Recyclings in Folge nicht auf, brauchst du es vermutlich noch nicht; lasse den Gebrauch über deine Liste entscheiden."
+        },
+        {
+          "id": "keep-score",
+          "title": "Zählen, ohne sich zu täuschen",
+          "body": "Die ehrliche Tabelle zählt keine Punkte, sondern verwendete Wörter. Führe eine schlichte Liste: gespielte Wörter, in echte Gespräche recycelte Wörter und Wörter, die von selbst auftauchten. Wächst die dritte Spalte, wirkt die Methode; wenn nicht, wechsle Spiel oder Thema. Zehn Minuten Spielzeit plus ein kurzes Gespräch bewegen alle drei Spalten."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Wer nach Vokabelspielen sucht, will kurze Runden, die zum Sprechen zwingen, nicht weitere Karten zum Wischen; entscheidend ist, das Wort abzurufen und in einem eigenen Satz zu sagen.",
+      "practicePrompt": "Spiele drei Fünf-Minuten-Runden mit dem Wortschatz deines letzten Gesprächs: Kategorien, gesprochenes Odd-one-out und Definitionen. Öffne danach ein echtes Gespräch und bringe mindestens fünf Spielwörter unter.",
+      "takeaways": [
+        "Wähle Spiele, bei denen du das Wort sagst, nicht nur erkennst.",
+        "Recycle das Gespielte innerhalb von 48 Stunden in einem echten Gespräch.",
+        "Zähle wirklich verwendete Wörter, nicht Punkte oder Serien."
+      ],
+      "faq": [
+        [
+          "Spiele ich allein oder mit jemandem?",
+          "Alle drei Runden funktionieren allein oder mit einem KI-Tutor als Gegner: Er hält die Zeit, errät den Eindringling und verlangt Definitionen. Mit Menschen gehen die Züge schneller; mit der KI ist die Partie jederzeit verfügbar, ohne Bewertung."
+        ],
+        [
+          "Wie viel Wortschatz braucht ein lohnendes Spiel?",
+          "Der Wortschatz eines echten Gesprächs genügt. Verlangt das Spiel Wörter, die du nie benutzen würdest, memorierst du totes Material; wähle Themen aus deinen letzten Gesprächen, dann schließt die Partie an dein Sprechen an."
+        ]
+      ],
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template"
+      ]
+    },
+    "ja": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 製品ページ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa の編集方針",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Cambridge English の無料学習アクティビティ",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "ブリティッシュ・カウンシルの LearnEnglish",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "語彙練習のための言語ゲーム",
+      "title": "語彙ゲーム：3ラウンドで声に出す練習",
+      "description": "単語を声に出すことを強制する3つの語彙ゲーム、48時間以内の再使用ルール、そして誤魔化さない記録のつけ方。",
+      "answer": "語彙ゲームは、単語の再生（思い出すこと）と声に出して使うことを強制するときに効果があります。認識するだけでは不十分です。時間を計ったカテゴリー、声で行う一つ外し、定義対決の3ラウンドで足ります。その後48時間以内に実際の会話で新しい単語を使い直すと定着します。",
+      "examples": [
+        "「台所」などのカテゴリーを引き、40秒で7語を繰り返しなく挙げます。詰まった語は翌日の復習リストに入ります。",
+        "ラウンドの最も役に立つ5語を保存し、2日以内の実会話で使います。出てこない語は次のラウンドで再プレイします。"
+      ],
+      "sections": [
+        {
+          "id": "why-games-work",
+          "title": "語彙ゲームが効く理由",
+          "body": "役に立つゲームは、短い制限時間と自分の順番、そして単語を声に出す必要という、穏やかな圧力の中で再生を強制します。能動的な再生はリストの再読より定着し、順番の焦りや笑いが記憶に残る文脈を加えます。だから5分のゲームが、20分のカードめくりより多くを残します。"
+        },
+        {
+          "id": "three-quick-games",
+          "title": "5分×3のラウンド",
+          "body": "1つ目は時間を計ったカテゴリー。テーマを引いて7語を繰り返しなく挙げます。2つ目は声で行う一つ外し。あるテーマの4語と別系統の1語を挙げ、相手かAIにどれが違うか当ててもらいます。3つ目は定義対決。言葉にせず説明し、当ててもらいます。どれも実際の会話に出た語彙で遊びます。"
+        },
+        {
+          "id": "vocabulary-recycling",
+          "title": "48時間以内の再使用",
+          "body": "ゲームの中だけで生きる単語は、ゲームの中に留まります。各ラウンドで役に立った5語を書き留め、2日以内の実会話で使います。注文し、数え、自分の文で言い張る。2回続けて出てこない単語は、おそらくまだ必要ありません。使用実績があなたのリストを決めます。"
+        },
+        {
+          "id": "keep-score",
+          "title": "誤魔化さない記録",
+          "body": "正直な記録はポイントではなく、使えた語数です。遊んだ語、実会話で再使用した語、自然に出てきた語の3列の簡単なリストを付けます。3列目が伸びていれば方法は効いています。伸びなければゲームかテーマを変えます。10分のゲームと短い会話で3列とも動きます。"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "語彙ゲームを探す人は、カードをめくる作業ではなく、発話を強制する短いラウンドを求めています。鍵は単語を思い出し、自分の文で言うことです。",
+      "practicePrompt": "直近の会話の語彙で5分×3ラウンド遊びます：カテゴリー、声の一つ外し、定義対決。その後、実際の会話を開いてゲームの単語を5つ以上入れ込みます。",
+      "takeaways": [
+        "単語を認識するだけでなく、声に出させるゲームを選びます。",
+        "遊んだ単語は48時間以内に実会話で再使用します。",
+        "記録はポイントではなく、実際に使えた語数でつけます。"
+      ],
+      "faq": [
+        [
+          "一人で遊ぶべきですか、それとも誰かと？",
+          "3ラウンドとも、AIチューターを対戦相手にすれば一人で成立します。時間を測り、一つ外しを当て、定義を求めます。人とだと順番が速く、AIなら時間を選ばず、断られません。"
+        ],
+        [
+          "価値あるゲームに必要な語彙量は？",
+          "実会話1回分の語彙で足ります。絶対に使わない語を要求するゲームは無機質な暗記です。直近の会話に出たテーマを選べば、ゲームが自分の発話につながります。"
+        ]
+      ],
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template"
+      ]
+    },
+    "zh": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 产品页面",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 编辑方法",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Cambridge English 免费学习活动",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "British Council 的 LearnEnglish",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "练词汇的语言游戏",
+      "title": "词汇游戏：三局快速练习",
+      "description": "三个逼你把单词说出口的词汇游戏、一条48小时回收规则，以及不骗自己的记分方式。",
+      "answer": "词汇游戏在强迫你检索并开口使用单词时才有效，只靠认出没用。三局短练习就够：限时说类别、口头找异类、定义对决。之后48小时内把新词放进真实对话里再使用一次，它们才留得住。",
+      "examples": [
+        "抽一个类别如“厨房”，四十秒内说出七个不重复的词；卡壳的那个词进入明天的复习清单。",
+        "保存本局最有用的五个词，两天内在真实对话中用掉；哪个词始终没出现，下一局再玩它一次。"
+      ],
+      "sections": [
+        {
+          "id": "why-games-work",
+          "title": "词汇游戏为什么有效",
+          "body": "有用的游戏用温和的压力逼你检索：短计时、轮到你、必须把词说出口。主动检索比重读列表更巩固，回合里的赶时间或笑声又加了一层记忆场景。所以五分钟的一局，胜过二十分钟滑卡片。"
+        },
+        {
+          "id": "three-quick-games",
+          "title": "三个五分钟小局",
+          "body": "第一局限时类别：抽一个主题，不重复地说出七个词。第二局口头找异类：说四个同类词和一个混进来的词，让同伴或 AI 猜哪个不属于。第三局定义对决：不许说出这个词，解释到对方猜中为止。三局都用你真实对话里出现过的词汇来玩。"
+        },
+        {
+          "id": "vocabulary-recycling",
+          "title": "48小时内回收",
+          "body": "只在游戏里活着的词，就会只留在游戏里。把每局最有用的五个词记下来，两天内放进真实对话用掉：去点单、去计数、去用它们争一句。连续两轮回收都没出现的词，多半你还不需要；让实际使用来决定你的清单。"
+        },
+        {
+          "id": "keep-score",
+          "title": "不骗自己的记分",
+          "body": "诚实的记分板记的不是分数，而是用过的词。维护一张简单清单：玩过的词、回收进真实对话的词、自己冒出来的词。第三列在增长，方法就有效；没增长就换游戏或换主题。十分钟游戏加一段短对话，足够让三列都动起来。"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "找词汇游戏的人想要的是逼人开口的短局，不是更多的滑动卡片；关键是检索出词，并用自己的一句话说出来。",
+      "practicePrompt": "用上一次对话的词汇玩三局五分钟：类别限时、口头找异类、定义对决。然后开一段真实对话，试着塞进至少五个游戏里的词。",
+      "takeaways": [
+        "选让你把词说出口的游戏，而不是只让你认词。",
+        "48小时内把玩过的词放进真实对话里回收。",
+        "按真正用过的词数记分，不看分数或连续天数。"
+      ],
+      "faq": [
+        [
+          "一个人玩还是找人一起？",
+          "三局都可以单人完成，让 AI 导师当对手：它计时、猜异类、索要定义。找人玩回合更快；和 AI 玩随时能开局，也没有评判。"
+        ],
+        [
+          "值得玩的游戏需要多少词汇量？",
+          "一次真实对话的词汇就够。游戏若要求你永远不会用的词，那是在背死材料；选你最近对话里出现过的主题，游戏才会接上你的口语。"
+        ]
+      ],
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template"
+      ]
+    },
+    "ko": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 제품 페이지",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 편집 방법론",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Cambridge English 무료 학습 활동",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "영국문화원 LearnEnglish",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "어휘 연습 언어 게임",
+      "title": "어휘 게임: 세 라운드 빠른 연습",
+      "description": "단어를 소리 내어 말하게 만드는 세 가지 어휘 게임, 48시간 재사용 규칙, 그리고 자기 기만 없는 점수 기록 방법입니다.",
+      "answer": "어휘 게임은 단어를 인식하는 것만이 아니라 인출해서 소리 내어 쓰도록 강제할 때 효과가 있습니다. 짧은 세 라운드면 충분합니다. 시간 제한 카테고리, 말로 하는 하나 찾기, 정의 대결입니다. 이후 48시간 안에 새 단어를 실제 대화에 다시 사용하면 정착됩니다.",
+      "examples": [
+        "“주방” 같은 카테고리를 뽑아 40초 안에 중복 없이 일곱 단어를 말합니다. 막힌 단어는 다음 날 복습 목록에 들어갑니다.",
+        "라운드에서 가장 유용한 다섯 단어를 저장하고 이틀 안에 실제 대화에서 사용합니다. 끝내 나오지 않는 단어는 다음 라운드에서 다시 플레이합니다."
+      ],
+      "sections": [
+        {
+          "id": "why-games-work",
+          "title": "어휘 게임이 효과 있는 이유",
+          "body": "유용한 게임은 짧은 제한 시간, 내 차례, 단어를 소리 내어 말해야 한다는 요구라는 온건한 압력 속에서 인출을 강제합니다. 능동적 인출은 목록 다시 읽기보다 훨씬 잘 정착시키고, 차례의 초조함이나 웃음은 기억에 남는 맥락을 더합니다. 그래서 5분 게임이 20분 카드 넘기기보다 더 남습니다."
+        },
+        {
+          "id": "three-quick-games",
+          "title": "5분짜리 세 라운드",
+          "body": "첫째, 시간 제한 카테고리: 주제를 뽑고 중복 없이 일곱 단어를 말합니다. 둘째, 말로 하는 하나 찾기: 한 주제의 네 단어와 어울리지 않는 한 단어를 말하고 파트너나 AI가 무엇이 다른지 맞추게 합니다. 셋째, 정의 대결: 단어를 말하지 않고 설명해 맞힐 때까지 갑니다. 셋 모두 실제 대화에 이미 나온 어휘로 진행합니다."
+        },
+        {
+          "id": "vocabulary-recycling",
+          "title": "48시간 안에 재사용",
+          "body": "게임 안에서만 사는 단어는 게임 안에 머뭅니다. 라운드마다 가장 유용한 다섯 단어를 적어 두고 이틀 안에 실제 대화에서 씁니다. 주문하고, 세고, 내 문장으로 주장합니다. 두 번 연속 재사용에도 나오지 않는 단어는 아직 필요 없을 가능성이 큽니다. 사용이 목록을 결정하게 두세요."
+        },
+        {
+          "id": "keep-score",
+          "title": "자기 기만 없는 기록",
+          "body": "정직한 점수판은 점수가 아니라 쓴 단어 수입니다. 간단한 목록을 유지하세요: 플레이한 단어, 실제 대화로 재사용된 단어, 저절로 튀어나온 단어. 세 번째 열이 늘면 방법이 작동하는 것이고, 아니라면 게임이나 주제를 바꿉니다. 10분 게임과 짧은 대화면 세 열이 모두 움직입니다."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "어휘 게임을 찾는 사람은 카드를 넘기는 작업이 아니라 말하기를 강제하는 짧은 라운드를 원합니다. 핵심은 단어를 인출해 자기 문장으로 말하는 것입니다.",
+      "practicePrompt": "지난 대화의 어휘로 5분짜리 세 라운드를 하세요: 카테고리, 말로 하는 하나 찾기, 정의 대결. 그다음 실제 대화를 열어 게임의 단어를 최소 다섯 개 넣어 보세요.",
+      "takeaways": [
+        "단어를 인식만 하는 게 아니라 말하게 만드는 게임을 고르세요.",
+        "플레이한 단어는 48시간 안에 실제 대화에서 재사용하세요.",
+        "점수가 아니라 실제로 쓴 단어 수로 기록하세요."
+      ],
+      "faq": [
+        [
+          "혼자 해야 하나요, 함께 해야 하나요?",
+          "세 라운드 모두 AI 튜터를 상대로 혼자 가능합니다. 시간을 재고, 하나 찾기를 맞추고, 정의를 요구합니다. 사람과 하면 턴이 빠르고, AI와는 원하는 시간에 판이 열립니다."
+        ],
+        [
+          "가치 있는 게임에 필요한 어휘량은?",
+          "실제 대화 한 번 분량이면 충분합니다. 평생 쓸 일 없는 단어를 요구하는 게임은 죽은 자료 암기입니다. 최근 대화에 나온 주제를 고르면 게임이 내 말하기와 연결됩니다."
+        ]
+      ],
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template"
+      ]
+    },
+    "ar": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "صفحة منتج HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "المنهجية التحريرية لـ HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "أنشطة تعليمية مجانية من Cambridge English",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "LearnEnglish من المجلس الثقافي البريطاني",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "ألعاب لتدريب مفردات اللغات",
+      "title": "ألعاب المفردات: ثلاث جولات سريعة",
+      "description": "ثلاث ألعاب مفردات تجبرك على نطق الكلمات بصوت عالٍ، وقاعدة إعادة استخدام خلال 48 ساعة، وطريقة صادقة لحساب النقاط.",
+      "answer": "تنجح ألعاب المفردات حين تجبرك على استدعاء الكلمة واستعمالها صوتياً، لا على التعرف إليها فقط. تكفي ثلاث جولات قصيرة: فئات مضبوطة بالوقت، والبحث عن الشاذ الشفوي، ومباراة التعريفات. ثم أعد استخدام الكلمات الجديدة في محادثة حقيقية خلال 48 ساعة حتى تبقى.",
+      "examples": [
+        "اسحب فئة مثل “المطبخ” وسمِّ سبع كلمات في أربعين ثانية دون تكرار؛ الكلمة التي تعثرت فيها تدخل قائمة مراجعة الغد.",
+        "احفظ أنفع خمس كلمات من الجولة واستعملها في محادثة حقيقية خلال يومين؛ إن لم تظهر كلمة أبداً أعد لعبها في الجولة التالية."
+      ],
+      "sections": [
+        {
+          "id": "why-games-work",
+          "title": "لماذا تنجح ألعاب المفردات",
+          "body": "اللعبة النافعة تجبرك على الاستدعاء تحت ضغط لطيف: وقت قصير، ودور لك، وضرورة نطق الكلمة بصوت عالٍ. الاستدعاء النشط يرسّخ أكثر من إعادة قراءة القائمة، وسرعة الدور أو ضحكته يضيف سياقاً يصعب نسيانه. لهذا تفوق خمس دقائق لعبٍ على عشرين دقيقة سحب بطاقات."
+        },
+        {
+          "id": "three-quick-games",
+          "title": "ثلاث جولات من خمس دقائق",
+          "body": "الأولى: فئات مضبوطة بالوقت، اسحب موضوعاً وسمِّ سبع كلمات دون تكرار. الثانية: الشاذ الشفوي، اذكر أربع كلمات من موضوع واحد وواحدة دخيلة، ودع شريكاً أو الذكاء الاصطناعي يكتشف الغريبة. الثالثة: مباراة التعريفات، اشرح كلمة دون تسميتها حتى تُخمَّن. الثلاث تلعب بمفردات ظهرت فعلًا في محادثاتك الحقيقية."
+        },
+        {
+          "id": "vocabulary-recycling",
+          "title": "إعادة استخدام خلال 48 ساعة",
+          "body": "الكلمات التي تعيش داخل اللعبة فقط تبقى داخلها. دوّن أنفع خمس كلمات من كل جولة واستعملها في محادثة حقيقية خلال يومين: اطلبها بها، وعُدّ بها، ودافع عنها في جملة منك. إن لم تظهر كلمة في دورتي إعادة استخدام متتاليتين فأنت غالباً لا تحتاجها بعد؛ دع الاستعمال يقرر قائمتك."
+        },
+        {
+          "id": "keep-score",
+          "title": "حساب النقاط دون خداع النفس",
+          "body": "لوحة الحساب الصادقة لا تعرض نقاطاً بل كلمات مستعملة. احتفظ بقائمة بسيطة: كلمات لعبت، وكلمات أعيد استخدامها في محادثة حقيقية، وكلمات بادت من تلقاء نفسها. حين تنمو العمود الثالث فالطريقة تعمل؛ وإلا فغيّر اللعبة أو الموضوع. عشر دقائق لعب ومحادثة قصيرة تكفي لتحريك الأعمدة الثلاثة."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "من يبحث عن ألعاب المفردات يريد جولات قصيرة تجبره على الكلام، لا بطاقات إضافية للسحب؛ المفتاح أن تستدعي الكلمة وتقولها في جملة منك.",
+      "practicePrompt": "العب ثلاث جولات من خمس دقائق بمفردات محادثتك الأخيرة: الفئات، والبحث عن الشاذ الشفوي، والتعريفات. ثم افتح محادثة حقيقية وحاول تمرير خمس كلمات من اللعبة على الأقل.",
+      "takeaways": [
+        "اختر ألعاباً تجعلك تنطق الكلمة، لا تكفيك بالتعرف عليها.",
+        "أعد استخدام ما لعبته في محادثة حقيقية خلال 48 ساعة.",
+        "احسب بالكلمات المستعملة فعلاً، لا بالنقاط أو السلاسل."
+      ],
+      "faq": [
+        [
+          "ألعب وحدي أم مع أحد؟",
+          "الجولات الثلاث تعمل منفردة أو مع مدرّس ذكاء اصطناعي كخصم: يحتسب الوقت، ويخمّن الكلمة الدخيلة، ويطلب التعريفات. مع الناس تدور الأدوار أسرع؛ ومع الذكاء الاصطناعي فالجولة متاحة متى شئت بلا إحراج."
+        ],
+        [
+          "كم مفردة تحتاج اللعبة لتكون مجدية؟",
+          "تكفي مفردات محادثة حقيقية واحدة. إن طلبت اللعبة كلمات لن تستعملها أبداً فأنت تحفظ مادة ميتة؛ اختر مواضيع ظهرت في آخر محادثاتك لتلتصق الجولة بكلامك."
+        ]
+      ],
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template"
+      ]
+    },
+    "hi": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa उत्पाद पृष्ठ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa की संपादकीय कार्यप्रणाली",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Cambridge English की मुफ़्त गतिविधियाँ",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "ब्रिटिश काउंसिल का LearnEnglish",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "शब्दावली अभ्यास के भाषा खेल",
+      "title": "शब्दावली खेल: तीन तेज़ राउंड",
+      "description": "तीन शब्दावली खेल जो शब्द ऊँची आवाज़ में बोलने को मजबूर करते हैं, 48 घंटे का पुनर्चक्रण नियम, और ईमानदार स्कोर रखने का तरीका।",
+      "answer": "शब्दावली खेल तब काम करते हैं जब वे पहचान के बजाय स्मरण-पुनर्प्राप्ति और बोलकर उपयोग को मजबूर करें। तीन छोटे राउंड पर्याप्त हैं: समयबद्ध श्रेणियाँ, बोला गया विषम-एक, और परिभाषा द्वंद्व। फिर 48 घंटे के भीतर नए शब्द असली बातचीत में दोहराएँ ताकि वे टिकें।",
+      "examples": [
+        "“रसोई” जैसी श्रेणी खींचें और चालीस सेकंड में बिना दोहराव सात शब्द बोलें; जहाँ अटकें, वह शब्द कल की पुनरावृत्ति सूची में जाए।",
+        "राउंड के पाँच सबसे उपयोगी शब्द सहेजें और दो दिन के भीतर असली बातचीत में उपयोग करें; कोई शब्द कभी न निकले तो अगले राउंड में उसे फिर खेलें।"
+      ],
+      "sections": [
+        {
+          "id": "why-games-work",
+          "title": "शब्दावली खेल क्यों काम करते हैं",
+          "body": "उपयोगी खेल हल्के दबाव में पुनर्प्राप्ति को मजबूर करते हैं: छोटा समय, आपकी बारी, और शब्द ऊँची आवाज़ में कहने की ज़रूरत। सक्रिय पुनर्प्राप्ति सूची दोबारा पढ़ने से ज़्यादा गहराई तक बैठती है, और बारी की जल्दी या हँसी एक यादगार संदर्भ जोड़ती है। इसीलिए पाँच मिनट का खेल बीस मिनट के कार्ड स्वाइप से बेहतर है।"
+        },
+        {
+          "id": "three-quick-games",
+          "title": "पाँच-पाँच मिनट के तीन राउंड",
+          "body": "पहला: समयबद्ध श्रेणियाँ, एक विषय खींचें और बिना दोहराव सात शब्द बोलें। दूसरा: बोला गया विषम-एक, एक विषय के चार शब्द और एक बाहरी शब्द बोलें, और साथी या AI से विषम शब्द पहचानवाएँ। तीसरा: परिभाषा द्वंद्व, शब्द बिना बोले उसे परिभाषित करें जब तक कोई पहचान ले। तीनों उसी शब्दावली से खेलें जो आपकी असली बातचीत में आई हो।"
+        },
+        {
+          "id": "vocabulary-recycling",
+          "title": "48 घंटे में पुनर्चक्रण",
+          "body": "जो शब्द केवल खेल के भीतर जीते हैं वे खेल में ही रहते हैं। हर राउंड के पाँच सबसे उपयोगी शब्द लिखें और दो दिन के भीतर असली बातचीत में उपयोग करें: माँगें, गिनें, या अपने वाक्य में उनका बचाव करें। लगातार दो पुनर्चक्रणों में न निकलने वाला शब्द शायद अभी आवश्यक नहीं; अपनी सूची उपयोग से तय होने दें।"
+        },
+        {
+          "id": "keep-score",
+          "title": "खुद को धोखा दिए बिना स्कोर",
+          "body": "ईमानदार स्कोरबोर्ड पर अंक नहीं, उपयोग हुए शब्द होते हैं। एक सरल सूची रखें: खेले गए शब्द, असली बातचीत में दोहराए गए शब्द, और अपने आप उभरे शब्द। तीसरा स्तंभ बढ़े तो विधि काम कर रही है; न बढ़े तो खेल या विषय बदलें। दस मिनट का खेल और एक छोटी बातचीत तीनों स्तंभ हिला देते हैं।"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "शब्दावली खेल ढूँढने वाले लोग और कार्ड स्वाइप नहीं, बोलने को मजबूर करने वाले छोटे राउंड चाहते हैं; कुंजी है शब्द याद करके अपने वाक्य में कहना।",
+      "practicePrompt": "अपनी पिछली बातचीत की शब्दावली से पाँच-पाँच मिनट के तीन राउंड खेलें: श्रेणियाँ, बोला विषम-एक, परिभाषाएँ। फिर असली बातचीत खोलें और खेल के कम से कम पाँच शब्द घुसाने की कोशिश करें।",
+      "takeaways": [
+        "ऐसे खेल चुनें जो शब्द बोलवें, केवल पहचान न करवाएँ।",
+        "खेले हुए शब्द 48 घंटे के भीतर असली बातचीत में दोहराएँ।",
+        "गिनती वास्तव में उपयोग हुए शब्दों से करें, अंकों या स्ट्रीक से नहीं।"
+      ],
+      "faq": [
+        [
+          "अकेले खेलूँ या किसी के साथ?",
+          "तीनों राउंड AI ट्यूटर को प्रतिद्वंद्वी बनाकर अकेले भी चलते हैं: वह समय देखे, विषम शब्द पहचाने और परिभाषाएँ माँगे। लोगों के साथ बारियाँ तेज़ चलती हैं; AI के साथ खेल कभी भी उपलब्ध है, बिना निर्णय के।"
+        ],
+        [
+          "एक उपयोगी खेल को कितनी शब्दावली चाहिए?",
+          "एक असली बातचीत की शब्दावली पर्याप्त है। जो खेल ऐसे शब्द माँगे जो आप कभी उपयोग नहीं करेंगे, वह निष्क्रिय सामग्री रटा रहा है; अपनी हाल की बातचीत के विषय चुनें ताकि खेल आपकी बोली से जुड़े।"
+        ]
+      ],
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template"
+      ]
+    },
+    "nl": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-productpagina",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redactionele methodologie van HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Gratis leeractiviteiten van Cambridge English",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "LearnEnglish van de British Council",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "taalspellen voor woordenschat",
+      "title": "Woordenschatspellen: drie snelle rondes",
+      "description": "Drie woordenschatspellen die je dwingen woorden hardop te zeggen, een 48-uurs-recycleregel en een eerlijke manier om score bij te houden.",
+      "answer": "Woordenschatspellen werken wanneer ze ophalen en hardop gebruiken afdwingen, niet alleen herkennen. Drie korte rondes volstaan: getimede categorieën, gesproken one-out-of-four en definitieduels. Recycle daarna de nieuwe woorden binnen 48 uur in een echt gesprek zodat ze blijven.",
+      "examples": [
+        "Trek een categorie als “keuken” en noem zeven woorden in veertig seconden zonder herhaling; het woord waar je struikelt gaat op de herhalingslijst van morgen.",
+        "Bewaar de vijf nuttigste woorden van de ronde en gebruik ze binnen twee dagen in een echt gesprek; komt een woord nooit terug, speel het in de volgende ronde opnieuw."
+      ],
+      "sections": [
+        {
+          "id": "why-games-work",
+          "title": "Waarom woordenschatspellen werken",
+          "body": "Een nuttig spel dwingt tot ophalen onder zachte druk: korte tijd, je eigen beurt en de noodzaak het woord hardop te zeggen. Actief ophalen zet dieper vast dan een lijst herlezen, en de haast of lach van de beurt levert een memorabele context. Daarom levert vijf minuten spel meer op dan twintig minuten kaarten swipen."
+        },
+        {
+          "id": "three-quick-games",
+          "title": "Drie rondes van vijf minuten",
+          "body": "Eerste: getimede categorieën, trek een onderwerp en noem zeven woorden zonder herhaling. Tweede: gesproken one-out-of-four, noem vier woorden uit een onderwerp en één indringer, en laat een partner of de AI raden welke er niet hoort. Derde: definitieduels, leg een woord uit zonder het te noemen tot het geraden is. Alle drie spelen met woordenschat die al in je echte gesprekken opdook."
+        },
+        {
+          "id": "vocabulary-recycling",
+          "title": "Recyclen binnen 48 uur",
+          "body": "Woorden die alleen in het spel leven, blijven in het spel. Noteer de vijf nuttigste van elke ronde en gebruik ze binnen twee dagen in een echt gesprek: vraag ermee, tel ermee of verdedig ze in je eigen zin. Komt een woord in twee opeenvolgende recyclages niet voor, dan heb je het waarschijnlijk nog niet nodig; laat gebruik je lijst bepalen."
+        },
+        {
+          "id": "keep-score",
+          "title": "Scoren zonder jezelf voor de gek te houden",
+          "body": "Het eerlijke scorebord telt geen punten maar gebruikte woorden. Houd een eenvoudige lijst bij: gespeelde woorden, in echte gesprekken gerecyclede woorden en woorden die vanzelf opdoken. Groeit de derde kolom, dan werkt de methode; zo niet, wissel van spel of onderwerp. Tien minuten spel plus een kort gesprek zetten alle drie de kolommen in beweging."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Wie woordenschatspellen zoekt wil korte rondes die tot spreken dwingen, niet meer kaarten om te swipen; het punt is het woord ophalen en in je eigen zin zeggen.",
+      "practicePrompt": "Speel drie rondes van vijf minuten met de woordenschat van je laatste gesprek: categorieën, gesproken one-out-of-four en definities. Open daarna een echt gesprek en probeer minstens vijf spelwoorden onder te brengen.",
+      "takeaways": [
+        "Kies spellen die je het woord laten zeggen, niet alleen laten herkennen.",
+        "Recycle wat je speelde binnen 48 uur in een echt gesprek.",
+        "Score op echt gebruikte woorden, niet op punten of reeksen."
+      ],
+      "faq": [
+        [
+          "Speel ik alleen of met iemand?",
+          "Alle drie de rondes werken alleen met een AI-tutor als tegenstander: hij bewaakt de tijd, raadt de indringer en eist definities. Met mensen gaan de beurten sneller; met AI staat de partij altijd open, zonder oordeel."
+        ],
+        [
+          "Hoeveel woordenschat heeft een zinvol spel nodig?",
+          "De woordenschat van één echt gesprek volstaat. Eist het spel woorden die je nooit zou gebruiken, dan memoriseer je dood materiaal; kies onderwerpen uit je laatste gesprekken, dan klinkt de partij door in je eigen spreken."
+        ]
+      ],
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template"
+      ]
+    },
+    "pl": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Strona produktu HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia redakcyjna HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Darmowe ćwiczenia Cambridge English",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "LearnEnglish od British Council",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "gry do ćwiczenia słownictwa",
+      "title": "Gry słownikowe: trzy szybkie rundy",
+      "description": "Trzy gry słownikowe, które zmuszają do mówienia słów na głos, reguła recyklingu w 48 godzin i uczciwy sposób liczenia wyniku.",
+      "answer": "Gry słownikowe działają, gdy zmuszają do wydobycia słowa i użycia go na głos, a nie tylko do rozpoznania. Wystarczą trzy krótkie rundy: kategorie na czas, mówione „jedno z czterech” i pojedynki definicji. Potem poddaj recyklingowi nowe słowa w prawdziwej rozmowie w ciągu 48 godzin, żeby zostały.",
+      "examples": [
+        "Wylosuj kategorię jak „kuchnia” i wymień siedem słów w czterdzieści sekund bez powtórzeń; słowo, na którym się potkniesz, trafia na jutrzejszą listę powtórek.",
+        "Zapisz pięć najprzydatniejszych słów rundy i użyj ich w prawdziwej rozmowie w ciągu dwóch dni; jeśli jakieś nigdy nie wyjdzie, zagraj nim ponownie w następnej rundzie."
+      ],
+      "sections": [
+        {
+          "id": "why-games-work",
+          "title": "Dlaczego gry słownikowe działają",
+          "body": "Użyteczna gra zmusza do wydobycia słowa pod łagodną presją: krótki czas, Twoja kolej i konieczność powiedzenia słowa na głos. Aktywne wydobywanie utrwala głębiej niż ponowne czytanie listy, a pośpiech lub śmiech rundy dodaje pamiętliwy kontekst. Dlatego pięć minut gry daje więcej niż dwadzieścia minut przesuwania kart."
+        },
+        {
+          "id": "three-quick-games",
+          "title": "Trzy rundy po pięć minut",
+          "body": "Pierwsza: kategorie na czas, wylosuj temat i wymień siedem słów bez powtórzeń. Druga: mówione jedno z czterech, wymień cztery słowa z jednego tematu i jednego intruza, a partner lub AI wskaże, które nie pasuje. Trzecia: pojedynek definicji, wyjaśnij słowo bez nazywania go, aż ktoś je odgadnie. Wszystkie trzy rozgrywają się słownictwem, które już pojawiło się w Twoich prawdziwych rozmowach."
+        },
+        {
+          "id": "vocabulary-recycling",
+          "title": "Recykling w 48 godzin",
+          "body": "Słowa, które żyją tylko w grze, zostają w grze. Zapisz pięć najprzydatniejszych z każdej rundy i użyj ich w prawdziwej rozmowie w ciągu dwóch dni: zamów nimi, policz nimi albo broń ich własnym zdaniem. Jeśli słowo nie pojawi się w dwóch kolejnych recyklingach, prawdopodobnie jeszcze go nie potrzebujesz; niech użycie decyduje o Twojej liście."
+        },
+        {
+          "id": "keep-score",
+          "title": "Liczenie wyniku bez oszukiwania siebie",
+          "body": "Uczciwa tablica zlicza nie punkty, lecz użyte słowa. Prowadź prostą listę: słowa zagrane, słowa poddane recyklingowi w prawdziwej rozmowie i słowa, które wyszły same. Gdy trzecia kolumna rośnie, metoda działa; jeśli nie, zmień grę albo temat. Dziesięć minut gry i jedna krótka rozmowa wystarczą, aby poruszyć wszystkie trzy kolumny."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Kto szuka gier słownikowych, chce krótkich rund zmuszających do mówienia, nie kolejnych kart do przesuwania; istota to wydobyć słowo i powiedzieć je własnym zdaniem.",
+      "practicePrompt": "Zagraj trzy pięciominutowe rundy na słownictwie z ostatniej rozmowy: kategorie, mówione jedno z czterech i definicje. Potem otwórz prawdziwą rozmowę i spróbuj wpleść co najmniej pięć słów z gry.",
+      "takeaways": [
+        "Wybieraj gry, które każą Ci powiedzieć słowo, nie tylko je rozpoznać.",
+        "Poddaj recyklingowi to, co zagrałeś, w prawdziwej rozmowie w ciągu 48 godzin.",
+        "Punktuj słowami naprawdę użytymi, nie punktami czy seriami."
+      ],
+      "faq": [
+        [
+          "Gram sam czy z kimś?",
+          "Wszystkie trzy rundy działają w pojedynkę z tutorem AI jako przeciwnikiem: pilnuje czasu, zgaduje intruza i żąda definicji. Z ludźmi tury płyną szybciej; z AI partia jest dostępna zawsze, bez oceniania."
+        ],
+        [
+          "Ile słownictwa potrzebuje gra, by była warta czasu?",
+          "Słownictwo jednej prawdziwej rozmowy wystarczy. Jeśli gra wymaga słów, których nigdy byś nie użył, to memorujesz martwy materiał; wybieraj tematy z ostatnich rozmów, a partia zwiąże się z Twoją mową."
+        ]
+      ],
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template"
+      ]
+    },
+    "tr": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa ürün sayfası",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editoryal metodolojisi",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Cambridge English ücretsiz etkinlikleri",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "LearnEnglish (British Council)",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "kelime çalışma oyunları",
+      "title": "Kelime oyunları: üç hızlı tur",
+      "description": "Kelimeleri sesli söylemeye zorlayan üç kelime oyunu, 48 saatlik geri dönüşüm kuralı ve kendini kandırmayan bir puan tutma yolu.",
+      "answer": "Kelime oyunları, yalnızca tanımayı değil sözcüğü geri çağırmayı ve sesli kullanmayı zorunlu kıldığında işe yarar. Üç kısa tur yeter: süreli kategoriler, sesli “teki bul” ve tanım düelloları. Ardından yeni kelimeleri 48 saat içinde gerçek bir konuşmada yeniden kullan ki kalsınlar.",
+      "examples": [
+        "“Mutfak” gibi bir kategori çek ve kırk saniyede yinelemesiz yedi kelime söyle; tıkandığın kelime yarının tekrar listesine girsin.",
+        "Turun en yararlı beş kelimesini kaydet ve iki gün içinde gerçek bir konuşmada kullan; hiç çıkmayan kelimeyi sonraki turda yeniden oyna."
+      ],
+      "sections": [
+        {
+          "id": "why-games-work",
+          "title": "Kelime oyunları neden işler",
+          "body": "Faydalı bir oyun, yumuşak bir baskıyla geri çağırmayı zorunlu kılar: kısa süre, sıranın sana gelmesi ve kelimeyi sesli söyleme gereği. Etkin geri çağırma, listeyi yeniden okumaktan çok daha iyi yerleşir ve turun acelesi ya da kahkahası akılda kalan bir bağlam ekler. Bu yüzden beş dakikalık oyun, yirmi dakikalık kart kaydırmadan daha çok kazandırır."
+        },
+        {
+          "id": "three-quick-games",
+          "title": "Beşer dakikalık üç tur",
+          "body": "Birincisi: süreli kategoriler, bir konu çek ve yinelemesiz yedi kelime söyle. İkincisi: sesli teki bul, bir konudan dört kelime ve yabancı bir kelime söyle, ortağın ya da yapay zekâ hangisinin yabancı olduğunu bulsun. Üçüncüsü: tanım düellosu, kelimeyi söylemeden açıkla kimse bulana dek. Üçü de gerçek konuşmalarında zaten çıkmış kelimelerle oynanır."
+        },
+        {
+          "id": "vocabulary-recycling",
+          "title": "48 saatte geri dönüşüm",
+          "body": "Yalnızca oyunun içinde yaşayan kelimeler oyunda kalır. Her turun en yararlı beş kelimesini not et ve iki gün içinde gerçek bir konuşmada kullan: onlarla istekte bulun, say, kendi cümlende savun. Ardı ardına iki geri dönüşümde çıkmayan kelimeye muhtemelen henüz ihtiyacın yok; listeni kullanım belirlesin."
+        },
+        {
+          "id": "keep-score",
+          "title": "Kendini kandırmadan puan tutmak",
+          "body": "Dürüst skor tablosu puan değil, kullanılan kelime sayar. Sade bir liste tut: oynanan kelimeler, gerçek konuşmada geri dönüştürülen kelimeler ve kendi kendine çıkan kelimeler. Üçüncü sütun büyüyorsa yöntem işliyor; büyümüyorsa oyunu ya da konuyu değiştir. On dakika oyun artı kısa bir konuşma üç sütunu da kıpırdatır."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Kelime oyunu arayanlar kaydırılacak yeni kartlar değil, konuşmaya zorlayan kısa turlar ister; anahtar, kelimeyi geri çağırıp kendi cümlende söylemektir.",
+      "practicePrompt": "Son konuşmanın kelimeleriyle beşer dakikalık üç tur oyna: kategoriler, sesli teki bul ve tanımlar. Ardından gerçek bir konuşma açıp oyunun en az beş kelimesini yerleştirmeyi dene.",
+      "takeaways": [
+        "Kelimeyi sadece tanıtan değil, söyleten oyunları seç.",
+        "Oynadığın kelimeleri 48 saat içinde gerçek bir konuşmada yeniden kullan.",
+        "Puanla değil, gerçekten kullanılan kelime sayısıyla kayıt tut."
+      ],
+      "faq": [
+        [
+          "Tek başına mı oynamalıyım, biriyle mi?",
+          "Üç tur da bir yapay zekâ öğretmenini rakip yaparak tek başına oynanır: süreyi tutar, yabancıyı bulur, tanım ister. İnsanla turlar hızlı akar; yapay zekâyla da oyun her an açık, yargısız."
+        ],
+        [
+          "Değerli bir oyun kaç kelime ister?",
+          "Tek bir gerçek konuşmanın kelimeleri yeter. Hiç kullanmayacağın kelimeler isteyen oyun ölü malzeme ezberletir; son konuşmalarında geçen konuları seç ki oyun kendi konuşmana bağlansın."
+        ]
+      ],
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template"
+      ]
+    },
+    "id": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Halaman produk HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologi editorial HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Aktivitas belajar gratis Cambridge English",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "LearnEnglish dari British Council",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "permainan latihan kosakata",
+      "title": "Permainan kosakata: tiga ronde cepat",
+      "description": "Tiga permainan kosakata yang memaksa Anda mengucapkan kata keras-keras, aturan daur ulang 48 jam, dan cara menjaga skor secara jujur.",
+      "answer": "Permainan kosakata berhasil ketika memaksa pengambilan kembali dan penggunaan lisan, bukan sekadar pengenalan. Tiga ronde singkat cukup: kategori berwaktu, pencarian kejanggalan lisan, dan duel definisi. Setelah itu daur ulang kata-kata baru dalam percakapan nyata dalam 48 jam agar melekat.",
+      "examples": [
+        "Tarik kategori seperti “dapur” dan sebutkan tujuh kata dalam empat puluh detik tanpa pengulangan; kata yang membuat tersandung masuk daftar ulasan besok.",
+        "Simpan lima kata paling berguna dari ronde dan pakai dalam percakapan nyata dalam dua hari; jika satu kata tak pernah muncul, mainkan ulang pada ronde berikutnya."
+      ],
+      "sections": [
+        {
+          "id": "why-games-work",
+          "title": "Mengapa permainan kosakata berhasil",
+          "body": "Permainan yang berguna memaksa pengambilan kembali di bawah tekanan lembut: waktu singkat, giliran Anda, dan keharusan mengucapkan kata keras-keras. Pengambilan aktif menguatkan lebih dalam daripada membaca ulang daftar, dan tergesanya giliran atau tawanya menambah konteks yang membekas. Karena itu lima menit bermain mengalahkan dua puluh menit menggeser kartu."
+        },
+        {
+          "id": "three-quick-games",
+          "title": "Tiga ronde lima menit",
+          "body": "Pertama: kategori berwaktu, tarik satu tema dan sebutkan tujuh kata tanpa pengulangan. Kedua: kejanggalan lisan, sebutkan empat kata dari satu tema dan satu penyusup, lalu biarkan rekan atau AI menebak mana yang tak seirama. Ketiga: duel definisi, jelaskan sebuah kata tanpa menyebut namanya sampai ditebak. Ketiganya dimainkan dengan kosakata yang sudah muncul dalam percakapan nyata Anda."
+        },
+        {
+          "id": "vocabulary-recycling",
+          "title": "Daur ulang dalam 48 jam",
+          "body": "Kata yang hanya hidup di dalam permainan tetap di dalam permainan. Catat lima kata paling berguna dari tiap ronde dan gunakan dalam percakapan nyata dalam dua hari: pesan dengannya, hitung dengannya, atau bela dengannya dalam kalimat sendiri. Bila sebuah kata tak muncul pada dua daur ulang berturut-turut, kemungkinan Anda belum memerlukannya; biarkan pemakaian yang menentukan daftar Anda."
+        },
+        {
+          "id": "keep-score",
+          "title": "Menjaga skor tanpa menipu diri",
+          "body": "Papan skor yang jujur menghitung kata terpakai, bukan poin. Pertahankan daftar sederhana: kata yang dimainkan, kata yang didaur ulang ke percakapan nyata, dan kata yang muncul sendiri. Ketika kolom ketiga bertambah, metode ini bekerja; bila tidak, ganti permainan atau tema. Sepuluh menit bermain plus satu percakapan pendek cukup menggerakkan ketiga kolom."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Yang mencari permainan kosakata menginginkan ronde pendek yang memaksa bicara, bukan lagi kartu untuk digeser; intinya mengambil kembali kata dan mengucapkannya dalam kalimat sendiri.",
+      "practicePrompt": "Mainkan tiga ronde lima menit dengan kosakata dari percakapan terakhir Anda: kategori, kejanggalan lisan, dan definisi. Lalu buka percakapan nyata dan coba selipkan minimal lima kata dari permainan.",
+      "takeaways": [
+        "Pilih permainan yang membuat Anda mengucapkan kata, bukan sekadar mengenalinya.",
+        "Daur ulang apa yang dimainkan ke percakapan nyata dalam 48 jam.",
+        "Skor berdasarkan kata yang benar-benar terpakai, bukan poin atau rentetan."
+      ],
+      "faq": [
+        [
+          "Bermain sendiri atau bersama orang?",
+          "Ketiga ronde berjalan sendiri dengan tutor AI sebagai lawan: ia menjaga waktu, menebak penyusup, dan meminta definisi. Bersama orang giliran lebih cepat bergulir; dengan AI permainan tersedia kapan pun, tanpa penilaian."
+        ],
+        [
+          "Berapa banyak kosakata yang dibutuhkan permainan yang berharga?",
+          "Kosakata satu percakapan nyata sudah cukup. Bila permainan menuntut kata yang tak akan pernah Anda pakai, Anda menghafal materi mati; pilih tema dari percakapan terakhir agar permainan tersambung dengan ucapan Anda."
+        ]
+      ],
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template"
+      ]
+    },
+    "ru": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Страница продукта HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Редакционная методология HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Бесплатные упражнения Cambridge English",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "LearnEnglish от Британского совета",
+          "url": "https://learnenglish.britishcouncil.org/"
+        }
+      ],
+      "query": "игры для тренировки словарного запаса",
+      "title": "Словарные игры: три быстрых раунда",
+      "description": "Три словарные игры, заставляющие произносить слова вслух, правило переработки за 48 часов и честный способ вести счёт.",
+      "answer": "Словарные игры работают, когда заставляют извлекать слово из памяти и произносить его вслух, а не просто узнавать. Достаточно трёх коротких раундов: категории на время, устное «найди лишнее» и дуэли определений. Затем в течение 48 часов переработайте новые слова в настоящем разговоре, чтобы они закрепились.",
+      "examples": [
+        "Вытяните категорию вроде «кухня» и назовите семь слов за сорок секунд без повторов; слово, на котором споткнулись, попадает в завтрашний список повторения.",
+        "Сохраните пять самых полезных слов раунда и используйте их в настоящем разговоре в течение двух дней; если слово так и не выходит, переиграйте его в следующем раунде."
+      ],
+      "sections": [
+        {
+          "id": "why-games-work",
+          "title": "Почему словарные игры работают",
+          "body": "Полезная игра заставляет извлекать слово под мягким давлением: короткое время, ваш ход и необходимость произнести слово вслух. Активное извлечение закрепляет глубже, чем повторное чтение списка, а спешка или смех хода добавляют запоминающийся контекст. Поэтому пять минут игры дают больше, чем двадцать минут перелистывания карточек."
+        },
+        {
+          "id": "three-quick-games",
+          "title": "Три раунда по пять минут",
+          "body": "Первый: категории на время — вытяните тему и назовите семь слов без повторов. Второй: устное «найди лишнее» — назовите четыре слова одной темы и одно чужое, пусть партнёр или ИИ угадает, которое не в тему. Третий: дуэли определений — объясните слово, не называя его, пока не угадают. Все три играются лексикой, уже появлявшейся в ваших настоящих разговорах."
+        },
+        {
+          "id": "vocabulary-recycling",
+          "title": "Переработка за 48 часов",
+          "body": "Слова, живущие только внутри игры, остаются в игре. Запишите пять самых полезных слов каждого раунда и используйте их в настоящем разговоре в течение двух дней: закажите ими, посчитайте ими или защитите их собственным предложением. Если слово не появляется два переработки подряд, скорее всего, оно вам пока не нужно; пусть употребление решает ваш список."
+        },
+        {
+          "id": "keep-score",
+          "title": "Счёт без самообмана",
+          "body": "Честная таблица считает не очки, а использованные слова. Ведите простой список: слова сыгранные, слова, переработанные в настоящий разговор, и слова, всплывшие сами. Когда третий столбец растёт, метод работает; если нет — смените игру или тему. Десять минут игры плюс короткий разговор сдвигают все три столбца."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Кто ищет словарные игры, хочет короткие раунды, вынуждающие говорить, а не новые карточки для свайпа; суть — извлечь слово и сказать его собственным предложением.",
+      "practicePrompt": "Сыграйте три пятиминутных раунда на словаре последнего разговора: категории, устное «найди лишнее» и определения. Затем откройте настоящий разговор и постарайтесь вплести минимум пять слов из игры.",
+      "takeaways": [
+        "Выбирайте игры, где нужно сказать слово, а не только узнать его.",
+        "Перерабатывайте сыгранное в настоящем разговоре в течение 48 часов.",
+        "Считайте реально использованные слова, а не очки и серии."
+      ],
+      "faq": [
+        [
+          "Играть одному или с кем-то?",
+          "Все три раунда идут в одиночку с ИИ-наставником в роли соперника: он держит время, угадывает лишнее и требует определений. С людьми ходы идут быстрее; с ИИ партия доступна в любой момент и без осуждения."
+        ],
+        [
+          "Сколько лексики нужно игре, чтобы она стоила времени?",
+          "Хватит лексики одного настоящего разговора. Если игра требует слов, которые вы никогда не употребите, вы зубрите мёртвый материал; выбирайте темы из последних разговоров, и партия сомкнётся с вашей речью."
+        ]
+      ],
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template"
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# Hashed release evidence must keep identical bytes across Windows and Linux.
+content/seo-growth/evidence/*.json text eol=lf
+content/seo-growth/evidence/**/*.json text eol=lf
+docs/seo-growth/health/*.json text eol=lf
+docs/seo-growth/benchmark-results/**/*.json text eol=lf

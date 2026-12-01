@@ -1,0 +1,75 @@
+{
+  "language": "pl",
+  "items": [
+    {
+      "id": "pl-tw-1",
+      "category": "tongue_twister",
+      "text": "Chrząszcz brzmi w trzcinie.",
+      "translation": "A beetle buzzes in the reeds.",
+      "difficulty": "B1"
+    },
+    {
+      "id": "pl-tw-2",
+      "category": "tongue_twister",
+      "text": "W Szczebrzeszynie chrząszcz brzmi w trzcinie.",
+      "translation": "In Szczebrzeszyn a beetle buzzes in the reeds.",
+      "difficulty": "B2"
+    },
+    {
+      "id": "pl-phrase-1",
+      "category": "phrase",
+      "text": "Poproszę kawę.",
+      "translation": "A coffee, please.",
+      "difficulty": "A1"
+    },
+    {
+      "id": "pl-phrase-2",
+      "category": "phrase",
+      "text": "Proszę mówić wolniej.",
+      "translation": "Please speak more slowly.",
+      "difficulty": "A1"
+    },
+    {
+      "id": "pl-phrase-3",
+      "category": "phrase",
+      "text": "Uczę się polskiego codziennie.",
+      "translation": "I study Polish every day.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "pl-phrase-4",
+      "category": "phrase",
+      "text": "Miło mi cię poznać.",
+      "translation": "Nice to meet you.",
+      "difficulty": "A1"
+    },
+    {
+      "id": "pl-phrase-5",
+      "category": "phrase",
+      "text": "Gdzie jest dworzec?",
+      "translation": "Where is the station?",
+      "difficulty": "A1"
+    },
+    {
+      "id": "pl-phrase-6",
+      "category": "phrase",
+      "text": "Chcę poprawić wymowę.",
+      "translation": "I want to improve my pronunciation.",
+      "difficulty": "B1"
+    },
+    {
+      "id": "pl-phrase-7",
+      "category": "phrase",
+      "text": "Powtórzmy to zdanie.",
+      "translation": "Let us repeat this sentence.",
+      "difficulty": "B1"
+    },
+    {
+      "id": "pl-phrase-8",
+      "category": "phrase",
+      "text": "Dzisiaj mówię pewniej.",
+      "translation": "Today I speak more confidently.",
+      "difficulty": "B1"
+    }
+  ]
+}

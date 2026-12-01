@@ -1,0 +1,75 @@
+{
+  "language": "id",
+  "items": [
+    {
+      "id": "id-tw-1",
+      "category": "tongue_twister",
+      "text": "Kuku kaki kakekku kaku",
+      "translation": "My grandfather's toenails are stiff",
+      "difficulty": "A2"
+    },
+    {
+      "id": "id-tw-2",
+      "category": "tongue_twister",
+      "text": "Ular melingkar di pagar bundar",
+      "translation": "A snake coils around a round fence",
+      "difficulty": "B1"
+    },
+    {
+      "id": "id-phrase-1",
+      "category": "phrase",
+      "text": "Boleh saya pesan kopi?",
+      "translation": "May I order coffee?",
+      "difficulty": "A1"
+    },
+    {
+      "id": "id-phrase-2",
+      "category": "phrase",
+      "text": "Tolong bicara lebih pelan",
+      "translation": "Please speak more slowly",
+      "difficulty": "A1"
+    },
+    {
+      "id": "id-phrase-3",
+      "category": "phrase",
+      "text": "Saya berlatih bahasa Indonesia setiap hari",
+      "translation": "I practice Indonesian every day",
+      "difficulty": "A2"
+    },
+    {
+      "id": "id-phrase-4",
+      "category": "phrase",
+      "text": "Senang bertemu dengan Anda",
+      "translation": "Nice to meet you",
+      "difficulty": "A1"
+    },
+    {
+      "id": "id-phrase-5",
+      "category": "phrase",
+      "text": "Di mana stasiun terdekat?",
+      "translation": "Where is the nearest station?",
+      "difficulty": "A1"
+    },
+    {
+      "id": "id-phrase-6",
+      "category": "phrase",
+      "text": "Saya ingin memperbaiki pelafalan",
+      "translation": "I want to improve pronunciation",
+      "difficulty": "B1"
+    },
+    {
+      "id": "id-phrase-7",
+      "category": "phrase",
+      "text": "Bisakah kita ulangi kalimat ini?",
+      "translation": "Can we repeat this sentence?",
+      "difficulty": "B1"
+    },
+    {
+      "id": "id-phrase-8",
+      "category": "phrase",
+      "text": "Hari ini saya berbicara lebih percaya diri",
+      "translation": "Today I speak more confidently",
+      "difficulty": "B1"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "evidence": "isolated_emulator_real_handler_signup_retry",
+  "checkedAtUtc": "2026-09-06T00:45:26.234Z",
+  "attempts": [
+    {
+      "status": 200,
+      "ok": true,
+      "written": 0
+    },
+    {
+      "status": 200,
+      "ok": true,
+      "written": 0
+    }
+  ],
+  "originalReceiptUnchanged": true,
+  "signupReceiptCount": 1,
+  "noPrivateErrorBodyReadOrExported": true
+}

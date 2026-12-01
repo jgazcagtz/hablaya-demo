@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vocab layout fixture</title>
+  <link rel="stylesheet" href="/icons.css">
+  <link rel="stylesheet" href="/tailwind.min.css">
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/style.min.css">
+  <style>body.app-shell { min-height: 100dvh; }</style>
+</head>
+<body class="app-shell">
+  <header class="app-topbar" role="banner">
+    <a href="#today" class="app-brand" aria-label="HablaYa! home">
+      <img class="brand-logo-img app-brand-logo" src="/icons/hablaya-logo-light.png" alt="HablaYa!" width="118" height="38">
+    </a>
+  </header>
+
+  <nav class="app-sidenav app-sidenav-2026" aria-label="Primary">
+    <ul>
+      <li><a href="#today" data-view="today"><i class="fa-solid fa-sun" aria-hidden="true"></i><span>Today</span></a></li>
+      <li><a href="#learn" data-view="learn"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Learn</span></a></li>
+      <li><a href="#talk" data-view="talk"><i class="fa-solid fa-comments" aria-hidden="true"></i><span>Talk</span></a></li>
+      <li><a href="#practice" data-view="practice"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Practice</span></a></li>
+      <li><a href="#you?tab=progress" data-view="you"><i class="fa-solid fa-chart-line" aria-hidden="true"></i><span>Progress</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="main" class="app-main" tabindex="-1" data-active-view="vocab">
+    <section class="view active" data-view="vocab">
+      <div class="vocab-shell tw:mx-auto tw:w-full tw:max-w-5xl tw:min-w-0">
+        <header class="vocab-header glass">
+          <div>
+            <span class="vocab-eyebrow"><i class="fa-solid fa-brain" aria-hidden="true"></i>Smart Review</span>
+            <h1>Vocabulary</h1>
+            <p class="muted">Review with cards, cloze recall, listening, and speaking.</p>
+          </div>
+          <figure class="vocab-hero-visual">
+            <img src="/characters/sophia-256.webp" alt="HablaYa tutor beside a vocabulary deck" loading="lazy" decoding="async">
+          </figure>
+          <div class="vocab-stats">
+            <div class="vocab-stat"><strong>8</strong><span>Due</span></div>
+            <div class="vocab-stat"><strong>42</strong><span>Total</span></div>
+          </div>
+        </header>
+
+        <section class="vocab-health glass" aria-live="polite">
+          <div class="vocab-health-copy">
+            <span class="vocab-eyebrow"><i class="fa-solid fa-chart-simple" aria-hidden="true"></i>Deck health</span>
+            <strong>Steady deck</strong>
+            <small>80% of your deck is not due right now.</small>
+          </div>
+          <div class="vocab-health-meter" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80">
+            <span style="transform:scaleX(.8)"></span>
+          </div>
+        </section>
+
+        <section class="vocab-activity-hub glass" aria-live="polite">
+          <div class="vocab-activity-head">
+            <div>
+              <span class="vocab-eyebrow"><i class="fa-solid fa-layer-group" aria-hidden="true"></i>Vocabulary hub</span>
+              <h2>Vocabulary games and activities</h2>
+              <p>Review, listen, speak, and play with words ranked by your progress.</p>
+            </div>
+            <span class="vocab-activity-count">12</span>
+          </div>
+          <div class="vocab-activity-grid">
+            <button type="button" class="vocab-activity-card ui-ripple is-recommended">
+              <span class="vocab-activity-icon" aria-hidden="true"><i class="fa-solid fa-headphones-simple"></i></span>
+              <span class="vocab-activity-copy"><strong>Listen Review</strong><small>Next</small></span>
+              <em>Audio-ready</em>
+            </button>
+            <button type="button" class="vocab-activity-card ui-ripple">
+              <span class="vocab-activity-icon" aria-hidden="true"><i class="fa-solid fa-images"></i></span>
+              <span class="vocab-activity-copy"><strong>Image Quest</strong><small>Turns vocabulary into fast recall.</small></span>
+            </button>
+            <button type="button" class="vocab-activity-card ui-ripple">
+              <span class="vocab-activity-icon" aria-hidden="true"><i class="fa-solid fa-music"></i></span>
+              <span class="vocab-activity-copy"><strong>Beat Builder</strong><small>Turns vocabulary into fast recall.</small></span>
+              <em>Audio-ready</em>
+            </button>
+          </div>
+        </section>
+
+        <section class="vocab-lab glass" aria-live="polite">
+          <div class="vocab-lab-head">
+            <div>
+              <span class="vocab-eyebrow"><i class="fa-solid fa-flask" aria-hidden="true"></i>Word Lab</span>
+              <h2>Generate smarter examples</h2>
+              <p>Turn saved words into fresh examples, clues, and speaking prompts.</p>
+            </div>
+            <button type="button" class="btn btn-primary ui-ripple">
+              <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+              <span>Build lab</span>
+            </button>
+          </div>
+          <div class="vocab-lab-results">
+            <article class="vocab-lab-card">
+              <span class="vocab-lab-level">A2</span>
+              <strong>train</strong>
+              <p>The train is fast today.</p>
+              <small>Practice this word in a short sentence.</small>
+              <button type="button" class="btn btn-ghost-light ui-ripple"><i class="fa-solid fa-bookmark" aria-hidden="true"></i><span>Save</span></button>
+            </article>
+          </div>
+        </section>
+
+        <section class="vocab-mode-bar" aria-label="Review mode">
+          <button type="button" class="vocab-mode-btn ui-ripple is-active" aria-pressed="true"><i class="fa-solid fa-clone" aria-hidden="true"></i><span>Card</span></button>
+          <button type="button" class="vocab-mode-btn ui-ripple" aria-pressed="false"><i class="fa-solid fa-keyboard" aria-hidden="true"></i><span>Cloze</span></button>
+          <button type="button" class="vocab-mode-btn ui-ripple" aria-pressed="false"><i class="fa-solid fa-headphones-simple" aria-hidden="true"></i><span>Listen</span></button>
+          <button type="button" class="vocab-mode-btn ui-ripple" aria-pressed="false"><i class="fa-solid fa-microphone-lines" aria-hidden="true"></i><span>Speak</span></button>
+        </section>
+
+        <section class="vocab-area">
+          <div class="vocab-smart-card glass">
+            <div class="vocab-smart-top">
+              <span>EN</span>
+              <strong>train</strong>
+              <em>noun</em>
+            </div>
+            <div class="vocab-listen">
+              <p>Listen and choose the word you heard.</p>
+              <button type="button" class="btn btn-primary ui-ripple"><i class="fa-solid fa-volume-high" aria-hidden="true"></i><span>Play audio</span></button>
+              <div class="sprint-options">
+                <button type="button" class="sprint-option">book</button>
+                <button type="button" class="sprint-option">train</button>
+                <button type="button" class="sprint-option">coffee</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="vocab-area" id="srs-review-area" hidden>
+          <div class="srs-card" role="group" aria-label="Flashcard">
+            <div class="srs-card-inner">
+              <div class="srs-card-face srs-card-front">
+                <div class="srs-card-eyebrow">RU</div>
+                <strong class="srs-card-lemma">достопримечательность</strong>
+                <span class="srs-card-pos">noun, feminine</span>
+                <button type="button" class="srs-card-flip-btn btn btn-primary" data-srs-action="flip">Show meaning</button>
+              </div>
+              <div class="srs-card-face srs-card-back">
+                <div class="srs-card-translation">достопримечательность — place of interest, sight, landmark (idiomatic: «что посмотреть»)</div>
+                <p class="srs-card-example">«Красная площадь — самая известная достопримечательность Москвы, которую обязательно нужно посмотреть гостям столицы.»</p>
+                <p class="srs-card-example">«Этим словообразование идёт от «достопримечательности»: дость + примечательный, то есть то, что примечательно на достохвальном расстоянии пути.»</p>
+                <div class="srs-grades" role="group" aria-label="How well did you remember?">
+                  <button type="button" class="srs-grade srs-grade-1 ui-ripple ui-haptic-press" data-srs-grade="1">Again</button>
+                  <button type="button" class="srs-grade srs-grade-2 ui-ripple ui-haptic-press" data-srs-grade="3">Hard</button>
+                  <button type="button" class="srs-grade srs-grade-3 ui-ripple ui-haptic-press" data-srs-grade="4">Good</button>
+                  <button type="button" class="srs-grade srs-grade-5 ui-ripple ui-haptic-press" data-srs-grade="5">Easy</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <script>
+    // ?srsLong=1 reveals the long-locale SRS card used by the responsive
+    // regression case (long RU back face + 200% zoom). Hidden by default so
+    // the standing vocab-layout assertions are unchanged.
+    if (new URLSearchParams(location.search).get('srsLong') === '1') {
+      document.getElementById('srs-review-area').hidden = false;
+    }
+  </script>
+
+  <nav class="app-bottombar app-bottombar-2026" role="navigation" aria-label="Mobile primary" data-nav-layout="converged">
+    <a class="bb-tab" href="#today" data-view="today"><i class="fa-solid fa-sun" aria-hidden="true"></i><span>Today</span></a>
+    <a class="bb-tab" href="#learn" data-view="learn"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Learn</span></a>
+    <a class="bb-fab" href="#talk?mode=voice" data-view="talk" aria-label="Talk to your tutor"><span class="bb-fab-glow" aria-hidden="true"></span><i class="fa-solid fa-microphone" aria-hidden="true"></i><span class="bb-fab-label">Talk</span></a>
+    <a class="bb-tab" href="#practice" data-view="practice"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Practice</span></a>
+    <a class="bb-tab" href="#you?tab=progress" data-view="you"><i class="fa-solid fa-chart-line" aria-hidden="true"></i><span>Progress</span></a>
+  </nav>
+</body>
+</html>

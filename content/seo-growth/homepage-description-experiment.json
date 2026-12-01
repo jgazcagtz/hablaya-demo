@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "state": "pending_observation",
+  "earliestDayAfterVerifiedFoundation": 64,
+  "url": "https://hablaya.cloud/",
+  "frozenTitle": "HablaYa: Free AI Language Tutor for Speaking Practice",
+  "candidateDescription": "Practice speaking with HablaYa's AI tutor by voice or text. Choose one of 16 languages, get level-matched feedback, and start free. No credit card.",
+  "allowedChangedField": "description",
+  "keepHeroFixed": true,
+  "requiresUsableContentObservation": true,
+  "deployment": null,
+  "observedSearchSnippets": [],
+  "note": "This record does not publish automatically. Record the real deployment and observed Google snippets separately; Google may choose different text. Extend observation when fewer than 20 qualified users occur in either comparison period or uncertainty remains."
+}

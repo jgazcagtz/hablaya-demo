@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es" data-theme-preference="system" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://hablaya.cloud/privacy">
+  <title>Pol&iacute;tica de privacidad | HablaYa!</title>
+  <meta name="description" content="Pol&iacute;tica de privacidad de HablaYa!, el tutor de idiomas con IA de LearnWG.">
+  <meta name="color-scheme" content="light dark">
+  <script src="/app/head-seo.js"></script>
+  <link rel="stylesheet" href="/design-tokens.css">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --ink: var(--hy-color-text);
+      --muted: var(--hy-color-text-muted);
+      --line: var(--hy-color-border);
+      --control-line: var(--hy-color-border-strong);
+      --paper: var(--hy-color-surface-elevated);
+      --wash: var(--hy-color-canvas);
+      --brand: var(--hy-color-brand);
+      --accent: var(--hy-color-accent);
+      --action: #3657d8;
+      --action-text: #ffffff;
+    }
+    [data-theme="light"] { color-scheme: light; }
+    [data-theme="dark"] {
+      color-scheme: dark;
+      --ink: var(--hy-color-text);
+      --muted: var(--hy-color-text-muted);
+      --line: var(--hy-color-border);
+      --control-line: var(--hy-color-border-strong);
+      --paper: var(--hy-color-surface-elevated);
+      --wash: var(--hy-color-canvas);
+      --brand: var(--hy-color-brand);
+      --accent: var(--hy-color-accent);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--wash);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: var(--brand); font-weight: 700; }
+    .legal-page {
+      min-height: 100vh;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+    }
+    header, footer {
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+    }
+    header { position: sticky; top: 0; z-index: 10; }
+    footer { border-top: 1px solid var(--line); border-bottom: 0; }
+    .bar, main, .foot {
+      width: min(100%, 980px);
+      margin: 0 auto;
+      padding: 24px;
+    }
+    .bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      min-width: 0;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      font-weight: 800;
+      font-size: 1.1rem;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .brand-logo {
+      width: 132px;
+      height: 38px;
+      display: block;
+      object-fit: contain;
+      object-position: left center;
+    }
+    [data-theme="light"] .brand-logo { content: url('/icons/responsive/hablaya-logo-light-512.webp'); }
+    [data-theme="dark"] .brand-logo { content: url('/icons/responsive/hablaya-logo-dark-512.webp'); }
+    .header-actions {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-inline-start: auto;
+    }
+    .legal-nav {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 0.95rem;
+    }
+    .legal-nav a {
+      min-height: 44px;
+      min-width: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      padding-inline: 10px;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .legal-nav a:hover { color: var(--ink); background: var(--wash); }
+    .legal-start-link {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      padding-inline: 14px;
+      background: var(--action);
+      color: var(--action-text);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .legal-menu-toggle {
+      width: 44px;
+      height: 44px;
+      display: none;
+      place-items: center;
+      border: 1px solid var(--control-line);
+      border-radius: 8px;
+      background: var(--paper);
+      color: var(--ink);
+      cursor: pointer;
+      font: inherit;
+      font-size: 1.3rem;
+    }
+    .legal-theme-toggle {
+      width: 44px;
+      height: 44px;
+      display: inline-grid;
+      place-items: center;
+      border: 1px solid var(--control-line);
+      border-radius: 8px;
+      background: var(--paper);
+      color: var(--ink);
+      cursor: pointer;
+      font: inherit;
+    }
+    .legal-theme-toggle:hover { background: var(--wash); }
+    .legal-theme-label { display: none; }
+    .legal-nav a:focus-visible, .legal-start-link:focus-visible, .legal-menu-toggle:focus-visible, .legal-theme-toggle:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+    .legal-theme-toggle .blog-theme-svg {
+      width: 20px;
+      height: 20px;
+      display: block;
+    }
+    main { padding-block: 48px; }
+    .document {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: clamp(24px, 5vw, 52px);
+      box-shadow: 0 18px 48px rgba(22, 31, 51, 0.08);
+    }
+    .eyebrow {
+      color: var(--accent);
+      font-weight: 700;
+      letter-spacing: 0;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+    }
+    h1, h2, h3 {
+      line-height: 1.2;
+      letter-spacing: 0;
+      margin: 0 0 14px;
+    }
+    h1 { font-size: clamp(2rem, 6vw, 3.3rem); margin-top: 8px; }
+    h2 { font-size: clamp(1.35rem, 3vw, 1.75rem); margin-top: 36px; }
+    h3 { font-size: 1.05rem; margin-top: 24px; }
+    p, ul { margin: 0 0 16px; }
+    ul { padding-left: 1.25rem; }
+    li + li { margin-top: 8px; }
+    .muted { color: var(--muted); }
+    .language-divider {
+      margin: 44px 0 36px;
+      border: 0;
+      border-top: 1px solid var(--line);
+    }
+    .foot {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    @media (max-width: 640px) {
+      .bar { min-height: 64px; align-items: center; flex-direction: row; gap: 8px; padding: 10px 12px; }
+      .brand-logo { width: clamp(92px, 31vw, 118px); height: auto; max-height: 38px; }
+      .header-actions { gap: 8px; }
+      .legal-start-link { min-width: 0; max-width: 132px; padding-inline: 10px; font-size: 0.82rem; line-height: 1.1; white-space: normal; overflow-wrap: anywhere; text-align: center; }
+      .legal-menu-toggle { display: inline-grid; }
+      .legal-nav {
+        display: none;
+        position: absolute;
+        top: calc(100% + 8px);
+        inset-inline-end: 0;
+        z-index: 20;
+        width: min(320px, calc(100vw - 24px));
+        max-height: calc(100dvh - 84px);
+        overflow-y: auto;
+        grid-template-columns: 1fr;
+        align-items: stretch;
+        gap: 4px;
+        padding: 8px;
+        border: 1px solid var(--control-line);
+        border-radius: 8px;
+        background: var(--paper);
+        box-shadow: 0 18px 48px rgba(22, 31, 51, 0.18);
+        text-align: start;
+      }
+      .legal-nav[data-open="true"] { display: grid; }
+      .legal-nav a { width: 100%; justify-content: flex-start; padding-inline: 12px; }
+      .legal-theme-toggle { width: 100%; min-height: 44px; justify-content: flex-start; gap: 10px; padding-inline: 12px; }
+      .legal-theme-label { display: inline; }
+      main { padding-block: 24px; }
+      .document { box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="legal-page">
+    <header>
+      <div class="bar">
+        <a class="brand" href="/">
+          <img class="brand-logo" src="/icons/responsive/hablaya-logo-light-256.webp" srcset="/icons/responsive/hablaya-logo-light-512.webp 2x" alt="HablaYa!" width="132" height="38" loading="eager" decoding="async" fetchpriority="high">
+        </a>
+        <div class="header-actions">
+          <nav id="legal-public-menu" class="legal-nav" data-public-menu data-open="false" aria-label="Navegaci&oacute;n p&uacute;blica">
+            <a href="/">Inicio</a>
+            <a href="/blog/es/">Blog</a>
+            <a href="/learn/es/">Aprender espa&ntilde;ol</a>
+            <a href="/#ask-ai">Preg&uacute;ntale a la IA</a>
+            <a href="/terms">T&eacute;rminos</a>
+            <button class="legal-theme-toggle" type="button" data-public-theme-toggle aria-label="Cambiar tema" title="Cambiar tema">
+              <span data-public-theme-icon aria-hidden="true"><svg class="blog-theme-svg" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M21 15.5A7.5 7.5 0 0 1 12.5 7a7.3 7.3 0 0 0 1 14.5 7.4 7.4 0 0 0 7.5-6Z"/></svg></span>
+              <span class="legal-theme-label">Cambiar tema</span>
+            </button>
+          </nav>
+          <a class="legal-start-link" href="/index.html?entry=onboarding&amp;target=es#signup">Empezar gratis</a>
+          <button class="legal-menu-toggle" type="button" data-public-menu-toggle aria-controls="legal-public-menu" aria-expanded="false" aria-haspopup="true" aria-label="Abrir men&uacute;" title="Abrir men&uacute;" data-open-label="Abrir men&uacute;" data-close-label="Cerrar men&uacute;">
+            <span aria-hidden="true">&#9776;</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <article class="document">
+        <p class="eyebrow">LearnWG</p>
+        <h1>Pol&iacute;tica de privacidad</h1>
+        <p class="muted">&Uacute;ltima actualizaci&oacute;n: 27 de agosto de 2026</p>
+
+        <p>HablaYa! es una app de aprendizaje de idiomas con IA operada por LearnWG. Esta pol&iacute;tica explica qu&eacute; informaci&oacute;n recopilamos, c&oacute;mo la usamos y qu&eacute; controles tienes sobre tus datos.</p>
+
+        <h2>Informaci&oacute;n que recopilamos</h2>
+        <ul>
+          <li><strong>Datos de cuenta.</strong> Cuando creas una cuenta o inicias sesi&oacute;n, podemos recibir tu correo electr&oacute;nico, nombre, foto de perfil si tu proveedor la comparte, Firebase UID, identificadores de cuenta y datos t&eacute;cnicos de autenticaci&oacute;n.</li>
+          <li><strong>Google Sign-In.</strong> Si usas Google para iniciar sesi&oacute;n o vincular tu cuenta, usamos la informaci&oacute;n b&aacute;sica que Google nos proporciona, como correo, nombre e identificador de la cuenta, solo para autenticarte, crear o enlazar tu cuenta y mantener tu sesi&oacute;n segura.</li>
+          <li><strong>Datos de aprendizaje.</strong> Guardamos informaci&oacute;n necesaria para operar la experiencia, como idiomas elegidos, nivel, progreso, racha, vocabulario guardado, historial de conversaciones, respuestas de pr&aacute;ctica y preferencias.</li>
+          <li><strong>Audio y transcripciones.</strong> Si usas funciones de voz, procesamos audio, texto reconocido y respuestas generadas para entregar pronunciaci&oacute;n, escucha, conversaci&oacute;n y retroalimentaci&oacute;n.</li>
+          <li><strong>Estado de apoyo.</strong> Si haces una contribuci&oacute;n &uacute;nica de US$1 o m&aacute;s por Stripe para desbloquear el cambio entre los 16 idiomas, podemos guardar un estado de supporter en Firebase y una versi&oacute;n protegida de tu correo para reconocerla en tu cuenta. HablaYa! no almacena datos de tarjeta.</li>
+          <li><strong>Comunicaciones por correo.</strong> Si solicitas expresamente nuestra newsletter o los Recordatorios Inteligentes de Aprendizaje, registramos por separado la finalidad, versi&oacute;n, origen y fechas de tu consentimiento y retiro, adem&aacute;s de preferencias de horario y eventos necesarios de entrega, rebote, queja, baja y supresi&oacute;n. Para los recordatorios podemos usar se&ntilde;ales limitadas de progreso, como repasos pendientes, una misi&oacute;n guardada o un plan semanal disponible. No usamos el contenido de tus conversaciones o grabaciones para crear listas de correo.</li>
+          <li><strong>Datos t&eacute;cnicos.</strong> Podemos registrar informaci&oacute;n de dispositivo, navegador, errores, rendimiento, uso b&aacute;sico y direcci&oacute;n IP para seguridad, diagn&oacute;stico, prevenci&oacute;n de abuso y mejora del servicio.</li>
+          <li><strong>Atribuci&oacute;n de adquisici&oacute;n.</strong> Durante un m&aacute;ximo de 30 minutos de actividad guardamos en la sesi&oacute;n del navegador la ruta de entrada, tipo y locale del contenido, idioma objetivo, dominio del referente y valores UTM est&aacute;ndar que pasan controles contra identificadores. No guardamos la consulta completa, par&aacute;metros arbitrarios, el URL completo del referente ni identificadores de usuario en este contexto. Respetamos Global Privacy Control y Do Not Track para no cargar la red de Google Analytics.</li>
+        </ul>
+
+        <h2>C&oacute;mo usamos la informaci&oacute;n</h2>
+        <ul>
+          <li>Para autenticar usuarios, mantener cuentas y proteger sesiones.</li>
+          <li>Para entregar lecciones, conversaciones, pr&aacute;ctica de voz, vocabulario, progreso y funciones personalizadas.</li>
+          <li>Para operar l&iacute;mites de uso, seguridad, prevenci&oacute;n de abuso, depuraci&oacute;n y soporte.</li>
+          <li>Para enviarte la newsletter o Recordatorios Inteligentes de Aprendizaje s&oacute;lo cuando aceptes expresamente cada programa por separado.</li>
+          <li>Para mejorar la calidad, estabilidad y accesibilidad de HablaYa!.</li>
+        </ul>
+
+        <h2>Servicios externos</h2>
+        <p>Usamos proveedores que nos ayudan a operar la app, incluyendo infraestructura de hosting, autenticaci&oacute;n, base de datos, anal&iacute;tica, modelos de IA, servicios de voz, correo y donaciones opcionales. Estos proveedores pueden procesar datos solo para prestar esos servicios. Entre ellos pueden estar Google/Firebase, Vercel, proveedores de modelos de IA, proveedores de voz como ElevenLabs, Resend para entregar correos y Stripe para donaciones.</p>
+
+        <h2 id="email-communications">Correo, newsletter, recordatorios y consentimiento</h2>
+        <p>La newsletter de HablaYa es opcional. La casilla de suscripci&oacute;n empieza desmarcada y s&oacute;lo registramos una solicitud cuando la marcas y eliges enviar la confirmaci&oacute;n. Despu&eacute;s usamos un proceso de doble confirmaci&oacute;n: no se activa la suscripci&oacute;n hasta que completas el enlace seguro recibido por correo.</p>
+        <p>Los Recordatorios Inteligentes de Aprendizaje tambi&eacute;n son opcionales y usan una casilla inicialmente desmarcada, separada de la newsletter y del reto de siete d&iacute;as. Si los activas, usamos tu correo verificado, idioma de aprendizaje, zona horaria y frecuencia u hora preferida junto con se&ntilde;ales limitadas de progreso y repaso para decidir si existe una acci&oacute;n de aprendizaje &uacute;til. Guardamos el estado del programa, el horario, registros de env&iacute;o e identificadores protegidos necesarios para evitar duplicados y aplicar bajas o supresiones. No incluimos audio, transcripciones ni el contenido de conversaciones en estos recordatorios.</p>
+        <p>La sugerencia dentro de la app se limita a una vez cada 24 horas y puedes descartarla o elegir que no vuelva a mostrarse. Si activas los recordatorios, puedes cambiar la frecuencia, pausarlos, reanudarlos o detenerlos desde Configuraci&oacute;n, y cada mensaje incluye un enlace de baja. Detenerlos retira ese consentimiento sin afectar tu cuenta, newsletter, reto de siete d&iacute;as ni correos transaccionales necesarios.</p>
+        <p>Verificar el correo de tu cuenta no equivale a aceptar marketing ni recordatorios. Crear una cuenta, recibir mensajes transaccionales o de seguridad, aceptar la newsletter, o aceptar por separado el reto de siete d&iacute;as tampoco activa los Recordatorios Inteligentes de Aprendizaje. Cada finalidad mantiene su propio estado y consentimiento.</p>
+        <p>Puedes retirar cada consentimiento desde su control correspondiente o mediante el enlace de baja incluido en sus mensajes. Conservamos los registros m&iacute;nimos de consentimiento, retiro, entrega y supresi&oacute;n necesarios para respetar tu elecci&oacute;n y evitar nuevos env&iacute;os no autorizados.</p>
+        <p>Resend act&uacute;a como proveedor de procesamiento y entrega de correo siguiendo nuestras instrucciones. Puede procesar tu direcci&oacute;n de correo y metadatos de entrega, como estado, rebotes, quejas y bajas. Este servicio puede implicar procesamiento en Estados Unidos sujeto a las protecciones contractuales y t&eacute;cnicas aplicables.</p>
+
+        <h2>No vendemos tus datos</h2>
+        <p>No vendemos tu informaci&oacute;n personal ni compartimos los datos recibidos de Google Sign-In con terceros para vender servicios externos.</p>
+
+        <h2>Retenci&oacute;n y controles</h2>
+        <p>Conservamos datos mientras tu cuenta est&eacute; activa o mientras sean necesarios para operar, proteger o cumplir obligaciones del servicio. Tras una baja de la newsletter o de los Recordatorios Inteligentes de Aprendizaje podemos conservar registros m&iacute;nimos de consentimiento, retiro y supresi&oacute;n para respetar tu preferencia. Puedes exportar tus datos o eliminar tu cuenta desde Configuraci&oacute;n cuando la funci&oacute;n est&eacute; disponible para tu cuenta. Tambi&eacute;n puedes escribirnos para solicitar ayuda.</p>
+
+        <h2>Seguridad</h2>
+        <p>Aplicamos medidas razonables para proteger la informaci&oacute;n, incluyendo transporte cifrado, controles de acceso y separaci&oacute;n de datos por usuario. Ning&uacute;n sistema conectado a internet puede garantizar seguridad absoluta.</p>
+
+        <h2>Menores de edad</h2>
+        <p>HablaYa! no est&aacute; dirigida a menores de 13 a&ntilde;os. Si crees que un menor nos proporcion&oacute; datos personales sin permiso, cont&aacute;ctanos para revisarlo.</p>
+
+        <h2>Contacto</h2>
+        <p>Para preguntas de privacidad o solicitudes sobre tus datos, escr&iacute;benos a <a href="mailto:support@hablaya.cloud">support@hablaya.cloud</a>.</p>
+
+        <hr class="language-divider">
+
+        <p class="eyebrow">English</p>
+        <h2>Privacy Policy</h2>
+        <p class="muted">Last updated: August 27, 2026</p>
+
+        <p>HablaYa! is an AI language-learning app operated by LearnWG. This policy explains what information we collect, how we use it, and the controls you have over your data.</p>
+
+        <h3>Information we collect</h3>
+        <ul>
+          <li><strong>Account data.</strong> When you create an account or sign in, we may receive your email address, name, profile photo if shared by your provider, Firebase UID, account identifiers, and authentication-related technical data.</li>
+          <li><strong>Google Sign-In.</strong> If you use Google to sign in or link your account, we use the basic information Google provides, such as email, name, and account identifier, only to authenticate you, create or link your account, and keep your session secure.</li>
+          <li><strong>Learning data.</strong> We store information needed to operate the experience, such as selected languages, level, progress, streaks, saved vocabulary, conversation history, practice answers, and preferences.</li>
+          <li><strong>Audio and transcripts.</strong> If you use voice features, we process audio, recognized text, and generated responses to provide pronunciation, listening, conversation, and feedback features.</li>
+          <li><strong>Supporter status.</strong> If you make a one-time US$1+ contribution through Stripe to unlock switching AI practice tools among all 16 languages, we may store supporter status in Firebase and a protected version of your email address to recognize it on your account. Structured courses are separate and are not included in this unlock. HablaYa! does not store card details.</li>
+          <li><strong>Email communications.</strong> If you expressly request our newsletter or Smart Learning Reminders, we separately record the purpose, version, source, and dates of your consent and withdrawal, together with schedule preferences and necessary delivery, bounce, complaint, unsubscribe, and suppression events. For reminders, we may use limited progress signals such as reviews due, a saved mission, or an available weekly plan. We do not use conversation or recording content to build email lists.</li>
+          <li><strong>Technical data.</strong> We may log device, browser, error, performance, basic usage, and IP address data for security, diagnostics, abuse prevention, and service improvement.</li>
+          <li><strong>Acquisition attribution.</strong> For up to 30 minutes of activity, we keep the landing path, content type and locale, target language, referrer domain, and standard UTM values that pass identifier checks in browser session storage. We do not keep the full query, arbitrary parameters, full referrer URL, or user identifiers in this context. We respect Global Privacy Control and Do Not Track by not loading the Google Analytics network.</li>
+        </ul>
+
+        <h3>How we use information</h3>
+        <ul>
+          <li>To authenticate users, maintain accounts, and protect sessions.</li>
+          <li>To provide lessons, conversations, voice practice, vocabulary, progress, and personalized features.</li>
+          <li>To operate usage limits, security, abuse prevention, debugging, and support.</li>
+          <li>To send the HablaYa newsletter or Smart Learning Reminders only when you expressly consent to each separate program.</li>
+          <li>To improve the quality, stability, and accessibility of HablaYa!.</li>
+        </ul>
+
+        <h3>External services</h3>
+        <p>We use providers that help us run the app, including hosting infrastructure, authentication, database, analytics, AI models, speech services, email, and optional donations. These providers may process data only to provide those services. They may include Google/Firebase, Vercel, AI model providers, speech providers such as ElevenLabs, Resend for email delivery, and Stripe for donations.</p>
+
+        <h3 id="email-communications-en">Email, newsletter, reminders, and consent</h3>
+        <p>The HablaYa newsletter is optional. Its subscription checkbox starts unchecked, and we record a request only after you check it and choose to send the confirmation. We then use double opt-in: the subscription does not become active until you complete the secure link received by email.</p>
+        <p>Smart Learning Reminders are also optional and use an initially unchecked checkbox separate from the newsletter and seven-day challenge. If you enable them, we use your verified email, learning language, time zone, and preferred frequency or hour together with limited progress and review signals to decide whether there is a useful learning action. We store program status, schedule, delivery records, and protected identifiers needed to prevent duplicates and apply unsubscribes or suppressions. Audio, transcripts, and conversation content are not included in these reminders.</p>
+        <p>The in-app suggestion is limited to once every 24 hours, and you can dismiss it or choose not to be asked again. If you enable reminders, you can change frequency, pause, resume, or stop them in Settings, and every message includes an unsubscribe link. Stopping reminders withdraws that consent without affecting your account, newsletter, seven-day challenge, or necessary transactional email.</p>
+        <p>Verifying your account email is not consent to marketing or reminders. Creating an account, receiving transactional or security messages, joining the newsletter, or separately accepting the seven-day challenge does not enable Smart Learning Reminders. Each purpose keeps its own consent and status.</p>
+        <p>You can withdraw each consent through its corresponding control or the unsubscribe link in its messages. We retain the minimum consent, withdrawal, delivery, and suppression records needed to honor your choice and prevent future unauthorized sends.</p>
+        <p>Resend acts as our email processing and delivery provider under our instructions. It may process your email address and delivery metadata such as status, bounces, complaints, and unsubscribes. This service may involve processing in the United States subject to applicable contractual and technical safeguards.</p>
+
+        <h3>We do not sell your data</h3>
+        <p>We do not sell your personal information or share data received from Google Sign-In with third parties to sell outside services to you.</p>
+
+        <h3>Retention and controls</h3>
+        <p>We keep data while your account is active or while it is needed to operate, protect, or comply with service obligations. After a newsletter or Smart Learning Reminder unsubscribe, we may retain minimum consent, withdrawal, and suppression records to honor your preference. You can export your data or delete your account from Settings when the feature is available to your account. You can also contact us for help.</p>
+
+        <h3>Security</h3>
+        <p>We use reasonable safeguards to protect information, including encrypted transport, access controls, and user-scoped data separation. No internet-connected system can guarantee absolute security.</p>
+
+        <h3>Children</h3>
+        <p>HablaYa! is not directed to children under 13. If you believe a child provided us personal data without permission, contact us so we can review it.</p>
+
+        <h3>Contact</h3>
+        <p>For privacy questions or data requests, contact <a href="mailto:support@hablaya.cloud">support@hablaya.cloud</a>.</p>
+      </article>
+    </main>
+
+    <footer>
+      <div class="foot">&copy; 2026 LearnWG. HablaYa! is built in Mexico City. &middot; <a href="mailto:support@hablaya.cloud">support@hablaya.cloud</a></div>
+    </footer>
+  </div>
+</body>
+</html>

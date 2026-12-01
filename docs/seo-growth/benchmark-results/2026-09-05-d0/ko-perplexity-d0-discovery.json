@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "ko-perplexity-d0-discovery",
+  "locale": "ko",
+  "provider": "perplexity",
+  "day": "D0",
+  "family": "discovery",
+  "prompt": "브라우저에서 외국어 회화를 연습할 수 있는 무료 도구에는 무엇이 있나요? 현재 무료 이용 범위, 학습자 제어, 교정, 개인정보 처리와 한계를 확인해 주세요. 각 도구에 적합한 학습자를 설명하고 출처를 인용하되 특정 제품이 최고라고 가정하지 마세요.",
+  "status": "blocked_browser_connection",
+  "submitted": false,
+  "runAtUtc": null,
+  "runTimestampMeaning": null,
+  "availabilityCheckedOn": "2026-09-05",
+  "actualModel": null,
+  "productMode": null,
+  "loginState": "unknown",
+  "countryContext": {
+    "country": null,
+    "evidence": "Unknown; not inferred from account or device."
+  },
+  "promptReviewStatus": "exploratory-pending-native-human-review",
+  "answer": null,
+  "rawResponse": null,
+  "rawResponseFormat": null,
+  "citations": [],
+  "citationUrlFidelity": null,
+  "citationCaptureComplete": false,
+  "mentionsHablaYa": null,
+  "accurateAccessTerms": null,
+  "accessTermsAssessment": null,
+  "availabilityReason": "The browser repeatedly failed to attach or resolve DOM nodes, including after session resets and one 60-second recovery attempt. This prompt was not submitted; no response or mention result exists.",
+  "retryPolicy": "One planned answer per fresh chat; no regeneration, no branded follow-up, no citation-click visits."
+}

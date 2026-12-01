@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "project": "hablaya-79760",
+  "database": "(default)",
+  "observedAtUtc": "2026-09-06T15:09:16.572Z",
+  "queryType": "Firestore REST runAggregationQuery count only; existing Firebase CLI login",
+  "counts": {
+    "pendingQualificationReceipts": {
+      "status": "available",
+      "count": 0,
+      "readTime": "2026-09-06T15:09:16.082374Z"
+    },
+    "pendingMessagePersists": {
+      "status": "available",
+      "count": 0,
+      "readTime": "2026-09-06T15:09:16.227902Z"
+    },
+    "qualifiedPracticeReceiptsAllAccounts": {
+      "status": "available",
+      "count": 3,
+      "readTime": "2026-09-06T15:09:16.386832Z"
+    }
+  },
+  "limitations": [
+    "Point-in-time totals, not proof that no queue delay occurred earlier.",
+    "Qualification receipt count covers all accounts and does not equal newly activated users.",
+    "No user records, document names, transcripts, tokens or personal identifiers are exported."
+  ]
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Native overlay recovery fixture</title>
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app/language-resolver.js"></script>
+</head>
+<body class="app-shell">
+  <main style="padding:24px">
+    <button id="settings-trigger" type="button">Settings</button>
+    <wa-dialog id="settings" label="Configuración"><button id="setting-control">Option</button></wa-dialog>
+    <wa-dropdown id="menu">
+      <button id="menu-trigger" slot="trigger" type="button">More</button>
+      <wa-dropdown-item id="menu-option">Help</wa-dropdown-item>
+      <wa-dropdown-item id="menu-toggle" type="checkbox">Captions</wa-dropdown-item>
+    </wa-dropdown>
+  </main>
+  <script type="module">
+    import { bindOverlay } from '/app/lib/uiPrimitives.js';
+    import { initI18n, setLang } from '/i18n/index.js';
+    await initI18n();
+    const locale = new URLSearchParams(location.search).get('locale');
+    if (locale) await setLang(locale);
+    const trigger = document.querySelector('#settings-trigger');
+    window.__nativeCloseCount = 0;
+    const settings = bindOverlay({ element: document.querySelector('#settings'), trigger, initialFocus: '#setting-control', onClose: () => window.__nativeCloseCount++ });
+    trigger.addEventListener('click', () => settings.open(trigger));
+    window.__nativeMenu = bindOverlay({ element: document.querySelector('#menu'), trigger: document.querySelector('#menu-trigger'), initialFocus: '#menu-option' });
+    window.__nativeOverlayReady = true;
+    document.documentElement.dataset.fixtureReady = 'true';
+    window.__upgradeNativeOverlay = async () => {
+      const manifest = await fetch('/asset-manifest.json').then(response => response.json());
+      const components = ['dialog', 'dropdown'].map(name => manifest.appChunks.find(path => path.includes(`/${name}-`)));
+      if (components.some(path => !path)) throw new Error('Built overlay components are missing.');
+      if (locale === 'ko') {
+        const translation = manifest.appChunks.find(path => path.includes('/uiLocaleKo-'));
+        if (!translation) throw new Error('Built Korean overlay translation is missing.');
+        await import(translation);
+      }
+      await Promise.all(components.map(path => import(path)));
+    };
+  </script>
+</body>
+</html>

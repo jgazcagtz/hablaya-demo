@@ -1,0 +1,15 @@
+{
+  "language": "pt",
+  "items": [
+    { "id": "pt_o_rato",           "category": "tongue_twister", "text": "O rato roeu a rolha da garrafa do rei da Rússia.", "translation": "The rat gnawed the cork of the bottle of the king of Russia.", "difficulty": "A2" },
+    { "id": "pt_tres_pratos",      "category": "tongue_twister", "text": "Três pratos de trigo para três tigres tristes.", "translation": "Three plates of wheat for three sad tigers.", "difficulty": "A2" },
+    { "id": "pt_o_peito",          "category": "tongue_twister", "text": "O peito do pé de Pedro é preto.", "translation": "The instep of Pedro's foot is black.", "difficulty": "B1" },
+    { "id": "pt_a_aranha",         "category": "tongue_twister", "text": "A aranha arranha a rã, a rã arranha a aranha.", "translation": "The spider scratches the frog, the frog scratches the spider.", "difficulty": "B1" },
+    { "id": "pt_um_pinto",         "category": "tongue_twister", "text": "Um pinto pia, dois pintos piam, três pintos piam mais.", "translation": "One chick chirps, two chicks chirp, three chicks chirp more.", "difficulty": "B2" },
+    { "id": "pt_cafe",             "category": "phrase",         "text": "Pode me ver um café com leite, por favor?", "translation": "Can I have a coffee with milk, please?", "difficulty": "A1" },
+    { "id": "pt_directions",       "category": "phrase",         "text": "Com licença, onde fica a estação de metrô?", "translation": "Excuse me, where is the metro station?", "difficulty": "A2" },
+    { "id": "pt_pleased",          "category": "phrase",         "text": "Muito prazer. Sou novo aqui na equipe.", "translation": "Pleased to meet you. I'm new here on the team.", "difficulty": "A2" },
+    { "id": "pt_hotel",            "category": "phrase",         "text": "Gostaria de fazer o check-in. Tenho uma reserva no nome de Silva.", "translation": "I'd like to check in. I have a reservation under Silva.", "difficulty": "B1" },
+    { "id": "pt_doctor",           "category": "phrase",         "text": "Não estou me sentindo bem. Você pode chamar um médico, por favor?", "translation": "I'm not feeling well. Can you call a doctor, please?", "difficulty": "B1" }
+  ]
+}

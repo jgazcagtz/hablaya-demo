@@ -1,0 +1,26 @@
+{
+  "evidence": "isolated_emulator_final_browser_account_read_only",
+  "language": "en",
+  "phase": "prepractice",
+  "checkedAtUtc": "2026-09-06T00:22:55.541Z",
+  "signupAttributionAcknowledgementPresent": true,
+  "availabilityReceiptPresent": true,
+  "availability": "unavailable",
+  "availabilitySchemaHasOnlyExpectedFields": true,
+  "availabilityRecordedWithin30MinutesOfAuth": true,
+  "qualifiedReceiptCount": 0,
+  "textReceipts": 0,
+  "voiceReceipts": 0,
+  "firstMilestonePresent": false,
+  "firstReferencesExistingReceipt": false,
+  "publicPracticeRuns": [
+    {
+      "surface": "text",
+      "status": "started",
+      "levelIsA0": true
+    }
+  ],
+  "pendingQualifiedQueueCount": 0,
+  "pendingQualifiedExternalRefCount": 0,
+  "pairs": []
+}

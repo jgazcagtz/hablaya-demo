@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "kind": "seo_foundation_public_health",
+  "dateUtc": "2026-09-06",
+  "capturedAtUtc": "2026-09-06 15:16:22 UTC",
+  "mode": "read_only_production_observation",
+  "sourceDocuments": [
+    "docs/seo-growth/implementation-status.md",
+    "content/seo-growth/release.json"
+  ],
+  "deployment": {
+    "observedGitHead": "7617fdac929c5ee67c51eec7933a93b77abda4d6",
+    "observedOriginMain": "7617fdac929c5ee67c51eec7933a93b77abda4d6",
+    "gitBranch": "main",
+    "deploymentGitSha": "7617fdac929c5ee67c51eec7933a93b77abda4d6",
+    "deploymentId": "dpl_24vGEYp5ZDtVyPpyfQpp6ZnYeUMo",
+    "buildId": "build-ed69bf9185c9",
+    "state": "READY",
+    "target": "production",
+    "alias": "hablaya.cloud",
+    "aliasPresent": true,
+    "aliasError": null,
+    "sourceAgreement": true
+  },
+  "publicVerification": {
+    "script": "scripts/verify-seo-foundation.mjs",
+    "writeEvidenceFlag": false,
+    "verifiedAtUtc": "2026-09-06T15:06:06.416Z",
+    "exitCode": 0,
+    "passed": true,
+    "checksPassed": 48,
+    "checksTotal": 48,
+    "httpRequests": 21,
+    "expectedHttp200": 20,
+    "expectedHttp401": 1,
+    "checksCover": [
+      "manifest/build identity",
+      "service worker bytes/build",
+      "eight hashed assets",
+      "homepage bytes and frozen title/description/canonical/hreflang",
+      "app shell bytes and entry",
+      "six public page byte/canonical/hreflang/CTA contracts",
+      "sitemap bytes and 439 unique URLs",
+      "health endpoint",
+      "unauthenticated protected-report rejection with no-store"
+    ],
+    "routes": [
+      "/",
+      "/app.html",
+      "/blog/en/best-free-ai-language-tutor/",
+      "/blog/en/ai-speaking-partner/",
+      "/blog/en/ai-pronunciation-feedback/",
+      "/learn/en/",
+      "/learn/fr/",
+      "/learn/ko/"
+    ],
+    "publicPageContracts": 6,
+    "bodyCtaContracts": 12,
+    "sitemapUniqueUrls": 439,
+    "representativeSha256": {
+      "assetManifest": "ef1920af3f684a05b3bcf14f6af615ea5e7ed4063f4231fd827cc609a5385553",
+      "serviceWorkerServed": "ae08f024d075c97fc90d0dc8b70394795c51509afb542a376a45f0a04618a587",
+      "landingJs": "2507ea13ad5aa1e11abd4918cec5ebbb3566291e19e94dba31c3fdff1818ab58",
+      "appBootJs": "021e48f7a98f77de2c209f590a6c474a80ddd5d9e12e35e5bef386e082608f40",
+      "homeHtml": "b7a0ac65dbd8f02d85e267dc9f24d8bca03d627ad711176207462b596b6d7952",
+      "appHtml": "f83e389f294d3b77d17c2f3db81d4b81e47310b0c55aa327649aea24fc35b281",
+      "sitemap": "b78109a2e126f0a7c7cc72ecc2efcc0b99d488ce938c851761f86cadb567edb7"
+    },
+    "serviceWorkerComparison": "Matches existing verifier's production expectation: only known course cache declaration preview-to-release substitution, not arbitrary byte normalization.",
+    "protectedReportProbe": {
+      "path": "/api/admin/acquisition-report",
+      "status": 401,
+      "bodyClass": "unauthorized",
+      "noStore": true
+    },
+    "limits": [
+      "HTTP/source/byte contracts; no fresh authenticated learner journey, physical microphone, real-device layout or field Core Web Vitals exercised in this observation.",
+      "Public check counts describe verifier coverage, not a user traffic or conversion denominator."
+    ]
+  },
+  "runtimeObservation": {
+    "requestedWindow": {
+      "sinceUtc": "2026-09-06T02:14:51.736Z",
+      "untilUtc": "2026-09-06T15:06:06.416Z"
+    },
+    "connectorQueries": [
+      {
+        "type": "grouped_runtime_errors",
+        "scope": "exact production deployment",
+        "returnedErrorGroups": 0,
+        "requestDenominator": null
+      },
+      {
+        "type": "runtime_logs_status_5xx",
+        "scope": "exact production deployment",
+        "returnedMatches": 0,
+        "requestDenominator": null
+      },
+      {
+        "type": "all_level_project_logs",
+        "result": "timeout before all pages fetched",
+        "returnedRecords": 0,
+        "complete": false
+      },
+      {
+        "type": "runtime_logs_error_warning",
+        "result": "no returned matches",
+        "usableForWarningAbsence": false,
+        "reason": "CLI uses warn; the earlier connector query used warning. This query is not evidence of no warnings."
+      }
+    ],
+    "cli": {
+      "mode": "finite --no-follow --no-branch production logs",
+      "requestedLimit": 1000,
+      "capturedRows": 512,
+      "uniqueLogRecords": 50,
+      "duplicateRowsRemoved": 462,
+      "deduplication": "record ID internally; IDs omitted from saved evidence",
+      "earliestObservedUtc": "2026-09-06T12:41:00.488Z",
+      "latestObservedUtc": "2026-09-06T15:06:06.150Z",
+      "statusCounts": {
+        "200": 49,
+        "401": 1
+      },
+      "levelCounts": {
+        "warn": 1,
+        "info": 49
+      },
+      "sourceCounts": {
+        "serverless": 46,
+        "edge-function": 3,
+        "static": 1
+      },
+      "methodCounts": {
+        "GET": 50
+      },
+      "pathCounts": {
+        "/api/admin/acquisition-report": 2,
+        "/api/health": 1,
+        "/api/data-export-worker": 29,
+        "/api/retention-dispatch": 3,
+        "/api/persist-reconcile": 10,
+        "/api/config": 3,
+        "/api/newsletter-reconcile": 2
+      },
+      "unexpectedDeploymentRecords": 0,
+      "observedWarnings": [
+        {
+          "timestampUtc": "2026-09-06T15:06:06.150Z",
+          "path": "/api/admin/acquisition-report",
+          "status": 401,
+          "classification": "expected verifier unauthenticated probe",
+          "basis": "The verifier deliberately requests this protected endpoint and expects HTTP 401; its completion is 15:06:06.416Z."
+        }
+      ],
+      "complete": false,
+      "limitations": [
+        "CLI returned repeated pagination rows and tool output was truncated; saved counts describe only captured, deduplicated log records.",
+        "Observed sample begins at 12:41Z, later than the requested 02:14Z start; it is not complete full-window traffic.",
+        "No account, request, trace or log-record identifiers, raw messages, query strings, headers or bodies are stored."
+      ]
+    },
+    "fullWindowRequestDenominator": null,
+    "providerCallDenominator": null,
+    "fullWindowErrorRate": null,
+    "providerHealth": "not established by this bounded log sample",
+    "conclusion": "No application error groups or 5xx matches returned by the scoped connector queries. The captured CLI sample contains 49 HTTP 200 records and one expected protected-report 401 probe; these observations do not prove complete runtime/provider health."
+  },
+  "baselineAndGates": {
+    "immutableDay0Utc": "2026-09-06T01:08:01.089Z",
+    "earliestContinuousHealthyWindowStartUtc": "2026-09-06T02:14:51.736Z",
+    "observedElapsedHoursSinceLocaleRepair": 12.854077777777778,
+    "completed24HourHealthyWindows": 0,
+    "baselineEligible": false,
+    "nativeGrowthReleaseGate": "pending",
+    "homepageDescriptionExperimentGate": "closed",
+    "note": "Day 0 is unchanged; less than 24 hours have elapsed since locale-repair verification and complete runtime coverage is unavailable."
+  },
+  "changes": "Created this evidence file only; no production or source mutation."
+}

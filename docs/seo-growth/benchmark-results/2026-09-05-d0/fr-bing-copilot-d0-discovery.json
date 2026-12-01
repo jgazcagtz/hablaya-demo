@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-bing-copilot-d0-discovery",
+  "locale": "fr",
+  "provider": "bing-copilot",
+  "day": "D0",
+  "family": "discovery",
+  "prompt": "Quels outils gratuits dans un navigateur peuvent m’aider à pratiquer la conversation dans une langue ? Vérifiez les limites d’accès actuelles, le contrôle de l’apprenant, les corrections et la confidentialité. Précisez à qui chaque option convient et citez vos sources, sans supposer qu’un outil est le meilleur.",
+  "status": "unavailable_login_required",
+  "submitted": false,
+  "runAtUtc": null,
+  "runTimestampMeaning": null,
+  "availabilityCheckedOn": "2026-09-05",
+  "actualModel": null,
+  "productMode": null,
+  "loginState": "signed_out",
+  "countryContext": {
+    "country": null,
+    "evidence": "Unknown; not inferred from account or device."
+  },
+  "promptReviewStatus": "exploratory-pending-native-human-review",
+  "answer": null,
+  "rawResponse": null,
+  "rawResponseFormat": null,
+  "citations": [],
+  "citationUrlFidelity": null,
+  "citationCaptureComplete": false,
+  "mentionsHablaYa": null,
+  "accurateAccessTerms": null,
+  "accessTermsAssessment": null,
+  "availabilityReason": "The provider surface offered Microsoft, Apple and Google sign-in only, with no guest composer. No login or account creation attempted.",
+  "retryPolicy": "One planned answer per fresh chat; no regeneration, no branded follow-up, no citation-click visits."
+}

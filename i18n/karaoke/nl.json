@@ -1,0 +1,75 @@
+{
+  "language": "nl",
+  "items": [
+    {
+      "id": "nl-tw-1",
+      "category": "tongue_twister",
+      "text": "De kat krabt de krullen van de trap",
+      "translation": "The cat scratches the curls from the stairs",
+      "difficulty": "A2"
+    },
+    {
+      "id": "nl-tw-2",
+      "category": "tongue_twister",
+      "text": "Achtentachtig prachtige grachten",
+      "translation": "Eighty-eight beautiful canals",
+      "difficulty": "B1"
+    },
+    {
+      "id": "nl-phrase-1",
+      "category": "phrase",
+      "text": "Mag ik een koffie bestellen?",
+      "translation": "May I order a coffee?",
+      "difficulty": "A1"
+    },
+    {
+      "id": "nl-phrase-2",
+      "category": "phrase",
+      "text": "Kunt u langzamer spreken?",
+      "translation": "Can you speak more slowly?",
+      "difficulty": "A1"
+    },
+    {
+      "id": "nl-phrase-3",
+      "category": "phrase",
+      "text": "Ik oefen elke dag Nederlands",
+      "translation": "I practice Dutch every day",
+      "difficulty": "A2"
+    },
+    {
+      "id": "nl-phrase-4",
+      "category": "phrase",
+      "text": "Leuk je te ontmoeten",
+      "translation": "Nice to meet you",
+      "difficulty": "A1"
+    },
+    {
+      "id": "nl-phrase-5",
+      "category": "phrase",
+      "text": "Waar is het station?",
+      "translation": "Where is the station?",
+      "difficulty": "A1"
+    },
+    {
+      "id": "nl-phrase-6",
+      "category": "phrase",
+      "text": "Ik wil mijn uitspraak verbeteren",
+      "translation": "I want to improve my pronunciation",
+      "difficulty": "B1"
+    },
+    {
+      "id": "nl-phrase-7",
+      "category": "phrase",
+      "text": "Kunnen we deze zin herhalen?",
+      "translation": "Can we repeat this sentence?",
+      "difficulty": "B1"
+    },
+    {
+      "id": "nl-phrase-8",
+      "category": "phrase",
+      "text": "Vandaag praat ik met meer vertrouwen",
+      "translation": "Today I speak with more confidence",
+      "difficulty": "B1"
+    }
+  ]
+}

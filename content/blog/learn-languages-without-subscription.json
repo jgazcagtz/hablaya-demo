@@ -1,0 +1,868 @@
+{
+  "schemaVersion": 1,
+  "slug": "learn-languages-without-subscription",
+  "state": "published",
+  "cornerstone": false,
+  "locales": {
+    "es": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página del producto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodología editorial de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Pruebas del producto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "aprender idiomas gratis sin suscripcion",
+      "title": "Aprender idiomas gratis sin suscripción: cómo elegir una herramienta real",
+      "description": "Qué revisar antes de invertir tiempo en una app de idiomas gratis: acceso, límites, conversación, pronunciación y progreso.",
+      "answer": "Gratis debe significar que puedes practicar lo esencial ahora, no solo mirar una demo hasta que aparezca un pago.",
+      "examples": [
+        "Usa «aprender idiomas gratis sin suscripcion» como tarea. Completa cinco turnos en el idioma objetivo, guarda la primera corrección específica y vuelve a decir la frase corregida.",
+        "Repite la misma tarea 24 horas después con el mismo dispositivo y nivel. Compara el tiempo de inicio, la claridad de la corrección, la utilidad para la pronunciación y si el siguiente turno mantiene «aprender idiomas gratis sin suscripcion»."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Prueba controlada de cinco turnos",
+          "body": "Para probar «aprender idiomas gratis sin suscripcion», mantén iguales el idioma objetivo, el nivel CEFR, el dispositivo, la situación y los cinco turnos. Registra el tiempo de inicio y la primera corrección concreta en lugar de confiar en una impresión general."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "en": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa product surface",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editorial methodology",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa product testing",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "learn languages without subscription",
+      "title": "Learn languages without subscription: how to choose a real free tool",
+      "description": "What to check before investing time in a free language app: access, limits, conversation, pronunciation, and progress.",
+      "answer": "Free should mean you can practice the core skill now, not only watch a demo until a paywall appears.",
+      "examples": [
+        "Use “learn languages without subscription” as the task. Complete five turns in the target language, save the first specific correction, and say the revised sentence once more.",
+        "Repeat the same task after 24 hours on the same device and level. Compare start time, correction clarity, pronunciation usefulness, and whether the next turn still serves “learn languages without subscription”."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Controlled five-turn check",
+          "body": "To test “learn languages without subscription”, keep the target language, CEFR level, device, scenario, and five-turn length fixed. Record start time and the first concrete correction instead of relying on a general impression."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "pt": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página do produto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editorial da HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Testes do produto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "aprender idiomas grátis sem assinatura",
+      "title": "Aprender idiomas grátis sem assinatura: como escolher uma ferramenta real",
+      "description": "O que verificar antes de investir tempo em um app de idiomas grátis: acesso, limites, conversa, pronúncia e progresso.",
+      "answer": "Gratis deve significar praticar o essencial agora, não apenas ver uma demo at? aparecer pagamento.",
+      "examples": [
+        "Use «aprender idiomas grátis sem assinatura» como tarefa. Complete cinco turnos no idioma-alvo, salve a primeira correção específica e diga novamente a frase corrigida.",
+        "Repita a mesma tarefa após 24 horas no mesmo dispositivo e nível. Compare o tempo para começar, a clareza da correção, a utilidade para pronúncia e se o próximo turno ainda atende a «aprender idiomas grátis sem assinatura»."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Teste controlado de cinco turnos",
+          "body": "Para testar «aprender idiomas grátis sem assinatura», mantenha iguais o idioma-alvo, o nível CEFR, o dispositivo, a situação e os cinco turnos. Registre o tempo para começar e a primeira correção concreta, sem depender de uma impressão geral."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "fr": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Page du produit HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Méthodologie éditoriale de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Tests du produit HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "apprendre les langues sans abonnement",
+      "title": "Apprendre les langues sans abonnement : choisir un vrai outil gratuit",
+      "description": "Ce qu il faut verifier avant de choisir une app gratuite: acces, limites, conversation, prononciation et progres.",
+      "answer": "Gratuit doit signifier pratiquer l essentiel maintenant, pas seulement regarder une demo avant un paywall.",
+      "examples": [
+        "Utilisez « apprendre les langues sans abonnement » comme tâche. Effectuez cinq tours dans la langue cible, conservez la première correction précise puis répétez la phrase corrigée.",
+        "Refaites la même tâche 24 heures plus tard avec le même appareil et le même niveau. Comparez le délai de démarrage, la clarté de la correction, l'aide à la prononciation et la continuité de « apprendre les langues sans abonnement »."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Test contrôlé en cinq tours",
+          "body": "Pour tester « apprendre les langues sans abonnement », gardez la langue cible, le niveau CECR, l'appareil, la situation et cinq tours identiques. Notez le délai de démarrage et la première correction concrète plutôt qu'une impression générale."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "it": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Pagina del prodotto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editoriale di HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Test del prodotto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "imparare lingue senza abbonamento",
+      "title": "Imparare lingue senza abbonamento: scegliere uno strumento davvero gratis",
+      "description": "Cosa controllare prima di usare una app gratuita: accesso, limiti, conversazione, pronuncia e progresso.",
+      "answer": "Gratis dovrebbe significare praticare ora la competenza centrale, non solo vedere una demo prima di un paywall.",
+      "examples": [
+        "Usa «imparare lingue senza abbonamento» come compito. Completa cinque turni nella lingua obiettivo, salva la prima correzione specifica e ripeti la frase corretta.",
+        "Ripeti lo stesso compito dopo 24 ore con lo stesso dispositivo e livello. Confronta il tempo di avvio, la chiarezza della correzione, l'utilità per la pronuncia e la continuità di «imparare lingue senza abbonamento»."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Verifica controllata in cinque turni",
+          "body": "Per verificare «imparare lingue senza abbonamento», mantieni uguali lingua obiettivo, livello QCER, dispositivo, situazione e cinque turni. Registra il tempo di avvio e la prima correzione concreta invece di affidarti a un'impressione generale."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "de": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-Produktseite",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redaktionsmethodik von HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Produkttests von HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "Sprachen lernen ohne Abo",
+      "title": "Sprachen lernen ohne Abo: so waehlst du ein echtes Gratis-Tool",
+      "description": "Was du pruefen solltest: Zugang, Grenzen, Konversation, Aussprache und Fortschritt.",
+      "answer": "Gratis sollte heissen: Du kannst die Kernfaehigkeit jetzt ueben, nicht nur eine Demo vor der Paywall sehen.",
+      "examples": [
+        "Nutze „Sprachen lernen ohne Abo“ als Aufgabe. Führe fünf Runden in der Zielsprache durch, speichere die erste konkrete Korrektur und sprich den verbesserten Satz erneut.",
+        "Wiederhole dieselbe Aufgabe nach 24 Stunden auf demselben Gerät und Niveau. Vergleiche Startzeit, Klarheit der Korrektur, Nutzen für die Aussprache und ob die nächste Runde „Sprachen lernen ohne Abo“ weiterverfolgt."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Kontrollierter Test mit fünf Runden",
+          "body": "Teste „Sprachen lernen ohne Abo“ mit gleicher Zielsprache, gleichem GER-Niveau, Gerät, Szenario und fünf Runden. Notiere die Startzeit und die erste konkrete Korrektur, statt dich auf einen allgemeinen Eindruck zu verlassen."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "ja": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 製品ページ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa の編集方針",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa の製品テスト",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "サブスクなしで語学を学ぶ",
+      "title": "サブスクなしで語学を学ぶ：本当に無料のツールの選び方",
+      "description": "無料語学アプリに時間を使う前に確認したい、アクセス、制限、会話、発音、進歩の見方。",
+      "answer": "無料とは、支払い画面までデモを見ることではなく、今すぐ中心スキルを練習できることです。",
+      "examples": [
+        "「サブスクなしで語学を学ぶ」を課題にして、対象言語で5ターン続け、最初の具体的な訂正を保存してから、直した文をもう一度発話します。",
+        "24時間後に同じ端末とレベルで同じ課題を繰り返し、開始時間、訂正の明確さ、発音への有用性、次のターンが「サブスクなしで語学を学ぶ」を保つかを比べます。"
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "5ターンの統制テスト",
+          "body": "「サブスクなしで語学を学ぶ」を試すときは、対象言語、CEFRレベル、端末、場面、5ターンという条件をそろえます。全体的な印象ではなく、開始までの時間と最初の具体的な訂正を記録します。"
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 1,
+        "averagePosition": 3
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "zh": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 产品页面",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 编辑方法",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa 产品测试",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "无需订阅学习语言",
+      "title": "无需订阅学习语言：如何选择真正免费的工具",
+      "description": "投入时间使用免费语言应用前，应检查访问方式、限制、对话、发音和进度。",
+      "answer": "免费应该意味着现在就能练核心能力，而不是只能看演示直到付费墙出现。",
+      "examples": [
+        "把“无需订阅学习语言”设为任务，用目标语言完成五轮对话，保存第一条具体纠正，并再次说出修改后的句子。",
+        "24小时后在相同设备和级别下重复同一任务，比较启动时间、纠正是否清晰、发音帮助是否有用，以及下一轮是否继续围绕“无需订阅学习语言”。"
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "五轮受控测试",
+          "body": "测试“无需订阅学习语言”时，保持目标语言、CEFR级别、设备、场景和五轮对话完全一致。记录启动时间和第一条具体纠正，不要只依赖笼统印象。"
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 2,
+        "averagePosition": 7.5
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "ko": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 제품 페이지",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 편집 방법론",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa 제품 테스트",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "구독 없이 언어 배우기",
+      "title": "구독 없이 언어 배우기: 진짜 무료 도구를 고르는 법",
+      "description": "무료 언어 앱에 시간을 쓰기 전에 접근성, 제한, 회화, 발음, 진도를 확인하는 방법.",
+      "answer": "무료란 결제 장벽 전의 데모가 아니라 지금 핵심 능력을 연습할 수 있다는 뜻이어야 합니다.",
+      "examples": [
+        "“구독 없이 언어 배우기”를 과제로 정하고 목표 언어로 다섯 차례 대화한 뒤, 첫 번째 구체적 교정을 저장하고 수정한 문장을 다시 말하세요.",
+        "24시간 뒤 같은 기기와 수준에서 같은 과제를 반복하세요. 시작 시간, 교정의 명확성, 발음 도움의 유용성, 다음 대화가 “구독 없이 언어 배우기”를 이어 가는지 비교하세요."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "5회 통제 테스트",
+          "body": "“구독 없이 언어 배우기”를 시험할 때 목표 언어, CEFR 수준, 기기, 상황, 다섯 차례 대화 조건을 같게 유지하세요. 막연한 인상 대신 시작 시간과 첫 번째 구체적 교정을 기록하세요."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "ar": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "صفحة منتج HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "المنهجية التحريرية لـ HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "اختبار منتج HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "تعلم اللغات بدون اشتراك",
+      "title": "تعلم اللغات بدون اشتراك: كيف تختار أداة مجانية حقيقية",
+      "description": "ما الذي تراجعه قبل استثمار الوقت في تطبيق لغة مجاني: الوصول والحدود والمحادثة والنطق والتقدم.",
+      "answer": "المجاني يجب أن يعني أنك تستطيع ممارسة المهارة الأساسية الآن، لا مشاهدة عرض قصير حتى يظهر الدفع.",
+      "examples": [
+        "استخدم «تعلم اللغات بدون اشتراك» كمهمة. أكمل خمس جولات باللغة المستهدفة، واحفظ أول تصحيح محدد، ثم قل الجملة المصححة مرة أخرى.",
+        "كرر المهمة نفسها بعد 24 ساعة على الجهاز والمستوى نفسيهما. قارن وقت البدء ووضوح التصحيح وفائدته للنطق وما إذا كانت الجولة التالية تواصل «تعلم اللغات بدون اشتراك»."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "اختبار مضبوط من خمس جولات",
+          "body": "لاختبار «تعلم اللغات بدون اشتراك»، ثبّت اللغة المستهدفة ومستوى CEFR والجهاز والموقف وعدد الجولات الخمس. سجّل وقت البدء وأول تصحيح ملموس بدلاً من الاعتماد على انطباع عام."
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 1,
+        "averagePosition": 1
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "hi": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa उत्पाद पृष्ठ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa की संपादकीय कार्यप्रणाली",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa उत्पाद परीक्षण",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "बिना सदस्यता के भाषाएँ सीखना",
+      "title": "बिना सदस्यता के भाषाएँ सीखना: मुफ्त अभ्यास की मार्गदर्शिका",
+      "description": "बिना सदस्यता के भाषाएँ सीखना के लिए वास्तविक बातचीत, उच्चारण प्रतिक्रिया और स्पष्ट मुफ्त पहुंच की व्यावहारिक मार्गदर्शिका।",
+      "answer": "बिना सदस्यता के भाषाएँ सीखना संभव है जब मुफ्त अभ्यास की सीमाएँ स्पष्ट हों और आप वास्तविक बातचीत, सुधार और नियमित पुनरावृत्ति पर ध्यान दें।",
+      "examples": [
+        "“बिना सदस्यता के भाषाएँ सीखना” को कार्य बनाएं। लक्ष्य भाषा में पाँच दौर पूरे करें, पहला ठोस सुधार सुरक्षित करें और सुधारा हुआ वाक्य दोबारा बोलें।",
+        "24 घंटे बाद उसी डिवाइस और स्तर पर वही कार्य दोहराएं। शुरू होने का समय, सुधार की स्पष्टता, उच्चारण में उपयोगिता और अगला दौर “बिना सदस्यता के भाषाएँ सीखना” पर बना रहता है या नहीं, इसकी तुलना करें।"
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "पाँच दौर की नियंत्रित जाँच",
+          "body": "“बिना सदस्यता के भाषाएँ सीखना” की जाँच करते समय लक्ष्य भाषा, CEFR स्तर, डिवाइस, परिस्थिति और पाँच दौर समान रखें। सामान्य धारणा के बजाय शुरू होने का समय और पहला ठोस सुधार दर्ज करें।"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "nl": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-productpagina",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redactionele methodologie van HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Producttests van HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "talen leren zonder abonnement",
+      "title": "Talen leren zonder abonnement: gids voor gratis oefenen",
+      "description": "Praktische gids voor talen leren zonder abonnement met echte gesprekken, uitspraakfeedback en duidelijke gratis toegang.",
+      "answer": "Talen leren zonder abonnement werkt wanneer gratis toegang duidelijk is en je echte gesprekken, correcties en regelmatige herhaling oefent.",
+      "examples": [
+        "Gebruik ‘talen leren zonder abonnement’ als opdracht. Rond vijf beurten af in de doeltaal, bewaar de eerste concrete correctie en spreek de verbeterde zin opnieuw uit.",
+        "Herhaal dezelfde opdracht na 24 uur op hetzelfde apparaat en niveau. Vergelijk de starttijd, duidelijkheid van de correctie, hulp bij uitspraak en of de volgende beurt ‘talen leren zonder abonnement’ blijft volgen."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Gecontroleerde test van vijf beurten",
+          "body": "Test ‘talen leren zonder abonnement’ met dezelfde doeltaal, hetzelfde ERK-niveau, apparaat, scenario en vijf beurten. Noteer de starttijd en de eerste concrete correctie in plaats van op een algemene indruk te vertrouwen."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "pl": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Strona produktu HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia redakcyjna HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Testy produktu HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "nauka języków bez abonamentu",
+      "title": "Nauka języków bez abonamentu: przewodnik po darmowej praktyce",
+      "description": "Praktyczny przewodnik po nauka języków bez abonamentu z prawdziwą rozmową, informacją o wymowie i jasnym bezpłatnym dostępem.",
+      "answer": "Nauka języków bez abonamentu jest możliwa, gdy bezpłatny dostęp jest jasny, a praktyka skupia się na rozmowie, poprawkach i regularnych powtórkach.",
+      "examples": [
+        "Użyj „nauka języków bez abonamentu” jako zadania. Wykonaj pięć tur w języku docelowym, zapisz pierwszą konkretną poprawkę i ponownie wypowiedz poprawione zdanie.",
+        "Powtórz to samo zadanie po 24 godzinach na tym samym urządzeniu i poziomie. Porównaj czas rozpoczęcia, jasność poprawki, pomoc w wymowie i to, czy kolejna tura nadal realizuje „nauka języków bez abonamentu”."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Kontrolowany test pięciu tur",
+          "body": "Aby sprawdzić „nauka języków bez abonamentu”, zachowaj ten sam język docelowy, poziom CEFR, urządzenie, sytuację i pięć tur. Zapisz czas rozpoczęcia oraz pierwszą konkretną poprawkę zamiast polegać na ogólnym wrażeniu."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "tr": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa ürün sayfası",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editoryal metodolojisi",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa ürün testleri",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "abonelik olmadan dil öğrenmek",
+      "title": "Abonelik olmadan dil öğrenmek: ücretsiz pratik rehberi",
+      "description": "abonelik olmadan dil öğrenmek için gerçek konuşma, telaffuz geri bildirimi ve açık ücretsiz erişim sunan pratik rehber.",
+      "answer": "Abonelik olmadan dil öğrenmek, ücretsiz erişim açık olduğunda ve gerçek konuşma, düzeltme ve düzenli tekrara odaklanıldığında mümkündür.",
+      "examples": [
+        "“abonelik olmadan dil öğrenmek” konusunu görev olarak kullanın. Hedef dilde beş tur tamamlayın, ilk somut düzeltmeyi kaydedin ve düzeltilen cümleyi yeniden söyleyin.",
+        "Aynı görevi 24 saat sonra aynı cihaz ve düzeyde tekrarlayın. Başlama süresini, düzeltmenin açıklığını, telaffuz yararını ve sonraki turun “abonelik olmadan dil öğrenmek” amacını sürdürüp sürdürmediğini karşılaştırın."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Beş turluk kontrollü test",
+          "body": "“abonelik olmadan dil öğrenmek” konusunu test ederken hedef dili, CEFR düzeyini, cihazı, senaryoyu ve beş turu aynı tutun. Genel izlenim yerine başlama süresini ve ilk somut düzeltmeyi kaydedin."
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 1,
+        "averagePosition": 9
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "id": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Halaman produk HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologi editorial HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Pengujian produk HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "belajar bahasa tanpa langganan",
+      "title": "Belajar bahasa tanpa langganan: panduan latihan gratis",
+      "description": "Panduan praktis untuk belajar bahasa tanpa langganan dengan percakapan nyata, umpan balik pengucapan, dan akses gratis yang jelas.",
+      "answer": "Belajar bahasa tanpa langganan memungkinkan bila akses gratis dijelaskan dengan jujur dan latihan berfokus pada percakapan, koreksi, serta pengulangan teratur.",
+      "examples": [
+        "Gunakan “belajar bahasa tanpa langganan” sebagai tugas. Selesaikan lima giliran dalam bahasa target, simpan koreksi spesifik pertama, lalu ucapkan kembali kalimat yang sudah diperbaiki.",
+        "Ulangi tugas yang sama setelah 24 jam dengan perangkat dan tingkat yang sama. Bandingkan waktu mulai, kejelasan koreksi, manfaat untuk pelafalan, dan apakah giliran berikutnya tetap mendukung “belajar bahasa tanpa langganan”."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Uji terkontrol lima giliran",
+          "body": "Untuk menguji “belajar bahasa tanpa langganan”, pertahankan bahasa target, tingkat CEFR, perangkat, situasi, dan lima giliran yang sama. Catat waktu mulai serta koreksi konkret pertama, bukan hanya kesan umum."
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 1,
+        "averagePosition": 4
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "ru": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Страница продукта HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Редакционная методология HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Тестирование продукта HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "изучение языков без подписки",
+      "title": "Изучение языков без подписки: руководство по бесплатной практике",
+      "description": "Практическое руководство по изучение языков без подписки: реальные разговоры, обратная связь по произношению и понятный бесплатный доступ.",
+      "answer": "Изучение языков без подписки возможно, когда бесплатный доступ описан честно, а практика строится на разговорах, исправлениях и регулярных повторах.",
+      "examples": [
+        "Используйте «изучение языков без подписки» как задание. Выполните пять реплик на изучаемом языке, сохраните первое конкретное исправление и снова произнесите исправленную фразу.",
+        "Повторите то же задание через 24 часа на том же устройстве и уровне. Сравните время запуска, ясность исправления, пользу для произношения и то, продолжает ли следующая реплика задачу «изучение языков без подписки»."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Контролируемая проверка из пяти реплик",
+          "body": "Чтобы проверить «изучение языков без подписки», сохраните один язык, уровень CEFR, устройство, ситуацию и пять реплик. Запишите время запуска и первое конкретное исправление вместо общей субъективной оценки."
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 1,
+        "averagePosition": 1
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    }
+  }
+}

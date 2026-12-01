@@ -1,0 +1,264 @@
+rules_version = '2';
+
+// HablaYa! Firestore rules
+// Principle: client reads are limited to known learner-owned data surfaces.
+// ALL writes go through the Vercel API routes which use the Admin SDK and
+// bypass these rules. This makes XP/streak/limits tamper-proof.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Firebase email action URLs and token hashes are server-only. The public
+    // confirmation endpoint mediates inspection and single-use consumption.
+    match /accountEmailVerificationTokens/{tokenHash} {
+      allow read: if false;
+      allow write: if false;
+    }
+
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    // /users/{uid} - user profile.
+    match /users/{uid} {
+      allow read: if isOwner(uid);
+      allow write: if false;
+
+      match /events/{eid} {
+        allow read: if isOwner(uid);
+        allow write: if false;
+      }
+
+      // Qualified practice is derived only from persisted server evidence.
+      match /qualifiedPractice/{receiptId} {
+        allow read, write: if false;
+      }
+
+      match /progress/{doc} {
+        allow read: if isOwner(uid);
+        allow write: if false;
+      }
+
+      match /retention/{doc} {
+        // Smart Learning Reminder rows include consent evidence, recipient
+        // hashes and unsubscribe-token hashes. Read their sanitized projection
+        // through the authenticated API; preserve owner reads for the legacy
+        // challenge document.
+        allow read: if isOwner(uid) && doc != 'learningReminders';
+        allow write: if false;
+      }
+
+      // Newsletter consent and event rows contain hashes, provider mappings,
+      // delivery state and internal timestamps. Settings reads only the
+      // sanitized authenticated API projection, so raw rows stay server-only.
+      match /newsletter/{doc} {
+        allow read: if false;
+        allow write: if false;
+      }
+
+      match /newsletterEvents/{doc} {
+        allow read: if false;
+        allow write: if false;
+      }
+
+      match /plan/{doc} {
+        // Plans contain private exercise answer keys. Learners receive the
+        // safe projection through /api/plan instead of reading raw documents.
+        allow read: if false;
+        allow write: if false;
+      }
+
+      match /lessonProgress/{doc} {
+        allow read: if isOwner(uid);
+        allow write: if false;
+      }
+
+      match /vocab/{doc} {
+        allow read: if isOwner(uid);
+        allow write: if false;
+      }
+
+      match /wordsLearned/{doc} {
+        allow read: if isOwner(uid);
+        allow write: if false;
+      }
+
+      match /dailyXp/{doc} {
+        allow read: if isOwner(uid);
+        allow write: if false;
+      }
+
+      match /badges/{doc} {
+        allow read: if isOwner(uid);
+        allow write: if false;
+      }
+
+      match /correctness/{doc} {
+        allow read: if isOwner(uid);
+        allow write: if false;
+      }
+
+      match /placementSessions/{doc} {
+        // Contains unreleased items, answer keys, and raw learner responses.
+        // Placement flows read safe projections through authenticated APIs.
+        allow read: if false;
+        allow write: if false;
+      }
+
+      match /placements/{doc} {
+        // Full placement audit records (including writing/voice evidence) are
+        // server-only. Compact evidence is exposed through /api/me.
+        allow read: if false;
+        allow write: if false;
+      }
+
+      match /voice2Sessions/{doc} {
+        allow read: if isOwner(uid);
+        allow write: if false;
+      }
+
+      match /games/{doc} {
+        allow read: if isOwner(uid);
+        allow write: if false;
+      }
+
+      match /gameRuns/{doc} {
+        allow read: if isOwner(uid);
+        allow write: if false;
+      }
+
+      match /gameProfile/{doc} {
+        allow read: if isOwner(uid);
+        allow write: if false;
+      }
+
+      match /conversations/{cid} {
+        allow read: if isOwner(uid);
+        allow write: if false;
+
+        match /messages/{mid} {
+          allow read: if isOwner(uid);
+          allow write: if false;
+        }
+
+        match /savedPhrases/{pid} {
+          allow read: if isOwner(uid);
+          allow write: if false;
+        }
+      }
+
+      match /languageTracks/{lang} {
+        allow read: if isOwner(uid);
+        allow write: if false;
+
+        match /progress/{doc} {
+          allow read: if isOwner(uid);
+          allow write: if false;
+        }
+
+        match /plan/{doc} {
+          allow read: if false;
+          allow write: if false;
+        }
+
+        match /lessonProgress/{doc} {
+          allow read: if isOwner(uid);
+          allow write: if false;
+        }
+
+        match /vocab/{doc} {
+          allow read: if isOwner(uid);
+          allow write: if false;
+        }
+
+        match /wordsLearned/{doc} {
+          allow read: if isOwner(uid);
+          allow write: if false;
+        }
+
+        match /dailyXp/{doc} {
+          allow read: if isOwner(uid);
+          allow write: if false;
+        }
+
+        match /badges/{doc} {
+          allow read: if isOwner(uid);
+          allow write: if false;
+        }
+
+        match /correctness/{doc} {
+          allow read: if isOwner(uid);
+          allow write: if false;
+        }
+
+        match /placementSessions/{doc} {
+          allow read: if false;
+          allow write: if false;
+        }
+
+        match /placements/{doc} {
+          allow read: if false;
+          allow write: if false;
+        }
+
+        match /voice2Sessions/{doc} {
+          allow read: if isOwner(uid);
+          allow write: if false;
+        }
+
+        match /games/{doc} {
+          allow read: if isOwner(uid);
+          allow write: if false;
+        }
+
+        match /gameRuns/{doc} {
+          allow read: if isOwner(uid);
+          allow write: if false;
+        }
+
+        match /conversations/{cid} {
+          allow read: if isOwner(uid);
+          allow write: if false;
+
+          match /messages/{mid} {
+            allow read: if isOwner(uid);
+            allow write: if false;
+          }
+
+          match /savedPhrases/{pid} {
+            allow read: if isOwner(uid);
+            allow write: if false;
+          }
+        }
+      }
+
+      // Sensitive or internal subcollections such as devices, limits, and
+      // arbitrary future collections are intentionally not client-readable.
+      match /{document=**} {
+        allow read: if false;
+        allow write: if false;
+      }
+    }
+
+    // Smart Learning Reminder scheduling, idempotency, provider mappings and
+    // opaque unsubscribe-token rows are Admin-SDK-only.
+    match /pending_qualified_practice/{receiptId} {
+      allow read, write: if false;
+    }
+
+    match /learningReminderSchedules/{doc} {
+      allow read, write: if false;
+    }
+
+    match /learningReminderDeliveries/{doc} {
+      allow read, write: if false;
+    }
+
+    match /learningReminderUnsubscribeTokens/{doc} {
+      allow read, write: if false;
+    }
+
+    match /learningReminderProviderDeliveries/{doc} {
+      allow read, write: if false;
+    }
+  }
+}

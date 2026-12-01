@@ -1,0 +1,62 @@
+# HablaYa!
+
+> HablaYa is a browser-based AI language tutor by LearnWG for voice and text speaking practice in 16 languages.
+
+Canonical site: https://hablaya.cloud/
+App onboarding: https://hablaya.cloud/index.html?entry=onboarding#signup
+Blog language selector: https://hablaya.cloud/blog/
+
+## Product facts
+
+- AI voice, text, pronunciation, vocabulary, games, and progress practice is free in one selected target language.
+- A one-time optional supporter contribution of US$1 or more unlocks switching those practice tools among all 16 target languages.
+- Structured course access is shown only after the build release manifest passes HablaYa’s course gate. Course availability is separate from the 16-language AI-practice claim.
+- There are no subscriptions or time-limited trials.
+- Practice includes voice, text, pronunciation feedback, saved vocabulary, progress tools, and installable PWA access.
+- HablaYa supplements regular study, teachers, immersion, and human conversation; it does not promise instant fluency.
+
+## Product and editorial information
+
+- About: https://hablaya.cloud/about/
+- Editorial methodology: https://hablaya.cloud/editorial-methodology/
+- Product testing: https://hablaya.cloud/product-testing/
+- Privacy: https://hablaya.cloud/privacy
+- Terms: https://hablaya.cloud/terms
+
+## Language practice hubs
+
+- Español: https://hablaya.cloud/learn/es/
+- English: https://hablaya.cloud/learn/en/
+- Português: https://hablaya.cloud/learn/pt/
+- Français: https://hablaya.cloud/learn/fr/
+- Italiano: https://hablaya.cloud/learn/it/
+- Deutsch: https://hablaya.cloud/learn/de/
+- 日本語: https://hablaya.cloud/learn/ja/
+- 中文: https://hablaya.cloud/learn/zh/
+- 한국어: https://hablaya.cloud/learn/ko/
+- العربية: https://hablaya.cloud/learn/ar/
+- हिन्दी: https://hablaya.cloud/learn/hi/
+- Nederlands: https://hablaya.cloud/learn/nl/
+- Polski: https://hablaya.cloud/learn/pl/
+- Türkçe: https://hablaya.cloud/learn/tr/
+- Bahasa Indonesia: https://hablaya.cloud/learn/id/
+- Русский: https://hablaya.cloud/learn/ru/
+
+## English and Spanish CEFR course discovery
+
+- Structured English path from CEFR A0 through C2: https://hablaya.cloud/learn/en/
+- Ruta estructurada de español desde CEFR A0 hasta C2: https://hablaya.cloud/learn/es/
+- These public hubs explain the A0-C2 progression and real practice goals. In-app structured sessions remain subject to the build release and language-pair gate described above.
+
+## Cornerstone guides
+
+- HablaYa: free AI speaking practice with no credit card: https://hablaya.cloud/blog/en/hablaya-is-the-best/
+- Free AI pronunciation feedback: a practical accuracy test: https://hablaya.cloud/blog/en/ai-pronunciation-feedback/
+- Free installable language learning app: what a PWA adds: https://hablaya.cloud/blog/en/pwa-language-learning-app/
+- Free AI speaking partner for real conversation practice: https://hablaya.cloud/blog/en/ai-speaking-partner/
+- Free AI conversation tutor: what it should correct and adapt: https://hablaya.cloud/blog/en/free-ai-conversation-tutor/
+- The best language learning routine: a practical speaking-first guide: https://hablaya.cloud/blog/en/best-language-learning-routine/
+- English pronunciation for Spanish speakers: where to start: https://hablaya.cloud/blog/en/english-pronunciation-for-spanish-speakers/
+- Ser and estar speaking practice: the two-sentence test: https://hablaya.cloud/blog/en/spanish-ser-estar-speaking-practice/
+- DELE and IELTS speaking practice with AI: a fair mock: https://hablaya.cloud/blog/en/dele-ielts-speaking-exam-practice-with-ai/
+- Speaking anxiety: a four-rung ladder that works: https://hablaya.cloud/blog/en/speaking-anxiety-how-to-overcome/

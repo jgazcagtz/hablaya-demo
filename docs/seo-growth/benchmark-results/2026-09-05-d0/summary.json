@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-09-05",
+  "design": "Day 1 / D0: 2 unbranded intents × EN/FR/KO × 4 providers",
+  "planned": 24,
+  "submitted": 2,
+  "completedAnswers": 2,
+  "unavailableLoginRequired": 6,
+  "blockedBrowserConnection": 16,
+  "mentionsAmongCompletedAnswers": 0,
+  "mentionRateAmongCompletedAnswers": "0/2; incomplete diagnostic, not a 24-response benchmark",
+  "day2": {
+    "status": "pending_future_date",
+    "executed": 0,
+    "minimumDate": "2026-09-06"
+  },
+  "limitations": [
+    "Pending human review of benchmark wording.",
+    "Existing signed-in context can personalize Google responses; no account settings changed.",
+    "Model versions not disclosed in the observed output.",
+    "Raw AX response regions preserved; Google exact DOM href capture and collapsed citation lists remain incomplete.",
+    "No citations were clicked and no synthetic visits were sent to HablaYa.",
+    "Remaining rows are not zero mentions and are not counted in the answer denominator."
+  ],
+  "runs": [
+    {
+      "id": "en-chatgpt-search-d0-discovery",
+      "status": "blocked_browser_connection",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "en-chatgpt-search-d0-pronunciation",
+      "status": "blocked_browser_connection",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "en-bing-copilot-d0-discovery",
+      "status": "unavailable_login_required",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "en-bing-copilot-d0-pronunciation",
+      "status": "unavailable_login_required",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "en-perplexity-d0-discovery",
+      "status": "executed",
+      "submitted": true,
+      "mentionsHablaYa": false,
+      "citationCount": 5
+    },
+    {
+      "id": "en-perplexity-d0-pronunciation",
+      "status": "blocked_browser_connection",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "en-google-ai-mode-d0-discovery",
+      "status": "executed",
+      "submitted": true,
+      "mentionsHablaYa": false,
+      "citationCount": 8
+    },
+    {
+      "id": "en-google-ai-mode-d0-pronunciation",
+      "status": "blocked_browser_connection",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "fr-chatgpt-search-d0-discovery",
+      "status": "blocked_browser_connection",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "fr-chatgpt-search-d0-pronunciation",
+      "status": "blocked_browser_connection",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "fr-bing-copilot-d0-discovery",
+      "status": "unavailable_login_required",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "fr-bing-copilot-d0-pronunciation",
+      "status": "unavailable_login_required",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "fr-perplexity-d0-discovery",
+      "status": "blocked_browser_connection",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "fr-perplexity-d0-pronunciation",
+      "status": "blocked_browser_connection",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "fr-google-ai-mode-d0-discovery",
+      "status": "blocked_browser_connection",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "fr-google-ai-mode-d0-pronunciation",
+      "status": "blocked_browser_connection",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "ko-chatgpt-search-d0-discovery",
+      "status": "blocked_browser_connection",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "ko-chatgpt-search-d0-pronunciation",
+      "status": "blocked_browser_connection",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "ko-bing-copilot-d0-discovery",
+      "status": "unavailable_login_required",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "ko-bing-copilot-d0-pronunciation",
+      "status": "unavailable_login_required",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "ko-perplexity-d0-discovery",
+      "status": "blocked_browser_connection",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "ko-perplexity-d0-pronunciation",
+      "status": "blocked_browser_connection",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "ko-google-ai-mode-d0-discovery",
+      "status": "blocked_browser_connection",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    },
+    {
+      "id": "ko-google-ai-mode-d0-pronunciation",
+      "status": "blocked_browser_connection",
+      "submitted": false,
+      "mentionsHablaYa": null,
+      "citationCount": 0
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <title>HablaYa Admin Dashboard Fixture</title>
+  <link rel="stylesheet" href="/icons.css">
+  <link rel="stylesheet" href="/tailwind.min.css">
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/admin.css">
+</head>
+<body class="admin-app" data-admin-screen="dashboard">
+  <main id="admin-root" class="admin-root" aria-live="polite">
+    <section class="admin-shell" data-screen="dashboard">
+      <header class="admin-topbar">
+        <a href="/app.html#today" class="admin-brand">
+          <img class="brand-logo-img admin-brand-logo" src="/icons/hablaya-logo-light.png" alt="HablaYa!" width="118" height="38">
+          <span class="sr-only">HablaYa</span>
+          <b>Admin</b>
+        </a>
+        <div class="topbar-tools">
+          <button class="icon-btn" type="button" data-action="refresh" title="Refresh" aria-label="Refresh">
+            <i class="fa-solid fa-rotate" aria-hidden="true"></i>
+          </button>
+          <button class="icon-btn" type="button" data-action="theme" title="Theme" aria-label="Theme">
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+          </button>
+          <button class="text-btn" type="button" data-action="signout">
+            <i class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i>
+            <span>Sign out</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="admin-layout">
+        <aside class="admin-sidebar">
+          <div class="admin-user">
+            <span class="admin-avatar">J</span>
+            <div>
+              <strong>jorge@hablaya.cloud</strong>
+              <span>Connected just now</span>
+            </div>
+          </div>
+
+          <label class="search-box">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input type="search" placeholder="Search students" aria-label="Search students" value="learner">
+          </label>
+
+          <div class="filter-stack" role="group" aria-label="Student filters">
+            <button type="button" class="filter-btn active" data-filter="all"><span>All</span><span class="filter-count">51</span></button>
+            <button type="button" class="filter-btn" data-filter="onboarding"><span>Needs Setup</span><span class="filter-count">8</span></button>
+            <button type="button" class="filter-btn" data-filter="inactive"><span>Ready Inactive</span><span class="filter-count">12</span></button>
+            <button type="button" class="filter-btn" data-filter="active"><span>Active</span><span class="filter-count">21</span></button>
+            <button type="button" class="filter-btn" data-filter="supporter"><span>Supporters</span><span class="filter-count">6</span></button>
+            <button type="button" class="filter-btn" data-filter="disabled"><span>Disabled</span><span class="filter-count">1</span></button>
+            <button type="button" class="filter-btn" data-filter="errors"><span>Errors</span><span class="filter-count">3</span></button>
+          </div>
+        </aside>
+
+        <section class="admin-content">
+          <div class="metrics-row" data-slot="metrics">
+            <article class="metric"><span><i class="fa-solid fa-users" aria-hidden="true"></i> Students</span><strong>51</strong><small>Loaded learner accounts</small></article>
+            <article class="metric"><span><i class="fa-solid fa-signal" aria-hidden="true"></i> Active</span><strong>21</strong><small>Completed setup and learning</small></article>
+            <article class="metric"><span><i class="fa-solid fa-route" aria-hidden="true"></i> Needs setup</span><strong>8</strong><small>Profile, level, language, or plan gaps</small></article>
+            <article class="metric"><span><i class="fa-solid fa-pause-circle" aria-hidden="true"></i> Ready inactive</span><strong>12</strong><small>Ready but not practicing yet</small></article>
+            <article class="metric"><span><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Persistence failures</span><strong>3</strong><small>App-level persist failures</small></article>
+            <article class="metric"><span><i class="fa-solid fa-spinner" aria-hidden="true"></i> Pending persists</span><strong>4</strong><small>Persist queue depth</small></article>
+            <article class="metric"><span><i class="fa-solid fa-bolt" aria-hidden="true"></i> Total XP</span><strong>123,456</strong><small>Current loaded cohort</small></article>
+            <article class="metric"><span><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i> Warnings</span><strong>3</strong><small>Users with data warnings</small></article>
+          </div>
+
+          <section class="ops-panel" data-slot="ops-overview" aria-labelledby="ops-title">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Operations</p>
+                <h2 id="ops-title">App Overview</h2>
+              </div>
+              <button type="button" class="secondary-btn">
+                <i class="fa-solid fa-clipboard" aria-hidden="true"></i>
+                <span>Copy context</span>
+              </button>
+            </div>
+            <div class="ops-body">
+              <div class="ops-grid">
+                <div class="ops-stat"><i class="fa-solid fa-database" aria-hidden="true"></i><span>Collections</span><strong>14</strong></div>
+                <div class="ops-stat"><i class="fa-solid fa-language" aria-hidden="true"></i><span>Language Tracks</span><strong>29</strong></div>
+                <div class="ops-stat"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i><span>Persist failures</span><strong>3</strong></div>
+              </div>
+              <div class="ops-split">
+                <div>
+                  <h3>Auth and Session</h3>
+                  <ul class="api-surface-list">
+                    <li><strong>Support and ops</strong><span>/api/support/claim, /api/push/register, /api/track, /api/health, /api/admin/users, /api/admin-diag</span></li>
+                  </ul>
+                </div>
+                <div>
+                  <h3>Language Tracks</h3>
+                  <ul class="track-list">
+                    <li><span>English to Spanish active track with intentionally long diagnostic wording</span><strong>18</strong></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <div class="admin-command-bar" data-slot="admin-command-bar">
+            <button type="button" class="secondary-btn" data-action="refresh">
+              <i class="fa-solid fa-rotate" aria-hidden="true"></i>
+              <span>Refresh</span>
+            </button>
+            <button type="button" class="secondary-btn" data-action="clear-search">
+              <i class="fa-solid fa-eraser" aria-hidden="true"></i>
+              <span>Clear</span>
+            </button>
+            <label class="admin-select">
+              <span>Sort</span>
+              <select data-control="sort">
+                <option>Attention</option>
+              </select>
+            </label>
+            <label class="admin-select">
+              <span>Direction</span>
+              <select data-control="direction">
+                <option>Desc</option>
+              </select>
+            </label>
+          </div>
+
+          <section class="students-panel student-workspace" aria-labelledby="students-title">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Student Workspace</p>
+                <h2 id="students-title">Learner Command Center</h2>
+              </div>
+              <button type="button" class="secondary-btn">
+                <i class="fa-solid fa-angles-down" aria-hidden="true"></i>
+                <span>More</span>
+              </button>
+            </div>
+            <div class="student-cards" data-slot="student-cards">
+              <button type="button" class="student-card" data-uid="learner-1">
+                <span class="student-card-top"><span class="student-avatar">A</span><span><strong>Ana Learner</strong><small>ana@example.com</small></span></span>
+                <span class="health-row"><span class="status-pill status-active">Active</span></span>
+                <span class="student-card-grid"><span><b>100%</b><small>Signup</small></span><span><b>9,200</b><small>XP</small></span><span><b>es</b><small>Track</small></span></span>
+                <span class="activity-time">2 hours ago</span>
+              </button>
+              <button type="button" class="student-card active" data-uid="learner-2">
+                <span class="student-card-top"><span class="student-avatar">L</span><span><strong>A Very Long Learner Name That Should Not Break Layout</strong><small>extra.long.operator-test.email.address+mobile-layout@hablaya.cloud</small></span></span>
+                <span class="health-row"><span class="status-pill status-active">Active</span><span class="status-pill status-warning">Data warning</span></span>
+                <span class="student-card-grid"><span><b>86%</b><small>Signup</small></span><span><b>12,450</b><small>XP</small></span><span><b>es</b><small>Track</small></span></span>
+                <span class="activity-time">just now</span>
+              </button>
+              <button type="button" class="student-card" data-uid="learner-3">
+                <span class="student-card-top"><span class="student-avatar">M</span><span><strong>Mateo Practice</strong><small>mateo@example.com</small></span></span>
+                <span class="health-row"><span class="status-pill status-warning">Ready inactive</span></span>
+                <span class="student-card-grid"><span><b>67%</b><small>Signup</small></span><span><b>320</b><small>XP</small></span><span><b>fr</b><small>Track</small></span></span>
+                <span class="activity-time">4 days ago</span>
+              </button>
+            </div>
+            <div class="table-wrap">
+              <table class="students-table">
+                <thead>
+                  <tr><th>Student</th><th>Health</th><th>Signup</th><th>Language</th><th>Progress</th><th>Activity</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><div class="student-main"><span class="student-avatar">A</span><div><strong>Ana Learner</strong><span>ana@example.com</span></div></div></td><td><div class="health-row"><span class="status-pill status-active">Active</span></div></td><td><div class="progress-cell"><div class="progress-track"><span style="--pct:100%"></span></div><span class="muted">100% - 6/6</span></div></td><td><strong>en -> es</strong><span class="muted">B1 | Plan ready</span></td><td><strong>9,200 XP</strong><span class="muted">11 day streak</span></td><td><strong>2 hours ago</strong><span class="activity-time">June 28, 2026</span></td></tr>
+                  <tr class="active"><td><div class="student-main"><span class="student-avatar">L</span><div><strong>A Very Long Learner Name That Should Not Break Layout</strong><span>extra.long.operator-test.email.address+mobile-layout@hablaya.cloud</span></div></div></td><td><div class="health-row"><span class="status-pill status-active">Active</span><span class="status-pill status-warning">Data warning</span></div></td><td><div class="progress-cell"><div class="progress-track"><span style="--pct:86%"></span></div><span class="muted">86% - 5/6</span></div></td><td><strong>en -> es</strong><span class="muted">B1 | Plan ready</span></td><td><strong>12,450 XP</strong><span class="muted">21 day streak</span></td><td><strong>just now</strong><span class="activity-time">June 28, 2026</span></td></tr>
+                  <tr><td><div class="student-main"><span class="student-avatar">M</span><div><strong>Mateo Practice</strong><span>mateo@example.com</span></div></div></td><td><div class="health-row"><span class="status-pill status-warning">Ready inactive</span></div></td><td><div class="progress-cell"><div class="progress-track"><span style="--pct:67%"></span></div><span class="muted">67% - 4/6</span></div></td><td><strong>en -> fr</strong><span class="muted">A2 | Plan ready</span></td><td><strong>320 XP</strong><span class="muted">0 day streak</span></td><td><strong>4 days ago</strong><span class="activity-time">June 24, 2026</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </section>
+
+        <aside class="detail-panel" data-slot="detail" data-empty="false" data-placement="side" aria-live="polite">
+          <div class="detail-title">
+            <span class="student-avatar">L</span>
+            <div>
+              <h2>A Very Long Learner Name That Should Still Wrap Cleanly</h2>
+              <p>extra.long.operator-test.email.address+mobile-layout@hablaya.cloud</p>
+            </div>
+            <div class="detail-title-actions">
+              <button type="button" class="icon-btn" title="Refresh learner" aria-label="Refresh learner"><i class="fa-solid fa-rotate" aria-hidden="true"></i></button>
+              <button type="button" class="icon-btn" title="Copy context" aria-label="Copy context"><i class="fa-solid fa-clipboard" aria-hidden="true"></i></button>
+            </div>
+          </div>
+          <div class="detail-hero">
+            <div class="health-row"><span class="status-pill status-active">Active</span><span class="status-pill status-warning">Data warning</span></div>
+            <div class="detail-hero-grid">
+              <div class="kv"><span>Signup</span><strong>86% Active</strong></div>
+              <div class="kv"><span>Active track</span><strong>English -> Spanish</strong></div>
+              <div class="kv"><span>Last activity</span><strong>just now</strong></div>
+              <div class="kv"><span>Supporter</span><strong>Monthly supporter</strong></div>
+            </div>
+          </div>
+          <div class="detail-tabs" role="tablist" aria-label="Student detail sections">
+            <button type="button" class="detail-tab active"><i class="fa-solid fa-id-card" aria-hidden="true"></i><span>Overview</span></button>
+            <button type="button" class="detail-tab"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Learning</span></button>
+            <button type="button" class="detail-tab"><i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i><span>Activity</span></button>
+            <button type="button" class="detail-tab"><i class="fa-solid fa-sliders" aria-hidden="true"></i><span>Controls</span></button>
+            <button type="button" class="detail-tab"><i class="fa-solid fa-database" aria-hidden="true"></i><span>Signals</span></button>
+          </div>
+          <div class="detail-stack">
+            <section class="detail-block">
+              <div class="detail-section">
+                <h3>Profile</h3>
+                <div class="kv-grid">
+                  <div class="kv"><span>UID</span><strong>uid-with-long-diagnostic-token-1234567890</strong></div>
+                  <div class="kv"><span>Claims</span><strong>masterAdmin: true, hablayaAdmin: true, role: master_admin, customClaimWithVeryLongValueForWrapping</strong></div>
+                  <div class="kv kv-wide"><span>Goals</span><strong>Speak confidently with customers, understand long support conversations, prepare for travel and daily life.</strong></div>
+                </div>
+              </div>
+              <div class="detail-section">
+                <h3>Recent Activity</h3>
+                <ul class="recent-list">
+                  <li><span>Conversation with a long generated activity title that should wrap cleanly in the panel</span><strong>today</strong></li>
+                  <li><span>Placement session finished</span><strong>yesterday</strong></li>
+                </ul>
+              </div>
+              <div class="detail-section">
+                <h3>Profile Controls</h3>
+                <form class="control-grid">
+                  <label><span>Name</span><input value="Learner"></label>
+                  <label><span>Goals</span><textarea rows="2">travel, work, family</textarea></label>
+                  <div class="control-actions">
+                    <button type="button" class="primary-btn"><i class="fa-solid fa-floppy-disk" aria-hidden="true"></i><span>Save profile</span></button>
+                    <button type="button" class="danger-btn"><i class="fa-solid fa-ban" aria-hidden="true"></i><span>Disable account</span></button>
+                  </div>
+                </form>
+              </div>
+            </section>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const INLINE_DETAIL_QUERY = '(max-width: 1180px)';
+    function placeDetailPanel() {
+      const panel = document.querySelector('[data-slot="detail"]');
+      const layout = document.querySelector('.admin-layout');
+      const cards = document.querySelector('[data-slot="student-cards"]');
+      if (!panel || !layout) return;
+      if (window.matchMedia(INLINE_DETAIL_QUERY).matches && cards) {
+        const activeCard = cards.querySelector('.student-card.active');
+        if (activeCard) activeCard.insertAdjacentElement('afterend', panel);
+        else cards.after(panel);
+        panel.dataset.placement = 'inline';
+        return;
+      }
+      if (panel.parentElement !== layout) layout.appendChild(panel);
+      panel.dataset.placement = 'side';
+    }
+    placeDetailPanel();
+    window.addEventListener('resize', placeDetailPanel);
+  </script>
+</body>
+</html>

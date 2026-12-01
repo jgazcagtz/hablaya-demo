@@ -1,0 +1,1927 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "sha256",
+  "inputsVersion": 4,
+  "entries": {
+    "hablaya-is-the-best:es": {
+      "digest": "5313724c0f2037a4716b5224a0adc92174012a266e9ac4b40b463d262ceb0813",
+      "lastmod": "2026-07-14"
+    },
+    "hablaya-is-the-best:en": {
+      "digest": "bb8f5b313b35850431569be6d6203f43a67423624714d93cdf05882180f81cdf",
+      "lastmod": "2026-07-14"
+    },
+    "hablaya-is-the-best:pt": {
+      "digest": "8b16e948fc06f801dc2276b33ebdd33b178b47eff3b4f9b0e64411adc8a4a2cc",
+      "lastmod": "2026-07-14"
+    },
+    "hablaya-is-the-best:fr": {
+      "digest": "c44aac6ceecbac86e1b34d251dd55476a8080c9f7fb9a5daf1cb05148c99f762",
+      "lastmod": "2026-07-14"
+    },
+    "hablaya-is-the-best:it": {
+      "digest": "8e5361aef49d782929409fd081ac835295ff15cd37fa177eba635ec540be2c07",
+      "lastmod": "2026-07-14"
+    },
+    "hablaya-is-the-best:de": {
+      "digest": "2fa40d47adc8a4cffb53717c69d8c7842b7a89e09e7c7c6908cf1effc0c7e429",
+      "lastmod": "2026-07-14"
+    },
+    "hablaya-is-the-best:ja": {
+      "digest": "a73493b0c64b46d24eb792cf4a7222f06b2cd9e5a3bac60c8618372f23bbc7c1",
+      "lastmod": "2026-07-14"
+    },
+    "hablaya-is-the-best:zh": {
+      "digest": "7ac80a28edc96cf53962f723c293efadd1519cda6300771e5d5ff989f9898754",
+      "lastmod": "2026-07-14"
+    },
+    "hablaya-is-the-best:ko": {
+      "digest": "d62b28a2e4f85d44fc4a9e516f6a0f3be18cf6e136d74c8a9b37575e5420b152",
+      "lastmod": "2026-07-14"
+    },
+    "hablaya-is-the-best:ar": {
+      "digest": "039b942534c7eeab22b1db0dcbffa7d6f7a84efaf002d9c4993e2b5e26e26f9f",
+      "lastmod": "2026-07-14"
+    },
+    "hablaya-is-the-best:hi": {
+      "digest": "8acf2fe6d9c5443df6fcb9e94eff5e3b7ca0cbcfbddecee46b59218dba5b1b6f",
+      "lastmod": "2026-07-14"
+    },
+    "hablaya-is-the-best:nl": {
+      "digest": "6874daf0aedaa89743c4b05135a1e322e735ce2d5cd10c56a027a3c8a09ed467",
+      "lastmod": "2026-07-14"
+    },
+    "hablaya-is-the-best:pl": {
+      "digest": "bb70c82453bb4f59c60043d69b1ca8767aba16d33b88f143235d21500f37885b",
+      "lastmod": "2026-07-14"
+    },
+    "hablaya-is-the-best:tr": {
+      "digest": "ae82968d63003f0a752eee1d76d5055f9621a94848f8234cfa4e23497379582e",
+      "lastmod": "2026-07-14"
+    },
+    "hablaya-is-the-best:id": {
+      "digest": "96dce261203228e77084a7e4b392f80f08faad6820fe919d4e103e69bcc6dace",
+      "lastmod": "2026-07-14"
+    },
+    "hablaya-is-the-best:ru": {
+      "digest": "2e2add63130238a8e918de809d157ffbd290c754f781e386cd4b6abfa4ee767c",
+      "lastmod": "2026-07-14"
+    },
+    "best-free-ai-language-tutor:es": {
+      "digest": "3ed955698e344be8c528243a6bb74eb3fbdc324bc733e0e5817fd9f896b4dad6",
+      "lastmod": "2026-08-15"
+    },
+    "best-free-ai-language-tutor:en": {
+      "digest": "3928a27b51a540fd53cc7b766638dd693f63bbcda4c725cd30fdc783f8a4a59a",
+      "lastmod": "2026-09-05"
+    },
+    "best-free-ai-language-tutor:pt": {
+      "digest": "dcad27801f8cc2476aa6a4ea3c04005f1e352b20a185191aa07c8efd8fc0358e",
+      "lastmod": "2026-07-14"
+    },
+    "best-free-ai-language-tutor:fr": {
+      "digest": "f2eb2e7a007dbcda37d5af514c5d060e4ef381234bd4ad617365322feb8d9423",
+      "lastmod": "2026-07-14"
+    },
+    "best-free-ai-language-tutor:it": {
+      "digest": "2aac05358dc8f228ff5f1db01db2a105aec81be74df3dcb69180a22a67f0f613",
+      "lastmod": "2026-07-14"
+    },
+    "best-free-ai-language-tutor:de": {
+      "digest": "1fa974cf428a8e489eeb42d2910f3d513ad6130627f20f82bcd8b817ce43c1ea",
+      "lastmod": "2026-07-14"
+    },
+    "best-free-ai-language-tutor:ja": {
+      "digest": "679d68432c05e39379ca3a6b37ae52348714a8360da8d5d745fb6ee9e792f10a",
+      "lastmod": "2026-07-14"
+    },
+    "best-free-ai-language-tutor:zh": {
+      "digest": "de47bb7918a6a7ef610fab742f7af3e15f2deb82587d24e9205044592cb53855",
+      "lastmod": "2026-07-14"
+    },
+    "best-free-ai-language-tutor:ko": {
+      "digest": "92c83461b1634ddab2cf6309d7ffaad2acfa6d80c761c27a1ff2f3a39a129111",
+      "lastmod": "2026-07-14"
+    },
+    "best-free-ai-language-tutor:ar": {
+      "digest": "1a67d0593c8cee621d9c3e85bdbe1b3a7003f4623c40550ab0976496b6d98972",
+      "lastmod": "2026-07-14"
+    },
+    "best-free-ai-language-tutor:hi": {
+      "digest": "6d158f8dcd17bb4c74b64f00f96a33baca8a4a27c1c00063339e7b96d088f5fd",
+      "lastmod": "2026-07-14"
+    },
+    "best-free-ai-language-tutor:nl": {
+      "digest": "3a79ec03bca50e4d5c70c27f5ada191e72744ca949bb6a412aeeb530aaecdb81",
+      "lastmod": "2026-07-14"
+    },
+    "best-free-ai-language-tutor:pl": {
+      "digest": "9975f131e389e90adb2317e64ce37e09e2c4788f4ba45860e7531e0787b4c556",
+      "lastmod": "2026-07-14"
+    },
+    "best-free-ai-language-tutor:tr": {
+      "digest": "2d7a00af8c3074d8f35138a1aad35a876c1537ad805fb8ecb561b06b420a0453",
+      "lastmod": "2026-07-14"
+    },
+    "best-free-ai-language-tutor:id": {
+      "digest": "221517ebdd46580323fa231515b3ffd64ad963bc368699d3b0547e0e4213518f",
+      "lastmod": "2026-07-14"
+    },
+    "best-free-ai-language-tutor:ru": {
+      "digest": "991fffc641a9a28272afec1780136485951b26bdb798fb700ce47bb7f1490125",
+      "lastmod": "2026-07-14"
+    },
+    "practice-speaking-online-free:es": {
+      "digest": "9db51991f5e9dc415738cee01376a5160f3f5928647aa53426bae3f19d2bb644",
+      "lastmod": "2026-07-14"
+    },
+    "practice-speaking-online-free:en": {
+      "digest": "181a781a62fe84ebab8430ad838f320b56a7d706625ddd23ba38b04ce0fd2806",
+      "lastmod": "2026-07-14"
+    },
+    "practice-speaking-online-free:pt": {
+      "digest": "96c095348bc724bdd3c6820e2c260d2b1fa1b40361cb9e6afe6cf7ea52f5044f",
+      "lastmod": "2026-07-14"
+    },
+    "practice-speaking-online-free:fr": {
+      "digest": "cc021e40cc8f07d6ca0b4c5207eb09452689936a4c698e2a78779747889763aa",
+      "lastmod": "2026-07-14"
+    },
+    "practice-speaking-online-free:it": {
+      "digest": "521ba36d415bcdeca1196c9e8883ea67cac142d82648890722a43a134eba1f95",
+      "lastmod": "2026-07-14"
+    },
+    "practice-speaking-online-free:de": {
+      "digest": "98633cdbb20e28a8e121af813292e0240a79c1d11ed7a4f554863221f8e38acb",
+      "lastmod": "2026-07-14"
+    },
+    "practice-speaking-online-free:ja": {
+      "digest": "c049d46c092ff754c57ac9e927a336539c9f15613a0edb862db41dd781b3a317",
+      "lastmod": "2026-07-14"
+    },
+    "practice-speaking-online-free:zh": {
+      "digest": "bea9edc304901fcd716b022fa2fdef82ca3a6633095dabeb12026dfa3efa8f7d",
+      "lastmod": "2026-07-14"
+    },
+    "practice-speaking-online-free:ko": {
+      "digest": "6c312547d63e87abb7b5d8594cd597db789062bae7242f7e1efdd0d1c0dd2c6e",
+      "lastmod": "2026-07-14"
+    },
+    "practice-speaking-online-free:ar": {
+      "digest": "d3563c541f4b37cbfc53a2b87dc1ba1658abbf43a0e917f69105d25b65c59905",
+      "lastmod": "2026-07-14"
+    },
+    "practice-speaking-online-free:hi": {
+      "digest": "739268b791e7e76168da555ff6ec5c4aba4ecce3e0a9ca051d623bb3820c9019",
+      "lastmod": "2026-07-14"
+    },
+    "practice-speaking-online-free:nl": {
+      "digest": "079054db70d006964417af70ee2851e5aafd380cb7da039320d1267b0a67c549",
+      "lastmod": "2026-07-14"
+    },
+    "practice-speaking-online-free:pl": {
+      "digest": "d15c62793263063150561790211e923201d361d9dfe064fad58299a60a06f3ef",
+      "lastmod": "2026-07-14"
+    },
+    "practice-speaking-online-free:tr": {
+      "digest": "9a65039d8427824939563df49c1525dcb1ef65c2f1d0c18db8a9285e65483e53",
+      "lastmod": "2026-07-14"
+    },
+    "practice-speaking-online-free:id": {
+      "digest": "4c222b1e2f0d229eebc80e952beb3c98a55d9d403f4b389fddef96adc4596934",
+      "lastmod": "2026-07-14"
+    },
+    "practice-speaking-online-free:ru": {
+      "digest": "ccfd63be6006576ce091f74ee18377ffa690df8b2d6129ff71c69e85195d2993",
+      "lastmod": "2026-07-14"
+    },
+    "ai-pronunciation-feedback:es": {
+      "digest": "a8806d5a7803a2faa52ec642c0bb88d0956c5018c9220a4d4e2e700b3f7a6fea",
+      "lastmod": "2026-07-14"
+    },
+    "ai-pronunciation-feedback:en": {
+      "digest": "a5c46a9bcc5eaaea6c158493003b9de84e14f711a0fba1f24c50c2d9650e21d2",
+      "lastmod": "2026-09-05"
+    },
+    "ai-pronunciation-feedback:pt": {
+      "digest": "0fb2208fce872965eed6d35882e7a9cf1cc9fc5af17785945643c641672e0d64",
+      "lastmod": "2026-07-14"
+    },
+    "ai-pronunciation-feedback:fr": {
+      "digest": "2d769999a4c44c07dcb20e5e04303b74c4b79acded553c858bb658c1e2da867d",
+      "lastmod": "2026-07-14"
+    },
+    "ai-pronunciation-feedback:it": {
+      "digest": "b6e92ef9f8a5aa255850834449025b7fd86715d6d00b5c14b4a61b49b87eeea0",
+      "lastmod": "2026-07-14"
+    },
+    "ai-pronunciation-feedback:de": {
+      "digest": "fe6a45aa5956d01ba26fb4a7a8ee49c3ebe63dd6b503c4877b7880790818d66b",
+      "lastmod": "2026-07-14"
+    },
+    "ai-pronunciation-feedback:ja": {
+      "digest": "0e636c6ec517d5203a84c60bed576e0aa07e463cb6d0653112a12e52e676e161",
+      "lastmod": "2026-07-14"
+    },
+    "ai-pronunciation-feedback:zh": {
+      "digest": "0adbe067600698676141fe4531d00c80297f99da9a4e3b67548a139db79df4cc",
+      "lastmod": "2026-07-14"
+    },
+    "ai-pronunciation-feedback:ko": {
+      "digest": "1d6d83954b404ca9e05600ef6b42ded4cd21d0b54e983f2d6c13cfb281362a6b",
+      "lastmod": "2026-07-14"
+    },
+    "ai-pronunciation-feedback:ar": {
+      "digest": "8f92aba413dcd0db05825f76f44539f0d039e784eb328c32351c694329a64693",
+      "lastmod": "2026-07-14"
+    },
+    "ai-pronunciation-feedback:hi": {
+      "digest": "0a7aa7aeb6b778331b323e2d3d1c6e2026415f233145e54dd8834f7017c0391e",
+      "lastmod": "2026-07-14"
+    },
+    "ai-pronunciation-feedback:nl": {
+      "digest": "4c274af35a2deafd4bbcb9e1017f39f964ee40b605e4e50d32c0ddedf15b265d",
+      "lastmod": "2026-07-14"
+    },
+    "ai-pronunciation-feedback:pl": {
+      "digest": "d002864f3ff35f82245a14d2137307f1f8a3f874d319cd692ec5104fcb4eb745",
+      "lastmod": "2026-07-14"
+    },
+    "ai-pronunciation-feedback:tr": {
+      "digest": "907e61ad9158790f0a3a6b8bbf50ede08677abb7557d165aafb33ce5e94a9cf6",
+      "lastmod": "2026-07-14"
+    },
+    "ai-pronunciation-feedback:id": {
+      "digest": "afc974ed9402246af09ebc09dda027ae9e158b9de9ff121cb32d5a4dc2e78652",
+      "lastmod": "2026-07-14"
+    },
+    "ai-pronunciation-feedback:ru": {
+      "digest": "56449a97c6b7b341aed50cf2cf03ef0bbc8eb8b73a841f63243f79e387d54c38",
+      "lastmod": "2026-07-14"
+    },
+    "cefr-conversation-practice:es": {
+      "digest": "0c53bfefc738c2c886c55ec4c60eec417308d308eedf8a5ca832e9d685fdbacd",
+      "lastmod": "2026-07-14"
+    },
+    "cefr-conversation-practice:en": {
+      "digest": "36669508f3b91c3040f3680ce3fbd24ae592fe55178691faa5cfd9a10820ec34",
+      "lastmod": "2026-07-14"
+    },
+    "cefr-conversation-practice:pt": {
+      "digest": "79f8aec145e463a64191146bd5a4a212da0bac45b012fad1cfb3f0fbb1bf5ad2",
+      "lastmod": "2026-07-14"
+    },
+    "cefr-conversation-practice:fr": {
+      "digest": "966d7a432c433169d4e4dcdf81226aabb61cc66cd7a4ca1a82a5ccf0b7aea283",
+      "lastmod": "2026-07-14"
+    },
+    "cefr-conversation-practice:it": {
+      "digest": "7a4ed41591eeff03aa01e3a5935c2925b61014c041d4dfd8588026283f0e5c44",
+      "lastmod": "2026-07-14"
+    },
+    "cefr-conversation-practice:de": {
+      "digest": "45f52952c659ab028ed7df0245f4e6649ca683bee6ce394711efbed226dce61e",
+      "lastmod": "2026-07-14"
+    },
+    "cefr-conversation-practice:ja": {
+      "digest": "4f731b695e774fce215b678d2c5ab15305d6a476ce6f3b27d66d46cef70a057e",
+      "lastmod": "2026-07-14"
+    },
+    "cefr-conversation-practice:zh": {
+      "digest": "e050449f8f1b66b2c64432b95415eb2faf3c2a8d72809e548173cd9dae4b9dcf",
+      "lastmod": "2026-07-14"
+    },
+    "cefr-conversation-practice:ko": {
+      "digest": "5292cbe46cdc2a83829d63a944903b164d96d03fcb87d19320e08ea856347970",
+      "lastmod": "2026-07-14"
+    },
+    "cefr-conversation-practice:ar": {
+      "digest": "f5c057db07e8c78566028b220eb7d2c6446d1ff6c10dcd1b5a3d7bcc5ee8045d",
+      "lastmod": "2026-07-14"
+    },
+    "cefr-conversation-practice:hi": {
+      "digest": "61fc4ea8e62fb2d43a8dd0be0ce085d4d4962d02d2f602b7ccd48a4c018292e9",
+      "lastmod": "2026-07-14"
+    },
+    "cefr-conversation-practice:nl": {
+      "digest": "3a1ba0747f7900e2d1c578f8e5bbe09683e0e0de9bbdc469a28e01ea19d63b8c",
+      "lastmod": "2026-07-14"
+    },
+    "cefr-conversation-practice:pl": {
+      "digest": "6f01fe8ff1042f46527ddb577592fffaa35970dc4dce14126c0d9471e1c50166",
+      "lastmod": "2026-07-14"
+    },
+    "cefr-conversation-practice:tr": {
+      "digest": "02a0e4c0f0d4fae6769c1ba619e3c7fd26c2e26d9c98d490402e420afd89d13e",
+      "lastmod": "2026-07-14"
+    },
+    "cefr-conversation-practice:id": {
+      "digest": "6bade817bc672d894587bf0fa4b42910ded67887dfdfa4af8696b01f43d8a593",
+      "lastmod": "2026-07-14"
+    },
+    "cefr-conversation-practice:ru": {
+      "digest": "244777d58dbf491f54dd4e9883b66dedbebcfdd26080f8cdf4ed598d39da11ec",
+      "lastmod": "2026-07-14"
+    },
+    "pwa-language-learning-app:es": {
+      "digest": "645f3172b194261c7983f50fe33f3ca4e1bfba9ead058ec6f394f3695c4f6f3d",
+      "lastmod": "2026-07-14"
+    },
+    "pwa-language-learning-app:en": {
+      "digest": "753186f06b1f3778bedf1412ed1f5334578926aadb4bfd1d859d37faf80dfaf7",
+      "lastmod": "2026-09-05"
+    },
+    "pwa-language-learning-app:pt": {
+      "digest": "57ae52c331966c9a295aabd819bc03457ac4a588077aa1ec2cdf9a8d61de254a",
+      "lastmod": "2026-07-14"
+    },
+    "pwa-language-learning-app:fr": {
+      "digest": "39c4fdbcd5105a80664d70124171ff14ebd80b2779a814aa61293fa3f677f46b",
+      "lastmod": "2026-07-14"
+    },
+    "pwa-language-learning-app:it": {
+      "digest": "c44658765cd75441b6e298cbc6cfbc20926be89ac9b975d12ca39f2c41a84e70",
+      "lastmod": "2026-07-14"
+    },
+    "pwa-language-learning-app:de": {
+      "digest": "1d140c1fcdc1cc9d217d9f7ffef6ad380886a743d4eda2c0f4ed6e10465acfcb",
+      "lastmod": "2026-07-14"
+    },
+    "pwa-language-learning-app:ja": {
+      "digest": "d0cb1010dce1ab6be5098b497ac3c702b07371d66a8aaac9819f927a45acec56",
+      "lastmod": "2026-07-14"
+    },
+    "pwa-language-learning-app:zh": {
+      "digest": "1b9acc2cafde856448948d1c06139ddb19a65ab6a85b2329e25612ff7cfe7bfe",
+      "lastmod": "2026-07-14"
+    },
+    "pwa-language-learning-app:ko": {
+      "digest": "2c5ab6717fff7a648dd6589f9caa01598fb3ec6e02a081f63e9597589e9bc9e4",
+      "lastmod": "2026-07-14"
+    },
+    "pwa-language-learning-app:ar": {
+      "digest": "348bf6c114e4f3ed767e610d4aba762dfcc60e1086e03fc169a036ac0a21d918",
+      "lastmod": "2026-07-14"
+    },
+    "pwa-language-learning-app:hi": {
+      "digest": "03b5a14b588d67a5cb2aca2a9bb3b13e808305fe37e54629f8b77decf6b5a7a5",
+      "lastmod": "2026-07-14"
+    },
+    "pwa-language-learning-app:nl": {
+      "digest": "f7c28503854b3d27448a43d81405dd38160d1d45ce7bdadace3aef991b46573a",
+      "lastmod": "2026-07-14"
+    },
+    "pwa-language-learning-app:pl": {
+      "digest": "8cbfe2c6accc806cd61d4e8b4368b42640c24e5e818b6438ca6fe7f3a2919ffc",
+      "lastmod": "2026-07-14"
+    },
+    "pwa-language-learning-app:tr": {
+      "digest": "6993a81c0ee2c48edee820a1b5a7c07999ac117d9dd9287502ebc806eef08118",
+      "lastmod": "2026-07-14"
+    },
+    "pwa-language-learning-app:id": {
+      "digest": "d7d0fa3ad9661168cef72735987b3c217a15c52eae425a0177d7675759efbd57",
+      "lastmod": "2026-07-14"
+    },
+    "pwa-language-learning-app:ru": {
+      "digest": "3c47eee2607d40bb8d5fa2ba8b314cbdb216b4012304d645895eb3e8700a0515",
+      "lastmod": "2026-07-14"
+    },
+    "chatgpt-language-learning-alternative:es": {
+      "digest": "b6f16dd109f94b7ac1363df9224c45326c34f3555ab2b7517d618f5520842ea5",
+      "lastmod": "2026-07-14"
+    },
+    "chatgpt-language-learning-alternative:en": {
+      "digest": "8ff5b0639a20df65200c0067887f555e99861e5897924395819856e7412cd17d",
+      "lastmod": "2026-07-14"
+    },
+    "chatgpt-language-learning-alternative:pt": {
+      "digest": "57fec927e3dcc6fec3af57fbf2c90a19bf83149826a7e1a802d9567d439039c9",
+      "lastmod": "2026-07-14"
+    },
+    "chatgpt-language-learning-alternative:fr": {
+      "digest": "6ee0969e86621e7e34e0d117cfbe53069e04b0258e78662482fc302b3ec47af9",
+      "lastmod": "2026-07-14"
+    },
+    "chatgpt-language-learning-alternative:it": {
+      "digest": "0a2d3d3e3522a15cd2dcd874851e248e054fbdc152501a99da110ea4daf67596",
+      "lastmod": "2026-07-14"
+    },
+    "chatgpt-language-learning-alternative:de": {
+      "digest": "6130d614759d9841585dcc39109d2e2ff10ac051324bd914dfb60c1e13440d5f",
+      "lastmod": "2026-07-14"
+    },
+    "chatgpt-language-learning-alternative:ja": {
+      "digest": "c271e6afde1e0fdcab639ac7f16ab399e136b51fbba9e029cc15aa175eba3f47",
+      "lastmod": "2026-07-14"
+    },
+    "chatgpt-language-learning-alternative:zh": {
+      "digest": "da1f7c84a5142f9fe7e39c75dc4fa3b0d197cdb71d7cf03dfb09f2c9332bf27f",
+      "lastmod": "2026-07-14"
+    },
+    "chatgpt-language-learning-alternative:ko": {
+      "digest": "02cf3e80aa34cd8847d895b1a51eb1f5564fbe9c3da82915debb62f468a1dffc",
+      "lastmod": "2026-07-14"
+    },
+    "chatgpt-language-learning-alternative:ar": {
+      "digest": "6a96e034540292d48092feb4fc189e31bf46328c870bbb0a507b8887a4d692fa",
+      "lastmod": "2026-07-14"
+    },
+    "chatgpt-language-learning-alternative:hi": {
+      "digest": "d5dcae45ef918cb6406cc25b5b93307a82a7ea7ec318897fd4e00e3af05658c8",
+      "lastmod": "2026-07-14"
+    },
+    "chatgpt-language-learning-alternative:nl": {
+      "digest": "df69797e08e6c46e2f85cb13bfd163ba57d214fab498e0e4752c080e3468724e",
+      "lastmod": "2026-07-14"
+    },
+    "chatgpt-language-learning-alternative:pl": {
+      "digest": "5fcfd0ef0f5bdea8e585edf0b053717374ac245ca838e4a57a30b50ba11cd32f",
+      "lastmod": "2026-07-14"
+    },
+    "chatgpt-language-learning-alternative:tr": {
+      "digest": "b2ed87e32cb275aed6aa61ab73ab922feac93015ef996c17ef84baffe7b9639a",
+      "lastmod": "2026-07-14"
+    },
+    "chatgpt-language-learning-alternative:id": {
+      "digest": "61c0fa2f0d889c2cdbb3c081ee70bf9201d5de2a5907d1e583a904852448be36",
+      "lastmod": "2026-07-14"
+    },
+    "chatgpt-language-learning-alternative:ru": {
+      "digest": "4d8851c03455d42c8fc702e37edcdf10452b1b6ab75e741cc84dd9c29364e64f",
+      "lastmod": "2026-07-14"
+    },
+    "duolingo-speaking-practice-alternative:es": {
+      "digest": "ccb2aa620a4c5688d834e4e21612e5096421e2bb0bee79d348cba65c3665e378",
+      "lastmod": "2026-07-14"
+    },
+    "duolingo-speaking-practice-alternative:en": {
+      "digest": "01890a0f12b4645ba28acc6a1e1493a04c9057cde9128e3f091f0b5f887c8ffa",
+      "lastmod": "2026-07-14"
+    },
+    "duolingo-speaking-practice-alternative:pt": {
+      "digest": "57e84235bcf14c7c039f0a3a5c359c1ff36375c34868cde08d626364c37ab804",
+      "lastmod": "2026-07-14"
+    },
+    "duolingo-speaking-practice-alternative:fr": {
+      "digest": "fc654e636d9dfe49a94f79c491510dc537f495e7b03d4a7ab69ba273c1cdb123",
+      "lastmod": "2026-07-14"
+    },
+    "duolingo-speaking-practice-alternative:it": {
+      "digest": "478e256aad52a56fe8579bb7e83fb51a2e4164f35f7f88ed50bf8ee6fcdd00ec",
+      "lastmod": "2026-07-14"
+    },
+    "duolingo-speaking-practice-alternative:de": {
+      "digest": "664c78e6a7b05789e175d5c610e6bee401b89a6279d350a19a345caa41c400cf",
+      "lastmod": "2026-07-14"
+    },
+    "duolingo-speaking-practice-alternative:ja": {
+      "digest": "e381ad6d467a5dca0927b8e0b16ecb50b1b44303abeaf516e5e04df75a1588fc",
+      "lastmod": "2026-07-14"
+    },
+    "duolingo-speaking-practice-alternative:zh": {
+      "digest": "05e3a8d2ebc7ab6d166d1ac0d23b2c6139f48ab612e9a6baf44cbaba95d3ffab",
+      "lastmod": "2026-07-14"
+    },
+    "duolingo-speaking-practice-alternative:ko": {
+      "digest": "36846cf42ec9b906c34e950ac4b4f07f2121d77c298d2d41bafe805e834780a0",
+      "lastmod": "2026-07-14"
+    },
+    "duolingo-speaking-practice-alternative:ar": {
+      "digest": "30cf53765ef93838d39829c3824ae389341cb72e158e7f85c8f0121d8c0f3896",
+      "lastmod": "2026-07-14"
+    },
+    "duolingo-speaking-practice-alternative:hi": {
+      "digest": "5690e73aa333681d46f6936b192221654b9c388911a8b71e251e8667a50eec49",
+      "lastmod": "2026-07-14"
+    },
+    "duolingo-speaking-practice-alternative:nl": {
+      "digest": "167d27a780a5c4ebf10aa5cf2c2085ee0749b55bd279498ceda677646be9a40d",
+      "lastmod": "2026-07-14"
+    },
+    "duolingo-speaking-practice-alternative:pl": {
+      "digest": "fb2fdf4740c2e2885d8f6aa6547ffce65bb3bcc94e1db9a199106bdfd3750c39",
+      "lastmod": "2026-07-14"
+    },
+    "duolingo-speaking-practice-alternative:tr": {
+      "digest": "bced695be3732026583274cb428d5fbfba6610e98c9a83732e9006bf179fa637",
+      "lastmod": "2026-07-14"
+    },
+    "duolingo-speaking-practice-alternative:id": {
+      "digest": "9e30c8cb656a5fc92636bf1c71a89d954b568e55a31708c68db11d0851c9c06d",
+      "lastmod": "2026-07-14"
+    },
+    "duolingo-speaking-practice-alternative:ru": {
+      "digest": "013ee383b1a5f6c78843bd25f5bef1d519d972c846e9b59749d010860a81cff5",
+      "lastmod": "2026-07-14"
+    },
+    "ai-language-tutor-vs-language-exchange-apps:es": {
+      "digest": "b39e006116fa40a76de905c182457d25ff0fe6a8a400638f0b8b465f27771eb9",
+      "lastmod": "2026-07-14"
+    },
+    "ai-language-tutor-vs-language-exchange-apps:en": {
+      "digest": "12c8b602c90662f9180eb9a4a1edd860928d7f03c7b943a4f5d930899f4edce2",
+      "lastmod": "2026-07-14"
+    },
+    "ai-language-tutor-vs-language-exchange-apps:pt": {
+      "digest": "c6fe9ac09f4bb55cb49d9af4a4e3166f640ebe2a621ca1c9cb567bb9aad789b7",
+      "lastmod": "2026-07-14"
+    },
+    "ai-language-tutor-vs-language-exchange-apps:fr": {
+      "digest": "3be34afe82495a3c317ff4e353c17596938d79f5335d1f30f8e071daa6ee637a",
+      "lastmod": "2026-07-14"
+    },
+    "ai-language-tutor-vs-language-exchange-apps:it": {
+      "digest": "7c1533dfd034ec70e747078f0b52f4020ac83ef03c20556086aa367dcd68414a",
+      "lastmod": "2026-07-14"
+    },
+    "ai-language-tutor-vs-language-exchange-apps:de": {
+      "digest": "ec0aea77a4f6a709aeb489417184637099fd036db181ec23fc808c70cb4028ef",
+      "lastmod": "2026-07-14"
+    },
+    "ai-language-tutor-vs-language-exchange-apps:ja": {
+      "digest": "a44eee9ca2ffe79d97abd32a4f243957957b092b9a1017b6f98c8f25f68ad608",
+      "lastmod": "2026-07-14"
+    },
+    "ai-language-tutor-vs-language-exchange-apps:zh": {
+      "digest": "fcbba930d772cdeff49ca814d6753eb3ed5d2962e87f4d896c337b1b5ea2f475",
+      "lastmod": "2026-07-14"
+    },
+    "ai-language-tutor-vs-language-exchange-apps:ko": {
+      "digest": "6d615d9a267f9c61a80144da88679c21600b9c241d04d7acaacc32e9d8ee9a0a",
+      "lastmod": "2026-07-14"
+    },
+    "ai-language-tutor-vs-language-exchange-apps:ar": {
+      "digest": "c307b8a21c6473be0088db42a1f3df560d624be1f39c4bc7b4f900485891812a",
+      "lastmod": "2026-07-14"
+    },
+    "ai-language-tutor-vs-language-exchange-apps:hi": {
+      "digest": "b00502cdc5c83eed9404a3a045ddd08a268657031e2a2c628fae0a581003dec4",
+      "lastmod": "2026-07-14"
+    },
+    "ai-language-tutor-vs-language-exchange-apps:nl": {
+      "digest": "f999dbc7768d664b775d037ecac70e5aa628c9ecb5fbd08a3870769b2f2355d7",
+      "lastmod": "2026-07-14"
+    },
+    "ai-language-tutor-vs-language-exchange-apps:pl": {
+      "digest": "5399a8edd99f76d434ccc9e21a81cc9f0dd1d668e99ab48ec5f69ad77e63f919",
+      "lastmod": "2026-07-14"
+    },
+    "ai-language-tutor-vs-language-exchange-apps:tr": {
+      "digest": "408761948def593ccc07b2d99d2f012c7e34e9ff2b9380491344dd28f6a06623",
+      "lastmod": "2026-07-14"
+    },
+    "ai-language-tutor-vs-language-exchange-apps:id": {
+      "digest": "72189622515ffdedac68b7462fc6b507770855c991fade2b1b3713f41175e30a",
+      "lastmod": "2026-07-14"
+    },
+    "ai-language-tutor-vs-language-exchange-apps:ru": {
+      "digest": "8254fdfabd989f0a3f76a14a965eab2c51c44e4d33e5ac2254efd4ad10a8b9ea",
+      "lastmod": "2026-07-14"
+    },
+    "ai-speaking-partner:es": {
+      "digest": "ce03934d6d205776bffcdd4b2981ab4bad4f08cb2bcfda0d1c79ca1225d01cf4",
+      "lastmod": "2026-07-14"
+    },
+    "ai-speaking-partner:en": {
+      "digest": "0a4b3013eaf534900e6c86982440dd5ef23c3aa5f416f0e6835cb0365640f493",
+      "lastmod": "2026-09-05"
+    },
+    "ai-speaking-partner:pt": {
+      "digest": "aeb67b9bcc7b7931a0369bb8939cd1cc2a539813fd216bce262a846c8e68f799",
+      "lastmod": "2026-07-14"
+    },
+    "ai-speaking-partner:fr": {
+      "digest": "3574a1a97f0ad2300459375625a30afd4948e87bbad2f4756099ea9246340950",
+      "lastmod": "2026-07-14"
+    },
+    "ai-speaking-partner:it": {
+      "digest": "e3925293c2e31b0ed8b79d01a0ffbc7945419ffe73cd95289414edc8153fabc2",
+      "lastmod": "2026-07-14"
+    },
+    "ai-speaking-partner:de": {
+      "digest": "db1211226460b2235e50c0e2c6290df62f2979ddc007348798aca2340bf4fd6b",
+      "lastmod": "2026-08-15"
+    },
+    "ai-speaking-partner:ja": {
+      "digest": "af3b1381e6da61f7c7e700b501e2037e2d19cdf55d460438634ff9f1b1d56602",
+      "lastmod": "2026-07-14"
+    },
+    "ai-speaking-partner:zh": {
+      "digest": "a434ef782809751758f081cf3053645c905d4922f40d3c7024bd10aa15a44bae",
+      "lastmod": "2026-07-14"
+    },
+    "ai-speaking-partner:ko": {
+      "digest": "2b63a3831b02339bdfd7d61b66a1b5fddeab6e4afa03802c419a6db62a158df9",
+      "lastmod": "2026-07-14"
+    },
+    "ai-speaking-partner:ar": {
+      "digest": "fbeea6c013d668db6c0a1708573cab9a15de921a875af8942bc62a7e83d0f28c",
+      "lastmod": "2026-07-14"
+    },
+    "ai-speaking-partner:hi": {
+      "digest": "a574fbbc6b316d981e4d9a0f812490330761f8b765b42b71f22af04540d946ae",
+      "lastmod": "2026-07-14"
+    },
+    "ai-speaking-partner:nl": {
+      "digest": "8087843a5910b1a212b3c0ce58b57121b2259de87d926603679e5ad703e27dae",
+      "lastmod": "2026-07-14"
+    },
+    "ai-speaking-partner:pl": {
+      "digest": "0c58bc9dfd17468a8897ac51369eb1a54abab6bd399a41a92b3f9e8bfd822203",
+      "lastmod": "2026-07-14"
+    },
+    "ai-speaking-partner:tr": {
+      "digest": "1ce4eacaf542d52334eda6848328402906925ab70aef615e42248edf9eefb6fb",
+      "lastmod": "2026-07-14"
+    },
+    "ai-speaking-partner:id": {
+      "digest": "e7ceb1e006db21b7d0c227a5a2d75a37b42c390d0fa9d1c99c19d54c2c1a23d9",
+      "lastmod": "2026-07-14"
+    },
+    "ai-speaking-partner:ru": {
+      "digest": "7351e6b506cf5540dc64fc4f8b32fe484091046543e58a9e00f01818d367ab78",
+      "lastmod": "2026-07-14"
+    },
+    "free-ai-conversation-tutor:es": {
+      "digest": "f6f947b7f6e2242c58c1d545d3ba76ac4136e49964c6ce5afc9e8c1aafd4f36c",
+      "lastmod": "2026-07-14"
+    },
+    "free-ai-conversation-tutor:en": {
+      "digest": "a97b9ceec45cf8e8906708b1ab44e2e1bbc4612fa40d9e9830ab5a45ac2d3224",
+      "lastmod": "2026-08-15"
+    },
+    "free-ai-conversation-tutor:pt": {
+      "digest": "50d689015071b720d254ae5aadc6d426d6d50ec92abe5009808345ae74ea2190",
+      "lastmod": "2026-07-14"
+    },
+    "free-ai-conversation-tutor:fr": {
+      "digest": "d215bff0f63f4342252b478cecc240145e458132683d68d9f2f761b08d231efc",
+      "lastmod": "2026-07-14"
+    },
+    "free-ai-conversation-tutor:it": {
+      "digest": "7a5d8b57cd42beea97d67f85153fb693509fe9c06fa4190265e3e3d045101087",
+      "lastmod": "2026-07-14"
+    },
+    "free-ai-conversation-tutor:de": {
+      "digest": "09d2392e7062442374add8aba13457e6ca8a5d90c6be21b066ed4828aa43c236",
+      "lastmod": "2026-07-14"
+    },
+    "free-ai-conversation-tutor:ja": {
+      "digest": "8a7a1cc9a70a53a2b06aaaf2488f601f335468835f0082c3baaa1484bde4b37e",
+      "lastmod": "2026-07-14"
+    },
+    "free-ai-conversation-tutor:zh": {
+      "digest": "49d4c4bcd5463fa1de5315e9e1a68eafc1330ad34c042d61a793266c0bd58841",
+      "lastmod": "2026-07-14"
+    },
+    "free-ai-conversation-tutor:ko": {
+      "digest": "4112d5e21ff3367de28413686cff6607099407a00ce60c4f4edc69786b8c9136",
+      "lastmod": "2026-07-14"
+    },
+    "free-ai-conversation-tutor:ar": {
+      "digest": "1717a486998b0a37642d03847ff9ea96ad4f56f03ae8152c550ffc29d5fd0de4",
+      "lastmod": "2026-07-14"
+    },
+    "free-ai-conversation-tutor:hi": {
+      "digest": "5314a9d0637c9728af17a387c1b15644f3f0e91bde1325057eceba42a75d2a56",
+      "lastmod": "2026-07-14"
+    },
+    "free-ai-conversation-tutor:nl": {
+      "digest": "452c8568783f0d78fc8741e0e764a2dfad5ff4afbe731603ebdc1f04381ba612",
+      "lastmod": "2026-07-14"
+    },
+    "free-ai-conversation-tutor:pl": {
+      "digest": "e9815e05c6d296d1529e278a401c72c99229978561929af7cbf181e7e5cdb3f6",
+      "lastmod": "2026-07-14"
+    },
+    "free-ai-conversation-tutor:tr": {
+      "digest": "609a50008c3664b7687a8f4c444833804f73a200407a81b1cf1e67b9dcaf4c83",
+      "lastmod": "2026-07-14"
+    },
+    "free-ai-conversation-tutor:id": {
+      "digest": "8a7ded36bd3e85d83c0e0d1b4c9573c9c3a5450a3f6fdce7b7125a7a4507c03f",
+      "lastmod": "2026-07-14"
+    },
+    "free-ai-conversation-tutor:ru": {
+      "digest": "d39fc95abcea5a32d0764107146b4e253209c52c92e760e2bde2ebb3b077f251",
+      "lastmod": "2026-07-14"
+    },
+    "language-roleplay-practice:es": {
+      "digest": "f2f67e1e477520055e0cb49ff2328910877d1d431183c500d6a7e82811fd0fc0",
+      "lastmod": "2026-07-14"
+    },
+    "language-roleplay-practice:en": {
+      "digest": "4ca68d022feffe2ef13a0bfd0f23a553501275c87999e9cc2fe3b1f3336bc21f",
+      "lastmod": "2026-07-14"
+    },
+    "language-roleplay-practice:pt": {
+      "digest": "d744e53be00f1db0eb3fa6d3d3069c1c5857c209a8581393d74ff88ed04e1001",
+      "lastmod": "2026-07-14"
+    },
+    "language-roleplay-practice:fr": {
+      "digest": "b3665de81705c741f3ab01703d230b58a6560ba1d995695ef603d56b40baae9b",
+      "lastmod": "2026-07-14"
+    },
+    "language-roleplay-practice:it": {
+      "digest": "3890f013cb9deb053d07c079b68785ed990a109ab062dd625d973e9c579dc075",
+      "lastmod": "2026-07-14"
+    },
+    "language-roleplay-practice:de": {
+      "digest": "c88b0ded54773180c6b7e74c67f3802842ab059ce33d2c204e2f1cff11b077ba",
+      "lastmod": "2026-07-14"
+    },
+    "language-roleplay-practice:ja": {
+      "digest": "fb8ab819e0df2876d9a0e6ecd7cde3e6ace2b0e8b519eef00ed5031266763b1a",
+      "lastmod": "2026-07-14"
+    },
+    "language-roleplay-practice:zh": {
+      "digest": "7927d93f37357d129cf0f0be47c58cdb1a7ccaa2dfb7f9b10a97fbba6cf714ef",
+      "lastmod": "2026-07-14"
+    },
+    "language-roleplay-practice:ko": {
+      "digest": "b058ff289dac2dad10b36d43fce35803d4884bf960448499767580f7f1edabee",
+      "lastmod": "2026-07-14"
+    },
+    "language-roleplay-practice:ar": {
+      "digest": "b615275c0699b50bcb76768d6da8efe0bfb540f489b1aec9c1a0efeae1f73692",
+      "lastmod": "2026-07-14"
+    },
+    "language-roleplay-practice:hi": {
+      "digest": "a0c80aafb468abd714a9ebda62b13a24b38e516b383576e52327cd91e720dfc0",
+      "lastmod": "2026-07-14"
+    },
+    "language-roleplay-practice:nl": {
+      "digest": "d637be6e94c66cdadde6efa5c5181793aff486e3d17261314d5cf860be881fe0",
+      "lastmod": "2026-07-14"
+    },
+    "language-roleplay-practice:pl": {
+      "digest": "c09a94c19451dc8d90608dd2479561cc5f0c22b302036687b2784b289a40c0fd",
+      "lastmod": "2026-07-14"
+    },
+    "language-roleplay-practice:tr": {
+      "digest": "9d0b93bf14f2eb94a2d981ff1065d4778bb5bd0b743c85afb463c9009c439788",
+      "lastmod": "2026-07-14"
+    },
+    "language-roleplay-practice:id": {
+      "digest": "d12bc8adab69667f3165f17243030ae365ff9e900dfe50e07d7061c737ae3d6f",
+      "lastmod": "2026-07-14"
+    },
+    "language-roleplay-practice:ru": {
+      "digest": "329607f767afa53120755767b4c796d86d3ff8eae1ac5c5995f8bbdf91144641",
+      "lastmod": "2026-07-14"
+    },
+    "learn-languages-without-subscription:es": {
+      "digest": "71420d23a2cdae2833aaafd962aa176803a3e990c68840a6ed2fddb5aa8644f1",
+      "lastmod": "2026-07-14"
+    },
+    "learn-languages-without-subscription:en": {
+      "digest": "26f546a527d249806cb2229544ffdcc706b4e877744c408a8db76c091a70abba",
+      "lastmod": "2026-07-14"
+    },
+    "learn-languages-without-subscription:pt": {
+      "digest": "d039dcc524fe6cc2894fc5c14ccabbfb4a45ee9ac51c9bac614fc4283c9a7d49",
+      "lastmod": "2026-07-14"
+    },
+    "learn-languages-without-subscription:fr": {
+      "digest": "aac68742ec0c4ee823273281a97db212caab858e841ee0ee2f7aefcb68267e85",
+      "lastmod": "2026-07-14"
+    },
+    "learn-languages-without-subscription:it": {
+      "digest": "c2596fa0ddcba888ed0aaa8256cd11e831d0e46b6b0bbd4c3136a9714c1a6d5d",
+      "lastmod": "2026-07-14"
+    },
+    "learn-languages-without-subscription:de": {
+      "digest": "9a9c2d0531f8faca57c0ead6cfdcec041a4bb6078a8c78a7a8b4817841e94a8b",
+      "lastmod": "2026-07-14"
+    },
+    "learn-languages-without-subscription:ja": {
+      "digest": "846ad2106b6a8e5b6a85aac9a6804c8b4fb4ca8f0a42766b85b64ed6ba83693e",
+      "lastmod": "2026-07-14"
+    },
+    "learn-languages-without-subscription:zh": {
+      "digest": "27973262fa47d37173a4525ea9c8407ecc158fdc902529fb5976df88c624f342",
+      "lastmod": "2026-07-14"
+    },
+    "learn-languages-without-subscription:ko": {
+      "digest": "e560973624c6cbb05cbadb38d384dba624b899bdce1c4f1b423ba955bc3d802d",
+      "lastmod": "2026-07-14"
+    },
+    "learn-languages-without-subscription:ar": {
+      "digest": "389b72adb261604c3bc68af6116fdfabba3266fddb297ccd0d574d69a7b68ab8",
+      "lastmod": "2026-07-14"
+    },
+    "learn-languages-without-subscription:hi": {
+      "digest": "2a000e9d1259dac9eb431d250392924c1d8f74fb1a5dfbd7188bb7064173967c",
+      "lastmod": "2026-07-14"
+    },
+    "learn-languages-without-subscription:nl": {
+      "digest": "4a5fd2b9ae119b52e41aba6bbf502b5aa922bb8805ff3a99c07d5c2ff10da37e",
+      "lastmod": "2026-07-14"
+    },
+    "learn-languages-without-subscription:pl": {
+      "digest": "608bbcf67bd516b37f60de74d6586c88427b62ecab2f209112a6154b96af8961",
+      "lastmod": "2026-07-14"
+    },
+    "learn-languages-without-subscription:tr": {
+      "digest": "99cddc631f38ba5f18cc03ae966ec9b69f3d3d4235c1477b26165bdad38f3d6b",
+      "lastmod": "2026-07-14"
+    },
+    "learn-languages-without-subscription:id": {
+      "digest": "2a6b92276da5a50b9fec20a0341745c0153043142be0ea007db74d80d4c8b14a",
+      "lastmod": "2026-07-14"
+    },
+    "learn-languages-without-subscription:ru": {
+      "digest": "80e2c74870a8bdf710164f9e1c36ee291a2e210d99de723a78bb07ec6ef2b18c",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-learn-a-language-with-ai:es": {
+      "digest": "c093a0f458b0cea684ba01c2205d38118f25f8922f7809a774c2a16f6ec73f05",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-learn-a-language-with-ai:en": {
+      "digest": "6a0eccd3a2f2c05f9ee91ed68455c4b1b273f98307db55dbb54f1251bd8fcb70",
+      "lastmod": "2026-09-05"
+    },
+    "how-to-learn-a-language-with-ai:pt": {
+      "digest": "939fcc2eb35d2c5049ecad94448450ef5c5b4de65f1c2cbdb21347b5890b2d85",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-learn-a-language-with-ai:fr": {
+      "digest": "c4b613f01079038773bf3d2bdefd7c5d087ef864c7c6eb06a2d4196b553f729e",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-learn-a-language-with-ai:it": {
+      "digest": "3503c3226b0077335288ec90236e3dda70735ffe5866924107bb8ad121a6b3c6",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-learn-a-language-with-ai:de": {
+      "digest": "6939c5c4d30df0074750077dd24687140b6e07388186f9eee75f7f142828c105",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-learn-a-language-with-ai:ja": {
+      "digest": "23eb16c698627c1ffc15600a9faa02f0d719a3a4747125c66ba0674df7a57c7f",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-learn-a-language-with-ai:zh": {
+      "digest": "354df16d880dc6b1bbfd9aeb47ac1d0068beb00faef47f9eefd1f258d177b450",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-learn-a-language-with-ai:ko": {
+      "digest": "7891b8fe886a9be0ab70a9c8f56ce992f119dcd55131ce7b444c22f8d62f9a79",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-learn-a-language-with-ai:ar": {
+      "digest": "b7d725cb5fc97a922e57ad7deb8885bfaceb174cf467917cef5c2c660c7f8b17",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-learn-a-language-with-ai:hi": {
+      "digest": "c98559a4df976502de0095f7984c328a71fb3fe0836b015fd828af59ee607f30",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-learn-a-language-with-ai:nl": {
+      "digest": "a344f3aecff62eebfab382807780eb95e62cfeb8f23d40531c7041d5383b7428",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-learn-a-language-with-ai:pl": {
+      "digest": "a83affced864657581c0d60a1259acce96ec488b226e2a1e01c56cffeedfed19",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-learn-a-language-with-ai:tr": {
+      "digest": "f97ea4cd3db2db384714bd139f0e195a19c8d46296ca6b0a45979fd04492187b",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-learn-a-language-with-ai:id": {
+      "digest": "1bf95c376800e9d4f413a4bc4e38a06a01668aa2108644cf5e686482808a476d",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-learn-a-language-with-ai:ru": {
+      "digest": "d6289bdc31ed58121360691d129443675f67cc76951df52a92d2d0365691ae69",
+      "lastmod": "2026-07-14"
+    },
+    "best-language-learning-routine:es": {
+      "digest": "067d34cc91d107ea55b115031c1c6edbb0a0d0513d4a23f8a188b1cd2fd39af8",
+      "lastmod": "2026-07-14"
+    },
+    "best-language-learning-routine:en": {
+      "digest": "cff25ad53527fafe7b1d243374f9a226803d1864c414ebad8b0a244f53059488",
+      "lastmod": "2026-07-14"
+    },
+    "best-language-learning-routine:pt": {
+      "digest": "93f1f6cc430a0390870f5639e9051bd713a000ce895543e57ddb7acf89a98062",
+      "lastmod": "2026-07-14"
+    },
+    "best-language-learning-routine:fr": {
+      "digest": "453b0da37f83aa4e162c941983e6bb594f05205a247207655a568ae1b522bcde",
+      "lastmod": "2026-07-14"
+    },
+    "best-language-learning-routine:it": {
+      "digest": "111d7b8fdd0c12b0e7a031e48272a674e71a298b7638e6a2da660790372f2c16",
+      "lastmod": "2026-07-14"
+    },
+    "best-language-learning-routine:de": {
+      "digest": "cb7cf141061fb817ae4f7e7f857e810fdc0027fed7790ef3c898cd436a6d04dd",
+      "lastmod": "2026-07-14"
+    },
+    "best-language-learning-routine:ja": {
+      "digest": "5d2239e0032427355a7d5b3729cab4c03177a19e47f90605d62173e937fc8ffe",
+      "lastmod": "2026-07-14"
+    },
+    "best-language-learning-routine:zh": {
+      "digest": "2e70121b66704f561477dff43f741caa7fb0c61dd78594ad553c1922e416a19b",
+      "lastmod": "2026-07-14"
+    },
+    "best-language-learning-routine:ko": {
+      "digest": "e007b47c12b8050869d602d92bbf9fbdf94cfa6672b4f011c38ad4301f4416fb",
+      "lastmod": "2026-07-14"
+    },
+    "best-language-learning-routine:ar": {
+      "digest": "d0b610860a9cb8b4b44072273892f63b2d1fd6ea155ee7bd3ab196ad43f5a807",
+      "lastmod": "2026-07-14"
+    },
+    "best-language-learning-routine:hi": {
+      "digest": "6aa5e10efb6a4b725a155ca9bfe82863f8477507bfa904144f490c6f27076d4b",
+      "lastmod": "2026-07-14"
+    },
+    "best-language-learning-routine:nl": {
+      "digest": "08df5850eee3b95bd60a353605d040bb4194a3bdd80f27361b33584ddc990aa3",
+      "lastmod": "2026-07-14"
+    },
+    "best-language-learning-routine:pl": {
+      "digest": "9a874b497cf9db78b436e300de750996845ccae57d68b7c277f41a9206f574c7",
+      "lastmod": "2026-07-14"
+    },
+    "best-language-learning-routine:tr": {
+      "digest": "7b55a7e37cec4860cecb5f1772c92c96b7918bf57853a672b22939ce546091c6",
+      "lastmod": "2026-07-14"
+    },
+    "best-language-learning-routine:id": {
+      "digest": "3498f30e8c3b67d54935c7e2181c462c46768f7aa97a3d5602a4cca4a07f25e2",
+      "lastmod": "2026-07-14"
+    },
+    "best-language-learning-routine:ru": {
+      "digest": "d81a714cadbe0d706d7d254376c206ea435a392fc6af35edb3cdd6c039a805a7",
+      "lastmod": "2026-07-14"
+    },
+    "free-speaking-practice-for-beginners:es": {
+      "digest": "51a1211c68fcef26b423f9c206e6afc619b8ff5cb93a4e3ef0c6d045b29238c0",
+      "lastmod": "2026-07-14"
+    },
+    "free-speaking-practice-for-beginners:en": {
+      "digest": "5b5ecd8735d09c66478b179b2bbfc9cc882bac51f701ac4d522389a220546b86",
+      "lastmod": "2026-07-14"
+    },
+    "free-speaking-practice-for-beginners:pt": {
+      "digest": "8f2fa35199095e9b7c88ba53c69ef7d0ee0fc557e88206e23b06dfe8be191b5f",
+      "lastmod": "2026-07-14"
+    },
+    "free-speaking-practice-for-beginners:fr": {
+      "digest": "cfc4067939472a111fba487add7cc156456f9a4eaa7b6c269a385a18305ab2be",
+      "lastmod": "2026-07-14"
+    },
+    "free-speaking-practice-for-beginners:it": {
+      "digest": "3ff142fc8b9e23bd55353327cb222df84ab15ced5e60daba6369ce9a92ad19c6",
+      "lastmod": "2026-07-14"
+    },
+    "free-speaking-practice-for-beginners:de": {
+      "digest": "7aeb03b342af5e5838b0f3f2b4e8753571fa81995d3df8ebc78b914c16c03c29",
+      "lastmod": "2026-07-14"
+    },
+    "free-speaking-practice-for-beginners:ja": {
+      "digest": "34ae06f9538750cf782a7360fd44e49b71dc57829974980f350d941d082e5527",
+      "lastmod": "2026-07-14"
+    },
+    "free-speaking-practice-for-beginners:zh": {
+      "digest": "1508ff31f318e7401cec0f9b870be11d02cbbddb904e2de5e3c2d3242c120f16",
+      "lastmod": "2026-07-14"
+    },
+    "free-speaking-practice-for-beginners:ko": {
+      "digest": "463f5f61d1d45ba3755af4cc86d376775296ec7f9fb4cc73a9603a804abc37e3",
+      "lastmod": "2026-07-14"
+    },
+    "free-speaking-practice-for-beginners:ar": {
+      "digest": "6117ee7e068a87681c45c2c1e6688dd72f19c58b06efbce57e9c6627686966d5",
+      "lastmod": "2026-07-14"
+    },
+    "free-speaking-practice-for-beginners:hi": {
+      "digest": "9eb31be2fa5def6ebac152ce7009933e65495ac2de85e328cfc286bab2415165",
+      "lastmod": "2026-07-14"
+    },
+    "free-speaking-practice-for-beginners:nl": {
+      "digest": "e39e3b2ef5f3aa7aeaf8e68e186b799aadec25c57c9aa48d6532026d0a772d85",
+      "lastmod": "2026-07-14"
+    },
+    "free-speaking-practice-for-beginners:pl": {
+      "digest": "01fa956dce23fd30400f2acea2badba427a565c8e9b090c24ee10ba88d9ba092",
+      "lastmod": "2026-07-14"
+    },
+    "free-speaking-practice-for-beginners:tr": {
+      "digest": "a2dda29ca4aa08c6ec52070e13c466ef17c5323e673cbbc795af29a0ea349302",
+      "lastmod": "2026-07-14"
+    },
+    "free-speaking-practice-for-beginners:id": {
+      "digest": "b871fa0af9ed6e5c553d5cc27fe13b5675a05aab9ba1cb34aba64db5e27024ea",
+      "lastmod": "2026-07-14"
+    },
+    "free-speaking-practice-for-beginners:ru": {
+      "digest": "6022ad0d446b924491766742dd52545a2f03f11c8e7f3a77df455eba2419d5bf",
+      "lastmod": "2026-07-14"
+    },
+    "daily-speaking-practice-routine:es": {
+      "digest": "88c8fa54bc82680985fde890fd73149c81ba78d71cca25b47e08818b19c4ac76",
+      "lastmod": "2026-07-14"
+    },
+    "daily-speaking-practice-routine:en": {
+      "digest": "cd3747fe17575c31248d90a60d8d21d13dffdd5a1750d2cc2d0da1af86c6bb24",
+      "lastmod": "2026-07-14"
+    },
+    "daily-speaking-practice-routine:pt": {
+      "digest": "67473ba3a007d62febd2af428a9d08a030d2402faf5bab895caa42e9b4a3f7b9",
+      "lastmod": "2026-07-14"
+    },
+    "daily-speaking-practice-routine:fr": {
+      "digest": "0a392c95686898952c360dc9aea876254386ccf87fbb86347500caa7b73e2001",
+      "lastmod": "2026-07-14"
+    },
+    "daily-speaking-practice-routine:it": {
+      "digest": "2425f920bf51e840aa9728da8793008591281b0b4f56f67ef215da61c2d5f7d0",
+      "lastmod": "2026-07-14"
+    },
+    "daily-speaking-practice-routine:de": {
+      "digest": "56a021eaa61a7624ee11c7ba92ed5aec18feccd92697f09719f19dd8060bd619",
+      "lastmod": "2026-07-14"
+    },
+    "daily-speaking-practice-routine:ja": {
+      "digest": "97104350e0627a7f164e485b9f7b7f774de2329e601700fb989bacf9db6c1926",
+      "lastmod": "2026-07-14"
+    },
+    "daily-speaking-practice-routine:zh": {
+      "digest": "7573e59ae8229ea089a65921264d636b4e14f4cc525dff59a99fad145878e732",
+      "lastmod": "2026-07-14"
+    },
+    "daily-speaking-practice-routine:ko": {
+      "digest": "c3a78be18520ef8af8872dacc32d2d96bd6410b55b5d63adee37aa38013865e6",
+      "lastmod": "2026-07-14"
+    },
+    "daily-speaking-practice-routine:ar": {
+      "digest": "7bc4d00aa4b0ba484e57b427f3e5cbccd46e1ff38dd5e4e3deca78ecf931c52b",
+      "lastmod": "2026-07-14"
+    },
+    "daily-speaking-practice-routine:hi": {
+      "digest": "ef2c586ac3022d87f2120f180a72ab97cca706e7bec7243f17a253611f589d80",
+      "lastmod": "2026-07-14"
+    },
+    "daily-speaking-practice-routine:nl": {
+      "digest": "879e3fed7d595dac06c815347333dd9b68e3d21d9b48a0ac988bf75cb802f3e5",
+      "lastmod": "2026-07-14"
+    },
+    "daily-speaking-practice-routine:pl": {
+      "digest": "1ebac82737fc27c10e9846b5ad4e5108a3c99e665d2da770f2b1212863b91c7b",
+      "lastmod": "2026-07-14"
+    },
+    "daily-speaking-practice-routine:tr": {
+      "digest": "dee5a78062ceb2fb03999b9e38138ea6b0107565cf8ce227a384bfc12af9756d",
+      "lastmod": "2026-07-14"
+    },
+    "daily-speaking-practice-routine:id": {
+      "digest": "50ce4bf87a49644d8f8913bdd4b99075a326e61e7182a1e6cb18fcd2972eaa23",
+      "lastmod": "2026-07-14"
+    },
+    "daily-speaking-practice-routine:ru": {
+      "digest": "33fc8bfeb730f3e9d73cbda91daff28c14bc3c2fd848897815fe24b85817c2d3",
+      "lastmod": "2026-07-14"
+    },
+    "shadowing-technique-language-learning:es": {
+      "digest": "62b918bd2b6d733975555e25038909a7ca7afbc309683c6a828ab1370291d5f3",
+      "lastmod": "2026-07-14"
+    },
+    "shadowing-technique-language-learning:en": {
+      "digest": "5b4bb0f3bb8e5094e1e3cc33d3c32010412351271acae319c920811dfd076f8f",
+      "lastmod": "2026-07-14"
+    },
+    "shadowing-technique-language-learning:pt": {
+      "digest": "b6a4d50c1ce81055a66c17ebed3d16f4aacd43d3302800a6882c1e4f26a96d5e",
+      "lastmod": "2026-07-14"
+    },
+    "shadowing-technique-language-learning:fr": {
+      "digest": "d1a16fa23aa27511c8e0f22165ad615b84379aae744f28cdaf79bfd5c3a03c21",
+      "lastmod": "2026-07-14"
+    },
+    "shadowing-technique-language-learning:it": {
+      "digest": "a85e09aaf1262d1580a1f3312d2566b2a1b99fec023b96a22d634fe1eaa51613",
+      "lastmod": "2026-07-14"
+    },
+    "shadowing-technique-language-learning:de": {
+      "digest": "c0c6d4d5ac0e9740e690976f70157f90300ae6b7e07360f8dcd5bf304c763d8a",
+      "lastmod": "2026-07-14"
+    },
+    "shadowing-technique-language-learning:ja": {
+      "digest": "390280d7086bde494865110000f179ae5d8b2dbd4260eb8a01fdc1c5b6ea15a8",
+      "lastmod": "2026-07-14"
+    },
+    "shadowing-technique-language-learning:zh": {
+      "digest": "17fc79e75e8a298050bcf04044f7734138f4680c3c4dcb5861f7e92e556647a4",
+      "lastmod": "2026-07-14"
+    },
+    "shadowing-technique-language-learning:ko": {
+      "digest": "b780038c01b740b784227ae7580876bc526eacf8abd30e592c6fe29514914fa9",
+      "lastmod": "2026-07-14"
+    },
+    "shadowing-technique-language-learning:ar": {
+      "digest": "1ee159ebfbef403f414ed820cb46541315cc2b6b78e91c48bb0a2862fecee6d4",
+      "lastmod": "2026-07-14"
+    },
+    "shadowing-technique-language-learning:hi": {
+      "digest": "f136b0883d343a4c7a9da0e2aa573296fb0eb08ffed5d074e12e943b47fb1138",
+      "lastmod": "2026-07-14"
+    },
+    "shadowing-technique-language-learning:nl": {
+      "digest": "5c4a1840a00bcca189b122d425e3fd0dc1e4c0b82a66581149202968369cf10c",
+      "lastmod": "2026-07-14"
+    },
+    "shadowing-technique-language-learning:pl": {
+      "digest": "a74b44d3e1de990a40657069bb0c179e851c7704a12e1582184396bc0e993831",
+      "lastmod": "2026-07-14"
+    },
+    "shadowing-technique-language-learning:tr": {
+      "digest": "2f580733ea346b8b0c1125debccd87bf252ef52e7a8cde5df004a53d03d3ea62",
+      "lastmod": "2026-07-14"
+    },
+    "shadowing-technique-language-learning:id": {
+      "digest": "4560ebbe446db878fa64bb3166478cb44ccf0417bacc3a13df2a16f9d53468c5",
+      "lastmod": "2026-07-14"
+    },
+    "shadowing-technique-language-learning:ru": {
+      "digest": "88f13bfde55a4d193277bed9559df0f6e8fbdcfcbbe54fbd726601606b05621c",
+      "lastmod": "2026-07-14"
+    },
+    "minimal-pairs-pronunciation-practice:es": {
+      "digest": "515896502b70d5028e125df02af19ab47ebc4b7219831ae06a260bb8de744995",
+      "lastmod": "2026-07-14"
+    },
+    "minimal-pairs-pronunciation-practice:en": {
+      "digest": "e62c285a88d39a4b30f5e1b15804c265af752c2c672a0580ccdbb6618eaab76a",
+      "lastmod": "2026-07-14"
+    },
+    "minimal-pairs-pronunciation-practice:pt": {
+      "digest": "80310c076c9b8cff5f26033f7b3855862ab2fe8148826c9ce8833bdb3735fe6c",
+      "lastmod": "2026-07-14"
+    },
+    "minimal-pairs-pronunciation-practice:fr": {
+      "digest": "0ad151f0ed50cc500c57f6b3cbf203d17e2c3842cffe37b74eb04b2edcbea515",
+      "lastmod": "2026-07-14"
+    },
+    "minimal-pairs-pronunciation-practice:it": {
+      "digest": "1d4317d6a07a26cc7792e8f333b33a0b7d63fe942d625809aef09b53586ba080",
+      "lastmod": "2026-07-14"
+    },
+    "minimal-pairs-pronunciation-practice:de": {
+      "digest": "f2eb063b51237997b6cd68d66d0c5b32cb52e8a0529ff91cffcf08a4a55c53a1",
+      "lastmod": "2026-07-14"
+    },
+    "minimal-pairs-pronunciation-practice:ja": {
+      "digest": "c26d2a724e4c3b3111400bb66517031114bb555410d32e148e6da42abfd0d38d",
+      "lastmod": "2026-07-14"
+    },
+    "minimal-pairs-pronunciation-practice:zh": {
+      "digest": "97700c37b171be64d2b27949db55e0527b2c31d250bf51c564618094798d2a96",
+      "lastmod": "2026-07-14"
+    },
+    "minimal-pairs-pronunciation-practice:ko": {
+      "digest": "2679458a7a005c9968f8bc2b13b426262cc17890bbfb51fc0d111908ff53829c",
+      "lastmod": "2026-07-14"
+    },
+    "minimal-pairs-pronunciation-practice:ar": {
+      "digest": "e0afb5b45220af56cfbc9414fb304ef4561f0c4da9d651c7b274fda94c9e5cf1",
+      "lastmod": "2026-07-14"
+    },
+    "minimal-pairs-pronunciation-practice:hi": {
+      "digest": "8f695a94f7b6276141a0123d7e0faa0bfeb34549945ee51217f42a855a0004a2",
+      "lastmod": "2026-07-14"
+    },
+    "minimal-pairs-pronunciation-practice:nl": {
+      "digest": "b31827d8e3a80d2de502a38e67a8578e988200cb7137f40e07a65e07657f720f",
+      "lastmod": "2026-07-14"
+    },
+    "minimal-pairs-pronunciation-practice:pl": {
+      "digest": "61477fea2b1d466454af55ff2f20156298bbb18edb99de294f60e6127dfc5ea8",
+      "lastmod": "2026-07-14"
+    },
+    "minimal-pairs-pronunciation-practice:tr": {
+      "digest": "32e4c83a67fbaa9464b56c388c84d72a0365749b1ae9793b920f408528cac25d",
+      "lastmod": "2026-07-14"
+    },
+    "minimal-pairs-pronunciation-practice:id": {
+      "digest": "1737bb2bdb5c3dd2abcca6117ae159b4a39cae7c2e914dcf5c6c5096b5f997c0",
+      "lastmod": "2026-07-14"
+    },
+    "minimal-pairs-pronunciation-practice:ru": {
+      "digest": "f97676e1d8f6bc759b8a5c25455891e14fc55132f17fd24a9c3837844ca6bbfa",
+      "lastmod": "2026-07-14"
+    },
+    "language-learning-through-culture:es": {
+      "digest": "1499b007d086918095d503ef03449aeed4d8b54ced4c5e371465efbf8fcfa93f",
+      "lastmod": "2026-07-14"
+    },
+    "language-learning-through-culture:en": {
+      "digest": "9646dd14f391bffe4dd39c082f5c73aebda18df19b47106b9ae534da23c0048e",
+      "lastmod": "2026-07-14"
+    },
+    "language-learning-through-culture:pt": {
+      "digest": "2b519ca9e1e0ae43696f10d2e0cf428e5d70a3d7331e9f1e096ab04df49b947c",
+      "lastmod": "2026-07-14"
+    },
+    "language-learning-through-culture:fr": {
+      "digest": "6991dcf5c4236ede06698d0569ce8386633acace5eb1930df6ba0bce8b038808",
+      "lastmod": "2026-07-14"
+    },
+    "language-learning-through-culture:it": {
+      "digest": "1d04cb084f6ddcbe4579fcd5fbd1a782476a68ea4e2b308a36461bc205ca3b88",
+      "lastmod": "2026-07-14"
+    },
+    "language-learning-through-culture:de": {
+      "digest": "f72c45a3b8b15443af6b60dd659bbd482de0317b1bade27b31b88efeeb3cedf8",
+      "lastmod": "2026-07-14"
+    },
+    "language-learning-through-culture:ja": {
+      "digest": "f88269a82aa6e39d9cfdd1e0706f672d3181acdc6ab23d1243e1ea749efa5246",
+      "lastmod": "2026-07-14"
+    },
+    "language-learning-through-culture:zh": {
+      "digest": "26cbb20c7dbef9995eacc3eb48b4660b06940dac9ead9bb440cd141b6ed662e1",
+      "lastmod": "2026-07-14"
+    },
+    "language-learning-through-culture:ko": {
+      "digest": "9cb76f49dfad9f6b6c795cc63e848ec36120d1ab327b584c6bfcc31bb300354f",
+      "lastmod": "2026-07-14"
+    },
+    "language-learning-through-culture:ar": {
+      "digest": "d7557588f2cb7c07f865734fb54105d8f87d177de77e188cdfce87f5d4cd8301",
+      "lastmod": "2026-07-14"
+    },
+    "language-learning-through-culture:hi": {
+      "digest": "b83d09965c16fde876e169c4a51400dd21ddc5050776c7e3ceb1d0aa8a8073f2",
+      "lastmod": "2026-07-14"
+    },
+    "language-learning-through-culture:nl": {
+      "digest": "e4a9c2af433870c24713723e1f74277f91e0b8ab7b4c2d45faa47160b28e2a56",
+      "lastmod": "2026-07-14"
+    },
+    "language-learning-through-culture:pl": {
+      "digest": "88af15c358220863b64e07d297799bed158a911160c1758f895997a861456b78",
+      "lastmod": "2026-07-14"
+    },
+    "language-learning-through-culture:tr": {
+      "digest": "34bf774dc8fa8e7a800a0335a1ea58dbc82ffdbd129765ff86862fc3cdc3bb81",
+      "lastmod": "2026-07-14"
+    },
+    "language-learning-through-culture:id": {
+      "digest": "137bc8c56a9a137a7faf34ffad973990fe75b34d82c94ede606d29da9edf1e8b",
+      "lastmod": "2026-07-14"
+    },
+    "language-learning-through-culture:ru": {
+      "digest": "dd748a28be9cb060bc1baeafaae5dcb2307e8908fb9279d9d8909495b5613023",
+      "lastmod": "2026-07-14"
+    },
+    "common-cultural-mistakes-language-learners:es": {
+      "digest": "d355b4687af0b51615ff832ddf4e5f8eab5938ccb76c15e822ad817cfc186b9d",
+      "lastmod": "2026-07-14"
+    },
+    "common-cultural-mistakes-language-learners:en": {
+      "digest": "bc40819bdc458b9d96e498c41abaf09f769ac31b293dfbaf203a178df3ad6099",
+      "lastmod": "2026-07-14"
+    },
+    "common-cultural-mistakes-language-learners:pt": {
+      "digest": "5113544dddd5396ca946f32101edc21f65947ea1943dd2938c91ccd41ed0ddb0",
+      "lastmod": "2026-07-14"
+    },
+    "common-cultural-mistakes-language-learners:fr": {
+      "digest": "9ef2aaba7183cffc03e5e0223682ead93d8ad732c48fbe70618a11c49d684514",
+      "lastmod": "2026-07-14"
+    },
+    "common-cultural-mistakes-language-learners:it": {
+      "digest": "783ab88638157f8c51c2409b7bcc4ecd525d832a6d62cf1c18da2f085565ebbe",
+      "lastmod": "2026-07-14"
+    },
+    "common-cultural-mistakes-language-learners:de": {
+      "digest": "dc19cae3298a31642a66b3b00b3d90c8ac65e8519430bb96cf1ea4285d08c9d3",
+      "lastmod": "2026-07-14"
+    },
+    "common-cultural-mistakes-language-learners:ja": {
+      "digest": "0f4d1f42105e6dde13e8afa5512bdaa15977e341566c96ac43d7703fba5e0880",
+      "lastmod": "2026-07-14"
+    },
+    "common-cultural-mistakes-language-learners:zh": {
+      "digest": "6970d6a899de8c6b8a2d7613c931ec6aa76da269807c674907d519fae05d7dde",
+      "lastmod": "2026-07-14"
+    },
+    "common-cultural-mistakes-language-learners:ko": {
+      "digest": "9ba4d74a078f1057ed379f832d4d1fdb9f44a0b8e5fbe286d4cd606eda292496",
+      "lastmod": "2026-07-14"
+    },
+    "common-cultural-mistakes-language-learners:ar": {
+      "digest": "6278a5b99ae448602c6d237300f06a9e585989966fc9a6d5daf102f4daeec12a",
+      "lastmod": "2026-07-14"
+    },
+    "common-cultural-mistakes-language-learners:hi": {
+      "digest": "cc413ce1c7b9357bf99ad2e0853f5eb4e66073ca416ace651ef177b98141ee6b",
+      "lastmod": "2026-07-14"
+    },
+    "common-cultural-mistakes-language-learners:nl": {
+      "digest": "68e858296d1c303379d3485a91990d9860af1084d5b8fd304ca95a8e94c2cde4",
+      "lastmod": "2026-07-14"
+    },
+    "common-cultural-mistakes-language-learners:pl": {
+      "digest": "5eb395b863a22207c41a9cf952379d6c30c1093c529f73b26a573709903b49d4",
+      "lastmod": "2026-07-14"
+    },
+    "common-cultural-mistakes-language-learners:tr": {
+      "digest": "d53ae3865f8c26f7ca44e5c97ace00fd202586aaa40c5e141f4f1df5630f9614",
+      "lastmod": "2026-07-14"
+    },
+    "common-cultural-mistakes-language-learners:id": {
+      "digest": "5b12715135223529cb02a05461293b73f084618aa0832a28207edf833ef61952",
+      "lastmod": "2026-07-14"
+    },
+    "common-cultural-mistakes-language-learners:ru": {
+      "digest": "33829ac6ef3009e8a05f2623abddbd1543880e3cea3c4289907ba015fe99e0f6",
+      "lastmod": "2026-07-14"
+    },
+    "polite-conversation-in-another-language:es": {
+      "digest": "9a154a23f8d252bd6e7292060c573df490ce37fa7ce637828d9cc864b71afdd6",
+      "lastmod": "2026-07-14"
+    },
+    "polite-conversation-in-another-language:en": {
+      "digest": "cc233c8fd78c1d65f9323f1d5590c413dc417454d47761925d6cb6cc692bf114",
+      "lastmod": "2026-07-14"
+    },
+    "polite-conversation-in-another-language:pt": {
+      "digest": "8c00f234c064aab359888d6084aa49c2219d1094d5fb1e05ba43480ee3137c5f",
+      "lastmod": "2026-07-14"
+    },
+    "polite-conversation-in-another-language:fr": {
+      "digest": "f1006a58195dca812ed642bc0fef631ec56a31e4c6a84dfbe8ea4d3f90812a07",
+      "lastmod": "2026-07-14"
+    },
+    "polite-conversation-in-another-language:it": {
+      "digest": "b6d5ec903f95ccb17385bf6f2d5e82ed8d64128c1ef6cbe73786216d1679ee31",
+      "lastmod": "2026-07-14"
+    },
+    "polite-conversation-in-another-language:de": {
+      "digest": "da41c599fd1ee8df720f48ceb069f96d63386d32dfe668180e0d00f26226614c",
+      "lastmod": "2026-07-14"
+    },
+    "polite-conversation-in-another-language:ja": {
+      "digest": "7c7953d52afa8f1780b6246d550ff310de4205a2ba455069d2c44525cc647125",
+      "lastmod": "2026-07-14"
+    },
+    "polite-conversation-in-another-language:zh": {
+      "digest": "ee356a94c9f9b31317ad93362b6debc55a36f7f4f22b20f0a77b6db1989d2808",
+      "lastmod": "2026-07-14"
+    },
+    "polite-conversation-in-another-language:ko": {
+      "digest": "4cf628cccc393cf7822ad71a4ef8e1bd162876469caeab7df82253da48db15ef",
+      "lastmod": "2026-07-14"
+    },
+    "polite-conversation-in-another-language:ar": {
+      "digest": "defa99bf878e29c76221be496a9c66567c13eb4ce6db37088e1f0bff39629b5b",
+      "lastmod": "2026-07-14"
+    },
+    "polite-conversation-in-another-language:hi": {
+      "digest": "4a08489c46c218b5f58aee855c8e2865bd9523192234b829194f34f584e7fdf9",
+      "lastmod": "2026-07-14"
+    },
+    "polite-conversation-in-another-language:nl": {
+      "digest": "161f8034a6dfce99ef1d69bffb41fecb41ffc5b0e9bef235ed168eb131c9c41b",
+      "lastmod": "2026-07-14"
+    },
+    "polite-conversation-in-another-language:pl": {
+      "digest": "93e402b706d7555558877816471be8c6724cce476ea0c5198cc53450aed570d1",
+      "lastmod": "2026-07-14"
+    },
+    "polite-conversation-in-another-language:tr": {
+      "digest": "6764ded4166148431a74a1456e1b6ee49c267ace0f2e0213ee2e400e20147508",
+      "lastmod": "2026-07-14"
+    },
+    "polite-conversation-in-another-language:id": {
+      "digest": "a3d63f69d1ce64887003bce236dfa528d9539af38fbfccf686e46caf5920466f",
+      "lastmod": "2026-07-14"
+    },
+    "polite-conversation-in-another-language:ru": {
+      "digest": "c11c52aa4912c0ca6df948c39e6c9add2e214d3812ebd70da97a01cc500d0a2f",
+      "lastmod": "2026-07-14"
+    },
+    "travel-language-practice-with-ai:es": {
+      "digest": "4683314f32126fd4bd5c1942a570b62e5b54bb41fa23b2de4f48a7e426a9836d",
+      "lastmod": "2026-07-14"
+    },
+    "travel-language-practice-with-ai:en": {
+      "digest": "a3fa5445a328c702df863cfce8c80432e204a589c2e8e77c8ecbe23be566fec3",
+      "lastmod": "2026-07-14"
+    },
+    "travel-language-practice-with-ai:pt": {
+      "digest": "8002c87b730bc87160e36966dfc91e5d23b69ed258c49944e338549e6938b73b",
+      "lastmod": "2026-07-14"
+    },
+    "travel-language-practice-with-ai:fr": {
+      "digest": "5932648246eb196cefb2e770a499d4933aa3942bde9e52b3358467ade66aa1a3",
+      "lastmod": "2026-07-14"
+    },
+    "travel-language-practice-with-ai:it": {
+      "digest": "f25a2ee16f121f00a9c84da65c0f804932fe1545022b9479149833b5761b906e",
+      "lastmod": "2026-07-14"
+    },
+    "travel-language-practice-with-ai:de": {
+      "digest": "5011ecee8a1bf7ff970f3fd161af3511b883d596ec88ca5b9183ec93227fe6ab",
+      "lastmod": "2026-07-14"
+    },
+    "travel-language-practice-with-ai:ja": {
+      "digest": "b3e48215e96c59f2c38aca00e134a1de4bbf675200d03e567a43b745491fa00f",
+      "lastmod": "2026-07-14"
+    },
+    "travel-language-practice-with-ai:zh": {
+      "digest": "420ae19a9470012ffa70f0a01c4a8027eb14a30be6451764a3cda035110dfdbf",
+      "lastmod": "2026-07-14"
+    },
+    "travel-language-practice-with-ai:ko": {
+      "digest": "49a249c6911d253bfbb9e1c38cccb9bb3f2ea076f03e5410d54faf7fef41df53",
+      "lastmod": "2026-07-14"
+    },
+    "travel-language-practice-with-ai:ar": {
+      "digest": "e9cb03e889e2669135fdb649931dbe37414da2accc70c11813ed174a5955320d",
+      "lastmod": "2026-07-14"
+    },
+    "travel-language-practice-with-ai:hi": {
+      "digest": "3bbe4f7b2d552e4684576ce8f725ab506e02d7dcd18717ae2938827a7779152e",
+      "lastmod": "2026-07-14"
+    },
+    "travel-language-practice-with-ai:nl": {
+      "digest": "8a3086053dab383c418d22001c00a6fc0f92ca268faf316ed18780e3c9605106",
+      "lastmod": "2026-07-14"
+    },
+    "travel-language-practice-with-ai:pl": {
+      "digest": "e5ed0eb4fcf628d737187073b114ba06b6f73a0e99e0486e5adb163c6e8cdacd",
+      "lastmod": "2026-07-14"
+    },
+    "travel-language-practice-with-ai:tr": {
+      "digest": "a69a27969da18e65f84db786c7b09bb61f8863148470eaf8c04fd8839c0a6faa",
+      "lastmod": "2026-07-14"
+    },
+    "travel-language-practice-with-ai:id": {
+      "digest": "4173fc59ba92f3f8c70206de02ae56407a3d29fc499d7f2362f2506ecc56a758",
+      "lastmod": "2026-07-14"
+    },
+    "travel-language-practice-with-ai:ru": {
+      "digest": "ae8868a498709a0d7599758c6bd6efbb59127f862c9e1041c099635cf8e806f8",
+      "lastmod": "2026-07-14"
+    },
+    "business-language-practice-with-ai:es": {
+      "digest": "79bd8d2ca39eb5c99f741e485aff05c205382e9de126453625460c43ce48c96b",
+      "lastmod": "2026-07-14"
+    },
+    "business-language-practice-with-ai:en": {
+      "digest": "f17e6eb19d597f17751ddf2563ae93e0a1d4712a8ecbb77bab06d5fa31e4a71c",
+      "lastmod": "2026-07-14"
+    },
+    "business-language-practice-with-ai:pt": {
+      "digest": "006febe315b6642b023d55db9a3a93aca71b945bb4dfc636f4a8038a1103cdcb",
+      "lastmod": "2026-07-14"
+    },
+    "business-language-practice-with-ai:fr": {
+      "digest": "6a2ab7c71d1abdb75da4468417ccc3f5e94b532b6df7828efac5934d479c9deb",
+      "lastmod": "2026-07-14"
+    },
+    "business-language-practice-with-ai:it": {
+      "digest": "15a56fc2a32a3f171e7b3a44aa4e0f70c4cdf96801fb84e6e37223861eff39b6",
+      "lastmod": "2026-07-14"
+    },
+    "business-language-practice-with-ai:de": {
+      "digest": "c4ad85ed0e16d8e7f8223744689ddf2ad2ee0ab2b1d3efb2b0b4d017c9a86858",
+      "lastmod": "2026-07-14"
+    },
+    "business-language-practice-with-ai:ja": {
+      "digest": "8f72aa59f35cf43c3276e689614dca134f6071bd761dd20d72477cbb25c99238",
+      "lastmod": "2026-07-14"
+    },
+    "business-language-practice-with-ai:zh": {
+      "digest": "52a4659f0d08308ed1dd32ffae1c66b1ce23aa76197525be963b5ca9c49d4767",
+      "lastmod": "2026-07-14"
+    },
+    "business-language-practice-with-ai:ko": {
+      "digest": "b7d2bf7556447e2918628da805899ade92323ed9da89b9bf5b9d559782eb1088",
+      "lastmod": "2026-07-14"
+    },
+    "business-language-practice-with-ai:ar": {
+      "digest": "fcd43bd9c0844cb0a8342e0cf8993d2c99306b41222cef437125f9a968f494e6",
+      "lastmod": "2026-07-14"
+    },
+    "business-language-practice-with-ai:hi": {
+      "digest": "d10d08d14de6ebdbda959d1140ab74527c17cd8bcc7521c53069cf5a7d095385",
+      "lastmod": "2026-07-14"
+    },
+    "business-language-practice-with-ai:nl": {
+      "digest": "5e6aead1315afdfc33fd457d2d41d5c90ba6f798a22df1c96a7a9168f89105fe",
+      "lastmod": "2026-07-14"
+    },
+    "business-language-practice-with-ai:pl": {
+      "digest": "d0b922888665558b507e579918a3a7bc70ab192a0413e6e32f6c2eb61e1cc4cb",
+      "lastmod": "2026-07-14"
+    },
+    "business-language-practice-with-ai:tr": {
+      "digest": "bf71574b08b92f8ff5db431666241aff0524e3978c519d1118c96b21d3eaeb09",
+      "lastmod": "2026-07-14"
+    },
+    "business-language-practice-with-ai:id": {
+      "digest": "24b1b4332e0d59059015316c19b7c29d2d2f00cafba3aefa72e4aa268020bc7d",
+      "lastmod": "2026-07-14"
+    },
+    "business-language-practice-with-ai:ru": {
+      "digest": "812af0e31f3f8af1ad51bfd8a53bb6d062d09e249bdfb4ba4075669f3439db0b",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-measure-language-progress:es": {
+      "digest": "be4337f33f7a1c3a45364ca53cc8f297716224b2dda56030634f6e5a0c8e9c5f",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-measure-language-progress:en": {
+      "digest": "2f4e01b5ae5a98902049fc6d91b422a1dfa0dad54494b99571a47339d2f7dde1",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-measure-language-progress:pt": {
+      "digest": "a22e00733ebdf10480d68796aa349fe8364bc967370f59d66512ec28f267370c",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-measure-language-progress:fr": {
+      "digest": "36f3ceca3a3fd34b7bb64d9a42239412b8d85fbc79df8447c214e53c6e7b7e34",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-measure-language-progress:it": {
+      "digest": "7e98d69788ccd45ccaaf35c24404fefd99df829168ad8c6ee45736d620b1ba3f",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-measure-language-progress:de": {
+      "digest": "fc1192e6c1a8a6032e35b9c7d97b35c225747ad91c65916225ddaa7da3729473",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-measure-language-progress:ja": {
+      "digest": "5119b6810b7bd4bde20480674f95043980dcfc0054ce5c5de37c6c150f44fe3c",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-measure-language-progress:zh": {
+      "digest": "21e4e34629241da1561e9027366e1127eaaee802f837cf05b7f9474ee4b4585e",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-measure-language-progress:ko": {
+      "digest": "1e67ae500d1341a26a06cb6e69b4b95759e0a8b7d14d9165d1a2357fefe627a0",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-measure-language-progress:ar": {
+      "digest": "45026f13225c4eb5eb845b6c8bff16db4721f0f79432f4c92710691897aa08c7",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-measure-language-progress:hi": {
+      "digest": "05920a47f72b34dc34d39c762c57ca41fae408899e12187eb4dc0fdb9deb85a8",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-measure-language-progress:nl": {
+      "digest": "0149a38b80c64c599b8b6714d48b358a9b9edd09d7aacd220f86866b6097af30",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-measure-language-progress:pl": {
+      "digest": "0d8e82db13f59ba29513ecf2894685f60a9195d3f36547366c6f0656cddbe7c1",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-measure-language-progress:tr": {
+      "digest": "ada2bea739d4dd4d0e81724028ce5ae5bf482b786583429dd9be32399cd8e657",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-measure-language-progress:id": {
+      "digest": "a0fa87c85e0eb01f3e30318b756171260ab4195de54934bf3dc896752ed1d80d",
+      "lastmod": "2026-07-14"
+    },
+    "how-to-measure-language-progress:ru": {
+      "digest": "8f2e79beb50308fde9de9acbeac5752a08e34ae84f657ca227f2b7f3e2b8fe54",
+      "lastmod": "2026-07-14"
+    },
+    "english-pronunciation-for-spanish-speakers:es": {
+      "digest": "65ab5f479a0ebff06d019e96370dda769d41aa34c69737b9a5c1ae986fd0a974",
+      "lastmod": "2026-10-31"
+    },
+    "english-pronunciation-for-spanish-speakers:en": {
+      "digest": "a447a6570c7ed9d57d3898630a8bf151bd7135fcf8ee6f049fd645b608981420",
+      "lastmod": "2026-10-31"
+    },
+    "english-pronunciation-for-spanish-speakers:pt": {
+      "digest": "9482620718e9f5ef63847d67515b4e0f279f3647ee1173e8b466951fdc2eebe7",
+      "lastmod": "2026-07-14"
+    },
+    "english-pronunciation-for-spanish-speakers:fr": {
+      "digest": "62f5cc8c37ae14a3856d13d28188d604416aa7d091e28a70efc36c3ed2bc7016",
+      "lastmod": "2026-10-31"
+    },
+    "english-pronunciation-for-spanish-speakers:it": {
+      "digest": "2b461b4a4634733a944c44bd15131752c4f819a3bb4cf9818d987dc9b221a637",
+      "lastmod": "2026-07-14"
+    },
+    "english-pronunciation-for-spanish-speakers:de": {
+      "digest": "90f487ad296e02d1ccf3b453c63f7c92ac8c0d36382f24f688021752f934b228",
+      "lastmod": "2026-07-14"
+    },
+    "english-pronunciation-for-spanish-speakers:ja": {
+      "digest": "e53be2436487ff4fee764250be2c9da4776c0e7127c25a655631a0e9a813c532",
+      "lastmod": "2026-07-14"
+    },
+    "english-pronunciation-for-spanish-speakers:zh": {
+      "digest": "786fdbff35e3986aee7878a0b0e01b7c03014249462f6fdad8aa49974d6a8537",
+      "lastmod": "2026-07-14"
+    },
+    "english-pronunciation-for-spanish-speakers:ko": {
+      "digest": "edea01b722396c88ca8a4145941211ccbb660e5fe5fd8fda9b053f4385abaecf",
+      "lastmod": "2026-10-31"
+    },
+    "english-pronunciation-for-spanish-speakers:ar": {
+      "digest": "e23cbd3b117fcb75ab5f42973ffbb21b2d009de6bd2fc328cc3421cf95c5356c",
+      "lastmod": "2026-07-14"
+    },
+    "english-pronunciation-for-spanish-speakers:hi": {
+      "digest": "2d45ef3cbbd7b66c5333f861efdef248bd17b6b3428bae53332d3697128c2dca",
+      "lastmod": "2026-07-14"
+    },
+    "english-pronunciation-for-spanish-speakers:nl": {
+      "digest": "c9fb2d6e3c7015ef94a1dbf8d842c45a786a25a275c1d5df77c523164f75acf1",
+      "lastmod": "2026-07-14"
+    },
+    "english-pronunciation-for-spanish-speakers:pl": {
+      "digest": "ee10fcb41896db8166a32a09cec7738870b1dfea0e9dc0b15e11c3fb1714fc04",
+      "lastmod": "2026-07-14"
+    },
+    "english-pronunciation-for-spanish-speakers:tr": {
+      "digest": "c7bf733a6f4f8d7946ba7decb1542e53ec4fc6f02fa82fafea3030a042392647",
+      "lastmod": "2026-07-14"
+    },
+    "english-pronunciation-for-spanish-speakers:id": {
+      "digest": "e5fa644d04aed9041bb9a9be60c35639e461860a49e74ed23a052f0a48d0eb9a",
+      "lastmod": "2026-07-14"
+    },
+    "english-pronunciation-for-spanish-speakers:ru": {
+      "digest": "78d1534f2b6e807e0b04285adbbe6c08487c21960743c8c9e925639dcde949d3",
+      "lastmod": "2026-07-14"
+    },
+    "spanish-ser-estar-speaking-practice:es": {
+      "digest": "90bd6947303d170cbb2b657e970c49a0ecda4ffe59c2bc65b23a23633a9239c2",
+      "lastmod": "2026-10-31"
+    },
+    "spanish-ser-estar-speaking-practice:en": {
+      "digest": "6d34892a67a43b7722e0d34e07066f52308a329cf45864327aa0514ef4c902d4",
+      "lastmod": "2026-10-31"
+    },
+    "spanish-ser-estar-speaking-practice:pt": {
+      "digest": "79f7515fb9307162c1c12d4b3ca49ff42e923968a59793b5694a2769c8ffab36",
+      "lastmod": "2026-07-14"
+    },
+    "spanish-ser-estar-speaking-practice:fr": {
+      "digest": "7da121d9ac094c6c7ffce7cac0ab9997604a92d38fda87cb5d9562369f76ff56",
+      "lastmod": "2026-10-31"
+    },
+    "spanish-ser-estar-speaking-practice:it": {
+      "digest": "aa92d25f203dbe8e900fe8c5a962750aec302154f96d60ddbbaa40c72d14bea8",
+      "lastmod": "2026-07-14"
+    },
+    "spanish-ser-estar-speaking-practice:de": {
+      "digest": "4f1acecfbc9aec616bdd986634fd31473aaef3bb942ddd0022202d119895495c",
+      "lastmod": "2026-07-14"
+    },
+    "spanish-ser-estar-speaking-practice:ja": {
+      "digest": "6c61aa5271da69504cb0da7a2c851f7526c067e12c9d6f50cb600954d75478f5",
+      "lastmod": "2026-07-14"
+    },
+    "spanish-ser-estar-speaking-practice:zh": {
+      "digest": "11148ae00cb788e8a1f8338fe90fae2182347d63fb0cd60955a87306f8446789",
+      "lastmod": "2026-07-14"
+    },
+    "spanish-ser-estar-speaking-practice:ko": {
+      "digest": "f2becc9af5dd1a89f6896bdc3fd815cab58929f28b34ef62e2b2eb5cb0c3a173",
+      "lastmod": "2026-07-14"
+    },
+    "spanish-ser-estar-speaking-practice:ar": {
+      "digest": "2a43d38958ee22ef1c4b0edf454fa734a964bd7a0f78ddd5e1cadc71ab5fd57e",
+      "lastmod": "2026-07-14"
+    },
+    "spanish-ser-estar-speaking-practice:hi": {
+      "digest": "42dbb8be2e6581b6aa6210c21596e1475c7bf790ceb014e3058ec599b73cfb7e",
+      "lastmod": "2026-07-14"
+    },
+    "spanish-ser-estar-speaking-practice:nl": {
+      "digest": "7c1368632ed3e21752c6111af2c6b2540c6dd245fd7b108b6278c04b87c8b0d5",
+      "lastmod": "2026-07-14"
+    },
+    "spanish-ser-estar-speaking-practice:pl": {
+      "digest": "bbb964c5b9a818b9699383a51c4329000e2455c7ed8cce4acf7a076888a49876",
+      "lastmod": "2026-07-14"
+    },
+    "spanish-ser-estar-speaking-practice:tr": {
+      "digest": "a83c00dd90c76e21b980f620ad156a317897f3186632f15746e010f08364f1bb",
+      "lastmod": "2026-07-14"
+    },
+    "spanish-ser-estar-speaking-practice:id": {
+      "digest": "6e1be2725aaa2a53d2df640024327acbd95cd8a7124ecd3c4300f5414e5ab27f",
+      "lastmod": "2026-07-14"
+    },
+    "spanish-ser-estar-speaking-practice:ru": {
+      "digest": "a661e7c38cb68310f1da67e614544a048d34701bb2f45ad1bc692f82f26a268c",
+      "lastmod": "2026-07-14"
+    },
+    "language-practice-games-vocabulary:es": {
+      "digest": "57455041cb19ef23f01747ae36626a01392c61d94d790f266f705b4247d13a23",
+      "lastmod": "2026-07-14"
+    },
+    "language-practice-games-vocabulary:en": {
+      "digest": "00264e404aac545ae14a8890bb617fe14c95279ee8567971c4189b350449acb9",
+      "lastmod": "2026-07-14"
+    },
+    "language-practice-games-vocabulary:pt": {
+      "digest": "3a5348c53d13c76def94ca7fc8c90da81942cb3af55e037d7c8c72f77783696a",
+      "lastmod": "2026-07-14"
+    },
+    "language-practice-games-vocabulary:fr": {
+      "digest": "7703e4ab9796bbac8d66b129598964f490132d08751037e74c9fb350652e6d5c",
+      "lastmod": "2026-07-14"
+    },
+    "language-practice-games-vocabulary:it": {
+      "digest": "59b5b0e121ce12f11e04df1c5b796d2432d4c324777ef748f2698bfcefef1e3f",
+      "lastmod": "2026-07-14"
+    },
+    "language-practice-games-vocabulary:de": {
+      "digest": "1344c8b90092b35db37c1693edf57f190c35a7b59703564d615ca54effbb9738",
+      "lastmod": "2026-07-14"
+    },
+    "language-practice-games-vocabulary:ja": {
+      "digest": "2ff9a0dea7adc9455522e38f3fdf32c89f763fd798ece68c793312b87401b6ac",
+      "lastmod": "2026-07-14"
+    },
+    "language-practice-games-vocabulary:zh": {
+      "digest": "10f542ce8ca60a3fd2a767fbd76503caad6f3574e3d78287cfc9b06bea939720",
+      "lastmod": "2026-07-14"
+    },
+    "language-practice-games-vocabulary:ko": {
+      "digest": "a48e29060f80fe61af0476a77b7eb7c3b7ed6704bb0bacbf4418ef286082e036",
+      "lastmod": "2026-07-14"
+    },
+    "language-practice-games-vocabulary:ar": {
+      "digest": "5eca99b46d0c8447c110066e20cbe810d4dfa6193cea8a4fb3bedf6c86e63ac6",
+      "lastmod": "2026-07-14"
+    },
+    "language-practice-games-vocabulary:hi": {
+      "digest": "901e3de69eab19fc63426a7b435dd8690d7f8c1a442fe6bcacb1b170948ca57a",
+      "lastmod": "2026-07-14"
+    },
+    "language-practice-games-vocabulary:nl": {
+      "digest": "105a9b23fc63f862225cffd89b2d974e61d35ae4d2ca9bc34440ec16b7b9bce4",
+      "lastmod": "2026-07-14"
+    },
+    "language-practice-games-vocabulary:pl": {
+      "digest": "f74da7da8d93594aa97253be526832041ffd08465b25cef19e41e10f952c059b",
+      "lastmod": "2026-07-14"
+    },
+    "language-practice-games-vocabulary:tr": {
+      "digest": "52d004bcf6157bbbc29fcc4b74ad56ce02f8006d2e21d7d7790738c5c304dfa3",
+      "lastmod": "2026-07-14"
+    },
+    "language-practice-games-vocabulary:id": {
+      "digest": "a87005cd66a2fc453dbfeb60e943758ac6bda2b01cf6d7bb1b3b87cdf90a217b",
+      "lastmod": "2026-07-14"
+    },
+    "language-practice-games-vocabulary:ru": {
+      "digest": "2af464e4bc08e539abe61ed484df3bed1e6a89537275ef08a15fd6909de88a20",
+      "lastmod": "2026-07-14"
+    },
+    "dele-ielts-speaking-exam-practice-with-ai:es": {
+      "digest": "6af402ba67d148485054e8a8a6cc92df927b6cbecf8216495b2771116e44e3b2",
+      "lastmod": "2026-10-31"
+    },
+    "dele-ielts-speaking-exam-practice-with-ai:en": {
+      "digest": "97f225575151b1477efa4fa3cfdc2df38a930c763c3a7089f86e71d83b81b6b6",
+      "lastmod": "2026-10-31"
+    },
+    "dele-ielts-speaking-exam-practice-with-ai:pt": {
+      "digest": "8cb3da0fc13bed9a07a7d8ca5f5170384679bac56633d2a2e14043cc0186724f",
+      "lastmod": "2026-07-14"
+    },
+    "dele-ielts-speaking-exam-practice-with-ai:fr": {
+      "digest": "478ffcce1018b3adc7525309bcd70c04cf9f574984ee524d2721acc235853c97",
+      "lastmod": "2026-07-14"
+    },
+    "dele-ielts-speaking-exam-practice-with-ai:it": {
+      "digest": "6cf515942d22ae1974aac9a90ec63cd372133c930eb6e2b89e5cee43acf8b57a",
+      "lastmod": "2026-07-14"
+    },
+    "dele-ielts-speaking-exam-practice-with-ai:de": {
+      "digest": "d0e01f0de2a197954d2259e1209532c6011eb6d22087622f5e91536c787b9211",
+      "lastmod": "2026-07-14"
+    },
+    "dele-ielts-speaking-exam-practice-with-ai:ja": {
+      "digest": "69725d1af976b71c2edd8d9bf858cc827b24fb63883300cc0a9256dfa92ef3d0",
+      "lastmod": "2026-07-14"
+    },
+    "dele-ielts-speaking-exam-practice-with-ai:zh": {
+      "digest": "d60b090e439a6b2b331d62b6033b91ca29b2effec581066a73819839536a2848",
+      "lastmod": "2026-07-14"
+    },
+    "dele-ielts-speaking-exam-practice-with-ai:ko": {
+      "digest": "87b67e99b6cb3a3a0ce0e44bd1ee8c970824bf4eae3c997efdbf9cddf5078c03",
+      "lastmod": "2026-10-31"
+    },
+    "dele-ielts-speaking-exam-practice-with-ai:ar": {
+      "digest": "09905d886a9951dd6a0273f5ba30fdebb50432f4530f6d39b373021df9ca0b5e",
+      "lastmod": "2026-07-14"
+    },
+    "dele-ielts-speaking-exam-practice-with-ai:hi": {
+      "digest": "c3414a791b471829dd860216fd28e6719a604ecdd29bfe02963d662481c5e5e9",
+      "lastmod": "2026-07-14"
+    },
+    "dele-ielts-speaking-exam-practice-with-ai:nl": {
+      "digest": "310ca0e146a14ad3b5ace8d0847a04d23188b999283b5e51af5a44f8b72d4b01",
+      "lastmod": "2026-07-14"
+    },
+    "dele-ielts-speaking-exam-practice-with-ai:pl": {
+      "digest": "2308fd7759e7c98332a5a619b0639bf71c3fa7b8ff6b3a5a44d803146843a4e1",
+      "lastmod": "2026-07-14"
+    },
+    "dele-ielts-speaking-exam-practice-with-ai:tr": {
+      "digest": "ece8c39d49b05a0a4b85a84a3bc468f31d56e01b2fc9550252a67828c12df514",
+      "lastmod": "2026-07-14"
+    },
+    "dele-ielts-speaking-exam-practice-with-ai:id": {
+      "digest": "9880c7d84fe2e6a3f72422c6d35fe86bc3c9c2642a0f8768cfb498a451b3f1bb",
+      "lastmod": "2026-07-14"
+    },
+    "dele-ielts-speaking-exam-practice-with-ai:ru": {
+      "digest": "0023a41c9834ab8de5fbdada2e52b34d6bd7a1f4bc51f030ae833bb530b24608",
+      "lastmod": "2026-07-14"
+    },
+    "speaking-anxiety-how-to-overcome:es": {
+      "digest": "0008cc71b52bc7abcad6ebb492e72e0a9722b71a821a660b98100dc36c6694bf",
+      "lastmod": "2026-10-31"
+    },
+    "speaking-anxiety-how-to-overcome:en": {
+      "digest": "299b9ea4d29133847a28e6b71348af1a0a7fc23802d70abd99018e14ee706399",
+      "lastmod": "2026-07-14"
+    },
+    "speaking-anxiety-how-to-overcome:pt": {
+      "digest": "70611eddd50a54cd5c48b6ca57aaf59d1fd1802858f90154cf1f792ab54192f3",
+      "lastmod": "2026-07-14"
+    },
+    "speaking-anxiety-how-to-overcome:fr": {
+      "digest": "b764f384b8bb55a8ca7bf17f9af0b89e0bf4d734f1dc6bb546ae064d496862b3",
+      "lastmod": "2026-10-31"
+    },
+    "speaking-anxiety-how-to-overcome:it": {
+      "digest": "7e0ca4cc1e9e60a88482469f5cc4944fe13c3ce1527495a1fa10f8c75598ebfc",
+      "lastmod": "2026-07-14"
+    },
+    "speaking-anxiety-how-to-overcome:de": {
+      "digest": "81a437313440dbceda24f2252c0d346bc33f8fac9659dbc6decb301dc09ce263",
+      "lastmod": "2026-07-14"
+    },
+    "speaking-anxiety-how-to-overcome:ja": {
+      "digest": "8703863f4004dd6c1d7d6c93f13b0c3667a6f67ecfb618651d749d8fec0703d3",
+      "lastmod": "2026-07-14"
+    },
+    "speaking-anxiety-how-to-overcome:zh": {
+      "digest": "693cba7f32128dad14c24bcac66c4d7396256da6da84e8eb6f12dfa2d0ef2b3a",
+      "lastmod": "2026-07-14"
+    },
+    "speaking-anxiety-how-to-overcome:ko": {
+      "digest": "347a329420a9635e85c7bf2a1b13a082a13d27b8b22b5bb0511320961df1ece0",
+      "lastmod": "2026-10-31"
+    },
+    "speaking-anxiety-how-to-overcome:ar": {
+      "digest": "e527b7df39a77d6c3c6555f02c9748ef368055fd597ae4c2d4e375b8bd52a59f",
+      "lastmod": "2026-07-14"
+    },
+    "speaking-anxiety-how-to-overcome:hi": {
+      "digest": "d46c539c00e02d572557ef3f362fa5a43957d6a044649b553ef56fed07787607",
+      "lastmod": "2026-07-14"
+    },
+    "speaking-anxiety-how-to-overcome:nl": {
+      "digest": "aefcf68ee00bf94d8edc928f3df50ec9a9e55dc7e538121fe28e70a9548e0608",
+      "lastmod": "2026-07-14"
+    },
+    "speaking-anxiety-how-to-overcome:pl": {
+      "digest": "0a806bec796006852814f8074099a4ed2ee04b9ca3bb5408016a7c5307a28f06",
+      "lastmod": "2026-07-14"
+    },
+    "speaking-anxiety-how-to-overcome:tr": {
+      "digest": "57d0c6f6e8616534b352543896479e76b8ee8885a61476dbbac510d9203875fb",
+      "lastmod": "2026-07-14"
+    },
+    "speaking-anxiety-how-to-overcome:id": {
+      "digest": "f7c81c91a7301380a434a9390501935603a36ab8f43d24c7c9e115f019d6ff67",
+      "lastmod": "2026-07-14"
+    },
+    "speaking-anxiety-how-to-overcome:ru": {
+      "digest": "a35daee9b696be23e5b7d9ff99d3d6c31132b3984d9d65783623202a3b4fbc9e",
+      "lastmod": "2026-07-14"
+    }
+  }
+}

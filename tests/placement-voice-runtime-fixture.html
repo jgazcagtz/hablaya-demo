@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voice placement runtime fixture</title>
+  <link rel="icon" href="data:,">
+  <script src="/app/language-resolver.js"></script>
+  <link rel="stylesheet" href="/icons.css">
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/tailwind.min.css">
+  <link rel="stylesheet" href="/style.min.css">
+  <style>.placement-fixture { width: min(100%,44rem); padding: 16px; box-sizing: border-box; margin: auto; }</style>
+  <script type="importmap">{"imports":{
+    "/app/api.js":"/tests/stubs/placement-voice-runtime.js",
+    "/app/lib/analytics.js":"/tests/stubs/placement-voice-runtime.js",
+    "/app/lib/audio.js":"/tests/stubs/placement-voice-runtime.js",
+    "/app/lib/placementPlan.js":"/tests/stubs/placement-voice-runtime.js",
+    "/app/lib/supporter.js":"/tests/stubs/placement-voice-runtime.js"
+  }}</script>
+</head>
+<body class="app-shell">
+  <main class="placement-fixture">
+    <button type="button" class="btn btn-ghost" data-fixture-dismiss>Close placement</button>
+    <section id="fixture-root" aria-label="Placement"></section>
+    <p data-fixture-donation role="status"></p>
+  </main>
+  <script type="module">
+    import { initI18n, setLang } from '/i18n/index.js';
+    import { mountPlacement, unmountPlacement } from '/app/views/placement.js';
+    const params = new URLSearchParams(location.search);
+    const f = window.__placementVoiceFixture = { calls: [], events: [], starts: 0, index: 0, playbacks: 0, playbackStops: 0,
+      micRequests: 0, trackStops: 0, uploadAborts: 0, cancelled: 0, completed: 0, blockRetake: true, language: params.get('lang') || 'es', deferUpload: params.has('deferUpload'), denyMic: params.has('denyMic') };
+    Object.defineProperty(navigator, 'mediaDevices', { configurable: true, value: { getUserMedia: async () => {
+      f.micRequests += 1;
+      if (f.denyMic) throw new DOMException('Permission denied', 'NotAllowedError');
+      const track = { stopped: false, stop() { if (!this.stopped) { this.stopped = true; f.trackStops += 1; } } };
+      return { getTracks: () => [track] };
+    } } });
+    window.MediaRecorder = class extends EventTarget {
+      static isTypeSupported(type) { return type.startsWith('audio/webm'); }
+      constructor(stream, options) { super(); this.stream = stream; this.options = options; this.state = 'inactive'; this.mimeType = options.mimeType || 'audio/webm'; f.recorder = this; }
+      start(timeslice) { this.state = 'recording'; f.recorderTimeslice = timeslice; f.recorderBitrate = this.options.audioBitsPerSecond; }
+      stop() { if (this.state !== 'recording') return; this.state = 'inactive'; queueMicrotask(() => { this.dispatchEvent(new BlobEvent('dataavailable', { data: new Blob(['fixture-spoken-answer'], { type: this.mimeType }) })); this.dispatchEvent(new Event('stop')); }); }
+    };
+    try {
+      await initI18n(); await setLang(f.language);
+      const host = document.querySelector('#fixture-root');
+      f.dismiss = () => { unmountPlacement(host); host.replaceChildren(); f.cancelled += 1; };
+      document.querySelector('[data-fixture-dismiss]').addEventListener('click', f.dismiss);
+      f.mount = () => mountPlacement({ host, targetLanguage: 'en', nativeLanguage: f.language, allowSkipToSelfRate: false,
+        onComplete: () => { f.completed += 1; }, onSkip: f.dismiss });
+      f.mount();
+      document.documentElement.dataset.fixtureReady = 'true';
+    } catch (error) { document.documentElement.dataset.fixtureError = error.message; }
+  </script>
+</body>
+</html>

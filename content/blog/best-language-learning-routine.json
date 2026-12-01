@@ -1,0 +1,1330 @@
+{
+  "schemaVersion": 1,
+  "slug": "best-language-learning-routine",
+  "state": "published",
+  "cornerstone": true,
+  "locales": {
+    "es": {
+      "state": "published",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página del producto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodología editorial de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Pruebas del producto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "MCER del Consejo de Europa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "la mejor rutina para aprender idiomas: guia practica para hablar mejor",
+      "description": "Rutina práctica de siete días con conversación breve, recuerdo de vocabulario, registro de cumplimiento y una tarea ancla repetida.",
+      "answer": "Una rutina útil alterna sesiones breves de conversación con recuerdo de vocabulario, registra las ausencias sin maquillarlas y repite una tarea ancla los días uno y siete sin convertir una semana en una promesa de fluidez.",
+      "examples": [
+        "Planifica siete días: diez minutos de conversación los días 1, 3, 5 y 7, y cinco minutos de recuerdo de vocabulario los días 2, 4 y 6. Anota lo planeado y realizado.",
+        "Usa la misma escena breve los días 1 y 7. Registra facilidad para empezar, palabras recordadas sin pista, correcciones reutilizadas y motivos de ausencias, sin afirmar fluidez."
+      ],
+      "sections": [
+        {
+          "id": "seven-day-plan",
+          "title": "Método reproducible",
+          "body": "Define el horario de siete días antes de empezar, usa sesiones cortas y lleva un registro simple. Repite una tarea ancla al principio y al final en las mismas condiciones."
+        },
+        {
+          "id": "adherence-log",
+          "title": "Qué registrar",
+          "body": "Anota cumplimiento, fricción inicial, vocabulario recordado, reutilización de una corrección, esfuerzo percibido y recuperación tras faltar. Un espacio vacío también es un dato."
+        },
+        {
+          "id": "routine-limits",
+          "title": "Límites de la prueba",
+          "body": "Una autoevaluación de una semana es demasiado breve para demostrar aprendizaje duradero y depende de conocimientos previos, motivación, sueño y dificultad. No es una prueba estandarizada."
+        },
+        {
+          "id": "routine-criteria",
+          "title": "Criterios de decisión",
+          "body": "Valora cumplimiento, esfuerzo manejable, recuperación activa, repetición espaciada, feedback útil, variedad, vuelta tras faltar y continuidad sin presión de pago oculta."
+        }
+      ],
+      "query": "la mejor rutina para aprender idiomas",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "Una rutina útil alterna sesiones breves de conversación con recuerdo de vocabulario, registra las ausencias sin maquillarlas y repite una tarea ancla los días uno y siete sin convertir una semana en una promesa de fluidez. Valora cumplimiento, esfuerzo manejable, recuperación activa, repetición espaciada, feedback útil, variedad, vuelta tras faltar y continuidad sin presión de pago oculta.",
+      "practicePrompt": "Planifica siete días: diez minutos de conversación los días 1, 3, 5 y 7, y cinco minutos de recuerdo de vocabulario los días 2, 4 y 6. Anota lo planeado y realizado. Usa la misma escena breve los días 1 y 7. Registra facilidad para empezar, palabras recordadas sin pista, correcciones reutilizadas y motivos de ausencias, sin afirmar fluidez.",
+      "takeaways": [
+        "Método reproducible: Define el horario de siete días antes de empezar, usa sesiones cortas y lleva un registro simple",
+        "Qué registrar: Anota cumplimiento, fricción inicial, vocabulario recordado, reutilización de una corrección, esfuerzo percibido y recuperación tras faltar",
+        "Criterios de decisión: Valora cumplimiento, esfuerzo manejable, recuperación activa, repetición espaciada, feedback útil, variedad, vuelta tras faltar y continuidad sin presión de pago oculta"
+      ],
+      "faq": [
+        [
+          "¿Esta prueba demuestra que la mejor rutina para aprender idiomas: guia practica para hablar mejor es la mejor opción?",
+          "No. Es una comprobación reproducible del producto, no un estudio de resultados de aprendizaje. Decide con la evidencia registrada y sus límites. Una autoevaluación de una semana es demasiado breve para demostrar aprendizaje duradero y depende de conocimientos previos, motivación, sueño y dificultad. No es una prueba estandarizada."
+        ]
+      ]
+    },
+    "en": {
+      "state": "published",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa product surface",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editorial methodology",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa product testing",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "Council of Europe CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "The best language learning routine: a practical speaking-first guide",
+      "description": "A practical seven-day language routine with short conversation, vocabulary recall, an adherence log, and one repeated anchor task.",
+      "answer": "A useful routine alternates short speaking sessions with vocabulary recall, records missed days honestly, and repeats one anchor task on days one and seven without turning a one-week check into a fluency claim.",
+      "examples": [
+        "Plan seven days: ten minutes of conversation on days 1, 3, 5, and 7, plus five minutes of vocabulary recall on days 2, 4, and 6. Log planned and completed minutes without changing the plan midweek.",
+        "Use the same short scenario on days 1 and 7. Record ease of starting, words recalled without hints, corrections reused, and missed-day reasons; do not convert these notes into a fluency claim."
+      ],
+      "sections": [
+        {
+          "id": "seven-day-plan",
+          "title": "Reproducible method",
+          "body": "Define the seven-day schedule before starting, keep sessions short, and use a simple adherence log. Repeat one anchor task at the beginning and end under the same conditions."
+        },
+        {
+          "id": "adherence-log",
+          "title": "What to record",
+          "body": "Record completion, start friction, recalled vocabulary, reuse of one correction, perceived effort, and recovery after a missed day. Treat blank or missed entries as data, not failure."
+        },
+        {
+          "id": "routine-limits",
+          "title": "Limits of the check",
+          "body": "A one-week self-test is too short for claims about durable learning and is influenced by prior knowledge, motivation, sleep, and task difficulty. Self-ratings are not standardized scores."
+        },
+        {
+          "id": "routine-criteria",
+          "title": "Decision criteria",
+          "body": "Judge a routine by adherence, manageable effort, retrieval practice, spaced return, useful feedback, variety, missed-day recovery, and whether it can continue without hidden payment pressure."
+        }
+      ],
+      "query": "the best language learning routine",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 1,
+        "averagePosition": 1
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "A useful routine alternates short speaking sessions with vocabulary recall, records missed days honestly, and repeats one anchor task on days one and seven without turning a one-week check into a fluency claim. Judge a routine by adherence, manageable effort, retrieval practice, spaced return, useful feedback, variety, missed-day recovery, and whether it can continue without hidden payment pressure.",
+      "practicePrompt": "Plan seven days: ten minutes of conversation on days 1, 3, 5, and 7, plus five minutes of vocabulary recall on days 2, 4, and 6. Log planned and completed minutes without changing the plan midweek. Use the same short scenario on days 1 and 7. Record ease of starting, words recalled without hints, corrections reused, and missed-day reasons; do not convert these notes into a fluency claim.",
+      "takeaways": [
+        "Reproducible method: Define the seven-day schedule before starting, keep sessions short, and use a simple adherence log",
+        "What to record: Record completion, start friction, recalled vocabulary, reuse of one correction, perceived effort, and recovery after a missed day",
+        "Decision criteria: Judge a routine by adherence, manageable effort, retrieval practice, spaced return, useful feedback, variety, missed-day recovery, and whether it can continue without hidden payment pressure"
+      ],
+      "faq": [
+        [
+          "Does this check prove that The best language learning routine: a practical speaking-first guide is best?",
+          "No. It is a reproducible product check, not a learning-outcome study. Use the recorded evidence and limitations to decide whether the tool fits your needs. A one-week self-test is too short for claims about durable learning and is influenced by prior knowledge, motivation, sleep, and task difficulty. Self-ratings are not standardized scores."
+        ]
+      ]
+    },
+    "pt": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página do produto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editorial da HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Testes do produto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "QECR do Conselho da Europa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "A melhor rotina para aprender idiomas: guia prático para falar melhor",
+      "description": "Guia útil sobre a melhor rotina para aprender idiomas com conversa real, pronúncia, cultura, rotina diaria e prática grátis no HablaYa.",
+      "answer": "A melhor forma de trabalhar a melhor rotina para aprender idiomas e praticar frases reais, receber correção breve e repetir a mesma cena com mais confianca.",
+      "examples": [
+        "Planeje sete dias: dez minutos de conversa nos dias 1, 3, 5 e 7 e cinco minutos de memória de vocabulário nos dias 2, 4 e 6. Registre o realizado.",
+        "Use a mesma cena curta nos dias 1 e 7. Anote facilidade de começar, palavras lembradas, correções reutilizadas e motivos de faltas sem afirmar fluência."
+      ],
+      "sections": [
+        {
+          "id": "seven-day-plan",
+          "title": "Método reproduzível",
+          "body": "Defina o plano antes de começar, mantenha sessões curtas e use um registro simples. Repita uma tarefa-âncora no início e no fim."
+        },
+        {
+          "id": "adherence-log",
+          "title": "O que registrar",
+          "body": "Registre conclusão, atrito inicial, vocabulário lembrado, reutilização de correção, esforço e retorno após uma falta. Ausência também é dado."
+        },
+        {
+          "id": "routine-limits",
+          "title": "Limites do teste",
+          "body": "Uma semana é curta para demonstrar aprendizagem duradoura e depende de experiência, motivação, sono e dificuldade. Autoavaliação não é nota padronizada."
+        },
+        {
+          "id": "routine-criteria",
+          "title": "Critérios de decisão",
+          "body": "Avalie adesão, esforço possível, recuperação ativa, repetição espaçada, feedback, variedade, retorno após faltas e continuidade sem pressão de pagamento."
+        }
+      ],
+      "query": "a melhor rotina para aprender idiomas",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "A melhor forma de trabalhar a melhor rotina para aprender idiomas e praticar frases reais, receber correção breve e repetir a mesma cena com mais confianca. Avalie adesão, esforço possível, recuperação ativa, repetição espaçada, feedback, variedade, retorno após faltas e continuidade sem pressão de pagamento.",
+      "practicePrompt": "Planeje sete dias: dez minutos de conversa nos dias 1, 3, 5 e 7 e cinco minutos de memória de vocabulário nos dias 2, 4 e 6. Registre o realizado. Use a mesma cena curta nos dias 1 e 7. Anote facilidade de começar, palavras lembradas, correções reutilizadas e motivos de faltas sem afirmar fluência.",
+      "takeaways": [
+        "Método reproduzível: Defina o plano antes de começar, mantenha sessões curtas e use um registro simples",
+        "O que registrar: Registre conclusão, atrito inicial, vocabulário lembrado, reutilização de correção, esforço e retorno após uma falta",
+        "Critérios de decisão: Avalie adesão, esforço possível, recuperação ativa, repetição espaçada, feedback, variedade, retorno após faltas e continuidade sem pressão de pagamento"
+      ],
+      "faq": [
+        [
+          "Este teste prova que A melhor rotina para aprender idiomas: guia prático para falar melhor é a melhor opção?",
+          "Não. É uma verificação reproduzível do produto, não um estudo de resultados de aprendizagem. Considere os registros e os limites antes de decidir. Uma semana é curta para demonstrar aprendizagem duradoura e depende de experiência, motivação, sono e dificuldade. Autoavaliação não é nota padronizada."
+        ]
+      ]
+    },
+    "fr": {
+      "state": "published",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Page du produit HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Méthodologie éditoriale de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Tests du produit HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "CECR du Conseil de l’Europe",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "La meilleure routine pour apprendre les langues : guide pratique pour mieux…",
+      "description": "Routine pratique sur sept jours avec conversation courte, rappel du vocabulaire, suivi d’assiduité et une tâche repère répétée.",
+      "answer": "Une routine utile alterne de courtes conversations et le rappel du vocabulaire, consigne les jours manqués et répète une tâche repère aux jours un et sept sans transformer une semaine en promesse de fluidité.",
+      "examples": [
+        "Planifiez sept jours : dix minutes de conversation les jours 1, 3, 5 et 7, puis cinq minutes de rappel lexical les jours 2, 4 et 6. Notez temps prévu et réalisé.",
+        "Utilisez la même courte scène aux jours 1 et 7. Notez facilité à démarrer, mots rappelés sans aide, corrections réutilisées et raisons des absences, sans conclure à la fluidité."
+      ],
+      "sections": [
+        {
+          "id": "seven-day-plan",
+          "title": "Méthode reproductible",
+          "body": "Définissez le programme de sept jours avant de commencer, gardez des sessions courtes et utilisez un suivi simple. Répétez une tâche repère au début et à la fin dans les mêmes conditions."
+        },
+        {
+          "id": "adherence-log",
+          "title": "Données à noter",
+          "body": "Notez assiduité, friction de départ, vocabulaire rappelé, réemploi d’une correction, effort perçu et reprise après un jour manqué. Une case vide reste une donnée."
+        },
+        {
+          "id": "routine-limits",
+          "title": "Limites du test",
+          "body": "Une auto-observation d’une semaine est trop courte pour prouver un apprentissage durable et dépend des acquis, de la motivation, du sommeil et de la difficulté. Ce n’est pas un score standardisé."
+        },
+        {
+          "id": "routine-criteria",
+          "title": "Critères de décision",
+          "body": "Jugez assiduité, effort soutenable, rappel actif, répétition espacée, feedback utile, variété, reprise après absence et continuité sans pression de paiement cachée."
+        }
+      ],
+      "query": "la meilleure routine pour apprendre les langues",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "Une routine utile alterne de courtes conversations et le rappel du vocabulaire, consigne les jours manqués et répète une tâche repère aux jours un et sept sans transformer une semaine en promesse de fluidité. Jugez assiduité, effort soutenable, rappel actif, répétition espacée, feedback utile, variété, reprise après absence et continuité sans pression de paiement cachée.",
+      "practicePrompt": "Planifiez sept jours : dix minutes de conversation les jours 1, 3, 5 et 7, puis cinq minutes de rappel lexical les jours 2, 4 et 6. Notez temps prévu et réalisé. Utilisez la même courte scène aux jours 1 et 7. Notez facilité à démarrer, mots rappelés sans aide, corrections réutilisées et raisons des absences, sans conclure à la fluidité.",
+      "takeaways": [
+        "Méthode reproductible: Définissez le programme de sept jours avant de commencer, gardez des sessions courtes et utilisez un suivi simple",
+        "Données à noter: Notez assiduité, friction de départ, vocabulaire rappelé, réemploi d’une correction, effort perçu et reprise après un jour manqué",
+        "Critères de décision: Jugez assiduité, effort soutenable, rappel actif, répétition espacée, feedback utile, variété, reprise après absence et continuité sans pression de paiement cachée"
+      ],
+      "faq": [
+        [
+          "Ce test prouve-t-il que La meilleure routine pour apprendre les langues : guide pratique pour mieux… est la meilleure option ?",
+          "Non. Il s’agit d’un contrôle reproductible du produit, pas d’une étude des résultats d’apprentissage. Il faut décider à partir des observations et de leurs limites. Une auto-observation d’une semaine est trop courte pour prouver un apprentissage durable et dépend des acquis, de la motivation, du sommeil et de la difficulté. Ce n’est pas un score standardisé."
+        ]
+      ]
+    },
+    "it": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Pagina del prodotto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editoriale di HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Test del prodotto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "QCER del Consiglio d’Europa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "La migliore routine per imparare lingue: guida pratica per parlare meglio",
+      "description": "Guida utile su la migliore routine per imparare lingue con conversazione reale, pronuncia, cultura, routine quotidiana e pratica gratis su HablaYa.",
+      "answer": "Il modo piu utile per lavorare su la migliore routine per imparare lingue e praticare frasi reali, ricevere correzioni brevi e ripetere la stessa scena con piu fiducia.",
+      "examples": [
+        "Pianifica sette giorni: dieci minuti di conversazione nei giorni 1, 3, 5 e 7 e cinque minuti di richiamo lessicale nei giorni 2, 4 e 6.",
+        "Usa la stessa scena breve nei giorni 1 e 7. Registra facilità d’avvio, parole ricordate, correzioni riusate e motivi delle assenze senza dichiarare scioltezza."
+      ],
+      "sections": [
+        {
+          "id": "seven-day-plan",
+          "title": "Metodo riproducibile",
+          "body": "Definisci il piano prima di iniziare, mantieni sessioni brevi e usa un registro semplice. Ripeti un compito guida all’inizio e alla fine."
+        },
+        {
+          "id": "adherence-log",
+          "title": "Cosa registrare",
+          "body": "Annota completamento, attrito iniziale, lessico richiamato, riuso di una correzione, sforzo e recupero dopo un’assenza."
+        },
+        {
+          "id": "routine-limits",
+          "title": "Limiti della verifica",
+          "body": "Una settimana è troppo breve per provare apprendimento duraturo e dipende da esperienza, motivazione, sonno e difficoltà. Non è un punteggio standard."
+        },
+        {
+          "id": "routine-criteria",
+          "title": "Criteri di decisione",
+          "body": "Valuta adesione, sforzo sostenibile, recupero attivo, ripetizione distanziata, feedback, varietà, ripresa e assenza di pressione di pagamento."
+        }
+      ],
+      "query": "la migliore routine per imparare lingue",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Il modo piu utile per lavorare su la migliore routine per imparare lingue e praticare frasi reali, ricevere correzioni brevi e ripetere la stessa scena con piu fiducia. Valuta adesione, sforzo sostenibile, recupero attivo, ripetizione distanziata, feedback, varietà, ripresa e assenza di pressione di pagamento.",
+      "practicePrompt": "Pianifica sette giorni: dieci minuti di conversazione nei giorni 1, 3, 5 e 7 e cinque minuti di richiamo lessicale nei giorni 2, 4 e 6. Usa la stessa scena breve nei giorni 1 e 7. Registra facilità d’avvio, parole ricordate, correzioni riusate e motivi delle assenze senza dichiarare scioltezza.",
+      "takeaways": [
+        "Metodo riproducibile: Definisci il piano prima di iniziare, mantieni sessioni brevi e usa un registro semplice",
+        "Cosa registrare: Annota completamento, attrito iniziale, lessico richiamato, riuso di una correzione, sforzo e recupero dopo un’assenza",
+        "Criteri di decisione: Valuta adesione, sforzo sostenibile, recupero attivo, ripetizione distanziata, feedback, varietà, ripresa e assenza di pressione di pagamento"
+      ],
+      "faq": [
+        [
+          "Questa verifica dimostra che La migliore routine per imparare lingue: guida pratica per parlare meglio è la scelta migliore?",
+          "No. È una verifica riproducibile del prodotto, non uno studio sui risultati di apprendimento. Valuta insieme osservazioni e limiti. Una settimana è troppo breve per provare apprendimento duraturo e dipende da esperienza, motivazione, sonno e difficoltà. Non è un punteggio standard."
+        ]
+      ]
+    },
+    "de": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-Produktseite",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redaktionsmethodik von HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Produkttests von HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "GER des Europarats",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Die beste Routine zum Sprachenlernen: praktischer Guide zum besseren Sprechen",
+      "description": "Nuetzlicher Guide zu die beste Routine zum Sprachenlernen mit echter Konversation, Aussprache, Kultur, Tagesroutine und kostenloser HablaYa Praxis.",
+      "answer": "Am hilfreichsten fuer die beste Routine zum Sprachenlernen sind echte Saetze, kurze Korrektur und Wiederholung derselben Szene mit mehr Sicherheit.",
+      "examples": [
+        "Plane sieben Tage: zehn Minuten Gespräch an Tag 1, 3, 5 und 7 sowie fünf Minuten Wortabruf an Tag 2, 4 und 6. Notiere Plan und Durchführung.",
+        "Nutze an Tag 1 und 7 dieselbe kurze Szene. Notiere Startleichtigkeit, Wörter ohne Hilfe, wiederverwendete Korrekturen und Fehlgründe ohne Flüssigkeitsbehauptung."
+      ],
+      "sections": [
+        {
+          "id": "seven-day-plan",
+          "title": "Reproduzierbare Methode",
+          "body": "Lege den Plan vor Beginn fest, halte Sitzungen kurz und führe ein einfaches Protokoll. Wiederhole dieselbe Ankeraufgabe am Anfang und Ende."
+        },
+        {
+          "id": "adherence-log",
+          "title": "Was dokumentiert wird",
+          "body": "Dokumentiere Abschluss, Startwiderstand, Wortabruf, Wiederverwendung einer Korrektur, Aufwand und Rückkehr nach einem Fehltag."
+        },
+        {
+          "id": "routine-limits",
+          "title": "Grenzen des Tests",
+          "body": "Eine Woche ist zu kurz für dauerhafte Lernergebnisse und wird von Vorwissen, Motivation, Schlaf und Schwierigkeit beeinflusst. Selbstwerte sind keine Standardwerte."
+        },
+        {
+          "id": "routine-criteria",
+          "title": "Entscheidungskriterien",
+          "body": "Bewerte Einhaltung, tragbaren Aufwand, aktiven Abruf, verteilte Wiederholung, Feedback, Vielfalt, Rückkehr nach Ausfall und fehlenden Zahlungsdruck."
+        }
+      ],
+      "query": "die beste Routine zum Sprachenlernen",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Am hilfreichsten fuer die beste Routine zum Sprachenlernen sind echte Saetze, kurze Korrektur und Wiederholung derselben Szene mit mehr Sicherheit. Bewerte Einhaltung, tragbaren Aufwand, aktiven Abruf, verteilte Wiederholung, Feedback, Vielfalt, Rückkehr nach Ausfall und fehlenden Zahlungsdruck.",
+      "practicePrompt": "Plane sieben Tage: zehn Minuten Gespräch an Tag 1, 3, 5 und 7 sowie fünf Minuten Wortabruf an Tag 2, 4 und 6. Notiere Plan und Durchführung. Nutze an Tag 1 und 7 dieselbe kurze Szene. Notiere Startleichtigkeit, Wörter ohne Hilfe, wiederverwendete Korrekturen und Fehlgründe ohne Flüssigkeitsbehauptung.",
+      "takeaways": [
+        "Reproduzierbare Methode: Lege den Plan vor Beginn fest, halte Sitzungen kurz und führe ein einfaches Protokoll",
+        "Was dokumentiert wird: Dokumentiere Abschluss, Startwiderstand, Wortabruf, Wiederverwendung einer Korrektur, Aufwand und Rückkehr nach einem Fehltag",
+        "Entscheidungskriterien: Bewerte Einhaltung, tragbaren Aufwand, aktiven Abruf, verteilte Wiederholung, Feedback, Vielfalt, Rückkehr nach Ausfall und fehlenden Zahlungsdruck"
+      ],
+      "faq": [
+        [
+          "Beweist dieser Test, dass Die beste Routine zum Sprachenlernen: praktischer Guide zum besseren Sprechen die beste Wahl ist?",
+          "Nein. Es ist ein reproduzierbarer Produkttest, keine Studie zu Lernergebnissen. Beobachtungen und Grenzen müssen gemeinsam bewertet werden. Eine Woche ist zu kurz für dauerhafte Lernergebnisse und wird von Vorwissen, Motivation, Schlaf und Schwierigkeit beeinflusst. Selbstwerte sind keine Standardwerte."
+        ]
+      ]
+    },
+    "ja": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 製品ページ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa の編集方針",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa の製品テスト",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "欧州評議会 CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "最適な語学学習ルーティンの実用ガイド",
+      "description": "最適な語学学習ルーティンを、実際の会話、発音、文化、毎日のルーティン、HablaYaの無料練習に結びつける実用ガイドです。",
+      "answer": "最適な語学学習ルーティンでは、実際に使う文を練習し、短い訂正を受け、同じ場面を自信がつくまで繰り返すことが大切です。",
+      "examples": [
+        "7日間を計画し、1・3・5・7日は10分の会話、2・4・6日は5分の語彙想起を行い、予定と実績を途中変更せず記録します。",
+        "1日目と7日目に同じ短い場面を使い、開始のしやすさ、ヒントなしの語彙、再利用した訂正、欠席理由を記録します。"
+      ],
+      "sections": [
+        {
+          "id": "seven-day-plan",
+          "title": "再現できる方法",
+          "body": "開始前に7日間の予定を決め、短いセッションと簡単な実施表を使います。同条件の基準課題を最初と最後に行います。"
+        },
+        {
+          "id": "adherence-log",
+          "title": "記録する項目",
+          "body": "完了、開始の抵抗、思い出した語彙、訂正の再利用、負担、休んだ後の復帰を記録し、空欄もデータとして扱います。"
+        },
+        {
+          "id": "routine-limits",
+          "title": "検証の限界",
+          "body": "1週間の自己確認は長期学習を証明するには短く、経験、動機、睡眠、課題難度に左右されます。標準化得点ではありません。"
+        },
+        {
+          "id": "routine-criteria",
+          "title": "判断基準",
+          "body": "継続率、無理のない負担、想起練習、間隔反復、有用なフィードバック、変化、欠席後の復帰、隠れた支払い圧力を評価します。"
+        }
+      ],
+      "query": "最適な語学学習ルーティン",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "最適な語学学習ルーティンでは、実際に使う文を練習し、短い訂正を受け、同じ場面を自信がつくまで繰り返すことが大切です。 継続率、無理のない負担、想起練習、間隔反復、有用なフィードバック、変化、欠席後の復帰、隠れた支払い圧力を評価します。",
+      "practicePrompt": "7日間を計画し、1・3・5・7日は10分の会話、2・4・6日は5分の語彙想起を行い、予定と実績を途中変更せず記録します。 1日目と7日目に同じ短い場面を使い、開始のしやすさ、ヒントなしの語彙、再利用した訂正、欠席理由を記録します。",
+      "takeaways": [
+        "再現できる方法: 開始前に7日間の予定を決め、短いセッションと簡単な実施表を使います",
+        "記録する項目: 完了、開始の抵抗、思い出した語彙、訂正の再利用、負担、休んだ後の復帰を記録し、空欄もデータとして扱います",
+        "判断基準: 継続率、無理のない負担、想起練習、間隔反復、有用なフィードバック、変化、欠席後の復帰、隠れた支払い圧力を評価します"
+      ],
+      "faq": [
+        [
+          "この検証で最適な語学学習ルーティンの実用ガイドが最良だと証明できますか？",
+          "いいえ。これは再現可能な製品確認であり、学習成果の研究ではありません。記録した事実と限界を合わせて判断します。 1週間の自己確認は長期学習を証明するには短く、経験、動機、睡眠、課題難度に左右されます。標準化得点ではありません。"
+        ]
+      ]
+    },
+    "zh": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 产品页面",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 编辑方法",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa 产品测试",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "欧洲委员会 CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "最好的语言学习 routine实用指南",
+      "description": "关于最好的语言学习 routine的实用指南，结合真实对话、发音、文化、每日 routine 和 HablaYa 免费练习。",
+      "answer": "练好最好的语言学习 routine的关键，是练真实句子，获得简短纠正，并把同一个场景重复到更有信心。",
+      "examples": [
+        "制定七天计划：第1、3、5、7天进行十分钟对话，第2、4、6天进行五分钟词汇回忆，并记录计划与实际时间。",
+        "第1天和第7天使用同一短场景，记录开始难度、无提示回忆的词、重复使用的纠错和缺席原因，不把它变成流利度结论。"
+      ],
+      "sections": [
+        {
+          "id": "seven-day-plan",
+          "title": "可复现的方法",
+          "body": "开始前确定七天安排，保持短时练习并使用简单打卡表，在相同条件下于开头和结尾重复一个基准任务。"
+        },
+        {
+          "id": "adherence-log",
+          "title": "需要记录的内容",
+          "body": "记录完成情况、启动阻力、回忆词汇、一次纠错的复用、主观努力和错过一天后的恢复，空白也算数据。"
+        },
+        {
+          "id": "routine-limits",
+          "title": "测试的限制",
+          "body": "一周自测不足以证明持久学习，还受已有知识、动机、睡眠和任务难度影响；自评分不是标准分数。"
+        },
+        {
+          "id": "routine-criteria",
+          "title": "判断标准",
+          "body": "按坚持度、可承受努力、主动回忆、间隔复习、有用反馈、变化、缺席后恢复和无隐藏付费压力判断。"
+        }
+      ],
+      "query": "最好的语言学习 routine",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "练好最好的语言学习 routine的关键，是练真实句子，获得简短纠正，并把同一个场景重复到更有信心。 按坚持度、可承受努力、主动回忆、间隔复习、有用反馈、变化、缺席后恢复和无隐藏付费压力判断。",
+      "practicePrompt": "制定七天计划：第1、3、5、7天进行十分钟对话，第2、4、6天进行五分钟词汇回忆，并记录计划与实际时间。 第1天和第7天使用同一短场景，记录开始难度、无提示回忆的词、重复使用的纠错和缺席原因，不把它变成流利度结论。",
+      "takeaways": [
+        "可复现的方法: 开始前确定七天安排，保持短时练习并使用简单打卡表，在相同条件下于开头和结尾重复一个基准任务",
+        "需要记录的内容: 记录完成情况、启动阻力、回忆词汇、一次纠错的复用、主观努力和错过一天后的恢复，空白也算数据",
+        "判断标准: 按坚持度、可承受努力、主动回忆、间隔复习、有用反馈、变化、缺席后恢复和无隐藏付费压力判断"
+      ],
+      "faq": [
+        [
+          "这项测试能证明最好的语言学习 routine实用指南是最佳选择吗？",
+          "不能。这是可复现的产品检查，不是学习效果研究。应结合记录的证据和限制判断是否适合自己。 一周自测不足以证明持久学习，还受已有知识、动机、睡眠和任务难度影响；自评分不是标准分数。"
+        ]
+      ]
+    },
+    "ko": {
+      "state": "published",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 제품 페이지",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 편집 방법론",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa 제품 테스트",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "유럽 평의회 CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "가장 좋은 언어 학습 루틴 실전 가이드",
+      "description": "짧은 대화, 어휘 회상, 실천 기록, 같은 기준 과제를 묶은 재현 가능한 7일 언어 학습 루틴입니다.",
+      "answer": "유용한 루틴은 짧은 말하기와 어휘 회상을 번갈아 하고 빠진 날도 그대로 기록하며, 1일과 7일에 같은 기준 과제를 반복하되 일주일 결과를 유창성 향상으로 과장하지 않습니다.",
+      "examples": [
+        "7일 계획을 세웁니다. 1·3·5·7일에는 10분 대화, 2·4·6일에는 5분 어휘 회상을 하고 계획 시간과 실제 시간을 중간 변경 없이 기록합니다.",
+        "1일과 7일에 같은 짧은 장면을 사용합니다. 시작하기 쉬움, 힌트 없이 떠올린 단어, 재사용한 교정과 빠진 날의 이유를 기록하되 유창성 주장으로 바꾸지 않습니다."
+      ],
+      "sections": [
+        {
+          "id": "seven-day-plan",
+          "title": "재현 가능한 방법",
+          "body": "시작 전에 7일 일정을 정하고 세션을 짧게 유지하며 단순한 실천표를 씁니다. 같은 조건에서 처음과 끝에 기준 과제를 반복합니다."
+        },
+        {
+          "id": "adherence-log",
+          "title": "기록할 항목",
+          "body": "완료 여부, 시작 마찰, 회상 어휘, 교정 하나의 재사용, 체감 노력과 결석 뒤 복귀를 기록합니다. 비어 있거나 놓친 항목도 자료로 봅니다."
+        },
+        {
+          "id": "routine-limits",
+          "title": "검사의 한계",
+          "body": "일주일 자기 점검은 지속 학습을 주장하기에 짧고 선행 지식, 동기, 수면과 과제 난이도의 영향을 받습니다. 표준화 점수가 아닙니다."
+        },
+        {
+          "id": "routine-criteria",
+          "title": "판단 기준",
+          "body": "실천율, 감당 가능한 노력, 인출 연습, 간격 반복, 유용한 피드백, 다양성, 빠진 날 복귀와 숨은 결제 압력 없이 지속 가능한지를 평가합니다."
+        }
+      ],
+      "query": "가장 좋은 언어 학습 루틴",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "유용한 루틴은 짧은 말하기와 어휘 회상을 번갈아 하고 빠진 날도 그대로 기록하며, 1일과 7일에 같은 기준 과제를 반복하되 일주일 결과를 유창성 향상으로 과장하지 않습니다. 실천율, 감당 가능한 노력, 인출 연습, 간격 반복, 유용한 피드백, 다양성, 빠진 날 복귀와 숨은 결제 압력 없이 지속 가능한지를 평가합니다.",
+      "practicePrompt": "7일 계획을 세웁니다. 1·3·5·7일에는 10분 대화, 2·4·6일에는 5분 어휘 회상을 하고 계획 시간과 실제 시간을 중간 변경 없이 기록합니다. 1일과 7일에 같은 짧은 장면을 사용합니다. 시작하기 쉬움, 힌트 없이 떠올린 단어, 재사용한 교정과 빠진 날의 이유를 기록하되 유창성 주장으로 바꾸지 않습니다.",
+      "takeaways": [
+        "재현 가능한 방법: 시작 전에 7일 일정을 정하고 세션을 짧게 유지하며 단순한 실천표를 씁니다",
+        "기록할 항목: 완료 여부, 시작 마찰, 회상 어휘, 교정 하나의 재사용, 체감 노력과 결석 뒤 복귀를 기록합니다",
+        "판단 기준: 실천율, 감당 가능한 노력, 인출 연습, 간격 반복, 유용한 피드백, 다양성, 빠진 날 복귀와 숨은 결제 압력 없이 지속 가능한지를 평가합니다"
+      ],
+      "faq": [
+        [
+          "이 검사가 가장 좋은 언어 학습 루틴 실전 가이드이 최고의 선택임을 증명하나요?",
+          "아닙니다. 이는 재현 가능한 제품 점검이지 학습 성과 연구가 아닙니다. 기록한 근거와 한계를 함께 보고 적합성을 판단해야 합니다. 일주일 자기 점검은 지속 학습을 주장하기에 짧고 선행 지식, 동기, 수면과 과제 난이도의 영향을 받습니다. 표준화 점수가 아닙니다."
+        ]
+      ]
+    },
+    "ar": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "صفحة منتج HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "المنهجية التحريرية لـ HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "اختبار منتج HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "الإطار الأوروبي المرجعي الموحد لمجلس أوروبا",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "دليل عملي: أفضل روتين لتعلم اللغات",
+      "description": "دليل مفيد حول أفضل روتين لتعلم اللغات مع محادثة حقيقية ونطق وثقافة وروتين يومي وتدريب مجاني في HablaYa.",
+      "answer": "أفضل طريقة للعمل على أفضل روتين لتعلم اللغات هي تدريب جمل حقيقية، والحصول على تصحيح قصير، وتكرار الموقف نفسه بثقة أكبر.",
+      "examples": [
+        "خطط لسبعة أيام: عشر دقائق محادثة في الأيام 1 و3 و5 و7 وخمس دقائق لاسترجاع المفردات في الأيام 2 و4 و6، وسجل المخطط والمنجز.",
+        "استخدم المشهد القصير نفسه في اليومين 1 و7 وسجل سهولة البدء والكلمات المسترجعة والتصحيحات المعاد استخدامها وأسباب الغياب دون ادعاء الطلاقة."
+      ],
+      "sections": [
+        {
+          "id": "seven-day-plan",
+          "title": "منهج قابل للتكرار",
+          "body": "حدد جدول الأيام السبعة قبل البدء واجعل الجلسات قصيرة واستخدم سجلاً بسيطاً، وكرر مهمة مرجعية في البداية والنهاية بالشروط نفسها."
+        },
+        {
+          "id": "adherence-log",
+          "title": "ما يجب تسجيله",
+          "body": "سجل الإكمال وصعوبة البدء والمفردات المسترجعة وإعادة استعمال تصحيح والجهد والعودة بعد يوم فائت، فالفراغ أيضاً معلومة."
+        },
+        {
+          "id": "routine-limits",
+          "title": "حدود الاختبار",
+          "body": "الأسبوع أقصر من إثبات تعلم دائم ويتأثر بالمعرفة السابقة والدافعية والنوم وصعوبة المهمة. التقييم الذاتي ليس درجة معيارية."
+        },
+        {
+          "id": "routine-criteria",
+          "title": "معايير القرار",
+          "body": "قيّم الالتزام والجهد الممكن والاسترجاع النشط والتكرار المتباعد والملاحظات والتنوع والعودة بعد الغياب وعدم وجود ضغط دفع خفي."
+        }
+      ],
+      "query": "أفضل روتين لتعلم اللغات",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "أفضل طريقة للعمل على أفضل روتين لتعلم اللغات هي تدريب جمل حقيقية، والحصول على تصحيح قصير، وتكرار الموقف نفسه بثقة أكبر. قيّم الالتزام والجهد الممكن والاسترجاع النشط والتكرار المتباعد والملاحظات والتنوع والعودة بعد الغياب وعدم وجود ضغط دفع خفي.",
+      "practicePrompt": "خطط لسبعة أيام: عشر دقائق محادثة في الأيام 1 و3 و5 و7 وخمس دقائق لاسترجاع المفردات في الأيام 2 و4 و6، وسجل المخطط والمنجز. استخدم المشهد القصير نفسه في اليومين 1 و7 وسجل سهولة البدء والكلمات المسترجعة والتصحيحات المعاد استخدامها وأسباب الغياب دون ادعاء الطلاقة.",
+      "takeaways": [
+        "منهج قابل للتكرار: حدد جدول الأيام السبعة قبل البدء واجعل الجلسات قصيرة واستخدم سجلاً بسيطاً، وكرر مهمة مرجعية في البداية والنهاية بالشروط نفسها",
+        "ما يجب تسجيله: سجل الإكمال وصعوبة البدء والمفردات المسترجعة وإعادة استعمال تصحيح والجهد والعودة بعد يوم فائت، فالفراغ أيضاً معلومة",
+        "معايير القرار: قيّم الالتزام والجهد الممكن والاسترجاع النشط والتكرار المتباعد والملاحظات والتنوع والعودة بعد الغياب وعدم وجود ضغط دفع خفي"
+      ],
+      "faq": [
+        [
+          "هل يثبت هذا الاختبار أن دليل عملي: أفضل روتين لتعلم اللغات هو الخيار الأفضل؟",
+          "لا. هذا فحص منتج قابل للتكرار وليس دراسة لنتائج التعلم. يجب تقييم الملاحظات والحدود معاً قبل الاختيار. الأسبوع أقصر من إثبات تعلم دائم ويتأثر بالمعرفة السابقة والدافعية والنوم وصعوبة المهمة. التقييم الذاتي ليس درجة معيارية."
+        ]
+      ]
+    },
+    "hi": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa उत्पाद पृष्ठ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa की संपादकीय कार्यप्रणाली",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa उत्पाद परीक्षण",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "यूरोप परिषद का CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "सर्वोत्तम भाषा सीखने की दिनचर्या: एक व्यावहारिक स्पीकिंग-फर्स्ट गाइड",
+      "description": "वास्तविक बातचीत, उच्चारण, संस्कृति, दैनिक दिनचर्या और मुफ़्त HablaYa अभ्यास के साथ सर्वोत्तम भाषा सीखने की दिनचर्या के लिए एक उपयोगी मार्गदर्शिका।",
+      "answer": "सर्वोत्तम भाषा सीखने की दिनचर्या तक पहुंचने का सबसे उपयोगी तरीका वास्तविक वाक्यों का अभ्यास करना, संक्षिप्त सुधार करना और उसी दृश्य को अधिक आत्मविश्वास के साथ दोहराना है।",
+      "examples": [
+        "सात दिन तय करें: दिन 1, 3, 5, 7 पर दस मिनट बातचीत और दिन 2, 4, 6 पर पाँच मिनट शब्द-स्मरण। योजना और पूरा समय लिखें।",
+        "दिन 1 और 7 पर वही छोटा दृश्य लें। शुरू करने की आसानी, बिना संकेत शब्द, दोबारा उपयोग सुधार और छूटे दिन का कारण लिखें, धाराप्रवाह दावा नहीं।"
+      ],
+      "sections": [
+        {
+          "id": "seven-day-plan",
+          "title": "दोहराने योग्य विधि",
+          "body": "शुरू करने से पहले सात-दिन योजना बनाएँ, सत्र छोटे रखें और सरल रिकॉर्ड रखें। शुरुआत और अंत में समान शर्त पर एक आधार कार्य दोहराएँ।"
+        },
+        {
+          "id": "adherence-log",
+          "title": "क्या दर्ज करें",
+          "body": "पूरा होना, शुरुआत की बाधा, याद शब्द, एक सुधार का दोबारा उपयोग, प्रयास और छूटे दिन के बाद वापसी दर्ज करें। खाली प्रविष्टि भी डेटा है।"
+        },
+        {
+          "id": "routine-limits",
+          "title": "जाँच की सीमाएँ",
+          "body": "एक सप्ताह स्थायी सीख साबित करने के लिए छोटा है और पूर्व ज्ञान, प्रेरणा, नींद व कठिनाई से प्रभावित है। स्व-मूल्यांकन मानक अंक नहीं।"
+        },
+        {
+          "id": "routine-criteria",
+          "title": "निर्णय के मानदंड",
+          "body": "नियमितता, सम्भव प्रयास, सक्रिय स्मरण, अंतराल, उपयोगी प्रतिक्रिया, विविधता, वापसी और छिपे भुगतान दबाव के बिना निरंतरता आँकें।"
+        }
+      ],
+      "query": "सर्वोत्तम भाषा सीखने की दिनचर्या",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "सर्वोत्तम भाषा सीखने की दिनचर्या तक पहुंचने का सबसे उपयोगी तरीका वास्तविक वाक्यों का अभ्यास करना, संक्षिप्त सुधार करना और उसी दृश्य को अधिक आत्मविश्वास के साथ दोहराना है। नियमितता, सम्भव प्रयास, सक्रिय स्मरण, अंतराल, उपयोगी प्रतिक्रिया, विविधता, वापसी और छिपे भुगतान दबाव के बिना निरंतरता आँकें।",
+      "practicePrompt": "सात दिन तय करें: दिन 1, 3, 5, 7 पर दस मिनट बातचीत और दिन 2, 4, 6 पर पाँच मिनट शब्द-स्मरण। योजना और पूरा समय लिखें। दिन 1 और 7 पर वही छोटा दृश्य लें। शुरू करने की आसानी, बिना संकेत शब्द, दोबारा उपयोग सुधार और छूटे दिन का कारण लिखें, धाराप्रवाह दावा नहीं।",
+      "takeaways": [
+        "दोहराने योग्य विधि: शुरू करने से पहले सात-दिन योजना बनाएँ, सत्र छोटे रखें और सरल रिकॉर्ड रखें। शुरुआत और अंत में समान शर्त पर एक आधार कार्य दोहराएँ।",
+        "क्या दर्ज करें: पूरा होना, शुरुआत की बाधा, याद शब्द, एक सुधार का दोबारा उपयोग, प्रयास और छूटे दिन के बाद वापसी दर्ज करें। खाली प्रविष्टि भी डेटा है।",
+        "निर्णय के मानदंड: नियमितता, सम्भव प्रयास, सक्रिय स्मरण, अंतराल, उपयोगी प्रतिक्रिया, विविधता, वापसी और छिपे भुगतान दबाव के बिना निरंतरता आँकें।"
+      ],
+      "faq": [
+        [
+          "क्या यह जाँच साबित करती है कि सर्वोत्तम भाषा सीखने की दिनचर्या: एक व्यावहारिक स्पीकिंग-फर्स्ट गाइड सबसे अच्छा विकल्प है?",
+          "नहीं। यह दोहराने योग्य उत्पाद जाँच है, सीखने के परिणामों का अध्ययन नहीं। दर्ज प्रमाण और सीमाओं को साथ देखकर निर्णय लें। एक सप्ताह स्थायी सीख साबित करने के लिए छोटा है और पूर्व ज्ञान, प्रेरणा, नींद व कठिनाई से प्रभावित है। स्व-मूल्यांकन मानक अंक नहीं।"
+        ]
+      ]
+    },
+    "nl": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-productpagina",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redactionele methodologie van HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Producttests van HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "ERK van de Raad van Europa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "beste taalleerroutine: een praktische gids om eerst te spreken",
+      "description": "Een nuttige gids voor beste taalleerroutine met echte gesprekken, uitspraak, cultuur, dagelijkse routines en gratis HablaYa-oefeningen.",
+      "answer": "De handigste manier om de beste taalleerroutine te benaderen is door echte zinnen te oefenen, een korte correctie te krijgen en dezelfde scène met meer vertrouwen te herhalen.",
+      "examples": [
+        "Plan zeven dagen: tien minuten gesprek op dag 1, 3, 5 en 7 en vijf minuten woordherinnering op dag 2, 4 en 6. Noteer plan en uitvoering.",
+        "Gebruik dezelfde korte scène op dag 1 en 7. Noteer startgemak, woorden zonder hulp, hergebruikte correcties en gemiste dagen zonder vloeiendheidsclaim."
+      ],
+      "sections": [
+        {
+          "id": "seven-day-plan",
+          "title": "Reproduceerbare methode",
+          "body": "Leg het schema vooraf vast, houd sessies kort en gebruik een eenvoudig logboek. Herhaal één ankertaak aan begin en einde onder gelijke voorwaarden."
+        },
+        {
+          "id": "adherence-log",
+          "title": "Wat je vastlegt",
+          "body": "Noteer voltooiing, startwrijving, herinnerde woorden, hergebruik van één correctie, inspanning en herstel na een gemiste dag."
+        },
+        {
+          "id": "routine-limits",
+          "title": "Grenzen van de test",
+          "body": "Een week is te kort voor duurzaam leereffect en wordt beïnvloed door voorkennis, motivatie, slaap en moeilijkheid. Zelfwaardering is geen normscore."
+        },
+        {
+          "id": "routine-criteria",
+          "title": "Besliscriteria",
+          "body": "Beoordeel trouw, haalbare inspanning, actief ophalen, gespreide herhaling, feedback, variatie, terugkeer en geen verborgen betaaldwang."
+        }
+      ],
+      "query": "beste taalleerroutine",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "De handigste manier om de beste taalleerroutine te benaderen is door echte zinnen te oefenen, een korte correctie te krijgen en dezelfde scène met meer vertrouwen te herhalen. Beoordeel trouw, haalbare inspanning, actief ophalen, gespreide herhaling, feedback, variatie, terugkeer en geen verborgen betaaldwang.",
+      "practicePrompt": "Plan zeven dagen: tien minuten gesprek op dag 1, 3, 5 en 7 en vijf minuten woordherinnering op dag 2, 4 en 6. Noteer plan en uitvoering. Gebruik dezelfde korte scène op dag 1 en 7. Noteer startgemak, woorden zonder hulp, hergebruikte correcties en gemiste dagen zonder vloeiendheidsclaim.",
+      "takeaways": [
+        "Reproduceerbare methode: Leg het schema vooraf vast, houd sessies kort en gebruik een eenvoudig logboek",
+        "Wat je vastlegt: Noteer voltooiing, startwrijving, herinnerde woorden, hergebruik van één correctie, inspanning en herstel na een gemiste dag",
+        "Besliscriteria: Beoordeel trouw, haalbare inspanning, actief ophalen, gespreide herhaling, feedback, variatie, terugkeer en geen verborgen betaaldwang"
+      ],
+      "faq": [
+        [
+          "Bewijst deze test dat beste taalleerroutine: een praktische gids om eerst te spreken de beste keuze is?",
+          "Nee. Dit is een reproduceerbare productcontrole, geen onderzoek naar leerresultaten. Beoordeel waarnemingen en beperkingen samen. Een week is te kort voor duurzaam leereffect en wordt beïnvloed door voorkennis, motivatie, slaap en moeilijkheid. Zelfwaardering is geen normscore."
+        ]
+      ]
+    },
+    "pl": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Strona produktu HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia redakcyjna HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Testy produktu HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "ESOKJ Rady Europy",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "najlepsza rutyna do nauki języka: praktyczny przewodnik polegający na mówieniu…",
+      "description": "Przydatny przewodnik po najlepsza rutyna do nauki języka z prawdziwą rozmową, wymową, kulturą, codziennymi czynnościami i bezpłatną praktyką HablaYa.",
+      "answer": "Najbardziej użytecznym sposobem podejścia do najlepsza rutyna do nauki języka jest przećwiczenie prawdziwych zdań, uzyskanie krótkiej korekty i powtórzenie tej samej sceny z większą pewnością.",
+      "examples": [
+        "Zaplanuj siedem dni: dziesięć minut rozmowy w dni 1, 3, 5 i 7 oraz pięć minut przypominania słów w dni 2, 4 i 6.",
+        "Użyj tej samej krótkiej sceny w dni 1 i 7. Zapisz łatwość startu, słowa bez podpowiedzi, użyte korekty i przyczyny przerw bez wniosku o płynności."
+      ],
+      "sections": [
+        {
+          "id": "seven-day-plan",
+          "title": "Metoda możliwa do powtórzenia",
+          "body": "Ustal plan przed startem, zachowaj krótkie sesje i prosty dziennik. Powtórz zadanie kotwiczące na początku i końcu w tych samych warunkach."
+        },
+        {
+          "id": "adherence-log",
+          "title": "Co zapisać",
+          "body": "Zapisz wykonanie, opór startu, przypomniane słowa, ponowne użycie korekty, wysiłek i powrót po opuszczonym dniu."
+        },
+        {
+          "id": "routine-limits",
+          "title": "Ograniczenia testu",
+          "body": "Tydzień jest zbyt krótki dla trwałych wniosków i zależy od wiedzy, motywacji, snu i trudności. Samoocena nie jest wynikiem standardowym."
+        },
+        {
+          "id": "routine-criteria",
+          "title": "Kryteria decyzji",
+          "body": "Oceń regularność, rozsądny wysiłek, aktywne przypominanie, odstępy, feedback, różnorodność, powrót i brak ukrytej presji płatności."
+        }
+      ],
+      "query": "najlepsza rutyna do nauki języka",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Najbardziej użytecznym sposobem podejścia do najlepsza rutyna do nauki języka jest przećwiczenie prawdziwych zdań, uzyskanie krótkiej korekty i powtórzenie tej samej sceny z większą pewnością. Oceń regularność, rozsądny wysiłek, aktywne przypominanie, odstępy, feedback, różnorodność, powrót i brak ukrytej presji płatności.",
+      "practicePrompt": "Zaplanuj siedem dni: dziesięć minut rozmowy w dni 1, 3, 5 i 7 oraz pięć minut przypominania słów w dni 2, 4 i 6. Użyj tej samej krótkiej sceny w dni 1 i 7. Zapisz łatwość startu, słowa bez podpowiedzi, użyte korekty i przyczyny przerw bez wniosku o płynności.",
+      "takeaways": [
+        "Metoda możliwa do powtórzenia: Ustal plan przed startem, zachowaj krótkie sesje i prosty dziennik",
+        "Co zapisać: Zapisz wykonanie, opór startu, przypomniane słowa, ponowne użycie korekty, wysiłek i powrót po opuszczonym dniu",
+        "Kryteria decyzji: Oceń regularność, rozsądny wysiłek, aktywne przypominanie, odstępy, feedback, różnorodność, powrót i brak ukrytej presji płatności"
+      ],
+      "faq": [
+        [
+          "Czy ten test dowodzi, że najlepsza rutyna do nauki języka: praktyczny przewodnik polegający na mówieniu… jest najlepszym wyborem?",
+          "Nie. To powtarzalna kontrola produktu, a nie badanie efektów nauki. Wniosek wymaga zestawienia obserwacji i ograniczeń. Tydzień jest zbyt krótki dla trwałych wniosków i zależy od wiedzy, motywacji, snu i trudności. Samoocena nie jest wynikiem standardowym."
+        ]
+      ]
+    },
+    "tr": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa ürün sayfası",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editoryal metodolojisi",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa ürün testleri",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "Avrupa Konseyi CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "en iyi dil öğrenme rutini: pratik, öncelikli konuşma kılavuzu",
+      "description": "Gerçek konuşma, telaffuz, kültür, günlük rutinler ve ücretsiz HablaYa alıştırmaları içeren faydalı bir en iyi dil öğrenme rutini kılavuzu.",
+      "answer": "en iyi dil öğrenme rutini'e yaklaşmanın en yararlı yolu gerçek cümlelerle pratik yapmak, kısa düzeltmeler yapmak ve aynı sahneyi daha özgüvenli bir şekilde tekrarlamaktır.",
+      "examples": [
+        "Yedi gün planlayın: 1, 3, 5 ve 7. gün on dakika konuşma; 2, 4 ve 6. gün beş dakika kelime hatırlama. Plan ve gerçekleşeni yazın.",
+        "1 ve 7. gün aynı kısa sahneyi kullanın. Başlama kolaylığı, ipucusuz kelimeler, yeniden kullanılan düzeltmeler ve kaçırma nedenlerini kaydedin."
+      ],
+      "sections": [
+        {
+          "id": "seven-day-plan",
+          "title": "Tekrarlanabilir yöntem",
+          "body": "Başlamadan programı belirleyin, oturumları kısa tutun ve basit günlük kullanın. Aynı koşulda başlangıç ve sonda bir çapa görevi tekrarlayın."
+        },
+        {
+          "id": "adherence-log",
+          "title": "Kaydedilecek noktalar",
+          "body": "Tamamlama, başlangıç engeli, hatırlanan kelime, bir düzeltmenin kullanımı, çaba ve kaçan gün sonrası dönüşü kaydedin."
+        },
+        {
+          "id": "routine-limits",
+          "title": "Testin sınırları",
+          "body": "Bir hafta kalıcı öğrenmeyi kanıtlamak için kısadır ve ön bilgi, motivasyon, uyku ile zorluktan etkilenir. Öz değerlendirme standart puan değildir."
+        },
+        {
+          "id": "routine-criteria",
+          "title": "Karar ölçütleri",
+          "body": "Devam, sürdürülebilir çaba, aktif hatırlama, aralıklı tekrar, geri bildirim, çeşitlilik, dönüş ve gizli ödeme baskısının yokluğunu değerlendirin."
+        }
+      ],
+      "query": "en iyi dil öğrenme rutini",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "en iyi dil öğrenme rutini'e yaklaşmanın en yararlı yolu gerçek cümlelerle pratik yapmak, kısa düzeltmeler yapmak ve aynı sahneyi daha özgüvenli bir şekilde tekrarlamaktır. Devam, sürdürülebilir çaba, aktif hatırlama, aralıklı tekrar, geri bildirim, çeşitlilik, dönüş ve gizli ödeme baskısının yokluğunu değerlendirin.",
+      "practicePrompt": "Yedi gün planlayın: 1, 3, 5 ve 7. gün on dakika konuşma; 2, 4 ve 6. gün beş dakika kelime hatırlama. Plan ve gerçekleşeni yazın. 1 ve 7. gün aynı kısa sahneyi kullanın. Başlama kolaylığı, ipucusuz kelimeler, yeniden kullanılan düzeltmeler ve kaçırma nedenlerini kaydedin.",
+      "takeaways": [
+        "Tekrarlanabilir yöntem: Başlamadan programı belirleyin, oturumları kısa tutun ve basit günlük kullanın",
+        "Kaydedilecek noktalar: Tamamlama, başlangıç engeli, hatırlanan kelime, bir düzeltmenin kullanımı, çaba ve kaçan gün sonrası dönüşü kaydedin",
+        "Karar ölçütleri: Devam, sürdürülebilir çaba, aktif hatırlama, aralıklı tekrar, geri bildirim, çeşitlilik, dönüş ve gizli ödeme baskısının yokluğunu değerlendirin"
+      ],
+      "faq": [
+        [
+          "Bu test en iyi dil öğrenme rutini: pratik, öncelikli konuşma kılavuzu seçeneğinin en iyi olduğunu kanıtlar mı?",
+          "Hayır. Bu, tekrarlanabilir bir ürün kontrolüdür; öğrenme sonucu araştırması değildir. Gözlem ve sınırlar birlikte değerlendirilmelidir. Bir hafta kalıcı öğrenmeyi kanıtlamak için kısadır ve ön bilgi, motivasyon, uyku ile zorluktan etkilenir. Öz değerlendirme standart puan değildir."
+        ]
+      ]
+    },
+    "id": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Halaman produk HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologi editorial HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Pengujian produk HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "CEFR Dewan Eropa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "rutinitas pembelajaran bahasa terbaik: panduan praktis berbicara terlebih dahulu",
+      "description": "Panduan berguna untuk rutinitas pembelajaran bahasa terbaik dengan percakapan nyata, pengucapan, budaya, rutinitas harian, dan latihan HablaYa gratis.",
+      "answer": "Cara paling berguna untuk mendekati rutinitas pembelajaran bahasa terbaik adalah dengan melatih kalimat nyata, mendapatkan koreksi singkat, dan mengulangi adegan yang sama dengan lebih percaya diri.",
+      "examples": [
+        "Rencanakan tujuh hari: percakapan sepuluh menit pada hari 1, 3, 5, dan 7; ingatan kosakata lima menit pada hari 2, 4, dan 6.",
+        "Gunakan adegan pendek yang sama pada hari 1 dan 7. Catat kemudahan mulai, kata tanpa petunjuk, koreksi terpakai, dan alasan absen tanpa klaim kefasihan."
+      ],
+      "sections": [
+        {
+          "id": "seven-day-plan",
+          "title": "Metode yang dapat diulang",
+          "body": "Tetapkan jadwal sebelum mulai, jaga sesi singkat, dan gunakan catatan sederhana. Ulangi satu tugas jangkar pada awal dan akhir dengan kondisi sama."
+        },
+        {
+          "id": "adherence-log",
+          "title": "Hal yang dicatat",
+          "body": "Catat penyelesaian, hambatan mulai, kata yang diingat, penggunaan ulang koreksi, usaha, dan kembali setelah hari terlewat."
+        },
+        {
+          "id": "routine-limits",
+          "title": "Batas pengujian",
+          "body": "Satu minggu terlalu singkat untuk membuktikan belajar tahan lama dan dipengaruhi pengetahuan, motivasi, tidur, dan kesulitan. Penilaian diri bukan skor baku."
+        },
+        {
+          "id": "routine-criteria",
+          "title": "Kriteria keputusan",
+          "body": "Nilai kepatuhan, usaha wajar, pengambilan aktif, pengulangan berjeda, umpan balik, variasi, kembali setelah absen, dan tanpa tekanan pembayaran tersembunyi."
+        }
+      ],
+      "query": "rutinitas pembelajaran bahasa terbaik",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Cara paling berguna untuk mendekati rutinitas pembelajaran bahasa terbaik adalah dengan melatih kalimat nyata, mendapatkan koreksi singkat, dan mengulangi adegan yang sama dengan lebih percaya diri. Nilai kepatuhan, usaha wajar, pengambilan aktif, pengulangan berjeda, umpan balik, variasi, kembali setelah absen, dan tanpa tekanan pembayaran tersembunyi.",
+      "practicePrompt": "Rencanakan tujuh hari: percakapan sepuluh menit pada hari 1, 3, 5, dan 7; ingatan kosakata lima menit pada hari 2, 4, dan 6. Gunakan adegan pendek yang sama pada hari 1 dan 7. Catat kemudahan mulai, kata tanpa petunjuk, koreksi terpakai, dan alasan absen tanpa klaim kefasihan.",
+      "takeaways": [
+        "Metode yang dapat diulang: Tetapkan jadwal sebelum mulai, jaga sesi singkat, dan gunakan catatan sederhana",
+        "Hal yang dicatat: Catat penyelesaian, hambatan mulai, kata yang diingat, penggunaan ulang koreksi, usaha, dan kembali setelah hari terlewat",
+        "Kriteria keputusan: Nilai kepatuhan, usaha wajar, pengambilan aktif, pengulangan berjeda, umpan balik, variasi, kembali setelah absen, dan tanpa tekanan pembayaran tersembunyi"
+      ],
+      "faq": [
+        [
+          "Apakah pengujian ini membuktikan bahwa rutinitas pembelajaran bahasa terbaik: panduan praktis berbicara terlebih dahulu adalah pilihan terbaik?",
+          "Tidak. Ini pemeriksaan produk yang dapat diulang, bukan studi hasil belajar. Nilai bukti dan batasnya secara bersamaan. Satu minggu terlalu singkat untuk membuktikan belajar tahan lama dan dipengaruhi pengetahuan, motivasi, tidur, dan kesulitan. Penilaian diri bukan skor baku."
+        ]
+      ]
+    },
+    "ru": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Страница продукта HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Редакционная методология HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Тестирование продукта HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "CEFR Совета Европы",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "лучшая программа изучения языка: практическое руководство «сначала говорение»",
+      "description": "Полезное руководство по лучшая программа изучения языка с реальным разговором, произношением, культурой, распорядком дня и бесплатной практикой HablaYa.",
+      "answer": "Самый полезный способ освоить лучшая программа изучения языка — это попрактиковаться в реальных предложениях, внести краткие исправления и повторить одну и ту же сцену с большей уверенностью.",
+      "examples": [
+        "Запланируйте семь дней: десять минут разговора в дни 1, 3, 5 и 7 и пять минут вспоминания слов в дни 2, 4 и 6.",
+        "Используйте одну сцену в дни 1 и 7. Запишите лёгкость старта, слова без подсказок, повторные коррекции и причины пропусков без вывода о беглости."
+      ],
+      "sections": [
+        {
+          "id": "seven-day-plan",
+          "title": "Воспроизводимый метод",
+          "body": "Определите план заранее, делайте короткие сессии и ведите простой журнал. Повторите одну опорную задачу в начале и конце."
+        },
+        {
+          "id": "adherence-log",
+          "title": "Что записывать",
+          "body": "Запишите выполнение, сопротивление старту, вспомненные слова, повтор коррекции, усилие и возврат после пропуска."
+        },
+        {
+          "id": "routine-limits",
+          "title": "Ограничения проверки",
+          "body": "Неделя слишком коротка для доказательства устойчивого обучения и зависит от опыта, мотивации, сна и сложности. Самооценка не стандартный балл."
+        },
+        {
+          "id": "routine-criteria",
+          "title": "Критерии решения",
+          "body": "Оцените регулярность, посильное усилие, активное вспоминание, интервалы, обратную связь, разнообразие, возврат и отсутствие скрытого давления оплаты."
+        }
+      ],
+      "query": "лучшая программа изучения языка",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Самый полезный способ освоить лучшая программа изучения языка — это попрактиковаться в реальных предложениях, внести краткие исправления и повторить одну и ту же сцену с большей уверенностью. Оцените регулярность, посильное усилие, активное вспоминание, интервалы, обратную связь, разнообразие, возврат и отсутствие скрытого давления оплаты.",
+      "practicePrompt": "Запланируйте семь дней: десять минут разговора в дни 1, 3, 5 и 7 и пять минут вспоминания слов в дни 2, 4 и 6. Используйте одну сцену в дни 1 и 7. Запишите лёгкость старта, слова без подсказок, повторные коррекции и причины пропусков без вывода о беглости.",
+      "takeaways": [
+        "Воспроизводимый метод: Определите план заранее, делайте короткие сессии и ведите простой журнал",
+        "Что записывать: Запишите выполнение, сопротивление старту, вспомненные слова, повтор коррекции, усилие и возврат после пропуска",
+        "Критерии решения: Оцените регулярность, посильное усилие, активное вспоминание, интервалы, обратную связь, разнообразие, возврат и отсутствие скрытого давления оплаты"
+      ],
+      "faq": [
+        [
+          "Доказывает ли эта проверка, что лучшая программа изучения языка: практическое руководство «сначала говорение» — лучший вариант?",
+          "Нет. Это воспроизводимая проверка продукта, а не исследование результатов обучения. Наблюдения нужно оценивать вместе с ограничениями. Неделя слишком коротка для доказательства устойчивого обучения и зависит от опыта, мотивации, сна и сложности. Самооценка не стандартный балл."
+        ]
+      ]
+    }
+  }
+}

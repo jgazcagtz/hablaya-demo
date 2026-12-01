@@ -1,0 +1,1368 @@
+{
+  "schemaVersion": 1,
+  "slug": "english-pronunciation-for-spanish-speakers",
+  "state": "published",
+  "cornerstone": true,
+  "locales": {
+    "es": {
+      "state": "published",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página del producto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodología editorial de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Actividades gratuitas de Cambridge English",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "Cambridge Dictionary: pronunciación en audio",
+          "url": "https://dictionary.cambridge.org/dictionary/english/"
+        }
+      ],
+      "query": "pronunciación de inglés para hispanohablantes",
+      "title": "Pronunciación de inglés para hispanohablantes: cinco sonidos",
+      "description": "Corrige los sonidos del inglés que más cuestan al venir del español: vocales, la V, consonantes finales y el acento, con un bucle de feedback de diez minutos.",
+      "answer": "Si hablas español, lo que más mejora tu pronunciación del inglés es entrenar cinco puntos: el par de vocales de ship y sheep, el sonido /v/, las consonantes finales, la h aspirada y el acento de palabra. Graba frases reales con voz, pide feedback por sonido y repite la frase corregida en la misma sesión.",
+      "examples": [
+        "Graba “The ship is carrying sheep and very heavy boxes” y pregunta qué vocales y consonantes se alejan de un acento natural. Repite solo las palabras señaladas y después la frase completa.",
+        "Lee en voz alta un mensaje corto de dos líneas, guarda la versión corregida y compara las dos grabaciones al día siguiente para oír la diferencia."
+      ],
+      "sections": [
+        {
+          "id": "priority-sounds",
+          "title": "Cinco sonidos que valen oro",
+          "body": "Para un hispanohablante, cinco objetivos concentran casi toda la mejora: la vocal corta de ship frente a la larga de sheep, el sonido /v/ que tiende a volverse /b/, las consonantes finales como la t de want, la h aspirada de happy y el acento en palabras largas como vegetable. Dominar estos cinco cambia tu claridad más que estudiar letra por letra."
+        },
+        {
+          "id": "ai-feedback-loop",
+          "title": "Un bucle de feedback de diez minutos",
+          "body": "Elige una frase con varios sonidos objetivo, grábala con tu voz y pide feedback por sonido, no consejos de gramática. Repite solo las palabras señaladas, después la frase completa y cierra grabando una versión limpia. Diez minutos al día rinden más que una hora de escucha pasiva, porque corriges con la frase fresca en la memoria."
+        },
+        {
+          "id": "spelling-traps",
+          "title": "Trampas de la ortografía inglesa",
+          "body": "La ortografía inglesa casi nunca indica cómo suena una palabra: el mismo ea suena distinto en heart, head y heap, y la terminación -ed cambia de sonido según la consonante anterior. Cuando el feedback marque una palabra, escucha su modelo de audio en un diccionario y guárdala junto a la frase que practicaste, nunca suelta."
+        },
+        {
+          "id": "measure-progress",
+          "title": "Mide claridad, no perfección",
+          "body": "El progreso es que te entiendan al primer intento. Una vez por semana graba el mismo párrafo, compáralo con el de la semana anterior y cuenta cuántas palabras necesitaron repetición. Menos repeticiones en los cinco sonidos objetivo significa que el método funciona, aunque tu acento siga sonando a español."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Quien busca pronunciación de inglés para hispanohablantes suele querer una lista corta de sonidos que corregir y una forma de escuchar sus propios errores, no un curso completo de fonética.",
+      "practicePrompt": "Graba una frase que reúna los cinco objetivos, como “Very happy ships carry heavy boxes”. Pregunta qué sonidos se desvían, repite tres veces la frase corregida y grábala de nuevo para comparar.",
+      "takeaways": [
+        "Empieza por cinco contrastes: ship/sheep, la v de very, las consonantes finales, la h de happy y el acento.",
+        "Pide feedback de pronunciación con voz; el texto escrito no permite evaluarte.",
+        "Repite la frase corregida en la misma sesión para que el cambio se fije."
+      ],
+      "faq": [
+        [
+          "¿Sirve de verdad el feedback de IA para un hispanohablante?",
+          "Sí, cuando trabaja sobre tu voz. El feedback por sonido en frases grabadas muestra qué fonemas se desvían, y repetir enseguida la frase corregida es lo que crea el hábito nuevo. El chat escrito no escucha, así que usa siempre el micrófono."
+        ],
+        [
+          "¿En cuánto tiempo noto la diferencia?",
+          "La mayoría nota vocales y consonantes finales más claras en dos o tres semanas de sesiones diarias de diez minutos. El cambio aparece primero al comparar grabaciones y luego en conversaciones reales, cuando ya no te piden repetir palabras."
+        ]
+      ],
+      "qualityStatus": "reviewed",
+      "qualityIssues": []
+    },
+    "en": {
+      "state": "published",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa product surface",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editorial methodology",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Cambridge English free learning activities",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "Cambridge Dictionary audio pronunciations",
+          "url": "https://dictionary.cambridge.org/dictionary/english/"
+        }
+      ],
+      "query": "english pronunciation for spanish speakers",
+      "title": "English pronunciation for Spanish speakers: where to start",
+      "description": "Fix the English sounds Spanish speakers miss most: vowel pairs, V and B, final consonants, and word stress, with a ten-minute AI feedback loop.",
+      "answer": "Spanish speakers improve English pronunciation fastest by drilling five things: the short i in ship versus sheep, the v sound that slips into a b, final consonants, the h in happy, and word stress. Record real sentences, get sound-level feedback, and repeat the corrected sentence in the same session.",
+      "examples": [
+        "Record “The ship is carrying sheep and very heavy boxes” and ask which vowels and consonants drift from a natural accent. Repeat only the flagged words, then the whole sentence.",
+        "Read a two-line voice message aloud, save the corrected recording, and compare both takes the next day to hear exactly what changed."
+      ],
+      "sections": [
+        {
+          "id": "priority-sounds",
+          "title": "Five sounds worth fixing first",
+          "body": "Spanish speakers get the most value from five targets: the short vowel in ship versus the long vowel in sheep, the v sound that tends to become a b, final consonants such as the t in want, the h that disappears in happy, and word stress in long words like vegetable. These five change how understandable you sound more than any letter-by-letter study."
+        },
+        {
+          "id": "ai-feedback-loop",
+          "title": "A ten-minute AI feedback loop",
+          "body": "Pick one sentence that contains several target sounds, record it with your voice, and ask for sound-level feedback instead of grammar advice. Repeat only the flagged words, then the full sentence, and finish with a clean recording. Ten focused minutes a day beats an hour of passive listening because you correct while the sentence is still fresh."
+        },
+        {
+          "id": "spelling-traps",
+          "title": "Spelling traps that hide pronunciation",
+          "body": "English spelling rarely tells you how a word sounds. The same letters ea are pronounced differently in heart, head, and heap, and the ending ed changes sound after voiced and voiceless consonants. When feedback flags a word, listen to its audio model in a dictionary and save the word together with the sentence you practiced."
+        },
+        {
+          "id": "measure-progress",
+          "title": "Measure clarity, not perfection",
+          "body": "Progress means a listener understands you on the first try. Once a week, record the same paragraph, compare it with the previous week, and count how many words needed a repeat. Fewer repeats on your five target sounds means the method is working, even if your accent still sounds Spanish."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Spanish speakers searching for pronunciation help usually want a short list of sounds to fix and a way to hear their own mistakes, not a full phonetics course.",
+      "practicePrompt": "Record one sentence that packs the five targets, such as “Very happy ships carry heavy boxes.” Ask which sounds drift, repeat the corrected sentence three times, then record it again and compare.",
+      "takeaways": [
+        "Start with five contrasts: ship/sheep, the v in very, final consonants, the h in happy, and word stress.",
+        "Always request pronunciation feedback with your voice; typed text cannot hear you.",
+        "Repeat the corrected sentence in the same session so the fix sticks."
+      ],
+      "faq": [
+        [
+          "Can AI feedback really help a Spanish speaker reduce mistakes?",
+          "Yes, when it works on your voice. Sound-level feedback on recorded sentences shows which specific sounds drift, and repeating the corrected sentence immediately builds the new habit. Typed chat cannot hear you, so use the microphone."
+        ],
+        [
+          "How soon will I hear a difference?",
+          "Most learners notice clearer vowels and final consonants within two or three weeks of daily ten-minute sessions. The change shows up first in recorded comparisons, then in real conversations when people stop asking you to repeat words."
+        ]
+      ],
+      "qualityStatus": "reviewed",
+      "qualityIssues": []
+    },
+    "pt": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página do produto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editorial da HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Atividades gratuitas da Cambridge English",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "Cambridge Dictionary: pronúncia em áudio",
+          "url": "https://dictionary.cambridge.org/dictionary/english/"
+        }
+      ],
+      "query": "pronúncia de inglês para falantes de espanhol",
+      "title": "Pronúncia de inglês para falantes de espanhol: cinco sons",
+      "description": "Corrija os sons do inglês mais difíceis para quem fala espanhol: vogais, o v, consoantes finais e a tonicidade, com um ciclo de feedback de dez minutos.",
+      "answer": "Quem fala espanhol melhora a pronúncia do inglês mais rápido treinando cinco pontos: a vogal curta de ship e a longa de sheep, o som de v que vira b, as consoantes finais, o h aspirado e a sílaba tônica. Grave frases reais com voz, peça feedback por som e repita a frase corrigida na mesma sessão.",
+      "examples": [
+        "Grave “The ship is carrying sheep and very heavy boxes” e pergunte quais vogais e consoantes fogem de um sotaque natural. Repita só as palavras assinaladas e depois a frase inteira.",
+        "Leia em voz alta uma mensagem curta de duas linhas, salve a versão corrigida e compare as duas gravações no dia seguinte para ouvir a diferença."
+      ],
+      "sections": [
+        {
+          "id": "priority-sounds",
+          "title": "Cinco sons que valem ouro",
+          "body": "Para quem fala espanhol, cinco alvos concentram quase toda a melhora: a vogal curta de ship diante da longa de sheep, o som de v que tende a virar b, consoantes finais como o t de want, o h aspirado de happy e a tonicidade em palavras longas como vegetable. Dominar esses cinco muda a sua clareza mais do que estudar letra por letra."
+        },
+        {
+          "id": "ai-feedback-loop",
+          "title": "Um ciclo de feedback de dez minutos",
+          "body": "Escolha uma frase com vários sons-alvo, grave com a sua voz e peça feedback por som, não conselhos de gramática. Repita só as palavras assinaladas, depois a frase completa e termine com uma gravação limpa. Dez minutos por dia rendem mais que uma hora de escuta passiva, porque você corrige com a frase ainda fresca."
+        },
+        {
+          "id": "spelling-traps",
+          "title": "Armadilhas da grafia inglesa",
+          "body": "A grafia do inglês quase nunca mostra como a palavra soa: o mesmo ea tem sons diferentes em heart, head e heap, e a terminação ed muda de som conforme a consoante anterior. Quando o feedback marcar uma palavra, ouça o modelo de áudio num dicionário e salve a palavra junto com a frase praticada."
+        },
+        {
+          "id": "measure-progress",
+          "title": "Meça clareza, não perfeição",
+          "body": "Progresso é ser entendido na primeira tentativa. Uma vez por semana, grave o mesmo parágrafo, compare com a semana anterior e conte quantas palavras precisaram de repetição. Menos repetições nos cinco sons-alvo significa que o método funciona, mesmo que o seu sotaque continue perceptível."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Quem procura pronúncia de inglês partindo do espanhol geralmente quer uma lista curta de sons para corrigir e um jeito de ouvir os próprios erros, não um curso completo de fonética.",
+      "practicePrompt": "Grave uma frase que reúna os cinco alvos, como “Very happy ships carry heavy boxes”. Pergunte quais sons desviaram, repita três vezes a frase corrigida e grave de novo para comparar.",
+      "takeaways": [
+        "Comece por cinco contrastes: ship/sheep, o v de very, consoantes finais, o h de happy e a tonicidade.",
+        "Peça feedback de pronúncia com a voz; texto digitado não permite avaliar o som.",
+        "Repita a frase corregida na mesma sessão para o ajuste virar hábito."
+      ],
+      "faq": [
+        [
+          "O feedback de IA realmente ajuda quem fala espanhol?",
+          "Sim, quando trabalha sobre a sua voz. O feedback por som em frases gravadas mostra quais fonemas desviaram, e repetir logo a frase corrigida é o que cria o hábito novo. O chat escrito não escuta, então use sempre o microfone."
+        ],
+        [
+          "Em quanto tempo noto diferença?",
+          "A maioria percebe vogais e consoantes finais mais claras em duas ou três semanas de sessões diárias de dez minutos. A mudança aparece primeiro na comparação de gravações e depois em conversas reais, quando já pedem menos repetições."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "fr": {
+      "state": "published",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Page du produit HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Méthodologie éditoriale de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Activités gratuites de Cambridge English",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "Cambridge Dictionary : prononciations audio",
+          "url": "https://dictionary.cambridge.org/dictionary/english/"
+        }
+      ],
+      "query": "prononciation anglais pour hispanophones",
+      "title": "Prononciation de l’anglais pour hispanophones : cinq sons",
+      "description": "Corrigez les sons anglais difficiles pour les hispanophones : voyelles, le v, consonnes finales et accent de mot, avec une boucle de feedback de dix minutes.",
+      "answer": "Pour un hispanophone, la prononciation anglaise progresse plus vite en travaillant cinq points : la voyelle brève de ship face à la longue de sheep, le son v qui glisse vers b, les consonnes finales, le h aspiré et l’accentuation. Enregistrez des phrases réelles, demandez un feedback par son et répétez la phrase corrigée dans la même séance.",
+      "examples": [
+        "Enregistrez « The ship is carrying sheep and very heavy boxes » et demandez quelles voyelles et consonnes s’écartent d’un accent naturel. Répétez seulement les mots signalés, puis la phrase entière.",
+        "Lisez à voix haute un court message de deux lignes, gardez la version corrigée et comparez les deux enregistrements le lendemain pour entendre la différence."
+      ],
+      "sections": [
+        {
+          "id": "priority-sounds",
+          "title": "Cinq sons à corriger en priorité",
+          "body": "Pour un hispanophone, cinq cibles concentrent l’essentiel du progrès : la voyelle brève de ship face à la longue de sheep, le son v qui tend à devenir b, les consonnes finales comme le t de want, le h qui disparaît dans happy et l’accentuation des mots longs comme vegetable. Maîtriser ces cinq points change votre clarté plus que toute étude lettre par lettre."
+        },
+        {
+          "id": "ai-feedback-loop",
+          "title": "Une boucle de feedback de dix minutes",
+          "body": "Choisissez une phrase contenant plusieurs sons cibles, enregistrez-la avec votre voix et demandez un feedback par son plutôt que des conseils de grammaire. Répétez les mots signalés, puis la phrase complète, et terminez par un enregistrement propre. Dix minutes par jour valent mieux qu’une heure d’écoute passive, car vous corrigez la phrase encore fraîche en mémoire."
+        },
+        {
+          "id": "spelling-traps",
+          "title": "Les pièges de l’orthographe anglaise",
+          "body": "L’orthographe anglaise indique rarement la prononciation : les mêmes lettres ea se prononcent différemment dans heart, head et heap, et la terminaison ed change de son selon la consonne précédente. Quand le feedback signale un mot, écoutez son modèle audio dans un dictionnaire et enregistrez-le avec la phrase travaillée."
+        },
+        {
+          "id": "measure-progress",
+          "title": "Mesurez la clarté, pas la perfection",
+          "body": "Le progrès, c’est être compris du premier coup. Une fois par semaine, enregistrez le même paragraphe, comparez-le à la semaine précédente et comptez les mots à répéter. Moins de répétitions sur vos cinq sons cibles signifie que la méthode fonctionne, même si votre accent reste perceptible."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Les hispanophones qui cherchent à améliorer leur prononciation veulent généralement une liste courte de sons à corriger et un moyen d’entendre leurs propres erreurs, pas un cours complet de phonétique.",
+      "practicePrompt": "Enregistrez une phrase qui regroupe les cinq cibles, comme « Very happy ships carry heavy boxes ». Demandez quels sons s’écartent, répétez trois fois la phrase corrigée, puis réenregistrez pour comparer.",
+      "takeaways": [
+        "Commencez par cinq contrastes : ship/sheep, le v de very, les consonnes finales, le h de happy et l’accent de mot.",
+        "Demandez toujours le feedback de prononciation en voix ; le texte écrit ne permet pas de vous évaluer.",
+        "Répétez la phrase corrigée dans la même séance pour que la correction s’installe."
+      ],
+      "faq": [
+        [
+          "Le feedback IA aide-t-il vraiment les hispanophones ?",
+          "Oui, quand il travaille sur votre voix. Le feedback par son sur des phrases enregistrées montre quels phonèmes s’écartent, et répéter immédiatement la phrase corrigée installe la nouvelle habitude. Le chat écrit n’entend rien, utilisez donc le micro."
+        ],
+        [
+          "En combien de temps entend-on la différence ?",
+          "La plupart des apprenants entendent des voyelles et des consonnes finales plus claires en deux ou trois semaines de séances quotidiennes de dix minutes. Le changement apparaît d’abord dans les comparaisons enregistrées, puis en conversation réelle quand on ne demande plus de répéter."
+        ]
+      ],
+      "qualityStatus": "reviewed",
+      "qualityIssues": []
+    },
+    "it": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Pagina del prodotto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editoriale di HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Attività gratuite di Cambridge English",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "Cambridge Dictionary: pronunce audio",
+          "url": "https://dictionary.cambridge.org/dictionary/english/"
+        }
+      ],
+      "query": "pronuncia dell’inglese per spagnoli",
+      "title": "Pronuncia dell’inglese per spagnoli: cinque suoni",
+      "description": "Correggi i suoni dell’inglese difficili per chi parla spagnolo: vocali, la v, consonanti finali e accento, con un ciclo di feedback di dieci minuti.",
+      "answer": "Chi parla spagnolo migliora la pronuncia inglese allenando cinque punti: la vocale breve di ship contro la lunga di sheep, il suono della v che diventa b, le consonanti finali, la h aspirata e l’accento di parola. Registra frasi vere con la voce, chiedi un feedback sul suono e ripeti la frase corretta nella stessa sessione.",
+      "examples": [
+        "Registra “The ship is carrying sheep and very heavy boxes” e chiedi quali vocali e consonanti si allontanano da un accento naturale. Ripeti solo le parole segnalate, poi la frase intera.",
+        "Leggi ad alta voce un messaggio breve di due righe, salva la versione corretta e confronta le due registrazioni il giorno dopo per sentire la differenza."
+      ],
+      "sections": [
+        {
+          "id": "priority-sounds",
+          "title": "Cinque suoni che valgono oro",
+          "body": "Per chi parla spagnolo, cinque obiettivi concentrano quasi tutto il miglioramento: la vocale breve di ship davanti alla lunga di sheep, il suono della v che tende a diventare b, le consonanti finali come la t di want, la h di happy e l’accento nelle parole lunghe come vegetable. Padroneggiare questi cinque cambia la tua chiarezza più di qualsiasi studio lettera per lettera."
+        },
+        {
+          "id": "ai-feedback-loop",
+          "title": "Un ciclo di feedback di dieci minuti",
+          "body": "Scegli una frase con diversi suoni obiettivo, registrala con la tua voce e chiedi un feedback sul suono, non consigli di grammatica. Ripeti solo le parole segnalate, poi la frase completa e chiudi con una registrazione pulita. Dieci minuti al giorno rendono più di un’ora di ascolto passivo, perché correggi mentre la frase è ancora fresca."
+        },
+        {
+          "id": "spelling-traps",
+          "title": "Le trappole dell’ortografia inglese",
+          "body": "L’ortografia inglese quasi mai rivela come suona una parola: le stesse lettere ea si pronunciano diversamente in heart, head e heap, e la terminazione ed cambia suono secondo la consonante precedente. Quando il feedback segnala una parola, ascolta il modello audio in un dizionario e salvala insieme alla frase praticata."
+        },
+        {
+          "id": "measure-progress",
+          "title": "Misura la chiarezza, non la perfezione",
+          "body": "Il progresso è farsi capire al primo tentativo. Una volta a settimana registra lo stesso paragrafo, confrontalo con quello della settimana prima e conta quante parole hanno bisogno di ripetizione. Meno ripetizioni sui cinque suoni obiettivo significa che il metodo funziona, anche se il tuo accento resta percepibile."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Chi cerca la pronuncia inglese partendo dallo spagnolo vuole di solito una lista breve di suoni da correggere e un modo per sentire i propri errori, non un corso completo di fonetica.",
+      "practicePrompt": "Registra una frase che riunisce i cinque obiettivi, come “Very happy ships carry heavy boxes”. Chiedi quali suoni deviano, ripeti tre volte la frase corretta e registra di nuovo per confrontare.",
+      "takeaways": [
+        "Inizia con cinque contrasti: ship/sheep, la v di very, le consonanti finali, la h di happy e l’accento.",
+        "Chiedi sempre il feedback sulla pronuncia a voce; il testo scritto non può sentirti.",
+        "Ripeti la frase corretta nella stessa sessione per fissare la correzione."
+      ],
+      "faq": [
+        [
+          "Il feedback dell’IA aiuta davvero chi parla spagnolo?",
+          "Sì, quando lavora sulla tua voce. Il feedback sul suono di frasi registrate mostra quali fonemi deviano, e ripetere subito la frase corretta crea la nuova abitudine. La chat scritta non sente, quindi usa sempre il microfono."
+        ],
+        [
+          "In quanto tempo noterò la differenza?",
+          "La maggior parte nota vocali e consonanti finali più chiare entro due o tre settimane di sessioni quotidiane di dieci minuti. Il cambiamento si vede prima nei confronti tra registrazioni e poi nelle conversazioni reali, quando non ti chiedono più di ripetere."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "de": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-Produktseite",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redaktionsmethodik von HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Kostenlose Lernaktivitäten von Cambridge English",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "Cambridge Dictionary: Audio-Aussprachen",
+          "url": "https://dictionary.cambridge.org/dictionary/english/"
+        }
+      ],
+      "query": "englische aussprache für spanischsprecher",
+      "title": "Englische Aussprache für Spanischsprecher: fünf Laute",
+      "description": "Verbessere die englischen Laute, die Spanischsprechern schwerfallen: Vokale, das v, Endkonsonanten und Wortbetonung, mit einer zehnminütigen Feedback-Schleife.",
+      "answer": "Spanischsprecher verbessern die englische Aussprache am schnellsten mit fünf Übungszielen: dem kurzen i in ship gegenüber sheep, dem v-Laut, der zum b wird, Endkonsonanten, dem h in happy und der Wortbetonung. Nimm echte Sätze mit deiner Stimme auf, hole Feedback zu einzelnen Lauten und wiederhole den korrigierten Satz in derselben Einheit.",
+      "examples": [
+        "Nimm „The ship is carrying sheep and very heavy boxes“ auf und frage, welche Vokale und Konsonanten von einer natürlichen Aussprache abweichen. Wiederhole nur die markierten Wörter, dann den ganzen Satz.",
+        "Lies eine kurze Sprachnachricht mit zwei Zeilen laut vor, speichere die korrigierte Aufnahme und vergleiche beide Aufnahmen am nächsten Tag."
+      ],
+      "sections": [
+        {
+          "id": "priority-sounds",
+          "title": "Fünf Laute, die zuerst dran sind",
+          "body": "Für Spanischsprecher konzentriert sich fast der ganze Fortschritt auf fünf Ziele: den kurzen Vokal in ship gegenüber dem langen in sheep, das v, das oft zum b wird, Endkonsonanten wie das t in want, das h in happy und die Betonung langer Wörter wie vegetable. Diese fünf verbessern deine Verständlichkeit mehr als jede isolierte Buchstabenübung."
+        },
+        {
+          "id": "ai-feedback-loop",
+          "title": "Eine zehnminütige Feedback-Schleife",
+          "body": "Wähle einen Satz mit mehreren Ziellauten, nimm ihn mit deiner Stimme auf und fordere Feedback zu Lauten statt Grammatiktipps an. Wiederhole nur die markierten Wörter, dann den ganzen Satz, und schließe mit einer sauberen Aufnahme. Zehn Minuten täglich bringen mehr als eine Stunde passives Hören, weil du korrigierst, solange der Satz frisch ist."
+        },
+        {
+          "id": "spelling-traps",
+          "title": "Rechtschreibfallen im Englischen",
+          "body": "Die englische Rechtschreibung verrät selten, wie ein Wort klingt: dieselben Buchstaben ea klingen in heart, head und heap unterschiedlich, und die Endung ed ändert sich nach stimmhaften und stimmlosen Konsonanten. Wenn Feedback ein Wort markiert, höre das Audiomodell in einem Wörterbuch und speichere das Wort zusammen mit dem geübten Satz."
+        },
+        {
+          "id": "measure-progress",
+          "title": "Miss Verständlichkeit, nicht Perfektion",
+          "body": "Fortschritt heißt, dass dich jemand beim ersten Versuch versteht. Nimm einmal pro Woche denselben Absatz auf, vergleiche ihn mit der Vorwoche und zähle, wie viele Wörter eine Wiederholung brauchten. Weniger Wiederholungen bei den fünf Ziellauten zeigen, dass die Methode wirkt, auch wenn dein Akzent hörbar bleibt."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Wer als Spanischsprecher nach Aussprachehilfe sucht, will meist eine kurze Liste verbesserungswürdiger Laute und eine Möglichkeit, die eigenen Fehler zu hören, kein vollständiges Phonetikseminar.",
+      "practicePrompt": "Nimm einen Satz auf, der alle fünf Ziele enthält, zum Beispiel „Very happy ships carry heavy boxes“. Frage, welche Laute abweichen, wiederhole den korrigierten Satz dreimal und vergleiche die neue Aufnahme.",
+      "takeaways": [
+        "Beginne mit fünf Kontrasten: ship/sheep, das v in very, Endkonsonanten, das h in happy und die Wortbetonung.",
+        "Fordere Aussprache-Feedback immer per Stimme an; geschriebener Text kann dich nicht hören.",
+        "Wiederhole den korrigierten Satz in derselben Einheit, damit die Korrektur hängen bleibt."
+      ],
+      "faq": [
+        [
+          "Hilft KI-Feedback Spanischsprechern wirklich?",
+          "Ja, wenn es auf deiner Stimme arbeitet. Lautgenaues Feedback zu aufgenommenen Sätzen zeigt, welche Laute abweichen, und das sofortige Wiederholen des korrigierten Satzes baut die neue Gewohnheit auf. Geschriebener Chat hört nichts, nutze also das Mikrofon."
+        ],
+        [
+          "Nach wie langer Zeit hört man einen Unterschied?",
+          "Die meisten hören nach zwei bis drei Wochen täglicher Zehn-Minuten-Einheiten klarere Vokale und Endkonsonanten. Der Unterschied zeigt sich zuerst im Vergleich der Aufnahmen und später im echten Gespräch, wenn niemand mehr um Wiederholung bittet."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "ja": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 製品ページ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa の編集方針",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Cambridge English の無料学習アクティビティ",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "Cambridge Dictionary の音声発音",
+          "url": "https://dictionary.cambridge.org/dictionary/english/"
+        }
+      ],
+      "query": "スペイン語話者向けの英語の発音",
+      "title": "スペイン語話者の英語発音：まず直す5つ",
+      "description": "スペイン語話者が英語で間違えやすい音を集中的に直す方法。母音の対比、v の音、語尾の子音、h、単語のストレスを、10分のフィードバック作業で毎日練習します。",
+      "answer": "スペイン語話者の英語発音は、5つのポイントを絞って練習すると最短で改善します。ship と sheep の母音の違い、b になりがちな v の音、語尾の子音、happy の h、そして単語のストレスです。実際の文を声で録音し、音単位のフィードバックを受け、直した文をその場で繰り返し言います。",
+      "examples": [
+        "「The ship is carrying sheep and very heavy boxes」と録音し、自然な発音からどの母音と子音がずれるか尋ねます。指摘された語だけ、次に文全体を繰り返します。",
+        "短い音声メッセージを2行ほど声に出して読み、直った版を保存し、翌日2つの録音を比べて変化を確認します。"
+      ],
+      "sections": [
+        {
+          "id": "priority-sounds",
+          "title": "最初に直したい5つの音",
+          "body": "スペイン語話者にとって、伸びしろはほぼ5つに集約されます。ship の短い母音と sheep の長い母音の対比、b に転びやすい v の音、want の t のような語尾の子音、happy の h、そして vegetable のような長い単語のストレスです。この5つを整えると、一字ずつ学ぶよりずっと通じやすくなります。"
+        },
+        {
+          "id": "ai-feedback-loop",
+          "title": "10分のフィードバック作業",
+          "body": "狙いの音をいくつか含む一文を選び、自分の声で録音し、文法ではなく音単位のフィードバックを求めます。指摘された語だけ繰り返し、次に文全体、最後に良い録音で締めます。毎日10分の集中は、1時間の聞き流しより効果的です。文が記憶に新しいうちに直せるからです。"
+        },
+        {
+          "id": "spelling-traps",
+          "title": "つづり字の落とし穴",
+          "body": "英語のつづりは発音をほとんど教えてくれません。同じ ea の並びが heart、head、heap で音が変わり、語尾の ed も前の子音によって音が変わります。フィードバックで指摘された語は、辞書の音声モデルを聴き、練習した文と一緒に保存しましょう。"
+        },
+        {
+          "id": "measure-progress",
+          "title": "完璧さではなく通じるかを測る",
+          "body": "進歩の基準は、一度で伝わることです。週に一度、同じ段落を録音し、前の週と比べて、繰り返しが必要だった語の数を数えます。5つの狙いの音で繰り返しが減っていれば、アクセントが残っても練習は効いています。"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "発音を直したいスペイン語話者は、フォネティクスの講義よりも、直すべき音の短いリストと、自分の耳で間違いを確認する方法を求めています。",
+      "practicePrompt": "5つの狙いを含む一文を録音します（例：「Very happy ships carry heavy boxes」）。どの音がずれるか尋ね、直した文を3回繰り返し、もう一度録音して比べます。",
+      "takeaways": [
+        "まず5つの対比から：ship/sheep、very の v、語尾の子音、happy の h、単語のストレス。",
+        "発音フィードバックは必ず音声で。打った文字では声は評価できません。",
+        "直した文は同じセッション内で繰り返し、その場で定着させます。"
+      ],
+      "faq": [
+        [
+          "AIのフィードバックは本当に効きますか。",
+          "声に対して働くなら効きます。録音した文への音単位のフィードバックは、どの音がずれているかを具体的に示し、直した文をすぐ繰り返すことで新しい習慣を作ります。文字チャットには声が届かないので、必ずマイクを使います。"
+        ],
+        [
+          "どのくらいで変化に気づけますか。",
+          "多くの人は、毎日10分を2〜3週続けると、母音と語尾の子音がはっきり聞こえるようになったと感じます。変化はまず録音の比較で気づけ、その後、相手に繰り返しを求められなくなる形で会話に現れます。"
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "zh": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 产品页面",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 编辑方法",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Cambridge English 免费学习活动",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "Cambridge Dictionary 语音发音",
+          "url": "https://dictionary.cambridge.org/dictionary/english/"
+        }
+      ],
+      "query": "西班牙语母语者的英语发音",
+      "title": "西班牙语母语者的英语发音：先改这五处",
+      "description": "针对西班牙语母语者最难改的英语发音：元音对比、v 音、词尾辅音、h 和单词重音，用每天十分钟的语音反馈循环来练。",
+      "answer": "西班牙语母语者练英语发音，见效最快的是五个点：ship 和 sheep 的短长元音、容易发成 b 的 v、词尾辅音、happy 里的 h，以及单词重音。用语音录下真实句子，请求按音反馈，并在同一次练习里复述改好的句子。",
+      "examples": [
+        "录 “The ship is carrying sheep and very heavy boxes”，问哪些元音和辅音偏离了自然口音。先只重复被点名的词，再练整句。",
+        "把一条两行的短消息读出声，保存改好的录音，第二天对比两段录音，听出具体差别。"
+      ],
+      "sections": [
+        {
+          "id": "priority-sounds",
+          "title": "优先改的五个音",
+          "body": "对西班牙语母语者来说，进步空间几乎都集中在五处：ship 的短元音与 sheep 的长元音、容易变成 b 的 v 音、want 词尾的 t 这类辅音、happy 里的 h，以及 vegetable 这类长词的重音。把这五处理顺，比逐个字母地抠要有效得多，能明显提升可懂度。"
+        },
+        {
+          "id": "ai-feedback-loop",
+          "title": "十分钟的语音反馈循环",
+          "body": "挑一句包含多个目标音的句子，用自己的声音录音，要求按音反馈而不是语法建议。先重复被点名的词，再练整句，最后录一版干净的收尾。每天专注十分钟，胜过一小时被动听，因为纠音发生在句子还新鲜的时候。"
+        },
+        {
+          "id": "spelling-traps",
+          "title": "拼写的陷阱",
+          "body": "英语拼写几乎不提示读音：同样的 ea 在 heart、head、heap 里发音不同，词尾 ed 也随前面的辅音变化。反馈标出某个词时，去词典听它的真人音频，并把它和练过的句子一起保存，别孤立背单词。"
+        },
+        {
+          "id": "measure-progress",
+          "title": "衡量听得懂，而不是完美",
+          "body": "进步的标准是别人第一次就听懂。每周录同一段文字，和上一周对比，数一数有几个词需要重复。五个目标音上的重复变少，就说明方法有效，即使口音仍然听得出来。"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "想改发音的西班牙语母语者，通常要的是一份待改音素的短清单，加上一个能听到自己错误的方法，而不是一整门语音学课程。",
+      "practicePrompt": "录一句包含五个目标的句子，比如 “Very happy ships carry heavy boxes”。问哪些音偏了，把改好的句子复述三遍，再录一遍做对比。",
+      "takeaways": [
+        "从五组对比开始：ship/sheep、very 的 v、词尾辅音、happy 的 h、单词重音。",
+        "请求发音反馈一定要用语音；打字无法评估声音。",
+        "改好的句子要在同一节练习里复述，纠音才留得下来。"
+      ],
+      "faq": [
+        [
+          "AI 反馈对西班牙语母语者真的有用吗？",
+          "有用，前提是它针对你的声音。对录音句子的按音反馈能指出具体偏移的音素，而立刻复述改好的句子才能形成新习惯。文字聊天听不到声音，请务必用麦克风。"
+        ],
+        [
+          "多久能听出变化？",
+          "多数人坚持每天十分钟，两三周后会觉得元音和词尾辅音更清晰。变化先出现在录音对比里，之后在真实对话中表现为别人不再要求你重复。"
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "ko": {
+      "state": "published",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 제품 페이지",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 편집 방법론",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Cambridge English 무료 학습 활동",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "Cambridge Dictionary 음성 발음",
+          "url": "https://dictionary.cambridge.org/dictionary/english/"
+        }
+      ],
+      "query": "스페인어 사용자 영어 발음",
+      "title": "스페인어 화자의 영어 발음: 먼저 고칠 다섯 가지",
+      "description": "스페인어 화자가 영어에서 가장 자주 틀리는 소리를 골라 고치는 방법입니다. 모음 대비, v 소리, 어말 자음, h, 단어 강세를 하루 10분 음성 피드백 루틴으로 연습합니다.",
+      "answer": "스페인어 화자는 다섯 가지만 집중해도 영어 발음이 빠르게 좋아집니다. ship과 sheep의 모음 대비, b로 흐르기 쉬운 v 소리, 어말 자음, happy의 h, 그리고 단어 강세입니다. 실제 문장을 목소리로 녹음하고, 소리 단위 피드백을 받은 뒤 고친 문장을 같은 세션에서 반복하세요.",
+      "examples": [
+        "“The ship is carrying sheep and very heavy boxes”를 녹음하고 어떤 모음과 자음이 자연스러운 발음에서 벗어나는지 물어보세요. 지적된 단어만 반복한 뒤 전체 문장으로 넘어가세요.",
+        "두 줄짜리 짧은 메시지를 소리 내어 읽고 고친 버전을 저장하세요. 다음 날 두 녹음을 비교하면 달라진 부분이 들립니다."
+      ],
+      "sections": [
+        {
+          "id": "priority-sounds",
+          "title": "가장 먼저 고칠 다섯 소리",
+          "body": "스페인어 화자에게 발전 포인트는 거의 다섯 곳에 몰려 있습니다. ship의 짧은 모음과 sheep의 긴 모음 대비, b로 변하기 쉬운 v 소리, want의 t 같은 어말 자음, happy의 h, 그리고 vegetable 같은 긴 단어의 강세입니다. 이 다섯 가지를 정리하면 글자 하나씩 파는 공부보다 훨씬 통하기 좋아집니다."
+        },
+        {
+          "id": "ai-feedback-loop",
+          "title": "10분 음성 피드백 루틴",
+          "body": "목표 소리가 여러 개 담긴 문장을 골라 자신의 목소리로 녹음하고, 문법 조언 대신 소리 단위 피드백을 요청하세요. 지적된 단어만 반복하고, 이어서 전체 문장, 마지막으로 깨끗한 녹음으로 마무리하세요. 매일 10분의 집중이 한 시간의 단순 청취보다 낫습니다. 문장이 기억에 신선할 때 고칠 수 있기 때문입니다."
+        },
+        {
+          "id": "spelling-traps",
+          "title": "철자의 함정",
+          "body": "영어 철자는 발음을 거의 알려 주지 않습니다. 같은 ea 조합이 heart, head, heap에서 소리가 달라지고, 어말 ed도 앞 자음에 따라 달라집니다. 피드백에 지적된 단어는 사전의 실제 음성을 듣고, 연습한 문장과 함께 저장하세요. 단어만 따로 외우지 마세요."
+        },
+        {
+          "id": "measure-progress",
+          "title": "완벽이 아니라 전달력을 측정",
+          "body": "진전의 기준은 첫 시도에서 알아듣는 것입니다. 일주일에 한 번 같은 단락을 녹음하고 지난주와 비교해 반복이 필요했던 단어 수를 세세요. 다섯 목표 소리에서 반복이 줄어들면 방법이 먹히고 있다는 뜻입니다. 억양이 남아 있어도 마찬가지입니다."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "발음을 고치려는 스페인어 화자는 긴 이론 강의가 아니라 고칠 소리의 짧은 목록과 자신의 오류를 귀로 확인하는 방법을 찾는 경우가 많습니다.",
+      "practicePrompt": "다섯 목표가 모두 들어간 문장을 녹음하세요(예: “Very happy ships carry heavy boxes”). 어떤 소리가 어긋나는지 물어보고, 고친 문장을 세 번 반복한 뒤 다시 녹음해 비교하세요.",
+      "takeaways": [
+        "다섯 대비부터 시작하세요: ship/sheep, very의 v, 어말 자음, happy의 h, 단어 강세.",
+        "발음 피드백은 반드시 음성으로 요청하세요. 입력한 글자로는 소리를 평가할 수 없습니다.",
+        "고친 문장은 같은 세션에서 반복해 그 자리에서 몸에 붙이세요."
+      ],
+      "faq": [
+        [
+          "AI 피드백이 스페인어 화자에게 정말 도움이 되나요?",
+          "내 목소리를 대상으로 작동할 때 도움이 됩니다. 녹음된 문장에 대한 소리 단위 피드백은 어느 음이 어긋났는지 구체적으로 보여 주고, 고친 문장을 바로 반복하는 것이 새 습관을 만듭니다. 글쓰기 채팅은 소리를 듣지 못하므로 마이크를 쓰세요."
+        ],
+        [
+          "변화를 느끼려면 얼마나 걸리나요?",
+          "대부분 매일 10분을 2~3주 이어가면 모음과 어말 자음이 더 선명하게 들립니다. 변화는 먼저 녹음 비교에서 확인되고, 이후 상대가 다시 말해 달라고 하지 않는 형태로 실제 대화에 나타납니다."
+        ]
+      ],
+      "qualityStatus": "reviewed",
+      "qualityIssues": []
+    },
+    "ar": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "صفحة منتج HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "المنهجية التحريرية لـ HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "أنشطة تعليمية مجانية من Cambridge English",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "النطق الصوتي في Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/"
+        }
+      ],
+      "query": "نطق الإنجليزية للناطقين بالإسبانية",
+      "title": "نطق الإنجليزية للناطقين بالإسبانية: خمسة أصوات أولا",
+      "description": "أصوات الإنجليزية الأصعب على الناطقين بالإسبانية: أزواج الحروف المتحركة، وصوت v، والسواكن الأخيرة، والنبرة، مع حلقة تغذية راجعة صوتية لعشر دقائق يومياً.",
+      "answer": "يتحسن نطق الإنجليزية عند الناطقين بالإسبانية أسرع حين يركزون على خمس نقاط: التمييز بين حرف العلة القصير في ship والطويل في sheep، وصوت v الذي ينقلب إلى b، والسواكن الأخيرة، وصوت h في happy، ونبرة الكلمة. سجّل جملاً حقيقية بصوتك، واطلب ملاحظات على مستوى الصوت، وكرر الجملة المصححة في الجلسة نفسها.",
+      "examples": [
+        "سجّل “The ship is carrying sheep and very heavy boxes” واسأل أي الحروف المتحركة والسواكن تبتعد عن نطق طبيعي. كرر الكلمات المشار إليها فقط ثم الجملة كاملة.",
+        "اقرأ بصوت عالٍ رسالة قصيرة من سطرين، واحفظ النسخة المصححة، وقارن التسجيلين في اليوم التالي لتسمع الفرق."
+      ],
+      "sections": [
+        {
+          "id": "priority-sounds",
+          "title": "خمسة أصوات تستحق الأولوية",
+          "body": "بالنسبة للناطقين بالإسبانية، تتركز الفرصة شبه كاملة في خمسة أهداف: حرف العلة القصير في ship مقابل الطويل في sheep، وصوت v الذي يميل إلى أن يصبح b، والسواكن الأخيرة مثل t في want، وصوت h في happy، ونبرة الكلمات الطويلة مثل vegetable. إتقان هذه الخمسة يرفع وضوحك أكثر من أي دراسة حرفاً بحرف."
+        },
+        {
+          "id": "ai-feedback-loop",
+          "title": "حلقة ملاحظات صوتية لعشر دقائق",
+          "body": "اختر جملة تحتوي عدداً من الأصوات المستهدفة، وسجلها بصوتك، واطلب ملاحظات على الأصوات لا نصائح نحوية. كرر الكلمات المشار إليها فقط، ثم الجملة كاملة، وأنهِ بتسجيل نظيف. عشر دقائق يومياً أنفع من ساعة استماع سلبي لأن التصحيح يجري والجملة ما تزال حية في الذاكرة."
+        },
+        {
+          "id": "spelling-traps",
+          "title": "فخاخ الإملاء الإنجليزي",
+          "body": "الإملاء الإنجليزي نادراً ما يدل على النطق: تسلسل الحروف نفسه ea يُنطق مختلفاً في heart وhead وheap، ولاحقة ed يتغير صوتها بحسب الساكن السابق. حين تشير الملاحظات إلى كلمة، استمع إلى نموذجها الصوتي في قاموس واحفظها مع الجملة التي تدربت عليها."
+        },
+        {
+          "id": "measure-progress",
+          "title": "قِس الوضوح لا الكمال",
+          "body": "التقدم هو أن يفهمك المستمع من المحاولة الأولى. مرة كل أسبوع سجّل الفقرة نفسها، وقارنها بالأسبوع السابق، وعُدّ الكلمات التي احتاجت تكراراً. تراجع التكرارات في أصواتك المستهدفة الخمسة يعني أن الطريقة تعمل، حتى لو بقي أثرك السماعي واضحاً."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "من يبحث عن تحسين النطق انطلاقاً من الإسبانية يريد عادة قائمة قصيرة بالأصوات المطلوب تصحيحها وطريقة لسماع أخطائه بنفسه، لا دورة كاملة في الصوتيات.",
+      "practicePrompt": "سجّل جملة تجمع الأهداف الخمسة مثل “Very happy ships carry heavy boxes”. اسأل أي الأصوات انحرفت، كرر الجملة المصححة ثلاث مرات، ثم سجلها من جديد وقارن.",
+      "takeaways": [
+        "ابدأ بخمسة تباينات: ship/sheep، وصوت v في very، والسواكن الأخيرة، وصوت h في happy، والنبرة.",
+        "اطلب ملاحظات النطق بالصوت دائماً؛ النص المكتوب لا يسمعك.",
+        "كرر الجملة المصححة في الجلسة نفسها حتى يثبت التعديل."
+      ],
+      "faq": [
+        [
+          "هل تساعد ملاحظات الذكاء الاصطناعي الناطقين بالإسبانية فعلاً؟",
+          "نعم، حين تعمل على صوتك أنت. الملاحظات على مستوى الصوت للجمل المسجلة تبين أي الأصوات انحرف بالتحديد، وتكرار الجملة المصححة فوراً هو ما يبني العادة الجديدة. المحادثة المكتوبة لا تسمع، فاستخدم الميكروفون."
+        ],
+        [
+          "متى أسمع الفرق؟",
+          "معظم المتعلمين يسمعون حروف علة وسواخر أوضح خلال أسبوعين إلى ثلاثة من جلسات يومية لعشر دقائق. يظهر الفرق أولاً عند مقارنة التسجيلات، ثم في المحادثات الحقيقية حين لا يُطلب منك التكرار."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "hi": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa उत्पाद पृष्ठ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa की संपादकीय कार्यप्रणाली",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Cambridge English की मुफ़्त गतिविधियाँ",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "Cambridge Dictionary की ऑडियो उच्चारण",
+          "url": "https://dictionary.cambridge.org/dictionary/english/"
+        }
+      ],
+      "query": "स्पेनिश बोलने वालों के लिए अंग्रेज़ी उच्चारण",
+      "title": "स्पेनिश बोलने वालों के लिए अंग्रेज़ी उच्चारण: पाँच ध्वनियाँ",
+      "description": "स्पेनिश बोलने वालों के लिए सबसे मुश्किल अंग्रेज़ी ध्वनियाँ: स्वर जोड़े, v की आवाज़, अंतिम व्यंजन, h और शब्द-प्रतिबल — रोज़ दस मिनट के वॉयस फ़ीडबैक चक्र से अभ्यास करें।",
+      "answer": "स्पेनिश बोलने वाले अंग्रेज़ी उच्चारण में सबसे तेज़ तब सुधरते हैं जब वे पाँच बातें दोहराते हैं: ship और sheep के स्वरों का अंतर, b में बदल जाने वाली v की ध्वनि, अंतिम व्यंजन, happy का h और शब्द-प्रतिबल। असली वाक्य अपनी आवाज़ में रिकॉर्ड करें, ध्वनि-स्तर का फ़ीडबैक लें और सुधरा वाक्य उसी सत्र में दोहराएँ।",
+      "examples": [
+        "“The ship is carrying sheep and very heavy boxes” रिकॉर्ड करें और पूछें कि कौन-से स्वर और व्यंजन स्वाभाविक उच्चारण से हट गए हैं। पहले केवल चिह्नित शब्द दोहराएँ, फिर पूरा वाक्य।",
+        "दो लाइन का छोटा संदेश ऊँची आवाज़ में पढ़ें, सुधरा हुआ संस्करण सहेजें और अगले दिन दोनों रिकॉर्डिंग की तुलना करें।"
+      ],
+      "sections": [
+        {
+          "id": "priority-sounds",
+          "title": "सबसे पहले सुधारने योग्य पाँच ध्वनियाँ",
+          "body": "स्पेनिश बोलने वालों के लिए सुधार का लगभग पूरा दायरा पाँच लक्ष्यों में सिमट जाता है: ship का छोटा स्वर और sheep का लंबा स्वर, b बन जाने वाली v की ध्वनि, want के t जैसे अंतिम व्यंजन, happy का h, और vegetable जैसे लंबे शब्दों का प्रतिबल। इन पाँचों को ठीक करना अक्षर-दर-अक्षर रटने से कहीं ज़्यादा आपकी स्पष्टता बदल देता है।"
+        },
+        {
+          "id": "ai-feedback-loop",
+          "title": "दस मिनट का फ़ीडबैक चक्र",
+          "body": "कुछ लक्ष्य-ध्वनियों वाला एक वाक्य चुनें, अपनी आवाज़ में रिकॉर्ड करें और व्याकरण की सलाह की जगह ध्वनि-स्तर का फ़ीडबैक माँगें। केवल चिह्नित शब्द दोहराएँ, फिर पूरा वाक्य, और अंत में एक साफ़ रिकॉर्डिंग बनाएँ। रोज़ के केंद्रित दस मिनट, एक घंटे की निष्क्रिय सुनवाई से बेहतर हैं, क्योंकि वाक्य ताज़ा होते ही सुधार हो जाता है।"
+        },
+        {
+          "id": "spelling-traps",
+          "title": "वर्तनी के जाल",
+          "body": "अंग्रेज़ी वर्तनी शायद ही कभी बताती है कि शब्द कैसे बोला जाता है: वही ea क्रम heart, head और heap में अलग-अलग उच्चरित होता है, और ed प्रत्यय पिछले व्यंजन के अनुसार बदलता है। जब फ़ीडबैक किसी शब्द को चिह्नित करे, तो शब्दकोश में उसका ऑडियो मॉडल सुनें और उसे अभ्यास किए वाक्य के साथ सहेजें।"
+        },
+        {
+          "id": "measure-progress",
+          "title": "स्पष्टता मापें, पूर्णता नहीं",
+          "body": "प्रगति है पहली ही कोशिश में समझे जाना। सप्ताह में एक बार वही अनुच्छेद रिकॉर्ड करें, पिछले सप्ताह से तुलना करें और गिनें कि कितने शब्द दोहराने पड़े। पाँच लक्ष्य-ध्वनियों में दोहराव कम होना मतलब है कि विधि काम कर रही है, भले ही आपका लहजा सुनाई देता रहे।"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "उच्चारण सुधारने वाले लोग आमतौर पर लंबा सिद्धांत नहीं, बल्कि सुधारने योग्य ध्वनियों की छोटी सूची और अपनी गलतियाँ सुनने का तरीका चाहते हैं।",
+      "practicePrompt": "ऐसा वाक्य रिकॉर्ड करें जिसमें पाँचों लक्ष्य हों, जैसे “Very happy ships carry heavy boxes”। पूछें कौन-सी ध्वनियाँ भटकी हैं, सुधरा वाक्य तीन बार दोहराएँ, फिर दोबारा रिकॉर्ड करके तुलना करें।",
+      "takeaways": [
+        "पाँच विरोधाभासों से शुरू करें: ship/sheep, very का v, अंतिम व्यंजन, happy का h और शब्द-प्रतिबल।",
+        "उच्चारण फ़ीडबैक हमेशा आवाज़ से माँगें; लिखा हुआ टेक्स्ट आपकी ध्वनि नहीं सुन सकता।",
+        "सुधरा वाक्य उसी सत्र में दोहराएँ ताकि सुधार अभ्यास में बैठ जाए।"
+      ],
+      "faq": [
+        [
+          "क्या AI फ़ीडबैक सचमुच मदद करता है?",
+          "हाँ, जब वह आपकी आवाज़ पर काम करे। रिकॉर्ड किए वाक्यों पर ध्वनि-स्तर का फ़ीडबैक बताता है कि कौन-सी ध्वनियाँ भटकी हैं, और सुधरा वाक्य तुरंत दोहराने से नई आदत बनती है। लिखित चैट सुन नहीं सकती, इसलिए माइक्रोफ़ोन इस्तेमाल करें।"
+        ],
+        [
+          "फ़र्क़ कब सुनाई देगा?",
+          "ज़्यादातर लोग रोज़ दस मिनट के दो-तीन सप्ताह में स्वर और अंतिम व्यंजन ज़्यादा साफ़ सुनते हैं। बदलाव पहले रिकॉर्डिंग की तुलना में दिखता है, फिर असली बातचीत में, जब कोई दोहराने को न कहे।"
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "nl": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-productpagina",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redactionele methodologie van HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Gratis leeractiviteiten van Cambridge English",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "Cambridge Dictionary audio-uitspraken",
+          "url": "https://dictionary.cambridge.org/dictionary/english/"
+        }
+      ],
+      "query": "engelse uitspraak voor spaanstaligen",
+      "title": "Engelse uitspraak voor Spaanstaligen: vijf klanken",
+      "description": "Verbeter de Engelse klanken die Spaanstaligen missen: klinkerparen, de v, eindmedeklinkers en woordklemtoon, met een dagelijkse feedbackloop van tien minuten.",
+      "answer": "Spaanstaligen verbeteren hun Engelse uitspraak het snelst door vijf dingen te oefenen: de korte klinker in ship tegenover de lange in sheep, de v die naar een b schuift, eindmedeklinkers, de h in happy en de woordklemtoon. Neem echte zinnen met je stem op, vraag klankniveau-feedback en herhaal de gecorrigeerde zin in dezelfde sessie.",
+      "examples": [
+        "Neem “The ship is carrying sheep and very heavy boxes” op en vraag welke klinkers en medeklinkers afwijken van een natuurlijk accent. Herhaal eerst alleen de gemarkeerde woorden, daarna de hele zin.",
+        "Lees een kort bericht van twee regels hardop voor, bewaar de gecorrigeerde opname en vergelijk beide opnames de volgende dag."
+      ],
+      "sections": [
+        {
+          "id": "priority-sounds",
+          "title": "Vijf klanken die eerst moeten",
+          "body": "Voor Spaanstaligen ligt bijna alle winst in vijf doelen: de korte klinker in ship tegenover de lange in sheep, de v die vaak een b wordt, eindmedeklinkers zoals de t in want, de h in happy en de klemtoon in lange woorden als vegetable. Deze vijf verbeteren je verstaanbaarheid meer dan woord voor woord studeren zonder geluid."
+        },
+        {
+          "id": "ai-feedback-loop",
+          "title": "Een feedbackloop van tien minuten",
+          "body": "Kies een zin met meerdere doelklanken, neem hem met je stem op en vraag om klankfeedback in plaats van grammaticaadvies. Herhaal eerst de gemarkeerde woorden, dan de hele zin, en sluit af met een schone opname. Tien gerichte minuten per dag winnen van een uur passief luisteren, want je corrigeert terwijl de zin nog vers in je geheugen ligt."
+        },
+        {
+          "id": "spelling-traps",
+          "title": "Spelling die uitspraak verhult",
+          "body": "Engelse spelling verraadt zelden hoe een woord klinkt: dezelfde letters ea klinken anders in heart, head en heap, en de uitgang ed verandert na stemhebbende en stemloze medeklinkers. Als feedback een woord markeert, luister naar het audiomodel in een woordenboek en bewaar het woord samen met de zin die je oefende."
+        },
+        {
+          "id": "measure-progress",
+          "title": "Meet verstaanbaarheid, geen perfectie",
+          "body": "Vooruitgang betekent dat een luisteraar je meteen begrijpt. Neem eenmaal per week dezelfde alinea op, vergelijk die met de vorige week en tel hoeveel woorden herhaling nodig hadden. Minder herhalingen op je vijf doelklanken betekent dat de methode werkt, ook als je accent hoorbaar blijft."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Spaanstaligen die uitspraak zoeken willen meestal een korte lijst te verbeteren klanken en een manier om hun eigen fouten te horen, geen complete fonetiekcursus.",
+      "practicePrompt": "Neem een zin op met alle vijf de doelen, zoals “Very happy ships carry heavy boxes”. Vraag welke klanken afwijken, herhaal de gecorrigeerde zin driemaal en neem hem opnieuw op om te vergelijken.",
+      "takeaways": [
+        "Begin met vijf contrasten: ship/sheep, de v van very, eindmedeklinkers, de h van happy en de klemtoon.",
+        "Vraag uitspraakfeedback altijd met je stem; getypte tekst kan je geluid niet beoordelen.",
+        "Herhaal de gecorrigeerde zin in dezelfde sessie zodat de correctie blijft hangen."
+      ],
+      "faq": [
+        [
+          "Helpt AI-feedback Spaanstaligen echt?",
+          "Ja, als het op jouw stem werkt. Klankniveau-feedback op opgenomen zinnen laat zien welke klanken afwijken, en de gecorrigeerde zin meteen herhalen bouwt de nieuwe gewoonte. Geschreven chat hoort niets, gebruik dus de microfoon."
+        ],
+        [
+          "Na hoe lang hoor je verschil?",
+          "De meeste leerlingen horen na twee tot drie weken dagelijkse sessies van tien minuten duidelijkere klinkers en eindmedeklinkers. Het verschil verschijnt eerst bij het vergelijken van opnames en daarna in echte gesprekken, wanneer niemand meer om herhaling vraagt."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "pl": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Strona produktu HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia redakcyjna HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Darmowe ćwiczenia Cambridge English",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "Wymowa audio w Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/"
+        }
+      ],
+      "query": "wymowa angielska dla osób mówiących po hiszpańsku",
+      "title": "Wymowa angielska dla hiszpanów: pięć dźwięków",
+      "description": "Popraw angielskie dźwięki trudne dla hiszpańskojęzycznych: samogłoski, głoska v, końcowe spółgłoski i akcent, w dziesięciominutowej pętli z feedbackiem.",
+      "answer": "Osoby mówiące po hiszpańsku najszybciej poprawiają wymowę angielską, ćwicząc pięć rzeczy: krótką samogłoskę w ship obok długiej w sheep, głoskę v, która ześlizguje się w b, końcowe spółgłoski, dźwięczne h w happy i akcent wyrazowy. Nagraj prawdziwe zdania głosem, poproś o feedback na poziomie dźwięków i powtórz poprawione zdanie w tej samej sesji.",
+      "examples": [
+        "Nagraj „The ship is carrying sheep and very heavy boxes” i zapytaj, które samogłoski i spółgłoski odbiegają od naturalnej wymowy. Powtórz najpierw tylko wskazane słowa, potem całe zdanie.",
+        "Przeczytaj na głos krótką wiadomość o dwóch linijkach, zapisz poprawioną wersję i następnego dnia porównaj oba nagrania."
+      ],
+      "sections": [
+        {
+          "id": "priority-sounds",
+          "title": "Pięć dźwięków na pierwszy ogień",
+          "body": "Dla osób mówiących po hiszpańsku niemal cały postęp skupia się w pięciu celach: krótka samogłoska w ship wobec długiej w sheep, głoska v, która często staje się b, końcowe spółgłoski jak t w want, wyciszone h w happy i akcent w długich wyrazach typu vegetable. Opanowanie tych pięciu zmienia Twoją zrozumiałość bardziej niż nauka litera po literze."
+        },
+        {
+          "id": "ai-feedback-loop",
+          "title": "Dziesięciominutowa pętla z feedbackiem",
+          "body": "Wybierz zdanie zawierające kilka dźwięków docelowych, nagraj je własnym głosem i poproś o feedback dotyczący dźwięków, a nie rady gramatyczne. Powtórz wskazane słowa, potem całe zdanie i zakończ czystym nagraniem. Dziesięć skupionych minut dziennie daje więcej niż godzina biernego słuchania, bo poprawiasz zdanie, gdy jest jeszcze świeże w pamięci."
+        },
+        {
+          "id": "spelling-traps",
+          "title": "Pułapki pisowni angielskiej",
+          "body": "Angielska pisownia rzadko podpowiada, jak brzmi słowo: te same litery ea brzmią inaczej w heart, head i heap, a końcówka ed zmienia dźwięk po spółgłoskach dźwięcznych i bezdźwięcznych. Gdy feedback wskaże słowo, posłuchaj jego modelu audio w słowniku i zapisz je razem z ćwiczonym zdaniem."
+        },
+        {
+          "id": "measure-progress",
+          "title": "Mierz zrozumiałość, nie perfekcję",
+          "body": "Postęp to bycie zrozumianym za pierwszym razem. Raz w tygodniu nagraj ten sam akapit, porównaj go z poprzednim tygodniem i policz, ile słów wymagało powtórzenia. Mniej powtórzeń przy pięciu docelowych dźwiękach oznacza, że metoda działa, nawet jeśli Twój akcent wciąż słychać."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Kto szuka poprawy wymowy wychodząc z hiszpańskiego, zwykle chce krótkiej listy dźwięków do poprawienia i sposobu, by usłyszeć własne błędy, a nie pełnego kursu fonetyki.",
+      "practicePrompt": "Nagraj zdanie łączące wszystkie pięć celów, na przykład „Very happy ships carry heavy boxes”. Zapytaj, które dźwięki odjeżdżają, powtórz poprawione zdanie trzy razy i nagraj je ponownie dla porównania.",
+      "takeaways": [
+        "Zacznij od pięciu kontrastów: ship/sheep, głoska v w very, końcowe spółgłoski, h w happy i akcent wyrazowy.",
+        "Feedback wymowy zawsze głosem; wpisany tekst nie może usłyszeć Twojego dźwięku.",
+        "Powtórz poprawione zdanie w tej samej sesji, żeby korekta się utrwaliła."
+      ],
+      "faq": [
+        [
+          "Czy feedback AI naprawdę pomaga osobom hiszpańskojęzycznym?",
+          "Tak, gdy pracuje na Twoim głosie. Feedback na poziomie dźwięków dla nagrań pokazuje, które głoski odjeżdżają, a natychmiastowe powtórzenie poprawionego zdania buduje nowy nawyk. Czat tekstowy nic nie słyszy, więc używaj mikrofonu."
+        ],
+        [
+          "Kiedy usłyszysz różnicę?",
+          "Większość uczących się słyszy wyraźniejsze samogłoski i końcowe spółgłoski po dwóch–trzech tygodniach codziennych dziesięciominutowych sesji. Zmiana pojawia się najpierw przy porównywaniu nagrań, a potem w prawdziwych rozmowach, gdy nikt nie prosi o powtórzenie."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "tr": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa ürün sayfası",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editoryal metodolojisi",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Cambridge English ücretsiz etkinlikleri",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "Cambridge Dictionary sesli telaffuzlar",
+          "url": "https://dictionary.cambridge.org/dictionary/english/"
+        }
+      ],
+      "query": "ispanyolca konuşanlar için ingilizce telaffuz",
+      "title": "İspanyolca konuşanlar için İngilizce telaffuz: beş ses",
+      "description": "İspanyolca konuşanların zorlandığı İngilizce sesleri düzeltin: ünlüler, v sesi, sondaki ünsüzler ve vurgu, günde on dakikalık sesli geri bildirimle.",
+      "answer": "İspanyolca konuşanlar İngilizce telaffuzu beş noktaya odlanarak en hızlı geliştirir: ship ile sheep arasındaki kısa-uzun ünlü karşıtlığı, b’ye kayan v sesi, sözcük sonundaki ünsüzler, happy’deki h ve sözcük vurgusu. Gerçek cümleleri sesinle kaydet, ses düzeyinde geri bildirim iste ve düzeltilmiş cümleyi aynı oturumda tekrar et.",
+      "examples": [
+        "“The ship is carrying sheep and very heavy boxes” cümlesini kaydedin ve hangi ünlü ile ünsüzlerin doğal bir aksandan saptığını sorun. Önce yalnızca işaretlenen sözcükleri, sonra tüm cümleyi tekrar edin.",
+        "İki satırlık kısa bir mesajı sesli okuyun, düzeltilmiş kaydı saklayın ve ertesi gün iki kaydı karşılaştırın."
+      ],
+      "sections": [
+        {
+          "id": "priority-sounds",
+          "title": "Önce düzeltilmesi gereken beş ses",
+          "body": "İspanyolca konuşanlar için gelişim neredeyse tamamen beş hedefte toplanır: ship’deki kısa ünlü ile sheep’deki uzun ünlünün karşıtlığı, çoğu zaman b’ye dönen v sesi, want’ın t’si gibi sondaki ünsüzler, happy’deki h ve vegetable gibi uzun sözcüklerin vurgusu. Bu beşini oturtmak, harf harf çalışmaktan çok daha fazla anlaşılırlık kazandırır."
+        },
+        {
+          "id": "ai-feedback-loop",
+          "title": "On dakikalık geri bildirim döngüsü",
+          "body": "Birkaç hedef ses içeren bir cümle seçin, kendi sesinizle kaydedin ve dilbilgisi tavsiyesi yerine ses düzeyinde geri bildirim isteyin. Önce işaretlenen sözcükleri, sonra tüm cümleyi tekrar edin ve temiz bir kayıtla bitirin. Günde on dakikalık odaklı çalışma, bir saatlik edilgen dinlemeden daha çok kazandırır; çünkü düzeltmeyi cümle taze iken yaparsınız."
+        },
+        {
+          "id": "spelling-traps",
+          "title": "Yazım tuzakları",
+          "body": "İngilizce yazım bir sözcüğün nasıl okunduğunu seyrek gösterir: aynı ea dizisi heart, head ve heap’de farklı okunur ve sondaki ed, önceki ünsüze göre biçim değiştirir. Geri bildirim bir sözcüğü işaretlediğinde, sözlükteki sesli modelini dinleyin ve sözcüğü çalıştığınız cümleyle birlikte kaydedin."
+        },
+        {
+          "id": "measure-progress",
+          "title": "Mükemmelliği değil anlaşılırlığı ölçün",
+          "body": "Gelişim, ilk denemede anlaşılmaktır. Haftada bir kez aynı paragrafı kaydedin, geçen haftakiyle karşılaştırın ve kaç sözcüğün tekrar gerektirdiğini sayın. Beş hedef seste tekrarların azalması yöntemin işlediğini gösterir; aksanınızın duyulması buna engel değil."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Telaffuzunu geliştirmek isteyenler genellikle uzun bir kuram değil, düzeltilecek seslerin kısa bir listesini ve kendi hatalarını duymak için bir yol arar.",
+      "practicePrompt": "Beş hedefi birden içeren bir cümle kaydedin (“Very happy ships carry heavy boxes” gibi). Hangi seslerin kaydığını sorun, düzeltilmiş cümleyi üç kez tekrar edin ve yeniden kaydedip karşılaştırın.",
+      "takeaways": [
+        "Beş karşıtlıkla başlayın: ship/sheep, very’nin v’si, sondaki ünsüzler, happy’nin h’si ve vurgu.",
+        "Telaffuz geri bildirimini her zaman sesinle isteyin; yazılı metin sesini duyamaz.",
+        "Düzeltilmiş cümleyi aynı oturumda tekrar edin ki düzeltme yerleşsin."
+      ],
+      "faq": [
+        [
+          "Yapay zekâ geri bildirimi gerçekten işe yarar mı?",
+          "Sizin sesiniz üzerinde çalıştığında evet. Kaydedilmiş cümlelere verilen ses düzeyindeki geri bildirim hangi seslerin kaydığını somut biçimde gösterir; düzeltilmiş cümleyi hemen tekrarlamak yeni alışkanlığı kurar. Yazılı sohbet sesi duymaz, mikrofonu kullanın."
+        ],
+        [
+          "Farkı ne zaman duyarım?",
+          "Çoğu kişi günde on dakikalık çalışmayı iki-üç hafta sürdürünce ünlülerin ve sondaki ünsüzlerin netleştiğini duyar. Değişim önce kayıt karşılaştırmalarında, sonra gerçek konuşmalarda, kimse tekrar istemeyince belli olur."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "id": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Halaman produk HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologi editorial HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Aktivitas belajar gratis Cambridge English",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "Pelafalan audio Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/"
+        }
+      ],
+      "query": "pelafalan bahasa Inggris untuk penutur Spanyol",
+      "title": "Pelafalan bahasa Inggris untuk penutur Spanyol: lima bunyi",
+      "description": "Perbaiki bunyi Inggris yang sulit bagi penutur Spanyol: vokal, bunyi v, konsonan akhir, dan tekanan kata, lewat siklus umpan balik sepuluh menit.",
+      "answer": "Penutur Spanyol paling cepat memperbaiki pelafalan Inggris dengan melatih lima hal: vokal pendek pada ship berbanding panjang pada sheep, bunyi v yang bergeser menjadi b, konsonan akhir, bunyi h pada happy, dan tekanan kata. Rekam kalimat nyata dengan suara Anda, minta umpan balik tingkat bunyi, lalu ulangi kalimat yang dikoreksi pada sesi yang sama.",
+      "examples": [
+        "Rekam “The ship is carrying sheep and very heavy boxes” dan tanyakan vokal serta konsonan mana yang menjauh dari pelafalan natural. Ulangi dulu kata yang ditandai, lalu kalimat penuhnya.",
+        "Baca keras pesan pendek dua baris, simpan versi yang sudah dikoreksi, dan bandingkan kedua rekaman esok hari."
+      ],
+      "sections": [
+        {
+          "id": "priority-sounds",
+          "title": "Lima bunyi yang didahulukan",
+          "body": "Bagi penutur Spanyol, hampir seluruh kemajuan terkumpul pada lima target: vokal pendek di ship berhadapan dengan yang panjang di sheep, bunyi v yang sering menjadi b, konsonan akhir seperti t pada want, bunyi h pada happy, dan tekanan pada kata panjang seperti vegetable. Menguasai lima hal ini mengubah kejelasan bicara Anda lebih dari sekadar mempelajari huruf satu per satu."
+        },
+        {
+          "id": "ai-feedback-loop",
+          "title": "Siklus umpan balik sepuluh menit",
+          "body": "Pilih satu kalimat yang memuat beberapa bunyi target, rekam dengan suara Anda, dan minta umpan balik tingkat bunyi alih-alih saran tata bahasa. Ulangi kata yang ditandai, kemudian kalimat penuh, dan tutup dengan rekaman bersih. Sepuluh menit terfokus per hari mengalahkan satu jam mendengar pasif karena koreksi terjadi saat kalimat masih segar."
+        },
+        {
+          "id": "spelling-traps",
+          "title": "Jebakan ejaan",
+          "body": "Ejaan Inggris jarang menunjukkan cara bunyi sebuah kata: rangkaian ea yang sama dilafalkan berbeda pada heart, head, dan heap, dan akhiran ed berubah mengikuti konsonan sebelumnya. Ketika umpan balik menandai sebuah kata, dengarkan model audionya di kamus dan simpan bersama kalimat yang dilatih."
+        },
+        {
+          "id": "measure-progress",
+          "title": "Ukur kejelasan, bukan kesempurnaan",
+          "body": "Kemajuan berarti dipahami pada percobaan pertama. Sekali seminggu, rekam paragraf yang sama, bandingkan dengan pekan sebelumnya, dan hitung berapa kata yang perlu diulang. Pengulangan yang berkurang pada lima bunyi target menandakan metode ini bekerja, meskipun aksen Anda masih terdengar."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Penutur Spanyol yang mencari perbaikan pelafalan biasanya ingin daftar pendek bunyi yang perlu diperbaiki dan cara mendengar kesalahan sendiri, bukan kursus fonetik lengkap.",
+      "practicePrompt": "Rekam satu kalimat yang memuat kelima target, misalnya “Very happy ships carry heavy boxes”. Tanyakan bunyi mana yang bergeser, ulangi kalimat yang dikoreksi tiga kali, lalu rekam ulang untuk dibandingkan.",
+      "takeaways": [
+        "Mulai dari lima kontras: ship/sheep, v pada very, konsonan akhir, h pada happy, dan tekanan kata.",
+        "Minta umpan balik pelafalan selalu dengan suara; teks ketikan tidak bisa menilai bunyi.",
+        "Ulangi kalimat yang dikoreksi pada sesi yang sama agar koreksinya menempel."
+      ],
+      "faq": [
+        [
+          "Apakah umpan balik AI benar-benar membantu penutur Spanyol?",
+          "Ya, saat bekerja pada suara Anda. Umpan balik tingkat bunyi pada rekaman kalimat menunjukkan bunyi mana yang bergeser, dan mengulang kalimat yang dikoreksi segera membangun kebiasaan baru. Obrolan tertulis tidak bisa mendengar, jadi gunakan mikrofon."
+        ],
+        [
+          "Kapan perbedaannya terdengar?",
+          "Sebagian besar pebelajar mendengar vokal dan konsonan akhir yang lebih jelas dalam dua-tiga pekan sesi harian sepuluh menit. Perubahan muncul pertama kali saat membandingkan rekaman, lalu dalam percakapan nyata saat orang tak lagi meminta pengulangan."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    },
+    "ru": {
+      "state": "draft",
+      "published": "2026-10-31",
+      "modified": "2026-10-31",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Страница продукта HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Редакционная методология HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Бесплатные упражнения Cambridge English",
+          "url": "https://www.cambridgeenglish.org/learning-english/"
+        },
+        {
+          "title": "Аудио произношение в Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/"
+        }
+      ],
+      "query": "английское произношение для испаноговорящих",
+      "title": "Английское произношение для испаноговорящих: пять звуков",
+      "description": "Английские звуки, сложные для испаноговорящих: гласные, звук v, конечные согласные и ударение, с ежедневным циклом голосовой обратной связи на десять минут.",
+      "answer": "Испаноговорящие быстрее всего улучшают английское произношение, отрабатывая пять вещей: краткий гласный в ship против долгого в sheep, звук v, сползающий в b, конечные согласные, звук h в happy и словесное ударение. Записывайте настоящие предложения голосом, получайте обратную связь по звукам и повторяйте исправленное предложение в том же занятии.",
+      "examples": [
+        "Запишите «The ship is carrying sheep and very heavy boxes» и спросите, какие гласные и согласные уходят от естественного произношения. Повторите сначала отмеченные слова, затем всё предложение.",
+        "Прочитайте вслух короткое сообщение из двух строк, сохраните исправленную версию и на следующий день сравните обе записи."
+      ],
+      "sections": [
+        {
+          "id": "priority-sounds",
+          "title": "Пять звуков на первое место",
+          "body": "Для испаноговорящих почти весь прогресс сосредоточен в пяти целях: краткий гласный в ship против долгого в sheep, звук v, который часто превращается в b, конечные согласные вроде t в want, звук h в happy и ударение в длинных словах вроде vegetable. Освоение этих пяти меняет понятность речи сильнее, чем заучивание по буквам."
+        },
+        {
+          "id": "ai-feedback-loop",
+          "title": "Десятиминутный цикл обратной связи",
+          "body": "Выберите предложение с несколькими целевыми звуками, запишите его своим голосом и попросите обратную связь по звукам, а не по грамматике. Повторите отмеченные слова, затем всё предложение и завершите чистой записью. Десять сосредоточенных минут в день полезнее часа пассивного слушания: вы исправляетесь, пока предложение свежо в памяти."
+        },
+        {
+          "id": "spelling-traps",
+          "title": "Ловушки английской орфографии",
+          "body": "Английское написание редко подсказывает произношение: одно и то же сочетание ea звучит по-разному в heart, head и heap, а окончание ed меняется после звонких и глухих согласных. Когда обратная связь отмечает слово, послушайте его звуковой образец в словаре и сохраните слово вместе с отработанным предложением."
+        },
+        {
+          "id": "measure-progress",
+          "title": "Измеряйте понятность, а не совершенство",
+          "body": "Прогресс — это когда вас понимают с первой попытки. Раз в неделю записывайте один и тот же абзац, сравнивайте с прошлой неделей и считайте, сколько слов потребовалось повторить. Меньше повторов на пяти целевых звуках значит, что метод работает, даже если акцент всё ещё слышен."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "searchIntent": "Испаноговорящие, ищущие помощь с произношением, обычно хотят короткий список звуков для исправления и способ услышать собственные ошибки, а не полный курс фонетики.",
+      "practicePrompt": "Запишите предложение, собравшее все пять целей, например «Very happy ships carry heavy boxes». Спросите, какие звуки уходят, повторите исправленное предложение трижды и перезапишите его для сравнения.",
+      "takeaways": [
+        "Начните с пяти противопоставлений: ship/sheep, звук v в very, конечные согласные, звук h в happy и ударение.",
+        "Обратную связь по произношению запрашивайте только голосом; печатный текст вас не слышит.",
+        "Повторяйте исправленное предложение в том же занятии, чтобы поправка закрепилась."
+      ],
+      "faq": [
+        [
+          "Действительно ли обратная связь ИИ помогает испаноговорящим?",
+          "Да, когда она работает с вашим голосом. Обратная связь по звукам в записанных предложениях показывает, какие именно звуки уходят, а немедленное повторение исправленного предложения создаёт новую привычку. Печатный чат не слышит, поэтому используйте микрофон."
+        ],
+        [
+          "Когда я услышу разницу?",
+          "Большинство слышит более чёткие гласные и конечные согласные через две-три недели ежедневных десятиминутных занятий. Изменение сначала заметно при сравнении записей, а затем в живых разговорах, когда перестают просить повторить."
+        ]
+      ],
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": []
+    }
+  }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Public practice handoff DOM fixture</title>
+  <script src="/app/language-resolver.js"></script>
+  <script type="importmap">{"imports":{"/app/api.js":"/tests/stubs/public-practice-fixture.js","/app/auth.js":"/tests/stubs/public-practice-fixture.js","/app/router.js":"/tests/stubs/public-practice-fixture.js"}}</script>
+  <link rel="stylesheet" href="/fonts.css">
+  <link rel="stylesheet" href="/tailwind.min.css">
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/style.min.css">
+</head>
+<body class="app-shell">
+  <main class="app-main"><section class="view active" data-view="onboarding" id="fixture-host"></section></main>
+  <script type="module">
+    import { initI18n, setLang } from '/i18n/index.js';
+    import { capturePublicPracticeIntent, clearPublicPracticeIntent, PUBLIC_PRACTICE_STORAGE_KEY } from '/app/lib/publicPracticeIntent.js';
+    import { mountPublicPracticeHandoff } from '/app/components/publicPracticeHandoff.js';
+    import { conversationStore } from '/app/state/conversation.js';
+    const params = new URLSearchParams(location.search);
+    const target = params.get('lang') || 'en';
+    const practice = { en: 'en-hotel-b1-v1', fr: 'fr-cafe-v1', ko: 'ko-restaurant-v1' }[target];
+    const activeTarget = params.get('conflict') === '1' ? 'es' : target;
+    window.__publicPracticeFixture = {
+      uid: 'public-practice-dom-fixture', calls: [], navigations: [], storageKey: PUBLIC_PRACTICE_STORAGE_KEY,
+      profile: { targetLanguage: activeTarget, nativeLanguage: activeTarget === 'en' ? 'es' : 'en', cefrLevel: 'A0' },
+      conversation: () => conversationStore.get(),
+    };
+    clearPublicPracticeIntent();
+    capturePublicPracticeIntent(`${location.origin}/index.html?entry=onboarding&target=${target}&lang=${target}&practice=${practice}#signup`);
+    await initI18n(); await setLang(target);
+    await mountPublicPracticeHandoff(document.getElementById('fixture-host'));
+    document.documentElement.dataset.fixtureReady = 'true';
+  </script>
+</body>
+</html>

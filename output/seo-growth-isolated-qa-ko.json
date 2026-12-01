@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "startedAtUtc": "2026-09-05T21:58:49.077Z",
+  "project": "demo-hablaya-seo",
+  "origin": "http://127.0.0.1:4310",
+  "evidence": "isolated_emulator_real_handlers",
+  "cases": [
+    {
+      "language": "ko",
+      "mode": "text",
+      "level": "A1",
+      "startedAtUtc": "2026-09-05T21:58:49.594Z",
+      "checks": [
+        "email_auth_emulator_registration",
+        "server_profile_language_and_level",
+        "concurrent_run_idempotence",
+        "account_placement_overrides_link",
+        "client_qualification_rejected",
+        "real_provider_response",
+        "durable_qualified_receipt",
+        "immutable_first_milestone",
+        "replayed_turn_no_duplicate_or_clock_change",
+        "firestore_client_ledger_write_denied"
+      ],
+      "provider": "cerebras",
+      "model": "gpt-oss-120b",
+      "status": "passed",
+      "finishedAtUtc": "2026-09-05T22:00:13.681Z"
+    }
+  ],
+  "finishedAtUtc": "2026-09-05T22:00:13.681Z"
+}

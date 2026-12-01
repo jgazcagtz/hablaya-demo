@@ -1,0 +1,58 @@
+@layer theme, utilities;
+
+@import "tailwindcss/theme.css" layer(theme) prefix(tw);
+@import "tailwindcss/utilities.css" layer(utilities) prefix(tw) source(none);
+
+/* Expose HablaYa semantic tokens to Tailwind v4 utilities without replacing
+   the existing native component stylesheet. These names intentionally use a
+   `hy-` namespace so they cannot collide with Tailwind's default palette. */
+@theme inline {
+  --color-hy-canvas: var(--hy-color-canvas);
+  --color-hy-surface: var(--hy-color-surface);
+  --color-hy-surface-elevated: var(--hy-color-surface-elevated);
+  --color-hy-surface-muted: var(--hy-color-surface-muted);
+  --color-hy-surface-soft: var(--hy-color-surface-soft);
+  --color-hy-border: var(--hy-color-border);
+  --color-hy-text: var(--hy-color-text);
+  --color-hy-text-muted: var(--hy-color-text-muted);
+  --color-hy-text-subtle: var(--hy-color-text-subtle);
+  --color-hy-brand: var(--hy-color-brand);
+  --color-hy-accent: var(--hy-color-accent);
+  --color-hy-success: var(--hy-color-success);
+  --color-hy-warning: var(--hy-color-warning);
+  --color-hy-danger: var(--hy-color-danger);
+  --radius-hy-control: var(--hy-radius-control);
+  --radius-hy-card: var(--hy-radius-card);
+  --radius-hy-pill: var(--hy-radius-pill);
+  --spacing-hy-1: var(--hy-space-1);
+  --spacing-hy-2: var(--hy-space-2);
+  --spacing-hy-3: var(--hy-space-3);
+  --spacing-hy-4: var(--hy-space-4);
+  --spacing-hy-5: var(--hy-space-5);
+  --spacing-hy-6: var(--hy-space-6);
+  --spacing-hy-7: var(--hy-space-7);
+  --spacing-hy-8: var(--hy-space-8);
+  --spacing-hy-control: var(--hy-control-min-size);
+  --spacing-hy-gutter: var(--hy-layout-gutter);
+  --shadow-hy-card: var(--hy-elevation-card);
+  --shadow-hy-overlay: var(--hy-elevation-overlay);
+  --shadow-hy-focus: var(--hy-focus-ring);
+  --font-hy-body: var(--hy-font-body);
+  --font-hy-display: var(--hy-font-display);
+  --font-hy-mono: var(--hy-font-mono);
+  --text-hy-body: var(--hy-type-body-size);
+  --text-hy-body--line-height: var(--hy-type-body-leading);
+  --text-hy-label: var(--hy-type-label-size);
+  --text-hy-label--line-height: var(--hy-type-label-leading);
+  --text-hy-title: var(--hy-type-title-size);
+  --text-hy-title--line-height: var(--hy-type-title-leading);
+}
+
+@source "./index.html";
+@source "./app.html";
+@source "./admin.html";
+@source "./script.js";
+@source "./admin-dashboard.js";
+@source "./app";
+@source "./tests/chat-lang-picker-fixture.html";
+@source "./tests/voice2-layout-fixture.html";

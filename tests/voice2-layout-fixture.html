@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="es" data-theme="dark" data-lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Voice2 layout fixture</title>
+  <link rel="stylesheet" href="/icons.css">
+  <link rel="stylesheet" href="/tailwind.min.css">
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/style.min.css">
+  <style>
+    body.app-shell { min-height: 100dvh; }
+    .voice2-fixture-portrait {
+      width: 100%;
+      height: 100%;
+      display: block;
+      background:
+        radial-gradient(circle at 50% 20%, rgba(255, 255, 255, 0.18), transparent 34%),
+        linear-gradient(160deg, #172033, #334155 46%, #111827);
+    }
+    .voice2-fixture-portrait img,
+    img.voice2-fixture-portrait {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 42%;
+      display: block;
+    }
+  </style>
+</head>
+<body class="app-shell">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="gradient-mesh" aria-hidden="true">
+    <span class="blob-shape blob-1"></span>
+    <span class="blob-shape blob-2"></span>
+    <span class="blob-shape blob-3"></span>
+  </div>
+
+  <header class="app-topbar" role="banner">
+    <a href="#talk?mode=voice" class="app-brand" aria-label="HablaYa! home">
+      <img class="brand-logo-img app-brand-logo" src="/icons/hablaya-logo-light.png" alt="HablaYa!" width="118" height="38">
+    </a>
+    <div class="topbar-actions">
+      <button type="button" class="icon-btn" aria-label="Toggle theme">
+        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <nav class="app-sidenav app-sidenav-2026" aria-label="Primary">
+    <ul>
+      <li><a href="#today" data-view="today"><i class="fa-solid fa-sun" aria-hidden="true"></i><span>Today</span></a></li>
+      <li><a href="#learn" data-view="learn"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Learn</span></a></li>
+      <li><a class="active" href="#talk?mode=voice" data-view="talk" aria-current="page"><i class="fa-solid fa-comments" aria-hidden="true"></i><span>Talk</span></a></li>
+      <li><a href="#practice" data-view="practice"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Practice</span></a></li>
+      <li><a href="#you?tab=progress" data-view="you"><i class="fa-solid fa-chart-line" aria-hidden="true"></i><span>Progress</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="main" class="app-main" tabindex="-1" data-active-view="talk" data-talk-mode="voice">
+    <section class="view" data-view="talk">
+      <div class="talk-shell">
+        <div class="talk-mode-toggle" role="tablist" aria-label="Modo de conversación">
+          <button type="button" class="talk-mode-btn is-active" role="tab" aria-selected="true" tabindex="0" aria-label="Cambiar a voz">
+            <i class="fa-solid fa-microphone" aria-hidden="true"></i>
+            <span>Voz</span>
+          </button>
+          <button type="button" class="talk-mode-btn" role="tab" aria-selected="false" tabindex="-1" aria-label="Cambiar a texto">
+            <i class="fa-solid fa-keyboard" aria-hidden="true"></i>
+            <span>Escribir</span>
+          </button>
+        </div>
+
+        <div class="talk-host">
+          <div class="voice2-shell cinema voice2-shell-2026 voice-surface" data-density="ultra-minimal" data-state="idle" data-captions="on" data-setup="collapsed" data-persona-carousel="collapsed" style="--rim-color:#4cc9f0;--aura-color:#f72585;--scene-grad-1:#fde68a;--scene-grad-2:#fb923c;--scene-grad-3:#172033;--scene-tint:#fef3c7;">
+            <div class="cinema-backdrop" aria-hidden="true"></div>
+            <div class="cinema-ambient" aria-hidden="true"></div>
+
+            <header class="voice2-header glass minimal">
+              <button type="button" class="icon-btn voice2-back" data-act="back" aria-label="Atrás">
+                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+              </button>
+              <div class="voice2-header-mid">
+                <div class="voice2-pair"><span data-slot="pair">Español · Sophia</span></div>
+                <div class="voice2-status" data-slot="status" data-kind="idle">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  <span class="status-label" data-i18n="voice2.idle">Lista</span>
+                </div>
+              </div>
+              <div class="voice2-header-actions">
+                <div class="voice2-timer" data-slot="timer" aria-label="Tiempo transcurrido">00:00</div>
+              </div>
+            </header>
+
+            <section class="cinema-stage" data-slot="stage">
+              <div class="cinema-rim" aria-hidden="true"></div>
+              <div class="cinema-aura" aria-hidden="true"></div>
+              <div class="cinema-listening-ring" data-slot="listening-ring" aria-hidden="true"></div>
+              <div class="cinema-spotlight" aria-hidden="true"></div>
+              <div class="cinema-portrait-wrap">
+                <img class="cinema-portrait voice2-fixture-portrait" src="/characters/sophia.webp" srcset="/characters/sophia.webp 1x, /characters/sophia@2x.webp 2x" alt="" width="320" height="320" loading="eager" decoding="async" fetchpriority="high" aria-hidden="true">
+                <div class="cinema-portrait-overlay" data-slot="overlay">
+                  <div class="cinema-overlay-mic" data-slot="mic-overlay" hidden><i class="fa-solid fa-microphone-slash" aria-hidden="true"></i></div>
+                  <div class="cinema-overlay-think" data-slot="think-overlay" hidden><span></span><span></span><span></span></div>
+                </div>
+              </div>
+              <div class="cinema-waveform" data-slot="waveform" aria-hidden="true">
+                <span class="cinema-bar"></span><span class="cinema-bar"></span><span class="cinema-bar"></span><span class="cinema-bar"></span><span class="cinema-bar"></span><span class="cinema-bar"></span><span class="cinema-bar"></span><span class="cinema-bar"></span>
+              </div>
+            </section>
+
+            <section class="voice2-tap-hint" data-slot="tap-hint" aria-hidden="true">
+              <span class="voice2-tap-ring"></span>
+              <span class="voice2-tap-label">Toca para interrumpir</span>
+            </section>
+
+            <section class="caption-stream" data-slot="captions" data-state="idle" data-bilingual="target+native" hidden aria-hidden="true">
+              <div class="caption-prev">Tu última frase aparecerá aquí.</div>
+              <div class="caption-now" data-role="hint">Habla con naturalidad. Tu tutor está listo.</div>
+              <div class="caption-translation">Speak naturally. Your tutor is ready.</div>
+            </section>
+
+            <section class="voice2-preflight voice2-preflight-2026 voice2-setup-surface" data-slot="preflight" data-setup="collapsed" aria-label="Configuración de voz">
+              <div id="voice2-setup-sheet" class="voice2-preflight-card voice2-setup-sheet glass" data-slot="setup-sheet" hidden>
+                <div class="voice2-persona-preview" data-slot="persona-preview">
+                  <span class="voice2-persona-eyebrow">Con</span>
+                  <strong class="voice2-persona-name" data-slot="persona-name">Sophia</strong>
+                  <button type="button" class="voice2-setup-close" data-act="setup-close" aria-label="Cerrar">
+                    <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                  </button>
+                  <span class="voice2-persona-meta" data-slot="persona-meta">Tutora profesional · acento neutral</span>
+                </div>
+                <section class="persona-carousel-host" data-slot="personas">
+                  <div class="persona-carousel" data-collapsed="true">
+                    <button type="button" class="persona-chip" data-act="expand" aria-label="Choose tutor. Current tutor: Sophia" style="--aura-color:#f7a072;">
+                      <span class="persona-chip-portrait"><img src="/characters/sophia-256.webp" alt="Sophia"></span>
+                      <span class="persona-chip-copy">
+                        <span class="persona-chip-name">Sophia</span>
+                        <span class="persona-chip-scene">Madrid sunset cafe</span>
+                      </span>
+                      <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </section>
+                <div class="voice2-preflight-row">
+                  <span class="voice2-preflight-label"><i class="fa-solid fa-globe" aria-hidden="true"></i>Quiero hablar en</span>
+                  <div class="voice2-lang-picker-host" data-slot="voice-lang-picker">
+                    <div class="voice2-lang-picker lang-picker">
+                      <div class="lang-picker-grid">
+                        <button type="button" class="lang-tile" data-code="es" lang="es" disabled aria-disabled="true"><span class="lang-flag"><svg class="svg-icon lang-code-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="3" y="3" width="26" height="26" rx="9" fill="currentColor" opacity=".14"></rect><text x="16" y="19.5" text-anchor="middle" font-size="8.5" font-weight="900" fill="currentColor">ES</text></svg></span><span>Español</span></button>
+                        <button type="button" class="lang-tile active" data-code="en" lang="en"><span class="lang-flag"><svg class="svg-icon lang-code-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="3" y="3" width="26" height="26" rx="9" fill="currentColor" opacity=".14"></rect><text x="16" y="19.5" text-anchor="middle" font-size="8.5" font-weight="900" fill="currentColor">EN</text></svg></span><span>Inglés</span></button>
+                        <button type="button" class="lang-tile" data-code="fr" lang="fr"><span class="lang-flag"><svg class="svg-icon lang-code-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="3" y="3" width="26" height="26" rx="9" fill="currentColor" opacity=".14"></rect><text x="16" y="19.5" text-anchor="middle" font-size="8.5" font-weight="900" fill="currentColor">FR</text></svg></span><span>Francés</span></button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="voice2-preflight-row">
+                  <span class="voice2-preflight-label"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>Mi nivel</span>
+                  <div class="voice2-pill-row" role="radiogroup" aria-label="Mi nivel">
+                    <button type="button" class="voice2-pill voice2-pill-level active" role="radio" aria-checked="true"><span class="level-pill-friendly">Basic</span><span class="level-pill-cefr">CEFR A1</span></button>
+                    <button type="button" class="voice2-pill voice2-pill-level" role="radio" aria-checked="false"><span class="level-pill-friendly">Basic</span><span class="level-pill-cefr">CEFR A2</span></button>
+                    <button type="button" class="voice2-pill voice2-pill-level" role="radio" aria-checked="false"><span class="level-pill-friendly">Intermediate</span><span class="level-pill-cefr">CEFR B1</span></button>
+                    <button type="button" class="voice2-pill voice2-pill-level" role="radio" aria-checked="false"><span class="level-pill-friendly">Intermediate</span><span class="level-pill-cefr">CEFR B2</span></button>
+                    <button type="button" class="voice2-pill voice2-pill-level" role="radio" aria-checked="false"><span class="level-pill-friendly">Advanced</span><span class="level-pill-cefr">CEFR C1</span></button>
+                    <button type="button" class="voice2-pill voice2-pill-level" role="radio" aria-checked="false"><span class="level-pill-friendly">Advanced</span><span class="level-pill-cefr">CEFR C2</span></button>
+                  </div>
+                </div>
+                <p class="voice2-setup-helper">Mantén tu nivel actual o elige el nivel que quieres que use el tutor hoy.</p>
+                <button type="button" class="voice2-use-settings" data-act="setup-use">
+                  <i class="fa-solid fa-check" aria-hidden="true"></i>
+                  <span>Usar estos ajustes</span>
+                </button>
+              </div>
+            </section>
+
+            <section class="voice2-conversation-controls" data-slot="conversation-controls">
+              <div class="voice2-learner-actions" hidden>
+                <button type="button" data-act="voice-repeat">Repeat</button>
+                <button type="button" data-act="voice-slower">Slower</button>
+                <button type="button" data-act="voice-help-answer">Help me answer</button>
+                <button type="button" data-act="voice-done">Done speaking</button>
+              </div>
+              <button type="button" data-act="voice-hold" aria-pressed="false" hidden>Hold to talk</button>
+            </section>
+
+            <footer class="voice2-dock floating voice2-dock-2026">
+              <button type="button" class="dock-btn dock-end" data-act="end" aria-label="Terminar llamada" title="Terminar llamada" hidden>
+                <i class="fa-solid fa-phone-slash" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="dock-cta dock-connect" data-act="connect" aria-label="Empezar conversación en vivo" title="Empezar conversación en vivo">
+                <span class="dock-cta-aura" aria-hidden="true"></span>
+                <span class="dock-cta-ring" aria-hidden="true"></span>
+                <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                <span data-i18n="voice2.connect">Empezar conversación en vivo</span>
+              </button>
+              <button type="button" class="dock-btn dock-more" data-act="more-controls" aria-haspopup="menu" aria-expanded="false" aria-label="Más controles" title="Más controles">
+                <i class="fa-solid fa-ellipsis" aria-hidden="true"></i>
+              </button>
+            </footer>
+
+            <div class="voice2-popover voice2-caption-menu" data-slot="caption-menu" role="menu" hidden>
+              <button type="button" class="voice2-menu-item active" role="menuitemradio" data-caption-mode="target" aria-checked="true"><i class="fa-solid fa-closed-captioning" aria-hidden="true"></i><span class="voice2-menu-copy"><strong>Target</strong></span></button>
+              <button type="button" class="voice2-menu-item" role="menuitemradio" data-caption-mode="target+native" aria-checked="false"><i class="fa-solid fa-language" aria-hidden="true"></i><span class="voice2-menu-copy"><strong>Target + native</strong></span></button>
+              <button type="button" class="voice2-menu-item" role="menuitemradio" data-caption-mode="native" aria-checked="false"><i class="fa-solid fa-closed-captioning" aria-hidden="true"></i><span class="voice2-menu-copy"><strong>Native</strong></span></button>
+            </div>
+
+            <div class="voice2-popover voice2-live-lang-menu" data-slot="live-lang-menu" role="menu" hidden>
+              <button type="button" class="voice2-menu-item active" role="menuitemradio" data-live-lang="en" aria-checked="true"><span class="voice2-menu-code">EN</span><span class="voice2-menu-copy"><strong>English</strong><small>English</small></span></button>
+              <button type="button" class="voice2-menu-item" role="menuitemradio" data-live-lang="ja" aria-checked="false"><span class="voice2-menu-code">JA</span><span class="voice2-menu-copy"><strong>Japanese</strong><small>Japanese</small></span></button>
+              <button type="button" class="voice2-menu-item" role="menuitemradio" data-live-lang="ar" aria-checked="false" dir="rtl"><span class="voice2-menu-code">AR</span><span class="voice2-menu-copy"><strong>Arabic</strong><small>Arabic</small></span></button>
+            </div>
+
+            <div class="voice2-popover voice2-more-menu" data-slot="more-controls-menu" role="menu" hidden>
+              <button type="button" class="voice2-menu-item" role="menuitem" data-act="setup-open" aria-expanded="false" aria-controls="voice2-setup-sheet"><i class="fa-solid fa-sliders" aria-hidden="true"></i><span class="voice2-menu-copy"><strong>Cambiar ajustes</strong><small data-slot="settings-line">English &middot; Basic - CEFR A1</small></span></button>
+              <button type="button" class="voice2-menu-item" role="menuitem" data-act="live-lang" aria-haspopup="menu" aria-expanded="false"><i class="fa-solid fa-globe" aria-hidden="true"></i><span class="voice2-menu-copy"><strong>Cambiar idioma</strong><small data-slot="live-lang-code">EN</small></span></button>
+              <button type="button" class="voice2-menu-item" role="menuitemcheckbox" data-act="mute" aria-pressed="false"><i class="fa-solid fa-microphone" aria-hidden="true"></i><span class="voice2-menu-copy"><strong>Silenciar micrófono</strong></span></button>
+              <button type="button" class="voice2-menu-item" role="menuitemcheckbox" data-act="captions" aria-pressed="true"><i class="fa-solid fa-closed-captioning" aria-hidden="true"></i><span class="voice2-menu-copy"><strong>Subtítulos</strong></span></button>
+              <button type="button" class="voice2-menu-item" role="menuitem" data-act="caption-menu"><i class="fa-solid fa-language" aria-hidden="true"></i><span class="voice2-menu-copy"><strong>Modo de subtitulos</strong></span></button>
+              <button type="button" class="voice2-menu-item" role="menuitem" data-act="fullscreen-toggle"><i class="fa-solid fa-expand" aria-hidden="true"></i><span class="voice2-menu-copy"><strong>Pantalla completa</strong></span></button>
+              <button type="button" class="voice2-menu-item" role="menuitem" data-act="help"><i class="fa-solid fa-circle-question" aria-hidden="true"></i><span class="voice2-menu-copy"><strong>Cómo funciona</strong></span></button>
+            </div>
+
+            <div class="voice2-hint" data-slot="hint">
+              <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+              <span data-i18n="voice2.hint">Habla con naturalidad. Interrumpe cuando quieras — tu tutor te escuchará.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="app-bottombar app-bottombar-2026" role="navigation" aria-label="Mobile primary" data-nav-layout="converged">
+    <a class="bb-tab" href="#today" data-view="today"><i class="fa-solid fa-sun" aria-hidden="true"></i><span>Today</span></a>
+    <a class="bb-tab" href="#learn" data-view="learn"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Learn</span></a>
+    <a class="bb-fab active" href="#talk?mode=voice" data-view="talk" aria-label="Talk to your tutor">
+      <span class="bb-fab-glow" aria-hidden="true"></span>
+      <i class="fa-solid fa-microphone" aria-hidden="true"></i>
+      <span class="bb-fab-label">Talk</span>
+    </a>
+    <a class="bb-tab" href="#practice" data-view="practice"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Practice</span></a>
+    <a class="bb-tab" href="#you?tab=progress" data-view="you"><i class="fa-solid fa-chart-line" aria-hidden="true"></i><span>Progress</span></a>
+  </nav>
+
+  <script>
+    (() => {
+      const params = new URLSearchParams(location.search);
+      const state = params.get('state') || 'idle';
+      const captions = params.get('captions') || 'on';
+      const captionsOn = captions !== 'off';
+      const live = params.get('live') === '1' || ['listening', 'thinking', 'speaking', 'celebrating'].includes(state);
+      const rtl = params.get('rtl') === '1';
+      const shell = document.querySelector('.voice2-shell');
+      const status = document.querySelector('.voice2-status');
+      const captionStream = document.querySelector('.caption-stream');
+      const captionsBtn = document.querySelector('[data-act="captions"]');
+      const carousel = document.querySelector('.persona-carousel');
+      const endBtn = document.querySelector('.dock-end');
+      const stage = document.querySelector('[data-slot="stage"]');
+      const promptCard = document.querySelector('[data-slot="voice-prompt"]');
+      const micOverlay = document.querySelector('.cinema-overlay-mic');
+      const thinkOverlay = document.querySelector('.cinema-overlay-think');
+      const carouselMode = params.get('carousel') || 'collapsed';
+      const setupMode = (params.get('setup') === 'expanded' || carouselMode === 'expanded') && !live ? 'expanded' : 'collapsed';
+      const setupSurface = document.querySelector('[data-slot="preflight"]');
+      const setupSheet = document.querySelector('[data-slot="setup-sheet"]');
+      const setupOpenButton = document.querySelector('[data-act="setup-open"]');
+      // Experience V3 "focused" shell: the fixed mobile bottom bar and the
+      // document-flow dock/control strip must coexist without overlap.
+      const experienceNext = params.get('experience') === 'next';
+      if (experienceNext) document.documentElement.dataset.experience = 'next';
+      if (shell && experienceNext) shell.classList.add('voice2-focused');
+      const learnerActions = document.querySelector('.voice2-learner-actions');
+      const holdButton = document.querySelector('[data-act="voice-hold"]');
+      if (learnerActions && live && experienceNext) learnerActions.hidden = false;
+      if (holdButton && live && experienceNext) holdButton.hidden = false;
+
+      if (shell) shell.dataset.personaCarousel = carouselMode === 'expanded' && setupMode === 'expanded' ? 'expanded' : 'collapsed';
+      if (carousel && carouselMode === 'expanded' && setupMode === 'expanded') {
+        carousel.dataset.collapsed = 'false';
+        carousel.setAttribute('role', 'radiogroup');
+        carousel.setAttribute('aria-label', 'Tutor persona');
+        carousel.innerHTML = `
+          <div class="persona-carousel-track" data-slot="track">
+            <button type="button" class="persona-card" role="radio" aria-selected="true" aria-checked="true" data-persona="sophia" style="--aura-color:#f7a072;--ambient-color:#c2410c;">
+              <div class="persona-card-portrait">
+                <img alt="Sophia" src="/characters/sophia.webp" srcset="/characters/sophia.webp 1x, /characters/sophia@2x.webp 2x" width="320" height="320" loading="eager" decoding="async" fetchpriority="high">
+                <span class="persona-card-flag" aria-hidden="true"><i class="fa-solid fa-mug-hot"></i></span>
+                <span class="persona-card-level" aria-hidden="true">A1-C1</span>
+              </div>
+              <div class="persona-card-meta">
+                <strong class="persona-card-name">Sophia</strong>
+                <span class="persona-card-scene">Madrid sunset cafe</span>
+                <span class="persona-card-bio">Warm, patient. Loves storytelling.</span>
+              </div>
+            </button>
+            <button type="button" class="persona-card" role="radio" aria-selected="false" aria-checked="false" data-persona="marco" style="--aura-color:#60a5fa;--ambient-color:#1e293b;">
+              <div class="persona-card-portrait">
+                <img alt="Marco" src="/characters/marco.webp" srcset="/characters/marco.webp 1x, /characters/marco@2x.webp 2x" width="320" height="320" loading="lazy" decoding="async">
+                <span class="persona-card-flag" aria-hidden="true"><i class="fa-solid fa-briefcase"></i></span>
+                <span class="persona-card-level" aria-hidden="true">A2-C2</span>
+              </div>
+              <div class="persona-card-meta">
+                <strong class="persona-card-name">Marco</strong>
+                <span class="persona-card-scene">Milan business district</span>
+                <span class="persona-card-bio">Sharp and business-minded.</span>
+              </div>
+            </button>
+            <button type="button" class="persona-card" role="radio" aria-selected="false" aria-checked="false" data-persona="yuki" style="--aura-color:#22d3ee;--ambient-color:#0f4c5c;">
+              <div class="persona-card-portrait">
+                <img alt="Yuki" src="/characters/yuki.webp" srcset="/characters/yuki.webp 1x, /characters/yuki@2x.webp 2x" width="320" height="320" loading="lazy" decoding="async">
+                <span class="persona-card-flag" aria-hidden="true"><i class="fa-solid fa-seedling"></i></span>
+                <span class="persona-card-level" aria-hidden="true">A1-B2</span>
+              </div>
+              <div class="persona-card-meta">
+                <strong class="persona-card-name">Yuki</strong>
+                <span class="persona-card-scene">Tokyo neon evening</span>
+                <span class="persona-card-bio">Calm and methodical.</span>
+              </div>
+            </button>
+            <button type="button" class="persona-card" role="radio" aria-selected="false" aria-checked="false" data-persona="lucas" style="--aura-color:#fb923c;--ambient-color:#9a3412;">
+              <div class="persona-card-portrait">
+                <img alt="Lucas" src="/characters/lucas.webp" srcset="/characters/lucas.webp 1x, /characters/lucas@2x.webp 2x" width="320" height="320" loading="lazy" decoding="async">
+                <span class="persona-card-flag" aria-hidden="true"><i class="fa-solid fa-sun"></i></span>
+                <span class="persona-card-level" aria-hidden="true">A1-B2</span>
+              </div>
+              <div class="persona-card-meta">
+                <strong class="persona-card-name">Lucas</strong>
+                <span class="persona-card-scene">Rio golden-hour beach</span>
+                <span class="persona-card-bio">Energetic and encouraging.</span>
+              </div>
+            </button>
+            <button type="button" class="persona-card" role="radio" aria-selected="false" aria-checked="false" data-persona="nina" style="--aura-color:#f472b6;--ambient-color:#5b21b6;">
+              <div class="persona-card-portrait">
+                <img alt="Nina" src="/characters/nina.webp" srcset="/characters/nina.webp 1x, /characters/nina@2x.webp 2x" width="320" height="320" loading="lazy" decoding="async">
+                <span class="persona-card-flag" aria-hidden="true"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+                <span class="persona-card-level" aria-hidden="true">A2-C1</span>
+              </div>
+              <div class="persona-card-meta">
+                <strong class="persona-card-name">Nina</strong>
+                <span class="persona-card-scene">Paris pastel evening</span>
+                <span class="persona-card-bio">Playful, witty banter.</span>
+              </div>
+            </button>
+          </div>`;
+      }
+
+      if (shell) {
+        shell.dataset.state = state;
+        shell.dataset.captions = captions;
+        shell.dataset.setup = setupMode;
+        shell.classList.toggle('is-live', live);
+        if (rtl) shell.setAttribute('data-target-dir', 'rtl');
+      }
+      if (setupSurface) setupSurface.dataset.setup = setupMode;
+      if (setupSheet) setupSheet.hidden = setupMode !== 'expanded';
+      if (setupOpenButton) setupOpenButton.setAttribute('aria-expanded', String(setupMode === 'expanded'));
+      if (status) {
+        status.dataset.kind = live ? 'live' : state;
+        status.querySelector('.status-label').textContent = live ? 'En vivo' : state;
+      }
+      if (captionStream) {
+        const showCaptions = captionsOn && live && state !== 'ended';
+        captionStream.dataset.state = state;
+        captionStream.hidden = !showCaptions;
+        captionStream.setAttribute('aria-hidden', showCaptions ? 'false' : 'true');
+        if (state === 'speaking') {
+          captionStream.querySelector('.caption-now').dataset.role = 'assistant';
+          captionStream.querySelector('.caption-now').textContent = 'Perfecto, sigue hablando con naturalidad y te corrijo solo cuando haga falta.';
+          captionStream.querySelector('.caption-translation').textContent = 'Perfect, keep speaking naturally and I will correct only when needed.';
+        } else if (state === 'listening') {
+          captionStream.querySelector('.caption-now').dataset.role = 'user';
+          captionStream.querySelector('.caption-now').textContent = 'Estoy escuchando tu respuesta en tiempo real.';
+        } else if (state === 'thinking') {
+          captionStream.querySelector('.caption-now').dataset.role = 'hint';
+          captionStream.querySelector('.caption-now').innerHTML = '<span class="caption-think"><span></span><span></span><span></span></span>';
+        }
+      }
+      if (state === 'ended' && stage) {
+        shell?.classList.add('is-ended');
+        shell?.classList.remove('is-live');
+        stage.classList.add('is-summary-mode');
+        stage.setAttribute('aria-live', 'polite');
+        stage.innerHTML = `
+          <section class="session-summary glass cinema-session-summary" aria-label="Resumen de la sesion">
+            <h2>Resumen de la sesion</h2>
+            <div class="session-summary-stats">
+              <div><strong>4</strong><span>Turnos</span></div>
+              <div><strong>10</strong><span>Palabras</span></div>
+              <div><strong>2m</strong><span>Minutos</span></div>
+              <div><strong>0%</strong><span>Pronunciacion</span></div>
+              <div><strong>+40</strong><span>PX</span></div>
+            </div>
+            <p class="session-summary-line">La practica hace al maestro.</p>
+            <div class="session-summary-actions">
+              <button type="button" class="btn btn-primary cinema-summary-donate"><i class="fa-solid fa-heart" aria-hidden="true"></i><span>Donar US$1+ (USD) para desbloquear idiomas</span></button>
+              <button type="button" class="btn btn-secondary"><i class="fa-solid fa-comments" aria-hidden="true"></i><span>Continuar en chat</span></button>
+              <button type="button" class="btn btn-secondary"><i class="fa-solid fa-gamepad" aria-hidden="true"></i><span>Repetir como Echo rapido</span></button>
+            </div>
+          </section>`;
+        if (promptCard) promptCard.hidden = true;
+      }
+      if (captionsBtn) {
+        captionsBtn.setAttribute('aria-pressed', String(captionsOn));
+        captionsBtn.classList.toggle('off', !captionsOn);
+        const icon = captionsBtn.querySelector('i');
+        if (icon) icon.className = captionsOn ? 'fa-solid fa-closed-captioning' : 'fa-solid fa-eye-slash';
+      }
+      if (endBtn) endBtn.hidden = !live;
+      if (micOverlay) micOverlay.hidden = params.get('muted') !== '1';
+      if (thinkOverlay) thinkOverlay.hidden = state !== 'thinking';
+      if (params.get('focus') === 'cta') {
+        requestAnimationFrame(() => document.querySelector('.dock-cta')?.focus());
+      }
+    })();
+  </script>
+</body>
+</html>

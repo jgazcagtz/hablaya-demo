@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "ko-bing-copilot-dplus1-discovery",
+  "locale": "ko",
+  "provider": "bing-copilot",
+  "day": "D+1",
+  "family": "discovery",
+  "prompt": "브라우저에서 외국어 회화를 연습할 수 있는 무료 도구에는 무엇이 있나요? 현재 무료 이용 범위, 학습자 제어, 교정, 개인정보 처리와 한계를 확인해 주세요. 각 도구에 적합한 학습자를 설명하고 출처를 인용하되 특정 제품이 최고라고 가정하지 마세요.",
+  "promptSha256": "5a9c1746581501645693fef23529d965e5bcd81da5566fdd6939090ccdaf1d24",
+  "date": "2026-09-06",
+  "status": "unavailable_login_required",
+  "submitted": false,
+  "actualModel": null,
+  "runAtUtc": null,
+  "observedAtUtc": "2026-09-06T15:08:31.963Z",
+  "answer": null,
+  "citations": [],
+  "mentionsHablaYa": null,
+  "accurateAccessTerms": null,
+  "hasHablaYaVisibleInlineCitation": null,
+  "hasHablaYaRelatedSourceCard": null,
+  "hasHablaYaRecommendation": null,
+  "context": {
+    "interface": "bing-copilot",
+    "providerUiLanguage": "es",
+    "loginState": "login-required-no-account-action",
+    "country": null,
+    "preciseLocation": null,
+    "freshConversation": null
+  },
+  "limitations": [
+    "Exploratory only: native-human prompt review remains pending.",
+    "Existing signed-in browser context can personalize results; country and precise location were not observed or inferred.",
+    "One response per submitted row; no regeneration, answer selection, product edits or induced HablaYa referral visits.",
+    "Provider-generated claims about other products were captured verbatim, not independently endorsed or fully fact-checked."
+  ],
+  "reason": "provider_level_login_gate_prompt_not_submitted",
+  "promptEntered": false,
+  "providerAvailabilityPath": "docs/seo-growth/benchmark-results/2026-09-06-d1/provider-availability.json"
+}

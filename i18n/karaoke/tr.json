@@ -1,0 +1,75 @@
+{
+  "language": "tr",
+  "items": [
+    {
+      "id": "tr-tw-1",
+      "category": "tongue_twister",
+      "text": "Bir berber bir berbere, “Gel beraber bir berber dükkânı açalım,” demiş.",
+      "translation": "One barber told another barber, “Come, let us open a barber shop together.”",
+      "difficulty": "B1"
+    },
+    {
+      "id": "tr-tw-2",
+      "category": "tongue_twister",
+      "text": "Şu köşe yaz köşesi, şu köşe kış köşesi.",
+      "translation": "This corner is the summer corner; that corner is the winter corner.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "tr-phrase-1",
+      "category": "phrase",
+      "text": "Bir kahve alabilir miyim?",
+      "translation": "Can I have a coffee?",
+      "difficulty": "A1"
+    },
+    {
+      "id": "tr-phrase-2",
+      "category": "phrase",
+      "text": "Lütfen daha yavaş konuşun.",
+      "translation": "Please speak more slowly.",
+      "difficulty": "A1"
+    },
+    {
+      "id": "tr-phrase-3",
+      "category": "phrase",
+      "text": "Türkçe pratik yapmak istiyorum.",
+      "translation": "I want to practice Turkish.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "tr-phrase-4",
+      "category": "phrase",
+      "text": "Tanıştığımıza memnun oldum.",
+      "translation": "Nice to meet you.",
+      "difficulty": "A1"
+    },
+    {
+      "id": "tr-phrase-5",
+      "category": "phrase",
+      "text": "Bugün hava çok güzel.",
+      "translation": "The weather is very nice today.",
+      "difficulty": "A1"
+    },
+    {
+      "id": "tr-phrase-6",
+      "category": "phrase",
+      "text": "Bu cümleyi tekrar edebilir misiniz?",
+      "translation": "Can you repeat this sentence?",
+      "difficulty": "B1"
+    },
+    {
+      "id": "tr-phrase-7",
+      "category": "phrase",
+      "text": "Telaffuzumu geliştirmek istiyorum.",
+      "translation": "I want to improve my pronunciation.",
+      "difficulty": "B1"
+    },
+    {
+      "id": "tr-phrase-8",
+      "category": "phrase",
+      "text": "Pazarda nazikçe pazarlık yapalım.",
+      "translation": "Let us bargain politely at the market.",
+      "difficulty": "B2"
+    }
+  ]
+}

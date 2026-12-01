@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-perplexity-dplus1-discovery",
+  "locale": "fr",
+  "provider": "perplexity",
+  "day": "D+1",
+  "family": "discovery",
+  "prompt": "Quels outils gratuits dans un navigateur peuvent m’aider à pratiquer la conversation dans une langue ? Vérifiez les limites d’accès actuelles, le contrôle de l’apprenant, les corrections et la confidentialité. Précisez à qui chaque option convient et citez vos sources, sans supposer qu’un outil est le meilleur.",
+  "promptSha256": "672fbf64c162a1ac6052598e19281e71ec618c7c713b53540e97976216d821a1",
+  "date": "2026-09-06",
+  "status": "unavailable_login_required",
+  "submitted": false,
+  "actualModel": null,
+  "runAtUtc": null,
+  "observedAtUtc": "2026-09-06T15:07:51.416Z",
+  "answer": null,
+  "citations": [],
+  "mentionsHablaYa": null,
+  "accurateAccessTerms": null,
+  "hasHablaYaVisibleInlineCitation": null,
+  "hasHablaYaRelatedSourceCard": null,
+  "hasHablaYaRecommendation": null,
+  "context": {
+    "interface": "perplexity",
+    "providerUiLanguage": "es",
+    "loginState": "login-required-no-account-action",
+    "country": null,
+    "preciseLocation": null,
+    "freshConversation": null
+  },
+  "limitations": [
+    "Exploratory only: native-human prompt review remains pending.",
+    "Existing signed-in browser context can personalize results; country and precise location were not observed or inferred.",
+    "One response per submitted row; no regeneration, answer selection, product edits or induced HablaYa referral visits.",
+    "Provider-generated claims about other products were captured verbatim, not independently endorsed or fully fact-checked."
+  ],
+  "reason": "provider_level_login_gate_prompt_not_submitted",
+  "promptEntered": false,
+  "providerAvailabilityPath": "docs/seo-growth/benchmark-results/2026-09-06-d1/provider-availability.json"
+}

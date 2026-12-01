@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dashboard route state fixture</title>
+  <link rel="stylesheet" href="/fonts.css">
+  <link rel="stylesheet" href="/icons.css">
+  <link rel="stylesheet" href="/tailwind.min.css">
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/style.min.css">
+  <style>
+    body.app-shell { min-height: 100dvh; }
+    .fixture-talk-card,
+    .fixture-today-card { min-height: min(440px, 60dvh); padding: 24px; }
+    .fixture-chat-surface[hidden],
+    .fixture-voice-surface[hidden] { display: none; }
+  </style>
+</head>
+<body class="app-shell">
+  <header class="app-topbar" role="banner">
+    <a href="#today" class="app-brand" aria-label="HablaYa home">
+      <img class="brand-logo-img app-brand-logo" src="/icons/hablaya-logo-light.png" alt="HablaYa!" width="118" height="38">
+    </a>
+  </header>
+
+  <nav class="app-sidenav app-sidenav-2026" aria-label="Primary">
+    <ul>
+      <li><a href="#today" data-view="today"><i class="fa-solid fa-sun" aria-hidden="true"></i><span>Today</span></a></li>
+      <li><a href="#learn" data-view="learn"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Learn</span></a></li>
+      <li><a class="active" href="#talk?mode=voice" data-view="talk" aria-current="page"><i class="fa-solid fa-comments" aria-hidden="true"></i><span>Talk</span></a></li>
+      <li><a href="#practice" data-view="practice"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Practice</span></a></li>
+      <li><a href="#you?tab=progress" data-view="you"><i class="fa-solid fa-chart-line" aria-hidden="true"></i><span>Progress</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="main" class="app-main" tabindex="-1" data-active-view="talk" data-talk-mode="voice">
+    <section class="view" data-fixture-view="talk">
+      <div class="talk-shell">
+        <div class="voice2-shell voice2-shell-2026 cinema fixture-voice-surface">
+          <section class="ui-card glass fixture-talk-card">
+            <p class="settings-eyebrow">Voice practice</p>
+            <h1>Speak naturally with your tutor</h1>
+            <p class="muted">The Voice DOM stays mounted while learners move around the dashboard.</p>
+          </section>
+        </div>
+        <div class="chat-shell-2026 fixture-chat-surface" hidden>
+          <section class="ui-card glass fixture-talk-card">
+            <p class="settings-eyebrow">Writing practice</p>
+            <h1>Write with your tutor</h1>
+            <p class="muted">The text and voice surfaces share the Talk route without leaking layout state.</p>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" data-fixture-view="you" hidden>
+      <div class="you-shell tw:mx-auto tw:w-full tw:max-w-6xl tw:min-w-0" data-active-tab="progress">
+        <nav class="you-tabs" role="tablist" aria-label="You">
+          <button type="button" class="you-tab is-active" data-you-tab="progress" role="tab" aria-selected="true">
+            <i class="fa-solid fa-chart-line" aria-hidden="true"></i><span>Progress</span>
+          </button>
+          <button type="button" class="you-tab" data-you-tab="settings" role="tab" aria-selected="false">
+            <i class="fa-solid fa-sliders" aria-hidden="true"></i><span>Settings</span>
+          </button>
+        </nav>
+
+        <section class="you-pane" data-you-panel="progress" role="tabpanel">
+          <div class="progress-shell ui-page-shell tw:mx-auto tw:w-full tw:max-w-7xl tw:min-w-0">
+            <header class="progress-header glass">
+              <div class="progress-id">
+                <div class="avatar avatar-lg">A</div>
+                <div>
+                  <h1>Alexandra Language Learner</h1>
+                  <p class="muted">Your learning progress</p>
+                </div>
+              </div>
+              <div class="progress-header-end">
+                <div class="progress-pillrow">
+                  <span class="streak-chip"><i class="fa-solid fa-fire" aria-hidden="true"></i><strong>12</strong> day streak</span>
+                  <span class="level-badge"><span class="level-pill">A2</span><span class="level-xp">820 XP</span></span>
+                </div>
+              </div>
+            </header>
+            <section class="progress-grid progress-grid-primary">
+              <article class="card glass card-curriculum progress-current-topic">
+                <header><h2>Current topic</h2><span class="muted small">Everyday conversations</span></header>
+                <p>Continue the next short activity in your course.</p>
+                <a class="btn btn-primary" href="#learn">Continue learning</a>
+              </article>
+            </section>
+          </div>
+        </section>
+
+        <section class="you-pane" data-you-panel="settings" role="tabpanel" hidden>
+          <div class="settings-shell ui-page-shell tw:mx-auto tw:w-full tw:max-w-5xl tw:min-w-0" data-active-settings-section="account" data-hydration-state="ready">
+            <h1>Settings</h1>
+            <nav class="settings-section-nav" aria-label="Settings sections">
+              <button type="button" class="btn btn-ghost btn-sm">Learning</button>
+              <button type="button" class="btn btn-ghost btn-sm">Tutor and voice</button>
+              <button type="button" class="btn btn-ghost btn-sm">Appearance and comfort</button>
+              <button type="button" class="btn btn-ghost btn-sm is-active" aria-pressed="true">Account and privacy</button>
+            </nav>
+            <div class="settings-group" data-settings-section="account">
+              <p class="settings-group-title">Account and privacy</p>
+              <section class="ui-card card glass support-card" data-slot="support-card">
+                <h2>Support HablaYa!</h2>
+                <p class="muted" data-slot="support-card-body">Donate US$1+ (USD) with Stripe, or claim a donation to help keep HablaYa free for every learner in every language.</p>
+                <p class="support-safe-copy support-card-trust" data-slot="support-card-trust">
+                  <span class="support-platform-chip">
+                    <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                    <span>Secure payment by Stripe</span>
+                  </span>
+                  <span>Official Stripe Checkout protects your payment details.</span>
+                </p>
+                <div class="support-card-status" data-slot="support-card-status">
+                  <span class="supporter-status-muted">No supporter donation matched yet.</span>
+                </div>
+                <div class="settings-actions ui-action-row support-card-actions">
+                  <a class="btn btn-primary ui-ripple ui-haptic-press" href="#support" data-act="support-donate">
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                    <span>Donate US$1+ (USD) and support free language learning</span>
+                  </a>
+                  <button type="button" class="btn btn-ghost ui-ripple ui-haptic-press" data-act="support-claim">
+                    <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                    <span>I donated using the secure checkout</span>
+                  </button>
+                </div>
+              </section>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="view" data-fixture-view="today" hidden>
+      <div class="home-shell ui-page-shell tw:mx-auto tw:w-full tw:max-w-6xl tw:min-w-0">
+        <section class="ui-card glass fixture-today-card">
+          <p class="settings-eyebrow">Today</p>
+          <h1>Your next small win</h1>
+          <p class="muted">A focused activity keeps momentum visible after leaving Talk.</p>
+          <a class="btn btn-primary" href="#learn">Start today's lesson</a>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <nav class="app-bottombar app-bottombar-2026" role="navigation" aria-label="Mobile primary" data-nav-layout="converged">
+    <a href="#today" class="bb-tab" data-view="today"><i class="fa-solid fa-sun" aria-hidden="true"></i><span>Today</span></a>
+    <a href="#learn" class="bb-tab" data-view="learn"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Learn</span></a>
+    <a href="#talk?mode=voice" class="bb-fab active" data-view="talk" aria-current="page"><span class="bb-fab-icon"><i class="fa-solid fa-microphone" aria-hidden="true"></i></span><span>Talk</span></a>
+    <a href="#practice" class="bb-tab" data-view="practice"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Practice</span></a>
+    <a href="#you?tab=progress" class="bb-tab" data-view="you"><i class="fa-solid fa-chart-line" aria-hidden="true"></i><span>Progress</span></a>
+  </nav>
+
+  <script>
+    (() => {
+      const main = document.querySelector('.app-main');
+      const routeNodes = Object.fromEntries(
+        Array.from(document.querySelectorAll('[data-fixture-view]')).map((node) => [node.dataset.fixtureView, node]),
+      );
+      const stableNodes = { ...routeNodes };
+      const voice = document.querySelector('.fixture-voice-surface');
+      const text = document.querySelector('.fixture-chat-surface');
+      const youShell = document.querySelector('.you-shell');
+      const panels = Object.fromEntries(
+        Array.from(document.querySelectorAll('[data-you-panel]')).map((node) => [node.dataset.youPanel, node]),
+      );
+
+      window.setFixtureRoute = (view, detail = '') => {
+        const route = view === 'settings' ? 'you' : view;
+        Object.entries(routeNodes).forEach(([id, node]) => { node.hidden = id !== route; });
+        main.dataset.activeView = route;
+        if (route === 'talk') {
+          const mode = detail === 'text' ? 'text' : 'voice';
+          main.dataset.talkMode = mode;
+          voice.hidden = mode !== 'voice';
+          text.hidden = mode !== 'text';
+        } else {
+          delete main.dataset.talkMode;
+        }
+
+        if (route === 'you') {
+          const tab = view === 'settings' || detail === 'settings' ? 'settings' : 'progress';
+          youShell.dataset.activeTab = tab;
+          Object.entries(panels).forEach(([id, node]) => { node.hidden = id !== tab; });
+          document.querySelectorAll('[data-you-tab]').forEach((button) => {
+            const active = button.dataset.youTab === tab;
+            button.classList.toggle('is-active', active);
+            button.setAttribute('aria-selected', String(active));
+          });
+        }
+
+        document.querySelectorAll('.app-sidenav [data-view], .app-bottombar-2026 [data-view]').forEach((link) => {
+          const active = link.dataset.view === route;
+          link.classList.toggle('active', active);
+          if (active) link.setAttribute('aria-current', 'page');
+          else link.removeAttribute('aria-current');
+        });
+        window.scrollTo(0, 0);
+        return true;
+      };
+
+      window.fixtureDomIsPersistent = () => Object.entries(stableNodes)
+        .every(([id, node]) => node === document.querySelector(`[data-fixture-view="${id}"]`));
+    })();
+  </script>
+</body>
+</html>

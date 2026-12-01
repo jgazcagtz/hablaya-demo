@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Onboarding state and keyboard fixture</title>
+  <script src="/app/language-resolver.js"></script>
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/style.min.css">
+  <script type="importmap">{"imports":{
+    "/app/api.js":"/tests/stubs/onboarding-runtime.js",
+    "/app/auth.js":"/tests/stubs/onboarding-runtime.js",
+    "/app/router.js":"/tests/stubs/onboarding-runtime.js",
+    "/app/views/placement.js":"/tests/stubs/onboarding-runtime.js",
+    "/app/lib/analytics.js":"/tests/stubs/onboarding-runtime.js"
+  }}</script>
+</head>
+<body class="app-shell">
+  <main class="app-main" data-active-view="onboarding"><section id="fixture-root"></section></main>
+  <script type="module">
+    import { initI18n, setLang, t } from '/i18n/index.js';
+    window.__onboardingFixture = { calls: [] };
+    window.__habla = { config: { courseV3: { targetLanguages: ['en', 'es'] }, supportPrompts: { enabled: false } } };
+    try {
+      sessionStorage.removeItem('habla.onboarding');
+      await initI18n(); await setLang('en'); window.__habla.t = t;
+      const onboarding = await import('/app/views/onboarding.js');
+      const root = document.querySelector('#fixture-root');
+      await onboarding.mount(root);
+      Object.assign(window.__onboardingFixture, {
+        remount: () => { onboarding.unmount(); return onboarding.mount(root); },
+        snapshot: () => JSON.parse(sessionStorage.getItem('habla.onboarding'))?.state,
+        restore: (state) => {
+          onboarding.unmount();
+          sessionStorage.setItem('habla.onboarding', JSON.stringify({ version: 4, savedAt: Date.now(), state }));
+          return onboarding.mount(root);
+        },
+      });
+      document.documentElement.dataset.fixtureReady = 'true';
+    } catch (error) { document.documentElement.dataset.fixtureError = error.message; }
+  </script>
+</body>
+</html>

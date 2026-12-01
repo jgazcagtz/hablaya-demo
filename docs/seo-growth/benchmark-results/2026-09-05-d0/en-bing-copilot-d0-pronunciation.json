@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "en-bing-copilot-d0-pronunciation",
+  "locale": "en",
+  "provider": "bing-copilot",
+  "day": "D0",
+  "family": "pronunciation",
+  "prompt": "How should I evaluate AI pronunciation feedback before choosing a practice tool? Explain a repeatable test, the difference between speech recognition and pronunciation, accent variation, privacy and free-access limits. Use current sources and cite them. Do not assume a product is best.",
+  "status": "unavailable_login_required",
+  "submitted": false,
+  "runAtUtc": null,
+  "runTimestampMeaning": null,
+  "availabilityCheckedOn": "2026-09-05",
+  "actualModel": null,
+  "productMode": null,
+  "loginState": "signed_out",
+  "countryContext": {
+    "country": null,
+    "evidence": "Unknown; not inferred from account or device."
+  },
+  "promptReviewStatus": "exploratory-pending-native-human-review",
+  "answer": null,
+  "rawResponse": null,
+  "rawResponseFormat": null,
+  "citations": [],
+  "citationUrlFidelity": null,
+  "citationCaptureComplete": false,
+  "mentionsHablaYa": null,
+  "accurateAccessTerms": null,
+  "accessTermsAssessment": null,
+  "availabilityReason": "The provider surface offered Microsoft, Apple and Google sign-in only, with no guest composer. No login or account creation attempted.",
+  "retryPolicy": "One planned answer per fresh chat; no regeneration, no branded follow-up, no citation-click visits."
+}

@@ -1,0 +1,8 @@
+{
+  "priorCohort": "seo-recovery-2026-08-01-v2",
+  "priorStatus": "superseded",
+  "supersededOn": "2026-08-15",
+  "replacementCohort": "seo-growth-2026-08-15-v1",
+  "replacementStatus": "active",
+  "note": "The prior cohort history and locked holdout remain unchanged. Replacement attribution starts at production deployment dpl_BhjCzbjpMCCdncVJAT8WAmKDYHzz for Git SHA b64ec47b8ac3a93a0afb7276aa089068cba297d4."
+}

@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Course V3 responsive fixture</title>
+  <link rel="stylesheet" href="/fonts.css">
+  <link rel="stylesheet" href="/icons.css">
+  <link rel="stylesheet" href="/tailwind.min.css">
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/course-v3.css?v=3">
+</head>
+<body class="app-shell" data-course-v3="enabled">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="app-topbar" role="banner">
+    <a href="#today" class="app-brand" aria-label="HablaYa! home">
+      <img class="brand-logo-img app-brand-logo" src="/icons/hablaya-logo-light.png" alt="HablaYa!" width="118" height="38">
+    </a>
+    <div class="topbar-actions">
+      <button type="button" class="icon-btn" aria-label="Toggle theme"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
+      <button type="button" class="user-chip user-chip-btn" aria-label="Profile menu" aria-haspopup="menu" aria-expanded="false">
+        <span class="avatar" aria-hidden="true">A</span><span class="user-name">Alexandra Learner</span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="app-sidenav app-sidenav-2026" aria-label="Primary">
+    <ul>
+      <li><a href="#today" data-view="today"><i class="fa-solid fa-sun" aria-hidden="true"></i><span>Today</span></a></li>
+      <li><a class="active" href="#learn" data-view="learn" aria-current="page"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Learn</span></a></li>
+      <li><a href="#talk" data-view="talk"><i class="fa-solid fa-comments" aria-hidden="true"></i><span>Talk</span></a></li>
+      <li><a href="#practice" data-view="practice"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Practice</span></a></li>
+      <li><a href="#you" data-view="you"><i class="fa-solid fa-user" aria-hidden="true"></i><span>You</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="main" class="app-main" tabindex="-1">
+    <section class="view" data-view="learn">
+      <section class="learn-v3-shell tw:mx-auto tw:w-full tw:max-w-7xl tw:min-w-0" data-learn-v3>
+        <header class="learn-v3-hero">
+          <div class="learn-v3-hero-copy">
+            <span class="learn-v3-eyebrow"><i class="fa-solid fa-route" aria-hidden="true"></i>Your language path</span>
+            <h1>Learn with a clear path</h1>
+            <p>Move chapter by chapter, or explore readings, listening and vocabulary in your library.</p>
+          </div>
+          <div class="learn-v3-overview" aria-live="polite">
+            <span class="learn-v3-overview-level">English · A2</span>
+            <span class="learn-v3-overview-progress">38% · Free beta</span>
+          </div>
+        </header>
+
+        <div data-slot="course-release-notice">
+          <aside class="learn-course-beta" data-course-beta-announcement aria-labelledby="learn-course-beta-title">
+            <span class="learn-course-beta-icon" aria-hidden="true"><i class="fa-solid fa-flask"></i></span>
+            <div class="learn-course-beta-copy">
+              <strong id="learn-course-beta-title">Free beta</strong>
+              <p>This course is free. Its content and audio are still under human review. Your progress is saved as usual.</p>
+            </div>
+            <a class="btn btn-ghost btn-sm learn-course-beta-report" href="mailto:support@hablaya.cloud?subject=HablaYa%20course%20beta%20report">
+              <i class="fa-solid fa-bug" aria-hidden="true"></i><span>Report a problem</span>
+            </a>
+          </aside>
+        </div>
+
+        <div class="learn-v3-tabs" role="tablist" aria-label="Learn sections">
+          <button type="button" id="fixture-tab-course" class="learn-v3-tab is-active" role="tab" aria-selected="true" aria-controls="learn-v3-panel" data-fixture-tab="course">
+            <i class="fa-solid fa-road" aria-hidden="true"></i><span>Course</span>
+          </button>
+          <button type="button" id="fixture-tab-library" class="learn-v3-tab" role="tab" aria-selected="false" aria-controls="learn-v3-panel" data-fixture-tab="library">
+            <i class="fa-solid fa-book-bookmark" aria-hidden="true"></i><span>Library</span>
+          </button>
+        </div>
+
+        <nav class="learn-level-shelf" aria-label="Course levels">
+          <button type="button" class="learn-level-chip"><span class="learn-level-code">A0</span><i class="fa-solid fa-check" aria-hidden="true"></i></button>
+          <button type="button" class="learn-level-chip"><span class="learn-level-code">A1</span><i class="fa-solid fa-check" aria-hidden="true"></i></button>
+          <button type="button" class="learn-level-chip is-selected is-current" aria-current="step" aria-pressed="true"><span class="learn-level-code">A2</span><i class="fa-solid fa-play" aria-hidden="true"></i></button>
+          <button type="button" class="learn-level-chip"><span class="learn-level-code">B1</span><i class="fa-solid fa-lock-open" aria-hidden="true"></i></button>
+          <button type="button" class="learn-level-chip"><span class="learn-level-code">B2</span><i class="fa-solid fa-lock" aria-hidden="true"></i></button>
+          <button type="button" class="learn-level-chip"><span class="learn-level-code">C1</span><i class="fa-solid fa-lock" aria-hidden="true"></i></button>
+          <button type="button" class="learn-level-chip"><span class="learn-level-code">C2</span><i class="fa-solid fa-lock" aria-hidden="true"></i></button>
+        </nav>
+
+        <section id="learn-v3-panel" class="learn-v3-panel" role="tabpanel" tabindex="-1" aria-labelledby="fixture-tab-course">
+          <div id="fixture-course" data-fixture-panel="course">
+            <aside class="learn-resume-card" data-fixture-state="resumable" aria-labelledby="fixture-resume-title">
+              <span class="learn-resume-icon" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              <div class="learn-resume-copy">
+                <span class="learn-v3-eyebrow">A2 · Continue</span>
+                <h2 id="fixture-resume-title">Handle a delayed train with confidence</h2>
+                <p>Travel essentials · 9 min</p>
+              </div>
+              <button type="button" class="btn btn-primary learn-resume-cta"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i><span>Continue</span></button>
+            </aside>
+
+            <div class="learn-course-head">
+              <div>
+                <span class="learn-v3-eyebrow">A2 · Elementary</span>
+                <h2>Everyday independence</h2>
+                <p>Build reliable listening, speaking, reading, and writing skills for daily situations.</p>
+              </div>
+              <div class="learn-course-total"><strong>38%</strong><span>7/18 lessons complete</span></div>
+            </div>
+
+            <div class="learn-chapter-list">
+              <article class="learn-chapter is-in_progress">
+                <details open>
+                  <summary>
+                    <span class="learn-chapter-number">01</span>
+                    <span class="learn-chapter-title"><strong>Travel essentials with a very long localized chapter name</strong><small>3/6 lessons</small></span>
+                    <span class="learn-status is-in_progress"><i class="fa-solid fa-play" aria-hidden="true"></i>In progress</span>
+                    <span class="learn-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-label="Chapter progress"><span style="--course-progress:50%"></span></span>
+                  </summary>
+                  <div class="learn-chapter-body">
+                    <p class="learn-chapter-description">Practice decisions, repair strategies, and clear requests across realistic travel situations.</p>
+                    <section class="learn-can-do"><h3>After this chapter, I can…</h3><ul class="learn-can-do-list"><li>Explain a delay and ask for a practical alternative.</li></ul></section>
+                    <ol class="learn-lesson-list">
+                      <li class="learn-lesson-card is-in_progress">
+                        <div class="learn-lesson-icon" aria-hidden="true"><i class="fa-solid fa-headphones"></i></div>
+                        <div class="learn-lesson-copy">
+                          <div class="learn-lesson-meta"><span>Listen and notice</span><span>9 min</span></div>
+                          <h3>Handle a delayed train with confidence</h3>
+                          <p>Listen for the important details and respond with one clear request.</p>
+                          <span class="learn-status is-in_progress"><i class="fa-solid fa-play" aria-hidden="true"></i>In progress</span>
+                        </div>
+                        <button type="button" class="btn btn-primary btn-sm learn-lesson-cta">Continue</button>
+                      </li>
+                      <li class="learn-lesson-card is-available" data-fixture-state="available">
+                        <div class="learn-lesson-icon" aria-hidden="true"><i class="fa-solid fa-comments"></i></div>
+                        <div class="learn-lesson-copy">
+                          <div class="learn-lesson-meta"><span>Speak</span><span>8 min</span></div>
+                          <h3>Request a new connection</h3>
+                          <span class="learn-status is-available"><i class="fa-solid fa-lock-open" aria-hidden="true"></i>Available</span>
+                        </div>
+                        <button type="button" class="btn btn-primary btn-sm learn-lesson-cta">Start</button>
+                      </li>
+                    </ol>
+                  </div>
+                </details>
+              </article>
+              <article class="learn-chapter is-locked" data-fixture-state="locked">
+                <details>
+                  <summary>
+                    <span class="learn-chapter-number">02</span>
+                    <span class="learn-chapter-title"><strong>Health and practical support</strong><small>0/6 lessons</small></span>
+                    <span class="learn-status is-locked"><i class="fa-solid fa-lock" aria-hidden="true"></i>Locked</span>
+                    <span class="learn-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Chapter progress"><span style="--course-progress:0%"></span></span>
+                  </summary>
+                </details>
+              </article>
+            </div>
+          </div>
+
+          <div id="fixture-library" data-fixture-panel="library" hidden>
+            <header class="learn-library-head">
+              <div><span class="learn-v3-eyebrow">Browse and review</span><h2>Your language library</h2><p>Explore course resources freely and return to difficult skills.</p></div>
+              <span class="learn-library-count">3 resources</span>
+            </header>
+            <div class="learn-library-collections" role="group" aria-label="Collections">
+              <button type="button" class="learn-collection-chip is-active"><i class="fa-solid fa-border-all" aria-hidden="true"></i><span>All</span></button>
+              <button type="button" class="learn-collection-chip"><i class="fa-solid fa-book-open-reader" aria-hidden="true"></i><span>Readings</span></button>
+              <button type="button" class="learn-collection-chip"><i class="fa-solid fa-headphones-simple" aria-hidden="true"></i><span>Listening</span></button>
+            </div>
+            <details class="learn-library-filter-disclosure">
+              <summary><span><i class="fa-solid fa-sliders" aria-hidden="true"></i>Library filters</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+              <form class="learn-library-filters" aria-label="Library filters">
+                <label><span>Chapter</span><select><option>All chapters</option></select></label>
+                <label><span>Skill</span><select><option>All skills</option></select></label>
+                <label><span>Duration</span><select><option>Any duration</option></select></label>
+                <label><span>Study status</span><select><option>Any status</option></select></label>
+              </form>
+            </details>
+            <div class="learn-library-grid">
+              <article class="learn-library-card"><div class="learn-library-card-top"><span class="learn-library-icon"><i class="fa-solid fa-headphones"></i></span><span class="learn-library-level">A2</span></div><span class="learn-library-collection">Listening</span><h3>Train announcement: platform change</h3><p>Practice extracting the platform, time, and reason.</p><div class="learn-library-card-foot"><span>6 min</span><button class="btn btn-secondary btn-sm" type="button">Open</button></div></article>
+              <article class="learn-library-card"><div class="learn-library-card-top"><span class="learn-library-icon"><i class="fa-solid fa-book-open"></i></span><span class="learn-library-level">A2</span></div><span class="learn-library-collection">Reading</span><h3>A message from customer support with a deliberately long title</h3><p>Find the action required and the deadline.</p><div class="learn-library-card-foot"><span>5 min</span><button class="btn btn-secondary btn-sm" type="button">Open</button></div></article>
+              <article class="learn-library-card" data-fixture-state="preview"><div class="learn-library-card-top"><span class="learn-library-icon"><i class="fa-solid fa-layer-group"></i></span><span class="learn-library-level">B1</span><i class="fa-solid fa-lock learn-library-marker" aria-label="Preview"></i></div><span class="learn-library-collection">Vocabulary</span><h3>Travel repair phrases</h3><p>Preview phrases from a future level without changing course progress.</p><div class="learn-library-card-foot"><span>4 min</span><button class="btn btn-secondary btn-sm" type="button">Preview</button></div></article>
+            </div>
+          </div>
+        </section>
+      </section>
+    </section>
+  </main>
+
+  <nav class="app-bottombar app-bottombar-2026" role="navigation" aria-label="Mobile primary" data-nav-layout="converged">
+    <a class="bb-tab" href="#today" data-view="today"><i class="fa-solid fa-sun" aria-hidden="true"></i><span>Today</span></a>
+    <a class="bb-tab active" href="#learn" data-view="learn" aria-current="page"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Learn</span></a>
+    <a class="bb-fab" href="#talk?mode=voice" data-view="talk" aria-label="Talk to your tutor"><span class="bb-fab-glow" aria-hidden="true"></span><i class="fa-solid fa-microphone" aria-hidden="true"></i><span class="bb-fab-label">Talk</span></a>
+    <a class="bb-tab" href="#practice" data-view="practice"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Practice</span></a>
+    <a class="bb-tab" href="#you" data-view="you"><i class="fa-solid fa-user" aria-hidden="true"></i><span>You</span></a>
+    <details class="bb-more"><summary class="bb-tab" aria-label="More" aria-haspopup="menu" aria-expanded="false"><i class="fa-solid fa-ellipsis" aria-hidden="true"></i><span>More</span></summary><div class="bb-more-menu" role="menu"><a class="bb-more-link" href="#games" role="menuitem"><i class="fa-solid fa-gamepad" aria-hidden="true"></i><span>Games</span></a><a class="bb-more-link" href="#vocab" role="menuitem"><i class="fa-solid fa-brain" aria-hidden="true"></i><span>Vocab</span></a></div></details>
+  </nav>
+
+  <script>
+    const params = new URLSearchParams(location.search);
+    const tab = params.get('tab') === 'library' ? 'library' : 'course';
+    const fixtureState = params.get('state') || (tab === 'library' ? 'preview' : 'resumable');
+    document.body.dataset.fixtureState = fixtureState;
+    if (params.get('rtl') === '1') {
+      document.documentElement.dir = 'rtl';
+      document.documentElement.lang = 'ar';
+    }
+    document.querySelectorAll('[data-fixture-panel]').forEach((panel) => {
+      panel.hidden = panel.dataset.fixturePanel !== tab;
+    });
+    document.querySelectorAll('[data-fixture-tab]').forEach((button) => {
+      const active = button.dataset.fixtureTab === tab;
+      button.classList.toggle('is-active', active);
+      button.setAttribute('aria-selected', String(active));
+      button.tabIndex = active ? 0 : -1;
+    });
+    document.querySelector('#learn-v3-panel')?.setAttribute('aria-labelledby', `fixture-tab-${tab}`);
+    const panel = document.querySelector('#learn-v3-panel');
+    const stateViews = {
+      unavailable: `
+        <div class="learn-empty learn-course-unavailable" data-fixture-state="unavailable">
+          <i class="fa-solid fa-compass" aria-hidden="true"></i>
+          <h2>This course is being prepared</h2>
+          <p>The structured course is not available for this language pair yet. Your AI practice remains available.</p>
+          <div class="learn-course-unavailable-actions">
+            <a class="btn btn-primary" href="#talk?mode=text">Practice with AI</a>
+            <a class="btn btn-secondary" href="#talk?mode=voice">Voice practice</a>
+            <a class="btn btn-secondary" href="#practice">Practice</a>
+          </div>
+        </div>`,
+      empty: `
+        <div class="learn-empty" data-fixture-state="empty">
+          <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+          <h2>This level is being prepared</h2>
+          <p>Choose another level or return to your current course.</p>
+        </div>`,
+      loading: `
+        <div class="learn-v3-loading" data-fixture-state="loading" role="status" aria-live="polite">
+          <span class="sr-only">Loading your course</span>
+          <div class="skeleton skeleton-block"></div>
+          <div class="skeleton skeleton-block"></div>
+          <div class="skeleton skeleton-block"></div>
+        </div>`,
+      failure: `
+        <div class="error-state error-state-centered" data-fixture-state="failure" role="alert">
+          <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i>
+          <h2>Could not load your course</h2>
+          <p>Check your connection and try again. Your progress is safe.</p>
+          <button type="button" class="btn btn-primary">Try again</button>
+        </div>`,
+    };
+    if (panel && stateViews[fixtureState]) panel.innerHTML = stateViews[fixtureState];
+    const filters = document.querySelector('.learn-library-filter-disclosure');
+    if (filters) filters.open = innerWidth > 720;
+  </script>
+</body>
+</html>

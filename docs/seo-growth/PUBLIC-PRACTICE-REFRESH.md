@@ -1,0 +1,12 @@
+# Public practice refresh contract
+
+Talk restores a public exercise before mounting its text or voice delegate. The URL identifies an allowlisted exercise; it does not supply trusted account language, native language, placement, run ownership or completion evidence.
+
+- A route without a saved conversation ID requires the original, consumed, account-owned session intent within its existing 24-hour lifetime. `GET /api/practice-runs` validates that anchor on the server and returns an existing run plus current account context. It never creates a run or activates a language track. A superseded mode anchor can recover only the server-validated current run for that exercise and requested mode.
+- Recovery preserves the original capture time and launch key. An explicit mode change updates the stored run ID after its existing deterministic start/rebind succeeds; it does not renew the session intent. Delayed responses are discarded if the account, route, intent or lifetime changes.
+- A route without `cid` clears unrelated process-local conversation history. Run records do not currently contain a conversation reference, so this route restores the exercise, not an invented history association.
+- Both D7 return actions include the saved `cid` and public prompt ID. This is an authenticated history read, separate from replaying the signup intent. Talk checks the current account target and placement, then verifies the saved conversation's ID, language, prompt ID, run ID and allowlisted origin. The existing recommendation policy still rejects evidence outside its eight-day window.
+- Saved text history is passed to Chat after validation; saved voice history is restored into the shared conversation state before Voice mounts. An explicit change of mode uses the existing deterministic mode rebind. A same-mode refresh makes no start request. Completed run state stays completed and does not mint a second completion.
+- The internal prompt carries its current authenticated owner, so the in-memory shortcut cannot bypass account validation after an account changes. This owner field is not added to acquisition reports or analytics dimensions.
+
+Verification consists of boundary/unit tests, a real document reload of the Talk wrapper with controlled API and delegate boundaries, and the separate authenticated emulator browser flow. The controlled DOM fixture is not production, microphone, model-provider or physical-device evidence.

@@ -1,0 +1,75 @@
+{
+  "language": "ru",
+  "items": [
+    {
+      "id": "ru-tw-1",
+      "category": "tongue_twister",
+      "text": "На дворе трава, на траве дрова.",
+      "translation": "There is grass in the yard and firewood on the grass.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "ru-tw-2",
+      "category": "tongue_twister",
+      "text": "Шла Саша по шоссе и сосала сушку.",
+      "translation": "Sasha walked along the road and chewed a bread ring.",
+      "difficulty": "B2"
+    },
+    {
+      "id": "ru-phrase-1",
+      "category": "phrase",
+      "text": "Где находится метро?",
+      "translation": "Where is the metro?",
+      "difficulty": "A1"
+    },
+    {
+      "id": "ru-phrase-2",
+      "category": "phrase",
+      "text": "Пожалуйста, говорите медленнее.",
+      "translation": "Please speak more slowly.",
+      "difficulty": "A1"
+    },
+    {
+      "id": "ru-phrase-3",
+      "category": "phrase",
+      "text": "Мне нужна помощь с произношением.",
+      "translation": "I need help with pronunciation.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "ru-phrase-4",
+      "category": "phrase",
+      "text": "Я учу русский каждый день.",
+      "translation": "I study Russian every day.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "ru-phrase-5",
+      "category": "phrase",
+      "text": "Очень приятно познакомиться.",
+      "translation": "Nice to meet you.",
+      "difficulty": "A1"
+    },
+    {
+      "id": "ru-phrase-6",
+      "category": "phrase",
+      "text": "Какой у вас любимый фильм?",
+      "translation": "What is your favorite movie?",
+      "difficulty": "B1"
+    },
+    {
+      "id": "ru-phrase-7",
+      "category": "phrase",
+      "text": "Я хочу говорить увереннее.",
+      "translation": "I want to speak more confidently.",
+      "difficulty": "B1"
+    },
+    {
+      "id": "ru-phrase-8",
+      "category": "phrase",
+      "text": "Давайте повторим это предложение.",
+      "translation": "Let us repeat this sentence.",
+      "difficulty": "B1"
+    }
+  ]
+}

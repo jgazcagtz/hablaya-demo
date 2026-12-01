@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-09-06",
+  "observedVia": "CUA Chrome provider UI; account/sidebar identity excluded",
+  "providers": {
+    "perplexity": {
+      "observedAtUtc": "2026-09-06T15:07:51.416Z",
+      "status": "unavailable_login_required",
+      "scope": "Provider-level gate shared by six unsubmitted rows; not six separate prompt attempts",
+      "visibleEvidence": [
+        "Inicia sesión o regístrate gratis",
+        "Iniciar sesión"
+      ],
+      "detail": "Fresh Search composer had Search selected. The exact English discovery prompt was entered, but sending required sign-in. The other five prompts were not entered or submitted."
+    },
+    "bing-copilot": {
+      "observedAtUtc": "2026-09-06T15:08:31.963Z",
+      "status": "unavailable_login_required",
+      "scope": "Provider-level gate shared by six unsubmitted rows; not six separate prompt attempts",
+      "visibleEvidence": [
+        "Iniciar sesión en Copilot",
+        "Iniciar sesión con Microsoft"
+      ],
+      "detail": "Fresh provider landing showed Microsoft, Apple and Google sign-in routes without an available guest composer. No prompt submitted."
+    }
+  },
+  "browserTransport": {
+    "lastObservedAtUtc": "2026-09-06T15:35:31.523Z",
+    "status": "unavailable_after_bounded_recovery",
+    "observedErrors": [
+      "Timed out after 3000ms waiting for CDP command Runtime.evaluate.",
+      "Timed out after 10000ms waiting for CDP command Emulation.setFocusEmulationEnabled.",
+      "Debugger unattached"
+    ],
+    "recovery": "One browser inventory refresh succeeded, but reselecting the owned English ChatGPT tab still returned Debugger unattached. No further UI retry loop.",
+    "scope": "Affected capture of two submitted ChatGPT responses and submission of three remaining ChatGPT prompts; not evidence of provider refusal or absent answers."
+  }
+}

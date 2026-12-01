@@ -1,0 +1,75 @@
+{
+  "language": "ko",
+  "items": [
+    {
+      "id": "ko_factory",
+      "category": "tongue_twister",
+      "text": "간장 공장 공장장은 강 공장장이고 된장 공장 공장장은 장 공장장이다.",
+      "translation": "The soy sauce factory manager is Kang, and the paste factory manager is Jang.",
+      "difficulty": "B2"
+    },
+    {
+      "id": "ko_giraffe",
+      "category": "tongue_twister",
+      "text": "내가 그린 기린 그림은 긴 기린 그림이다.",
+      "translation": "The giraffe picture I drew is a long giraffe picture.",
+      "difficulty": "B1"
+    },
+    {
+      "id": "ko_oil",
+      "category": "tongue_twister",
+      "text": "참참참 참기름은 참 고소하다.",
+      "translation": "True sesame oil is truly nutty.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "ko_seoul",
+      "category": "tongue_twister",
+      "text": "서울특별시 특허허가과 허가과장.",
+      "translation": "The permit section chief of Seoul Special City patent office.",
+      "difficulty": "B2"
+    },
+    {
+      "id": "ko_bean",
+      "category": "tongue_twister",
+      "text": "콩깍지 깐 콩깍지인가 안 깐 콩깍지인가.",
+      "translation": "Is it a peeled bean pod or an unpeeled bean pod?",
+      "difficulty": "B1"
+    },
+    {
+      "id": "ko_cafe",
+      "category": "phrase",
+      "text": "커피 한 잔 주세요.",
+      "translation": "One coffee, please.",
+      "difficulty": "A1"
+    },
+    {
+      "id": "ko_station",
+      "category": "phrase",
+      "text": "실례합니다, 지하철역이 어디예요?",
+      "translation": "Excuse me, where is the metro station?",
+      "difficulty": "A2"
+    },
+    {
+      "id": "ko_team",
+      "category": "phrase",
+      "text": "만나서 반갑습니다. 저는 팀에 새로 왔어요.",
+      "translation": "Nice to meet you. I am new to the team.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "ko_hotel",
+      "category": "phrase",
+      "text": "체크인하고 싶어요. 김 이름으로 예약했어요.",
+      "translation": "I would like to check in. I have a reservation under Kim.",
+      "difficulty": "B1"
+    },
+    {
+      "id": "ko_doctor",
+      "category": "phrase",
+      "text": "몸이 안 좋아요. 의사를 불러 주실 수 있나요?",
+      "translation": "I am not feeling well. Could you call a doctor?",
+      "difficulty": "B1"
+    }
+  ]
+}

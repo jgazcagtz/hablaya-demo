@@ -1,0 +1,1342 @@
+{
+  "schemaVersion": 1,
+  "slug": "free-ai-conversation-tutor",
+  "state": "published",
+  "cornerstone": true,
+  "locales": {
+    "es": {
+      "state": "published",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página del producto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodología editorial de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Pruebas del producto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "MCER del Consejo de Europa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Tutor de conversación con IA gratis: qué debe corregir y adaptar",
+      "description": "Guía para evaluar un tutor de conversación con IA por nivel, pronunciación, vocabulario útil, seguimiento y acceso real gratis.",
+      "answer": "Un tutor de conversación útil no solo responde: baja o sube la dificultad, recuerda tu objetivo y te da una siguiente frase mejor.",
+      "examples": [
+        "Ejecuta la misma tarea de restaurante en dos sesiones nuevas: primero A1 y luego B2. Registra vocabulario, longitud de frases, estilo de explicación y si la tarea cambia de verdad.",
+        "Comete el mismo error de orden de palabras en ambas sesiones. Guarda la primera corrección, la frase modelo y si el turno siguiente permite reutilizar la forma correcta."
+      ],
+      "sections": [
+        {
+          "id": "level-adaptation",
+          "title": "Método reproducible",
+          "body": "Mantén meta, tarea, idioma y error, y cambia solo el nivel declarado. Conserva la instrucción, las cinco primeras respuestas, las correcciones y el siguiente paso."
+        },
+        {
+          "id": "error-followup",
+          "title": "Qué registrar",
+          "body": "Busca adaptación observable: apoyo breve en A1, más matiz en B2, corrección específica, frase modelo utilizable y seguimiento que practique en vez de solo explicar."
+        },
+        {
+          "id": "tutor-limits",
+          "title": "Límites de la prueba",
+          "body": "Dos sesiones controladas no validan un currículo, una certificación CEFR, la retención ni la equivalencia con un docente. La variación del modelo y el contexto alteran respuestas."
+        },
+        {
+          "id": "tutor-criteria",
+          "title": "Criterios de decisión",
+          "body": "Evalúa adaptación, feedback accionable, práctica después de corregir, continuidad de metas, control, cautela factual, privacidad, acceso gratis real y recursos humanos cuando hagan falta."
+        }
+      ],
+      "query": "tutor de conversación con IA gratis",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 2,
+        "averagePosition": 11
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "Un tutor de conversación útil no solo responde: baja o sube la dificultad, recuerda tu objetivo y te da una siguiente frase mejor. Evalúa adaptación, feedback accionable, práctica después de corregir, continuidad de metas, control, cautela factual, privacidad, acceso gratis real y recursos humanos cuando hagan falta.",
+      "practicePrompt": "Ejecuta la misma tarea de restaurante en dos sesiones nuevas: primero A1 y luego B2. Registra vocabulario, longitud de frases, estilo de explicación y si la tarea cambia de verdad. Comete el mismo error de orden de palabras en ambas sesiones. Guarda la primera corrección, la frase modelo y si el turno siguiente permite reutilizar la forma correcta.",
+      "takeaways": [
+        "Método reproducible: Mantén meta, tarea, idioma y error, y cambia solo el nivel declarado",
+        "Qué registrar: Busca adaptación observable: apoyo breve en A1, más matiz en B2, corrección específica, frase modelo utilizable y seguimiento que practique en vez de solo explicar",
+        "Criterios de decisión: Evalúa adaptación, feedback accionable, práctica después de corregir, continuidad de metas, control, cautela factual, privacidad, acceso gratis real y recursos humanos cuando hagan falta"
+      ],
+      "faq": [
+        [
+          "¿Esta prueba demuestra que Tutor de conversación con IA gratis: qué debe corregir y adaptar es la mejor opción?",
+          "No. Es una comprobación reproducible del producto, no un estudio de resultados de aprendizaje. Decide con la evidencia registrada y sus límites. Dos sesiones controladas no validan un currículo, una certificación CEFR, la retención ni la equivalencia con un docente. La variación del modelo y el contexto alteran respuestas."
+        ]
+      ]
+    },
+    "en": {
+      "state": "published",
+      "published": "2026-06-21",
+      "modified": "2026-08-15",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa product surface",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editorial methodology",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa product testing",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "Council of Europe CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Free AI conversation tutor: what it should correct and adapt",
+      "description": "A guide to evaluating an AI conversation tutor by level, pronunciation, useful vocabulary, follow-up, and real free access.",
+      "answer": "A useful conversation tutor does not only answer: it changes difficulty, remembers your goal, and gives you a better next sentence.",
+      "examples": [
+        "Run the same restaurant task in two fresh sessions, first at A1 and then at B2. Record vocabulary range, sentence length, explanation style, and whether the task actually changes with the level.",
+        "Make the same word-order error in both sessions. Record the first correction, the model sentence offered, and whether the next turn gives a chance to use the corrected form."
+      ],
+      "sections": [
+        {
+          "id": "level-adaptation",
+          "title": "Reproducible method",
+          "body": "Keep the goal, task, language, and deliberate error fixed while changing only the stated level. Save the prompt, first five replies, corrections, and next-step instruction."
+        },
+        {
+          "id": "error-followup",
+          "title": "What to record",
+          "body": "Look for observable adaptation: shorter scaffolding at A1, greater nuance at B2, specific correction, a usable model sentence, and a follow-up that practices rather than merely explains."
+        },
+        {
+          "id": "tutor-limits",
+          "title": "Limits of the check",
+          "body": "Two controlled sessions cannot validate a curriculum, CEFR certification, retention, or teacher equivalence. Model variability and account context can alter replies."
+        },
+        {
+          "id": "tutor-criteria",
+          "title": "Decision criteria",
+          "body": "Evaluate level adaptation, actionable feedback, practice after correction, goal continuity, learner control, factual caution, privacy, real free access, and escalation to human resources when needed."
+        }
+      ],
+      "query": "free AI conversation tutor",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 4,
+        "averagePosition": 4.75
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "A useful conversation tutor does not only answer: it changes difficulty, remembers your goal, and gives you a better next sentence. Evaluate level adaptation, actionable feedback, practice after correction, goal continuity, learner control, factual caution, privacy, real free access, and escalation to human resources when needed.",
+      "practicePrompt": "Run the same restaurant task in two fresh sessions, first at A1 and then at B2. Record vocabulary range, sentence length, explanation style, and whether the task actually changes with the level. Make the same word-order error in both sessions. Record the first correction, the model sentence offered, and whether the next turn gives a chance to use the corrected form.",
+      "takeaways": [
+        "Reproducible method: Keep the goal, task, language, and deliberate error fixed while changing only the stated level",
+        "What to record: Look for observable adaptation: shorter scaffolding at A1, greater nuance at B2, specific correction, a usable model sentence, and a follow-up that practices rather than merely explains",
+        "Decision criteria: Evaluate level adaptation, actionable feedback, practice after correction, goal continuity, learner control, factual caution, privacy, real free access, and escalation to human resources when needed"
+      ],
+      "faq": [
+        [
+          "Does this check prove that Free AI conversation tutor: what it should correct and adapt is best?",
+          "No. It is a reproducible product check, not a learning-outcome study. Use the recorded evidence and limitations to decide whether the tool fits your needs. Two controlled sessions cannot validate a curriculum, CEFR certification, retention, or teacher equivalence. Model variability and account context can alter replies."
+        ]
+      ]
+    },
+    "pt": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página do produto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editorial da HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Testes do produto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "QECR do Conselho da Europa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Tutor de conversa com IA grátis: o que deve corrigir e adaptar",
+      "description": "Guia para avaliar um tutor de conversa com IA por nível, pronúncia, vocabulário útil, acompanhamento e acesso grátis real.",
+      "answer": "Um tutor de conversa útil não apenas responde: muda a dificuldade, lembra sua meta e oferece uma próxima frase melhor.",
+      "examples": [
+        "Execute a mesma tarefa de restaurante em sessões novas, primeiro A1 e depois B2. Registre vocabulário, tamanho das frases, explicação e mudança real de dificuldade.",
+        "Cometa o mesmo erro de ordem nas duas sessões. Guarde a primeira correção, a frase-modelo e a oportunidade de reutilizá-la no turno seguinte."
+      ],
+      "sections": [
+        {
+          "id": "level-adaptation",
+          "title": "Método reproduzível",
+          "body": "Mantenha meta, tarefa, idioma e erro, mudando apenas o nível informado. Salve instrução, cinco respostas, correções e próximo passo."
+        },
+        {
+          "id": "error-followup",
+          "title": "O que registrar",
+          "body": "Procure adaptação observável: apoio curto em A1, mais nuance em B2, correção específica, modelo utilizável e prática posterior."
+        },
+        {
+          "id": "tutor-limits",
+          "title": "Limites do teste",
+          "body": "Duas sessões não validam currículo, certificação CEFR, retenção ou equivalência a professor. Variação do modelo e contexto mudam respostas."
+        },
+        {
+          "id": "tutor-criteria",
+          "title": "Critérios de decisão",
+          "body": "Avalie adaptação, feedback acionável, prática após correção, continuidade, controle, cautela factual, privacidade, acesso grátis e apoio humano."
+        }
+      ],
+      "query": "tutor de conversa com IA grátis",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 3,
+        "averagePosition": 5
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Um tutor de conversa útil não apenas responde: muda a dificuldade, lembra sua meta e oferece uma próxima frase melhor. Avalie adaptação, feedback acionável, prática após correção, continuidade, controle, cautela factual, privacidade, acesso grátis e apoio humano.",
+      "practicePrompt": "Execute a mesma tarefa de restaurante em sessões novas, primeiro A1 e depois B2. Registre vocabulário, tamanho das frases, explicação e mudança real de dificuldade. Cometa o mesmo erro de ordem nas duas sessões. Guarde a primeira correção, a frase-modelo e a oportunidade de reutilizá-la no turno seguinte.",
+      "takeaways": [
+        "Método reproduzível: Mantenha meta, tarefa, idioma e erro, mudando apenas o nível informado",
+        "O que registrar: Procure adaptação observável: apoio curto em A1, mais nuance em B2, correção específica, modelo utilizável e prática posterior",
+        "Critérios de decisão: Avalie adaptação, feedback acionável, prática após correção, continuidade, controle, cautela factual, privacidade, acesso grátis e apoio humano"
+      ],
+      "faq": [
+        [
+          "Este teste prova que Tutor de conversa com IA grátis: o que deve corrigir e adaptar é a melhor opção?",
+          "Não. É uma verificação reproduzível do produto, não um estudo de resultados de aprendizagem. Considere os registros e os limites antes de decidir. Duas sessões não validam currículo, certificação CEFR, retenção ou equivalência a professor. Variação do modelo e contexto mudam respostas."
+        ]
+      ]
+    },
+    "fr": {
+      "state": "published",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Page du produit HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Méthodologie éditoriale de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Tests du produit HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "CECR du Conseil de l’Europe",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Tuteur de conversation IA gratuit : quoi corriger et adapter",
+      "description": "Guide pour evaluer un tuteur de conversation IA par niveau, prononciation, vocabulaire utile, suivi et acces gratuit reel.",
+      "answer": "Un tuteur utile ne fait pas que repondre: il ajuste la difficulte, garde votre objectif et propose une meilleure phrase suivante.",
+      "examples": [
+        "Lancez la même tâche au restaurant dans deux sessions neuves, d’abord A1 puis B2. Notez vocabulaire, longueur des phrases, style d’explication et changement réel de difficulté.",
+        "Faites la même erreur d’ordre des mots dans les deux sessions. Conservez la première correction, la phrase modèle et la possibilité de réutiliser la forme correcte au tour suivant."
+      ],
+      "sections": [
+        {
+          "id": "level-adaptation",
+          "title": "Méthode reproductible",
+          "body": "Gardez objectif, tâche, langue et erreur identiques, en ne changeant que le niveau annoncé. Sauvegardez la consigne, les cinq premières réponses, les corrections et l’étape suivante."
+        },
+        {
+          "id": "error-followup",
+          "title": "Données à noter",
+          "body": "Cherchez une adaptation observable : soutien bref en A1, davantage de nuance en B2, correction précise, phrase modèle réutilisable et suivi qui fait pratiquer."
+        },
+        {
+          "id": "tutor-limits",
+          "title": "Limites du test",
+          "body": "Deux sessions contrôlées ne valident ni programme, ni certification CECR, ni mémorisation, ni équivalence avec un enseignant. Variabilité du modèle et contexte peuvent changer les réponses."
+        },
+        {
+          "id": "tutor-criteria",
+          "title": "Critères de décision",
+          "body": "Évaluez adaptation, feedback applicable, pratique après correction, continuité des objectifs, contrôle, prudence factuelle, confidentialité, gratuité réelle et recours humain si nécessaire."
+        }
+      ],
+      "query": "tuteur de conversation IA gratuit",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "Un tuteur utile ne fait pas que repondre: il ajuste la difficulte, garde votre objectif et propose une meilleure phrase suivante. Évaluez adaptation, feedback applicable, pratique après correction, continuité des objectifs, contrôle, prudence factuelle, confidentialité, gratuité réelle et recours humain si nécessaire.",
+      "practicePrompt": "Lancez la même tâche au restaurant dans deux sessions neuves, d’abord A1 puis B2. Notez vocabulaire, longueur des phrases, style d’explication et changement réel de difficulté. Faites la même erreur d’ordre des mots dans les deux sessions. Conservez la première correction, la phrase modèle et la possibilité de réutiliser la forme correcte au tour suivant.",
+      "takeaways": [
+        "Méthode reproductible: Gardez objectif, tâche, langue et erreur identiques, en ne changeant que le niveau annoncé",
+        "Données à noter: Cherchez une adaptation observable : soutien bref en A1, davantage de nuance en B2, correction précise, phrase modèle réutilisable et suivi qui fait pratiquer",
+        "Critères de décision: Évaluez adaptation, feedback applicable, pratique après correction, continuité des objectifs, contrôle, prudence factuelle, confidentialité, gratuité réelle et recours humain si nécessaire"
+      ],
+      "faq": [
+        [
+          "Ce test prouve-t-il que Tuteur de conversation IA gratuit : quoi corriger et adapter est la meilleure option ?",
+          "Non. Il s’agit d’un contrôle reproductible du produit, pas d’une étude des résultats d’apprentissage. Il faut décider à partir des observations et de leurs limites. Deux sessions contrôlées ne valident ni programme, ni certification CECR, ni mémorisation, ni équivalence avec un enseignant. Variabilité du modèle et contexte peuvent changer les réponses."
+        ]
+      ]
+    },
+    "it": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Pagina del prodotto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editoriale di HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Test del prodotto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "QCER del Consiglio d’Europa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Tutor di conversazione IA gratis: cosa deve correggere e adattare",
+      "description": "Guida per valutare un tutor di conversazione IA per livello, pronuncia, vocabolario utile, seguito e accesso gratis reale.",
+      "answer": "Un tutor utile non risponde soltanto: cambia difficolta, ricorda il tuo obiettivo e propone una frase successiva migliore.",
+      "examples": [
+        "Esegui lo stesso compito al ristorante in due sessioni nuove, prima A1 e poi B2. Registra lessico, lunghezza delle frasi, spiegazioni e reale variazione.",
+        "Fai lo stesso errore di ordine in entrambe. Conserva prima correzione, frase modello e possibilità di riutilizzarla nel turno seguente."
+      ],
+      "sections": [
+        {
+          "id": "level-adaptation",
+          "title": "Metodo riproducibile",
+          "body": "Mantieni obiettivo, compito, lingua ed errore, cambiando solo il livello dichiarato. Salva istruzione, cinque risposte, correzioni e passo seguente."
+        },
+        {
+          "id": "error-followup",
+          "title": "Cosa registrare",
+          "body": "Cerca adattamento osservabile: supporto breve ad A1, maggiore sfumatura a B2, correzione precisa, modello usabile e pratica successiva."
+        },
+        {
+          "id": "tutor-limits",
+          "title": "Limiti della verifica",
+          "body": "Due sessioni non validano curriculum, certificazione QCER, memoria o equivalenza con un docente. Variabilità e contesto possono cambiare le risposte."
+        },
+        {
+          "id": "tutor-criteria",
+          "title": "Criteri di decisione",
+          "body": "Valuta adattamento, feedback applicabile, pratica dopo la correzione, continuità, controllo, cautela, privacy, gratuità reale e risorse umane."
+        }
+      ],
+      "query": "tutor di conversazione IA gratis",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Un tutor utile non risponde soltanto: cambia difficolta, ricorda il tuo obiettivo e propone una frase successiva migliore. Valuta adattamento, feedback applicabile, pratica dopo la correzione, continuità, controllo, cautela, privacy, gratuità reale e risorse umane.",
+      "practicePrompt": "Esegui lo stesso compito al ristorante in due sessioni nuove, prima A1 e poi B2. Registra lessico, lunghezza delle frasi, spiegazioni e reale variazione. Fai lo stesso errore di ordine in entrambe. Conserva prima correzione, frase modello e possibilità di riutilizzarla nel turno seguente.",
+      "takeaways": [
+        "Metodo riproducibile: Mantieni obiettivo, compito, lingua ed errore, cambiando solo il livello dichiarato",
+        "Cosa registrare: Cerca adattamento osservabile: supporto breve ad A1, maggiore sfumatura a B2, correzione precisa, modello usabile e pratica successiva",
+        "Criteri di decisione: Valuta adattamento, feedback applicabile, pratica dopo la correzione, continuità, controllo, cautela, privacy, gratuità reale e risorse umane"
+      ],
+      "faq": [
+        [
+          "Questa verifica dimostra che Tutor di conversazione IA gratis: cosa deve correggere e adattare è la scelta migliore?",
+          "No. È una verifica riproducibile del prodotto, non uno studio sui risultati di apprendimento. Valuta insieme osservazioni e limiti. Due sessioni non validano curriculum, certificazione QCER, memoria o equivalenza con un docente. Variabilità e contesto possono cambiare le risposte."
+        ]
+      ]
+    },
+    "de": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-Produktseite",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redaktionsmethodik von HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Produkttests von HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "GER des Europarats",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Kostenloser KI Konversationstutor: was er korrigieren und anpassen sollte",
+      "description": "Bewerte einen KI Konversationstutor nach Niveau, Aussprache, nuetzlichem Wortschatz, Verlauf und echtem Gratiszugang.",
+      "answer": "Ein nuetzlicher Tutor antwortet nicht nur: Er passt Schwierigkeit an, merkt sich dein Ziel und gibt dir den naechsten besseren Satz.",
+      "examples": [
+        "Führe dieselbe Restaurantaufgabe in zwei neuen Sitzungen aus, zuerst A1 und dann B2. Notiere Wortschatz, Satzlänge, Erklärstil und echte Anpassung.",
+        "Mache in beiden Sitzungen denselben Wortstellungsfehler. Speichere erste Korrektur, Modellsatz und die Gelegenheit zur Wiederverwendung."
+      ],
+      "sections": [
+        {
+          "id": "level-adaptation",
+          "title": "Reproduzierbare Methode",
+          "body": "Halte Ziel, Aufgabe, Sprache und Fehler fest und ändere nur das angegebene Niveau. Speichere Anweisung, fünf Antworten, Korrekturen und nächsten Schritt."
+        },
+        {
+          "id": "error-followup",
+          "title": "Was dokumentiert wird",
+          "body": "Suche beobachtbare Anpassung: kurze Hilfe auf A1, mehr Nuance auf B2, konkrete Korrektur, brauchbaren Modellsatz und anschließende Übung."
+        },
+        {
+          "id": "tutor-limits",
+          "title": "Grenzen des Tests",
+          "body": "Zwei Sitzungen validieren weder Lehrplan, GER-Zertifizierung, Behalten noch Lehrergleichwertigkeit. Modellschwankung und Kontext ändern Antworten."
+        },
+        {
+          "id": "tutor-criteria",
+          "title": "Entscheidungskriterien",
+          "body": "Bewerte Niveaueinstellung, umsetzbares Feedback, Übung nach Korrektur, Zielkontinuität, Kontrolle, Vorsicht, Datenschutz, Gratiszugang und menschliche Ressourcen."
+        }
+      ],
+      "query": "kostenloser KI Konversationstutor",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Ein nuetzlicher Tutor antwortet nicht nur: Er passt Schwierigkeit an, merkt sich dein Ziel und gibt dir den naechsten besseren Satz. Bewerte Niveaueinstellung, umsetzbares Feedback, Übung nach Korrektur, Zielkontinuität, Kontrolle, Vorsicht, Datenschutz, Gratiszugang und menschliche Ressourcen.",
+      "practicePrompt": "Führe dieselbe Restaurantaufgabe in zwei neuen Sitzungen aus, zuerst A1 und dann B2. Notiere Wortschatz, Satzlänge, Erklärstil und echte Anpassung. Mache in beiden Sitzungen denselben Wortstellungsfehler. Speichere erste Korrektur, Modellsatz und die Gelegenheit zur Wiederverwendung.",
+      "takeaways": [
+        "Reproduzierbare Methode: Halte Ziel, Aufgabe, Sprache und Fehler fest und ändere nur das angegebene Niveau",
+        "Was dokumentiert wird: Suche beobachtbare Anpassung: kurze Hilfe auf A1, mehr Nuance auf B2, konkrete Korrektur, brauchbaren Modellsatz und anschließende Übung",
+        "Entscheidungskriterien: Bewerte Niveaueinstellung, umsetzbares Feedback, Übung nach Korrektur, Zielkontinuität, Kontrolle, Vorsicht, Datenschutz, Gratiszugang und menschliche Ressourcen"
+      ],
+      "faq": [
+        [
+          "Beweist dieser Test, dass Kostenloser KI Konversationstutor: was er korrigieren und anpassen sollte die beste Wahl ist?",
+          "Nein. Es ist ein reproduzierbarer Produkttest, keine Studie zu Lernergebnissen. Beobachtungen und Grenzen müssen gemeinsam bewertet werden. Zwei Sitzungen validieren weder Lehrplan, GER-Zertifizierung, Behalten noch Lehrergleichwertigkeit. Modellschwankung und Kontext ändern Antworten."
+        ]
+      ]
+    },
+    "ja": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 製品ページ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa の編集方針",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa の製品テスト",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "欧州評議会 CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "無料AI会話チューターが訂正し調整すべきこと",
+      "description": "レベル、発音、有用な語彙、継続練習、本当に無料のアクセスでAI会話チューターを評価するガイド。",
+      "answer": "役立つ会話チューターは答えるだけでなく、難易度を変え、目標を覚え、次に言えるより良い文を示します。",
+      "examples": [
+        "同じレストラン課題を新しい2セッションで行い、最初はA1、次はB2にします。語彙、文長、説明、難度の実際の変化を記録します。",
+        "両方で同じ語順ミスを作り、最初の訂正、例文、次の発話で正しい形を使う機会があるか保存します。"
+      ],
+      "sections": [
+        {
+          "id": "level-adaptation",
+          "title": "再現できる方法",
+          "body": "目標、課題、言語、ミスを固定し、申告レベルだけを変えます。指示、最初の5応答、訂正、次の練習を保存します。"
+        },
+        {
+          "id": "error-followup",
+          "title": "記録する項目",
+          "body": "A1では短い支援、B2では細かな表現、具体的な訂正、使える例文、説明だけで終わらない練習があるか見ます。"
+        },
+        {
+          "id": "tutor-limits",
+          "title": "検証の限界",
+          "body": "2セッションではカリキュラム、CEFR認定、記憶定着、教師との同等性を検証できません。モデルの揺れと文脈で回答が変わります。"
+        },
+        {
+          "id": "tutor-criteria",
+          "title": "判断基準",
+          "body": "レベル適応、実行可能なフィードバック、訂正後の練習、目標継続、操作性、事実への注意、プライバシー、無料範囲を評価します。"
+        }
+      ],
+      "query": "無料AI会話チューター",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 1,
+        "averagePosition": 4
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "役立つ会話チューターは答えるだけでなく、難易度を変え、目標を覚え、次に言えるより良い文を示します。 レベル適応、実行可能なフィードバック、訂正後の練習、目標継続、操作性、事実への注意、プライバシー、無料範囲を評価します。",
+      "practicePrompt": "同じレストラン課題を新しい2セッションで行い、最初はA1、次はB2にします。語彙、文長、説明、難度の実際の変化を記録します。 両方で同じ語順ミスを作り、最初の訂正、例文、次の発話で正しい形を使う機会があるか保存します。",
+      "takeaways": [
+        "再現できる方法: 目標、課題、言語、ミスを固定し、申告レベルだけを変えます",
+        "記録する項目: A1では短い支援、B2では細かな表現、具体的な訂正、使える例文、説明だけで終わらない練習があるか見ます",
+        "判断基準: レベル適応、実行可能なフィードバック、訂正後の練習、目標継続、操作性、事実への注意、プライバシー、無料範囲を評価します"
+      ],
+      "faq": [
+        [
+          "この検証で無料AI会話チューターが訂正し調整すべきことが最良だと証明できますか？",
+          "いいえ。これは再現可能な製品確認であり、学習成果の研究ではありません。記録した事実と限界を合わせて判断します。 2セッションではカリキュラム、CEFR認定、記憶定着、教師との同等性を検証できません。モデルの揺れと文脈で回答が変わります。"
+        ]
+      ]
+    },
+    "zh": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 产品页面",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 编辑方法",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa 产品测试",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "欧洲委员会 CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "免费 AI 对话导师应该纠正和调整什么",
+      "description": "按级别、发音、实用词汇、后续练习和真实免费访问来评估 AI 对话导师。",
+      "answer": "有用的对话导师不只是回答，还会调整难度、记住目标，并给出下一句更好的表达。",
+      "examples": [
+        "在两个新会话中完成同一餐厅任务，先设为A1再设为B2，记录词汇范围、句长、解释方式以及难度是否真正变化。",
+        "在两个会话中犯同一个语序错误，保存第一次纠错、示范句以及下一轮是否让学习者使用正确形式。"
+      ],
+      "sections": [
+        {
+          "id": "level-adaptation",
+          "title": "可复现的方法",
+          "body": "固定目标、任务、语言和错误，只改变声明等级，保存提示、前五次回复、纠错和下一步练习。"
+        },
+        {
+          "id": "error-followup",
+          "title": "需要记录的内容",
+          "body": "寻找可观察的适应：A1有简短支架，B2有更多细节，纠错具体，示范句可用，并在解释后安排练习。"
+        },
+        {
+          "id": "tutor-limits",
+          "title": "测试的限制",
+          "body": "两个会话不能验证课程、CEFR认证、记忆保持或教师等效性。模型波动和账号上下文会改变回答。"
+        },
+        {
+          "id": "tutor-criteria",
+          "title": "判断标准",
+          "body": "评估等级适应、可执行反馈、纠错后练习、目标连续性、学习者控制、事实谨慎、隐私、真实免费范围和人工资源。"
+        }
+      ],
+      "query": "免费 AI 对话导师",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 2,
+        "averagePosition": 7.5
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "有用的对话导师不只是回答，还会调整难度、记住目标，并给出下一句更好的表达。 评估等级适应、可执行反馈、纠错后练习、目标连续性、学习者控制、事实谨慎、隐私、真实免费范围和人工资源。",
+      "practicePrompt": "在两个新会话中完成同一餐厅任务，先设为A1再设为B2，记录词汇范围、句长、解释方式以及难度是否真正变化。 在两个会话中犯同一个语序错误，保存第一次纠错、示范句以及下一轮是否让学习者使用正确形式。",
+      "takeaways": [
+        "可复现的方法: 固定目标、任务、语言和错误，只改变声明等级，保存提示、前五次回复、纠错和下一步练习",
+        "需要记录的内容: 寻找可观察的适应：A1有简短支架，B2有更多细节，纠错具体，示范句可用，并在解释后安排练习",
+        "判断标准: 评估等级适应、可执行反馈、纠错后练习、目标连续性、学习者控制、事实谨慎、隐私、真实免费范围和人工资源"
+      ],
+      "faq": [
+        [
+          "这项测试能证明免费 AI 对话导师应该纠正和调整什么是最佳选择吗？",
+          "不能。这是可复现的产品检查，不是学习效果研究。应结合记录的证据和限制判断是否适合自己。 两个会话不能验证课程、CEFR认证、记忆保持或教师等效性。模型波动和账号上下文会改变回答。"
+        ]
+      ]
+    },
+    "ko": {
+      "state": "published",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 제품 페이지",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 편집 방법론",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa 제품 테스트",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "유럽 평의회 CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "무료 AI 회화 튜터가 교정하고 맞춰야 할 것",
+      "description": "레벨, 발음, 유용한 어휘, 후속 연습, 실제 무료 접근성으로 AI 회화 튜터를 평가하는 가이드.",
+      "answer": "유용한 회화 튜터는 답만 하지 않습니다. 난이도를 조절하고 목표를 기억하며 다음에 더 나은 문장을 제안합니다.",
+      "examples": [
+        "같은 식당 과제를 새 세션 두 개에서 실행하되 먼저 A1, 다음은 B2로 설정합니다. 어휘 범위, 문장 길이, 설명 방식과 난이도 변화 여부를 기록합니다.",
+        "두 세션에서 같은 어순 오류를 만듭니다. 첫 교정, 제시된 예문과 다음 차례에서 올바른 형태를 다시 쓰게 하는지 저장합니다."
+      ],
+      "sections": [
+        {
+          "id": "level-adaptation",
+          "title": "재현 가능한 방법",
+          "body": "목표, 과제, 언어와 오류를 고정하고 선언한 수준만 바꿉니다. 지시문, 첫 다섯 답변, 교정과 다음 연습 지시를 보존합니다."
+        },
+        {
+          "id": "error-followup",
+          "title": "기록할 항목",
+          "body": "A1의 짧은 발판, B2의 더 큰 뉘앙스, 구체적 교정, 사용할 수 있는 예문과 설명만 하지 않고 연습시키는 후속을 확인합니다."
+        },
+        {
+          "id": "tutor-limits",
+          "title": "검사의 한계",
+          "body": "두 번의 통제 세션은 교육과정, CEFR 인증, 기억 유지나 교사와의 동등성을 검증하지 못합니다. 모델 변동과 계정 맥락이 답변을 바꿀 수 있습니다."
+        },
+        {
+          "id": "tutor-criteria",
+          "title": "판단 기준",
+          "body": "수준 적응, 실행 가능한 피드백, 교정 후 연습, 목표 연속성, 학습자 통제, 사실 주의, 개인정보, 실제 무료 접근과 필요 시 사람 자료 연결을 평가합니다."
+        }
+      ],
+      "query": "무료 AI 회화 튜터",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 5,
+        "averagePosition": 5.4
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "유용한 회화 튜터는 답만 하지 않습니다. 난이도를 조절하고 목표를 기억하며 다음에 더 나은 문장을 제안합니다. 수준 적응, 실행 가능한 피드백, 교정 후 연습, 목표 연속성, 학습자 통제, 사실 주의, 개인정보, 실제 무료 접근과 필요 시 사람 자료 연결을 평가합니다.",
+      "practicePrompt": "같은 식당 과제를 새 세션 두 개에서 실행하되 먼저 A1, 다음은 B2로 설정합니다. 어휘 범위, 문장 길이, 설명 방식과 난이도 변화 여부를 기록합니다. 두 세션에서 같은 어순 오류를 만듭니다. 첫 교정, 제시된 예문과 다음 차례에서 올바른 형태를 다시 쓰게 하는지 저장합니다.",
+      "takeaways": [
+        "재현 가능한 방법: 목표, 과제, 언어와 오류를 고정하고 선언한 수준만 바꿉니다",
+        "기록할 항목: A1의 짧은 발판, B2의 더 큰 뉘앙스, 구체적 교정, 사용할 수 있는 예문과 설명만 하지 않고 연습시키는 후속을 확인합니다",
+        "판단 기준: 수준 적응, 실행 가능한 피드백, 교정 후 연습, 목표 연속성, 학습자 통제, 사실 주의, 개인정보, 실제 무료 접근과 필요 시 사람 자료 연결을 평가합니다"
+      ],
+      "faq": [
+        [
+          "이 검사가 무료 AI 회화 튜터가 교정하고 맞춰야 할 것이 최고의 선택임을 증명하나요?",
+          "아닙니다. 이는 재현 가능한 제품 점검이지 학습 성과 연구가 아닙니다. 기록한 근거와 한계를 함께 보고 적합성을 판단해야 합니다. 두 번의 통제 세션은 교육과정, CEFR 인증, 기억 유지나 교사와의 동등성을 검증하지 못합니다. 모델 변동과 계정 맥락이 답변을 바꿀 수 있습니다."
+        ]
+      ]
+    },
+    "ar": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "صفحة منتج HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "المنهجية التحريرية لـ HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "اختبار منتج HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "الإطار الأوروبي المرجعي الموحد لمجلس أوروبا",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "مدرس محادثة مجاني بالذكاء الاصطناعي: ما الذي يجب أن يصححه ويكيفه",
+      "description": "دليل لتقييم مدرس محادثة بالذكاء الاصطناعي حسب المستوى والنطق والمفردات المفيدة والمتابعة والوصول المجاني الحقيقي.",
+      "answer": "مدرس المحادثة المفيد لا يجيب فقط؛ بل يغير الصعوبة ويتذكر هدفك ويعطيك جملة تالية أفضل.",
+      "examples": [
+        "نفذ مهمة المطعم نفسها في جلستين جديدتين، أولاً A1 ثم B2، وسجل نطاق المفردات وطول الجمل وطريقة الشرح وهل تتغير الصعوبة فعلاً.",
+        "ارتكب خطأ ترتيب الكلمات نفسه في الجلستين واحفظ أول تصحيح والجملة النموذجية وهل تتيح الجولة التالية استعمال الصيغة الصحيحة."
+      ],
+      "sections": [
+        {
+          "id": "level-adaptation",
+          "title": "منهج قابل للتكرار",
+          "body": "ثبت الهدف والمهمة واللغة والخطأ وغير المستوى المعلن فقط، واحفظ الطلب وأول خمسة ردود والتصحيحات والخطوة التالية."
+        },
+        {
+          "id": "error-followup",
+          "title": "ما يجب تسجيله",
+          "body": "ابحث عن تكيف قابل للملاحظة: دعم قصير في A1 وتفصيل أكبر في B2 وتصحيح محدد ونموذج صالح وتدريب بعد الشرح."
+        },
+        {
+          "id": "tutor-limits",
+          "title": "حدود الاختبار",
+          "body": "لا تتحقق جلستان من منهج أو شهادة CEFR أو الاحتفاظ أو مساواة المعلم. قد يغير تباين النموذج وسياق الحساب الردود."
+        },
+        {
+          "id": "tutor-criteria",
+          "title": "معايير القرار",
+          "body": "قيّم تكيف المستوى والملاحظات القابلة للتطبيق والتدريب بعد التصحيح واستمرار الهدف والتحكم والحذر والخصوصية والمجانية والموارد البشرية."
+        }
+      ],
+      "query": "مدرس محادثة مجاني بالذكاء الاصطناعي",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "مدرس المحادثة المفيد لا يجيب فقط؛ بل يغير الصعوبة ويتذكر هدفك ويعطيك جملة تالية أفضل. قيّم تكيف المستوى والملاحظات القابلة للتطبيق والتدريب بعد التصحيح واستمرار الهدف والتحكم والحذر والخصوصية والمجانية والموارد البشرية.",
+      "practicePrompt": "نفذ مهمة المطعم نفسها في جلستين جديدتين، أولاً A1 ثم B2، وسجل نطاق المفردات وطول الجمل وطريقة الشرح وهل تتغير الصعوبة فعلاً. ارتكب خطأ ترتيب الكلمات نفسه في الجلستين واحفظ أول تصحيح والجملة النموذجية وهل تتيح الجولة التالية استعمال الصيغة الصحيحة.",
+      "takeaways": [
+        "منهج قابل للتكرار: ثبت الهدف والمهمة واللغة والخطأ وغير المستوى المعلن فقط، واحفظ الطلب وأول خمسة ردود والتصحيحات والخطوة التالية",
+        "ما يجب تسجيله: ابحث عن تكيف قابل للملاحظة: دعم قصير في A1 وتفصيل أكبر في B2 وتصحيح محدد ونموذج صالح وتدريب بعد الشرح",
+        "معايير القرار: قيّم تكيف المستوى والملاحظات القابلة للتطبيق والتدريب بعد التصحيح واستمرار الهدف والتحكم والحذر والخصوصية والمجانية والموارد البشرية"
+      ],
+      "faq": [
+        [
+          "هل يثبت هذا الاختبار أن مدرس محادثة مجاني بالذكاء الاصطناعي: ما الذي يجب أن يصححه ويكيفه هو الخيار الأفضل؟",
+          "لا. هذا فحص منتج قابل للتكرار وليس دراسة لنتائج التعلم. يجب تقييم الملاحظات والحدود معاً قبل الاختيار. لا تتحقق جلستان من منهج أو شهادة CEFR أو الاحتفاظ أو مساواة المعلم. قد يغير تباين النموذج وسياق الحساب الردود."
+        ]
+      ]
+    },
+    "hi": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa उत्पाद पृष्ठ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa की संपादकीय कार्यप्रणाली",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa उत्पाद परीक्षण",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "यूरोप परिषद का CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "मुफ्त AI बातचीत शिक्षक: चुनने से पहले क्या देखें",
+      "description": "मुफ्त AI बातचीत शिक्षक का मूल्यांकन वास्तविक बातचीत, उच्चारण प्रतिक्रिया, अनुकूलन और मुफ्त पहुंच के आधार पर करने की व्यावहारिक मार्गदर्शिका।",
+      "answer": "मुफ्त AI बातचीत शिक्षक को परखने का सबसे अच्छा तरीका एक वास्तविक बोलने का दृश्य चलाना, सुधार की गुणवत्ता देखना और यह जांचना है कि मुफ्त अभ्यास सचमुच उपलब्ध है।",
+      "examples": [
+        "एक ही रेस्तरां कार्य दो नए सत्रों में चलाएँ, पहले A1 और फिर B2। शब्दावली, वाक्य लंबाई, समझाने का ढंग और वास्तविक कठिनाई बदलाव दर्ज करें।",
+        "दोनों सत्रों में वही शब्द-क्रम त्रुटि करें। पहला सुधार, नमूना वाक्य और अगली बारी में सही रूप इस्तेमाल करने का अवसर सुरक्षित करें।"
+      ],
+      "sections": [
+        {
+          "id": "level-adaptation",
+          "title": "दोहराने योग्य विधि",
+          "body": "लक्ष्य, कार्य, भाषा और त्रुटि स्थिर रखकर केवल घोषित स्तर बदलें। निर्देश, पहले पाँच उत्तर, सुधार और अगला कदम रखें।"
+        },
+        {
+          "id": "error-followup",
+          "title": "क्या दर्ज करें",
+          "body": "A1 पर छोटी सहायता, B2 पर अधिक बारीकी, स्पष्ट सुधार, उपयोगी नमूना और समझाने के बाद अभ्यास जैसी दिखने वाली अनुकूलता खोजें।"
+        },
+        {
+          "id": "tutor-limits",
+          "title": "जाँच की सीमाएँ",
+          "body": "दो सत्र पाठ्यक्रम, CEFR प्रमाणन, याददाश्त या शिक्षक समानता सिद्ध नहीं करते। मॉडल बदलाव और खाता संदर्भ उत्तर बदलते हैं।"
+        },
+        {
+          "id": "tutor-criteria",
+          "title": "निर्णय के मानदंड",
+          "body": "स्तर अनुकूलन, लागू प्रतिक्रिया, सुधार बाद अभ्यास, लक्ष्य निरंतरता, नियंत्रण, तथ्य सावधानी, गोपनीयता और मुफ्त पहुँच आँकें।"
+        }
+      ],
+      "query": "मुफ्त AI बातचीत शिक्षक",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "मुफ्त AI बातचीत शिक्षक को परखने का सबसे अच्छा तरीका एक वास्तविक बोलने का दृश्य चलाना, सुधार की गुणवत्ता देखना और यह जांचना है कि मुफ्त अभ्यास सचमुच उपलब्ध है। स्तर अनुकूलन, लागू प्रतिक्रिया, सुधार बाद अभ्यास, लक्ष्य निरंतरता, नियंत्रण, तथ्य सावधानी, गोपनीयता और मुफ्त पहुँच आँकें।",
+      "practicePrompt": "एक ही रेस्तरां कार्य दो नए सत्रों में चलाएँ, पहले A1 और फिर B2। शब्दावली, वाक्य लंबाई, समझाने का ढंग और वास्तविक कठिनाई बदलाव दर्ज करें। दोनों सत्रों में वही शब्द-क्रम त्रुटि करें। पहला सुधार, नमूना वाक्य और अगली बारी में सही रूप इस्तेमाल करने का अवसर सुरक्षित करें।",
+      "takeaways": [
+        "दोहराने योग्य विधि: लक्ष्य, कार्य, भाषा और त्रुटि स्थिर रखकर केवल घोषित स्तर बदलें। निर्देश, पहले पाँच उत्तर, सुधार और अगला कदम रखें।",
+        "क्या दर्ज करें: A1 पर छोटी सहायता, B2 पर अधिक बारीकी, स्पष्ट सुधार, उपयोगी नमूना और समझाने के बाद अभ्यास जैसी दिखने वाली अनुकूलता खोजें।",
+        "निर्णय के मानदंड: स्तर अनुकूलन, लागू प्रतिक्रिया, सुधार बाद अभ्यास, लक्ष्य निरंतरता, नियंत्रण, तथ्य सावधानी, गोपनीयता और मुफ्त पहुँच आँकें।"
+      ],
+      "faq": [
+        [
+          "क्या यह जाँच साबित करती है कि मुफ्त AI बातचीत शिक्षक: चुनने से पहले क्या देखें सबसे अच्छा विकल्प है?",
+          "नहीं। यह दोहराने योग्य उत्पाद जाँच है, सीखने के परिणामों का अध्ययन नहीं। दर्ज प्रमाण और सीमाओं को साथ देखकर निर्णय लें। दो सत्र पाठ्यक्रम, CEFR प्रमाणन, याददाश्त या शिक्षक समानता सिद्ध नहीं करते। मॉडल बदलाव और खाता संदर्भ उत्तर बदलते हैं।"
+        ]
+      ]
+    },
+    "nl": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-productpagina",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redactionele methodologie van HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Producttests van HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "ERK van de Raad van Europa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Gratis AI-conversatiedocent: waar je op moet letten",
+      "description": "Praktische gids om gratis AI-conversatiedocent te beoordelen op echte gesprekken, uitspraakfeedback, aanpassing en gratis toegang.",
+      "answer": "De beste manier om gratis AI-conversatiedocent te beoordelen is een echte spreekscène te testen, de kwaliteit van correcties te controleren en na te gaan of gratis oefenen werkelijk beschikbaar is.",
+      "examples": [
+        "Voer dezelfde restauranttaak uit in twee nieuwe sessies, eerst A1 en daarna B2. Noteer woordenschat, zinslengte, uitleg en echte niveauverandering.",
+        "Maak in beide sessies dezelfde woordvolgordefout. Bewaar de eerste correctie, voorbeeldzin en kans om de juiste vorm opnieuw te gebruiken."
+      ],
+      "sections": [
+        {
+          "id": "level-adaptation",
+          "title": "Reproduceerbare methode",
+          "body": "Houd doel, taak, taal en fout gelijk en wijzig alleen het opgegeven niveau. Bewaar opdracht, vijf antwoorden, correcties en volgende stap."
+        },
+        {
+          "id": "error-followup",
+          "title": "Wat je vastlegt",
+          "body": "Zoek zichtbare aanpassing: korte steun op A1, meer nuance op B2, concrete correctie, bruikbaar voorbeeld en vervolgpraktijk."
+        },
+        {
+          "id": "tutor-limits",
+          "title": "Grenzen van de test",
+          "body": "Twee sessies valideren geen curriculum, ERK-certificering, onthouden of gelijkwaardigheid aan een docent. Variatie en context veranderen antwoorden."
+        },
+        {
+          "id": "tutor-criteria",
+          "title": "Besliscriteria",
+          "body": "Beoordeel niveauaanpassing, uitvoerbare feedback, oefenen na correctie, doelcontinuïteit, regie, voorzichtigheid, privacy en echte gratis toegang."
+        }
+      ],
+      "query": "gratis AI-conversatiedocent",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "De beste manier om gratis AI-conversatiedocent te beoordelen is een echte spreekscène te testen, de kwaliteit van correcties te controleren en na te gaan of gratis oefenen werkelijk beschikbaar is. Beoordeel niveauaanpassing, uitvoerbare feedback, oefenen na correctie, doelcontinuïteit, regie, voorzichtigheid, privacy en echte gratis toegang.",
+      "practicePrompt": "Voer dezelfde restauranttaak uit in twee nieuwe sessies, eerst A1 en daarna B2. Noteer woordenschat, zinslengte, uitleg en echte niveauverandering. Maak in beide sessies dezelfde woordvolgordefout. Bewaar de eerste correctie, voorbeeldzin en kans om de juiste vorm opnieuw te gebruiken.",
+      "takeaways": [
+        "Reproduceerbare methode: Houd doel, taak, taal en fout gelijk en wijzig alleen het opgegeven niveau",
+        "Wat je vastlegt: Zoek zichtbare aanpassing: korte steun op A1, meer nuance op B2, concrete correctie, bruikbaar voorbeeld en vervolgpraktijk",
+        "Besliscriteria: Beoordeel niveauaanpassing, uitvoerbare feedback, oefenen na correctie, doelcontinuïteit, regie, voorzichtigheid, privacy en echte gratis toegang"
+      ],
+      "faq": [
+        [
+          "Bewijst deze test dat Gratis AI-conversatiedocent: waar je op moet letten de beste keuze is?",
+          "Nee. Dit is een reproduceerbare productcontrole, geen onderzoek naar leerresultaten. Beoordeel waarnemingen en beperkingen samen. Twee sessies valideren geen curriculum, ERK-certificering, onthouden of gelijkwaardigheid aan een docent. Variatie en context veranderen antwoorden."
+        ]
+      ]
+    },
+    "pl": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Strona produktu HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia redakcyjna HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Testy produktu HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "ESOKJ Rady Europy",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Darmowy nauczyciel konwersacji AI: na co zwrócić uwagę",
+      "description": "Praktyczny przewodnik po ocenie darmowy nauczyciel konwersacji AI pod kątem prawdziwej rozmowy, informacji o wymowie, dostosowania i bezpłatnego dostępu.",
+      "answer": "Najlepiej ocenić darmowy nauczyciel konwersacji AI, testując prawdziwą scenę rozmowy, jakość poprawek i to, czy bezpłatna praktyka jest rzeczywiście dostępna.",
+      "examples": [
+        "Uruchom to samo zadanie restauracyjne w dwóch nowych sesjach, najpierw A1, potem B2. Zapisz słownictwo, długość zdań, wyjaśnienia i zmianę trudności.",
+        "Popełnij ten sam błąd szyku w obu sesjach. Zachowaj pierwszą korektę, zdanie wzorcowe i możliwość ponownego użycia formy."
+      ],
+      "sections": [
+        {
+          "id": "level-adaptation",
+          "title": "Metoda możliwa do powtórzenia",
+          "body": "Zachowaj cel, zadanie, język i błąd, zmieniając tylko deklarowany poziom. Zapisz polecenie, pięć odpowiedzi, korekty i następny krok."
+        },
+        {
+          "id": "error-followup",
+          "title": "Co zapisać",
+          "body": "Szukaj widocznej adaptacji: krótkiego wsparcia A1, większej złożoności B2, konkretnej korekty, modelu i dalszej praktyki."
+        },
+        {
+          "id": "tutor-limits",
+          "title": "Ograniczenia testu",
+          "body": "Dwie sesje nie potwierdzają programu, certyfikacji CEFR, zapamiętania ani równoważności z nauczycielem. Zmienność wpływa na odpowiedzi."
+        },
+        {
+          "id": "tutor-criteria",
+          "title": "Kryteria decyzji",
+          "body": "Oceń adaptację, wykonalny feedback, ćwiczenie po korekcie, ciągłość celu, kontrolę, ostrożność, prywatność i realną bezpłatność."
+        }
+      ],
+      "query": "darmowy nauczyciel konwersacji AI",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Najlepiej ocenić darmowy nauczyciel konwersacji AI, testując prawdziwą scenę rozmowy, jakość poprawek i to, czy bezpłatna praktyka jest rzeczywiście dostępna. Oceń adaptację, wykonalny feedback, ćwiczenie po korekcie, ciągłość celu, kontrolę, ostrożność, prywatność i realną bezpłatność.",
+      "practicePrompt": "Uruchom to samo zadanie restauracyjne w dwóch nowych sesjach, najpierw A1, potem B2. Zapisz słownictwo, długość zdań, wyjaśnienia i zmianę trudności. Popełnij ten sam błąd szyku w obu sesjach. Zachowaj pierwszą korektę, zdanie wzorcowe i możliwość ponownego użycia formy.",
+      "takeaways": [
+        "Metoda możliwa do powtórzenia: Zachowaj cel, zadanie, język i błąd, zmieniając tylko deklarowany poziom",
+        "Co zapisać: Szukaj widocznej adaptacji: krótkiego wsparcia A1, większej złożoności B2, konkretnej korekty, modelu i dalszej praktyki",
+        "Kryteria decyzji: Oceń adaptację, wykonalny feedback, ćwiczenie po korekcie, ciągłość celu, kontrolę, ostrożność, prywatność i realną bezpłatność"
+      ],
+      "faq": [
+        [
+          "Czy ten test dowodzi, że Darmowy nauczyciel konwersacji AI: na co zwrócić uwagę jest najlepszym wyborem?",
+          "Nie. To powtarzalna kontrola produktu, a nie badanie efektów nauki. Wniosek wymaga zestawienia obserwacji i ograniczeń. Dwie sesje nie potwierdzają programu, certyfikacji CEFR, zapamiętania ani równoważności z nauczycielem. Zmienność wpływa na odpowiedzi."
+        ]
+      ]
+    },
+    "tr": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa ürün sayfası",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editoryal metodolojisi",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa ürün testleri",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "Avrupa Konseyi CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Ücretsiz AI konuşma öğretmeni: nelere bakmalı",
+      "description": "ücretsiz AI konuşma öğretmeni seçeneğini gerçek konuşma, telaffuz geri bildirimi, uyarlama ve ücretsiz erişim açısından değerlendirmek için pratik rehber.",
+      "answer": "ücretsiz AI konuşma öğretmeni seçeneğini değerlendirmenin en iyi yolu gerçek bir konuşma sahnesini denemek, düzeltmelerin kalitesini görmek ve ücretsiz pratiğin gerçekten erişilebilir olup olmadığını kontrol etmektir.",
+      "examples": [
+        "Aynı restoran görevini iki yeni oturumda önce A1 sonra B2 ile çalıştırın. Kelime, cümle uzunluğu, açıklama ve gerçek zorluk değişimini yazın.",
+        "İki oturumda aynı sözcük sırası hatasını yapın. İlk düzeltmeyi, örnek cümleyi ve sonraki turda doğru biçimi kullanma fırsatını saklayın."
+      ],
+      "sections": [
+        {
+          "id": "level-adaptation",
+          "title": "Tekrarlanabilir yöntem",
+          "body": "Hedef, görev, dil ve hatayı sabit tutup yalnız düzeyi değiştirin. İstemi, beş yanıtı, düzeltmeleri ve sonraki adımı kaydedin."
+        },
+        {
+          "id": "error-followup",
+          "title": "Kaydedilecek noktalar",
+          "body": "A1’de kısa destek, B2’de daha fazla ayrıntı, belirli düzeltme, kullanılabilir örnek ve açıklama sonrası pratik gibi gözlenebilir uyum arayın."
+        },
+        {
+          "id": "tutor-limits",
+          "title": "Testin sınırları",
+          "body": "İki oturum müfredatı, CEFR belgesini, kalıcılığı veya öğretmen eşitliğini doğrulamaz. Model değişkenliği ve bağlam yanıtları etkiler."
+        },
+        {
+          "id": "tutor-criteria",
+          "title": "Karar ölçütleri",
+          "body": "Düzey uyumu, uygulanabilir geri bildirim, düzeltme sonrası pratik, hedef sürekliliği, kontrol, dikkat, gizlilik ve gerçek ücretsiz erişimi değerlendirin."
+        }
+      ],
+      "query": "ücretsiz AI konuşma öğretmeni",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "ücretsiz AI konuşma öğretmeni seçeneğini değerlendirmenin en iyi yolu gerçek bir konuşma sahnesini denemek, düzeltmelerin kalitesini görmek ve ücretsiz pratiğin gerçekten erişilebilir olup olmadığını kontrol etmektir. Düzey uyumu, uygulanabilir geri bildirim, düzeltme sonrası pratik, hedef sürekliliği, kontrol, dikkat, gizlilik ve gerçek ücretsiz erişimi değerlendirin.",
+      "practicePrompt": "Aynı restoran görevini iki yeni oturumda önce A1 sonra B2 ile çalıştırın. Kelime, cümle uzunluğu, açıklama ve gerçek zorluk değişimini yazın. İki oturumda aynı sözcük sırası hatasını yapın. İlk düzeltmeyi, örnek cümleyi ve sonraki turda doğru biçimi kullanma fırsatını saklayın.",
+      "takeaways": [
+        "Tekrarlanabilir yöntem: Hedef, görev, dil ve hatayı sabit tutup yalnız düzeyi değiştirin",
+        "Kaydedilecek noktalar: A1’de kısa destek, B2’de daha fazla ayrıntı, belirli düzeltme, kullanılabilir örnek ve açıklama sonrası pratik gibi gözlenebilir uyum arayın",
+        "Karar ölçütleri: Düzey uyumu, uygulanabilir geri bildirim, düzeltme sonrası pratik, hedef sürekliliği, kontrol, dikkat, gizlilik ve gerçek ücretsiz erişimi değerlendirin"
+      ],
+      "faq": [
+        [
+          "Bu test Ücretsiz AI konuşma öğretmeni: nelere bakmalı seçeneğinin en iyi olduğunu kanıtlar mı?",
+          "Hayır. Bu, tekrarlanabilir bir ürün kontrolüdür; öğrenme sonucu araştırması değildir. Gözlem ve sınırlar birlikte değerlendirilmelidir. İki oturum müfredatı, CEFR belgesini, kalıcılığı veya öğretmen eşitliğini doğrulamaz. Model değişkenliği ve bağlam yanıtları etkiler."
+        ]
+      ]
+    },
+    "id": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Halaman produk HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologi editorial HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Pengujian produk HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "CEFR Dewan Eropa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Tutor percakapan AI gratis: hal yang perlu diperiksa",
+      "description": "Panduan praktis untuk menilai tutor percakapan AI gratis berdasarkan percakapan nyata, umpan balik pengucapan, penyesuaian, dan akses gratis.",
+      "answer": "Cara terbaik menilai tutor percakapan AI gratis adalah mencoba adegan berbicara yang nyata, memeriksa kualitas koreksi, dan memastikan latihan gratis benar-benar tersedia.",
+      "examples": [
+        "Jalankan tugas restoran yang sama dalam dua sesi baru, pertama A1 lalu B2. Catat kosakata, panjang kalimat, penjelasan, dan perubahan kesulitan.",
+        "Buat kesalahan urutan kata yang sama. Simpan koreksi pertama, kalimat contoh, dan kesempatan memakai bentuk benar pada giliran berikut."
+      ],
+      "sections": [
+        {
+          "id": "level-adaptation",
+          "title": "Metode yang dapat diulang",
+          "body": "Pertahankan tujuan, tugas, bahasa, dan kesalahan; ubah hanya tingkat. Simpan instruksi, lima jawaban, koreksi, dan langkah selanjutnya."
+        },
+        {
+          "id": "error-followup",
+          "title": "Hal yang dicatat",
+          "body": "Cari adaptasi yang tampak: bantuan ringkas di A1, nuansa di B2, koreksi spesifik, contoh yang berguna, dan latihan setelah penjelasan."
+        },
+        {
+          "id": "tutor-limits",
+          "title": "Batas pengujian",
+          "body": "Dua sesi tidak memvalidasi kurikulum, sertifikasi CEFR, ingatan, atau kesetaraan guru. Variasi model dan konteks mengubah jawaban."
+        },
+        {
+          "id": "tutor-criteria",
+          "title": "Kriteria keputusan",
+          "body": "Nilai adaptasi tingkat, umpan balik yang dapat dipakai, latihan setelah koreksi, kesinambungan tujuan, kendali, kehati-hatian, privasi, dan akses gratis."
+        }
+      ],
+      "query": "tutor percakapan AI gratis",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Cara terbaik menilai tutor percakapan AI gratis adalah mencoba adegan berbicara yang nyata, memeriksa kualitas koreksi, dan memastikan latihan gratis benar-benar tersedia. Nilai adaptasi tingkat, umpan balik yang dapat dipakai, latihan setelah koreksi, kesinambungan tujuan, kendali, kehati-hatian, privasi, dan akses gratis.",
+      "practicePrompt": "Jalankan tugas restoran yang sama dalam dua sesi baru, pertama A1 lalu B2. Catat kosakata, panjang kalimat, penjelasan, dan perubahan kesulitan. Buat kesalahan urutan kata yang sama. Simpan koreksi pertama, kalimat contoh, dan kesempatan memakai bentuk benar pada giliran berikut.",
+      "takeaways": [
+        "Metode yang dapat diulang: Pertahankan tujuan, tugas, bahasa, dan kesalahan; ubah hanya tingkat",
+        "Hal yang dicatat: Cari adaptasi yang tampak: bantuan ringkas di A1, nuansa di B2, koreksi spesifik, contoh yang berguna, dan latihan setelah penjelasan",
+        "Kriteria keputusan: Nilai adaptasi tingkat, umpan balik yang dapat dipakai, latihan setelah koreksi, kesinambungan tujuan, kendali, kehati-hatian, privasi, dan akses gratis"
+      ],
+      "faq": [
+        [
+          "Apakah pengujian ini membuktikan bahwa Tutor percakapan AI gratis: hal yang perlu diperiksa adalah pilihan terbaik?",
+          "Tidak. Ini pemeriksaan produk yang dapat diulang, bukan studi hasil belajar. Nilai bukti dan batasnya secara bersamaan. Dua sesi tidak memvalidasi kurikulum, sertifikasi CEFR, ingatan, atau kesetaraan guru. Variasi model dan konteks mengubah jawaban."
+        ]
+      ]
+    },
+    "ru": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Страница продукта HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Редакционная методология HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Тестирование продукта HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "CEFR Совета Европы",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Бесплатный AI-репетитор по разговорной речи: что проверить",
+      "description": "Практическое руководство по оценке бесплатный AI-репетитор по разговорной речи: реальные разговоры, обратная связь по произношению, адаптация и бесплатный доступ.",
+      "answer": "Лучший способ оценить бесплатный AI-репетитор по разговорной речи — проверить реальную разговорную сцену, качество исправлений и убедиться, что бесплатная практика действительно доступна.",
+      "examples": [
+        "Запустите одну ресторанную задачу в двух новых сессиях: сначала A1, затем B2. Запишите словарь, длину фраз, объяснения и реальное изменение сложности.",
+        "Сделайте одну ошибку порядка слов в обеих сессиях. Сохраните первую коррекцию, пример и возможность применить верную форму далее."
+      ],
+      "sections": [
+        {
+          "id": "level-adaptation",
+          "title": "Воспроизводимый метод",
+          "body": "Оставьте цель, задачу, язык и ошибку, меняя только заявленный уровень. Сохраните запрос, пять ответов, коррекции и следующий шаг."
+        },
+        {
+          "id": "error-followup",
+          "title": "Что записывать",
+          "body": "Ищите наблюдаемую адаптацию: короткую поддержку A1, нюансы B2, конкретную коррекцию, полезный пример и практику после объяснения."
+        },
+        {
+          "id": "tutor-limits",
+          "title": "Ограничения проверки",
+          "body": "Две сессии не подтверждают программу, сертификат CEFR, запоминание или равенство учителю. Вариативность модели и контекст меняют ответы."
+        },
+        {
+          "id": "tutor-criteria",
+          "title": "Критерии решения",
+          "body": "Оцените адаптацию, применимую обратную связь, практику после коррекции, цель, контроль, осторожность, конфиденциальность и реальную бесплатность."
+        }
+      ],
+      "query": "бесплатный AI-репетитор по разговорной речи",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 6,
+        "averagePosition": 7.33
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Лучший способ оценить бесплатный AI-репетитор по разговорной речи — проверить реальную разговорную сцену, качество исправлений и убедиться, что бесплатная практика действительно доступна. Оцените адаптацию, применимую обратную связь, практику после коррекции, цель, контроль, осторожность, конфиденциальность и реальную бесплатность.",
+      "practicePrompt": "Запустите одну ресторанную задачу в двух новых сессиях: сначала A1, затем B2. Запишите словарь, длину фраз, объяснения и реальное изменение сложности. Сделайте одну ошибку порядка слов в обеих сессиях. Сохраните первую коррекцию, пример и возможность применить верную форму далее.",
+      "takeaways": [
+        "Воспроизводимый метод: Оставьте цель, задачу, язык и ошибку, меняя только заявленный уровень",
+        "Что записывать: Ищите наблюдаемую адаптацию: короткую поддержку A1, нюансы B2, конкретную коррекцию, полезный пример и практику после объяснения",
+        "Критерии решения: Оцените адаптацию, применимую обратную связь, практику после коррекции, цель, контроль, осторожность, конфиденциальность и реальную бесплатность"
+      ],
+      "faq": [
+        [
+          "Доказывает ли эта проверка, что Бесплатный AI-репетитор по разговорной речи: что проверить — лучший вариант?",
+          "Нет. Это воспроизводимая проверка продукта, а не исследование результатов обучения. Наблюдения нужно оценивать вместе с ограничениями. Две сессии не подтверждают программу, сертификат CEFR, запоминание или равенство учителю. Вариативность модели и контекст меняют ответы."
+        ]
+      ]
+    }
+  }
+}

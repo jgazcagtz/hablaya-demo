@@ -1,0 +1,486 @@
+{
+  "version": 1,
+  "generatedAt": "2026-10-31T20:09:14.363Z",
+  "clips": {
+    "greeting:en:sophia": {
+      "audio": "/voice-clips/greeting/en/sophia-3ba7529b.mp3",
+      "align": "/voice-clips/greeting/en/sophia-3ba7529b.align.json",
+      "text": "Hi, I'm Sophia. It's lovely to see you. What shall we talk about today?",
+      "bytes": 66081
+    },
+    "greeting:es:sophia": {
+      "audio": "/voice-clips/greeting/es/sophia-dc702608.mp3",
+      "align": "/voice-clips/greeting/es/sophia-dc702608.align.json",
+      "text": "¡Hola! Soy Sophia. Me alegra mucho verte. ¿Qué te apetece conversar hoy?",
+      "bytes": 86143
+    },
+    "greeting:en:marco": {
+      "audio": "/voice-clips/greeting/en/marco-947b833e.mp3",
+      "align": "/voice-clips/greeting/en/marco-947b833e.align.json",
+      "text": "Hello, Marco here. Ready when you are. Tell me — how is your day going?",
+      "bytes": 73604
+    },
+    "greeting:es:marco": {
+      "audio": "/voice-clips/greeting/es/marco-11fbb47e.mp3",
+      "align": "/voice-clips/greeting/es/marco-11fbb47e.align.json",
+      "text": "Hola, soy Marco. Listo para practicar. Cuéntame, ¿cómo va tu día?",
+      "bytes": 75694
+    },
+    "greeting:en:yuki": {
+      "audio": "/voice-clips/greeting/en/yuki-bc3a6676.mp3",
+      "align": "/voice-clips/greeting/en/yuki-bc3a6676.align.json",
+      "text": "Hello, this is Yuki. Let's take it one step at a time. What would you like to practice today?",
+      "bytes": 86979
+    },
+    "greeting:es:yuki": {
+      "audio": "/voice-clips/greeting/es/yuki-6e0a655b.mp3",
+      "align": "/voice-clips/greeting/es/yuki-6e0a655b.align.json",
+      "text": "Hola, soy Yuki. Vamos con calma, paso a paso. ¿Qué te gustaría practicar hoy?",
+      "bytes": 82381
+    },
+    "greeting:en:lucas": {
+      "audio": "/voice-clips/greeting/en/lucas-e064eb10.mp3",
+      "align": "/voice-clips/greeting/en/lucas-e064eb10.align.json",
+      "text": "Hey, I'm Lucas! Great to hear you. What's happening in your world today?",
+      "bytes": 62319
+    },
+    "greeting:es:lucas": {
+      "audio": "/voice-clips/greeting/es/lucas-1155450c.mp3",
+      "align": "/voice-clips/greeting/es/lucas-1155450c.align.json",
+      "text": "¡Hola! Soy Lucas. ¡Qué gusto escucharte! ¿Qué está pasando en tu mundo hoy?",
+      "bytes": 100354
+    },
+    "greeting:en:nina": {
+      "audio": "/voice-clips/greeting/en/nina-99bb1ad8.mp3",
+      "align": "/voice-clips/greeting/en/nina-99bb1ad8.align.json",
+      "text": "Hi hi, Nina here. Ready for a little sparkle? Tell me — tea or coffee today?",
+      "bytes": 76530
+    },
+    "greeting:es:nina": {
+      "audio": "/voice-clips/greeting/es/nina-a5834fa2.mp3",
+      "align": "/voice-clips/greeting/es/nina-a5834fa2.align.json",
+      "text": "¡Hola, hola! Soy Nina. ¿Lista una charla con chispa? Dime, ¿té o café hoy?",
+      "bytes": 85307
+    },
+    "greeting:pt:sophia": {
+      "audio": "/voice-clips/greeting/pt/sophia-9fd54381.mp3",
+      "align": "/voice-clips/greeting/pt/sophia-9fd54381.align.json",
+      "text": "Olá! Eu sou a Sophia. Que bom te ver. O que você quer conversar hoje?",
+      "bytes": 78620
+    },
+    "greeting:fr:sophia": {
+      "audio": "/voice-clips/greeting/fr/sophia-a775fa25.mp3",
+      "align": "/voice-clips/greeting/fr/sophia-a775fa25.align.json",
+      "text": "Salut ! Je suis Sophia. Contente de te voir. De quoi veux-tu parler aujourd'hui ?",
+      "bytes": 80292
+    },
+    "greeting:it:sophia": {
+      "audio": "/voice-clips/greeting/it/sophia-70545847.mp3",
+      "align": "/voice-clips/greeting/it/sophia-70545847.align.json",
+      "text": "Ciao! Sono Sophia. Che piacere sentirti. Di cosa ti va di parlare oggi?",
+      "bytes": 80292
+    },
+    "greeting:de:sophia": {
+      "audio": "/voice-clips/greeting/de/sophia-07fb8b1b.mp3",
+      "align": "/voice-clips/greeting/de/sophia-07fb8b1b.align.json",
+      "text": "Hallo, ich bin Sophia. Schön, dich zu sehen. Worüber sprechen wir heute?",
+      "bytes": 79456
+    },
+    "greeting:ja:sophia": {
+      "audio": "/voice-clips/greeting/ja/sophia-b3c75912.mp3",
+      "align": "/voice-clips/greeting/ja/sophia-b3c75912.align.json",
+      "text": "こんにちは、ソフィアです。会えて嬉しいです。今日は何についてお話ししましょうか？",
+      "bytes": 80292
+    },
+    "greeting:zh:sophia": {
+      "audio": "/voice-clips/greeting/zh/sophia-5bfa0d01.mp3",
+      "align": "/voice-clips/greeting/zh/sophia-5bfa0d01.align.json",
+      "text": "你好，我是索菲亚。很高兴见到你。今天想聊点什么呢？",
+      "bytes": 75694
+    },
+    "greeting:ko:sophia": {
+      "audio": "/voice-clips/greeting/ko/sophia-4629bde1.mp3",
+      "align": "/voice-clips/greeting/ko/sophia-4629bde1.align.json",
+      "text": "안녕하세요, 저는 소피아예요. 만나서 반가워요. 오늘은 무엇에 대해 이야기할까요?",
+      "bytes": 91995
+    },
+    "greeting:ar:sophia": {
+      "audio": "/voice-clips/greeting/ar/sophia-fc3a7423.mp3",
+      "align": "/voice-clips/greeting/ar/sophia-fc3a7423.align.json",
+      "text": "مرحبًا! أنا صوفيا. سعيدة بلقائك. عمّذا تحب أن نتحدث اليوم؟",
+      "bytes": 104115
+    },
+    "greeting:hi:sophia": {
+      "audio": "/voice-clips/greeting/hi/sophia-b7f5f2a4.mp3",
+      "align": "/voice-clips/greeting/hi/sophia-b7f5f2a4.align.json",
+      "text": "नमस्ते! मैं सोफ़िया हूँ। आपसे मिलकर खुशी हुई। आज किस बारे में बात करें?",
+      "bytes": 99518
+    },
+    "greeting:nl:sophia": {
+      "audio": "/voice-clips/greeting/nl/sophia-72fea32d.mp3",
+      "align": "/voice-clips/greeting/nl/sophia-72fea32d.align.json",
+      "text": "Hoi, ik ben Sophia. Leuk je te zien. Waarover praten we vandaag?",
+      "bytes": 71097
+    },
+    "greeting:pl:sophia": {
+      "audio": "/voice-clips/greeting/pl/sophia-58787a07.mp3",
+      "align": "/voice-clips/greeting/pl/sophia-58787a07.align.json",
+      "text": "Cześć! Jestem Sophia. Miło cię widzieć. O czym porozmawiamy dzisiaj?",
+      "bytes": 94084
+    },
+    "greeting:tr:sophia": {
+      "audio": "/voice-clips/greeting/tr/sophia-7a444d5b.mp3",
+      "align": "/voice-clips/greeting/tr/sophia-7a444d5b.align.json",
+      "text": "Merhaba! Ben Sophia. Seni görmek güzel. Bugün ne hakkında konuşmak istersin?",
+      "bytes": 78620
+    },
+    "greeting:id:sophia": {
+      "audio": "/voice-clips/greeting/id/sophia-a7b03877.mp3",
+      "align": "/voice-clips/greeting/id/sophia-a7b03877.align.json",
+      "text": "Hai, aku Sophia. Senang bertemu denganmu. Mau bicara tentang apa hari ini?",
+      "bytes": 77784
+    },
+    "greeting:ru:sophia": {
+      "audio": "/voice-clips/greeting/ru/sophia-db4822b2.mp3",
+      "align": "/voice-clips/greeting/ru/sophia-db4822b2.align.json",
+      "text": "Привет! Я София. Рада тебя видеть. О чём поговорим сегодня?",
+      "bytes": 78620
+    },
+    "greeting:pt:marco": {
+      "audio": "/voice-clips/greeting/pt/marco-49e1fec2.mp3",
+      "align": "/voice-clips/greeting/pt/marco-49e1fec2.align.json",
+      "text": "Olá, aqui é o Marco. Pronto para praticar. Me conta, como vai o seu dia?",
+      "bytes": 84471
+    },
+    "greeting:fr:marco": {
+      "audio": "/voice-clips/greeting/fr/marco-ee0a15f3.mp3",
+      "align": "/voice-clips/greeting/fr/marco-ee0a15f3.align.json",
+      "text": "Salut, Marco à l'appareil. Prêt quand tu veux. Alors, comment va ta journée ?",
+      "bytes": 80292
+    },
+    "greeting:it:marco": {
+      "audio": "/voice-clips/greeting/it/marco-179050b8.mp3",
+      "align": "/voice-clips/greeting/it/marco-179050b8.align.json",
+      "text": "Ciao, sono Marco. Pronto quando vuoi. Dimmi, come va la tua giornata?",
+      "bytes": 76530
+    },
+    "greeting:de:marco": {
+      "audio": "/voice-clips/greeting/de/marco-8bf89742.mp3",
+      "align": "/voice-clips/greeting/de/marco-8bf89742.align.json",
+      "text": "Hallo, Marco hier. Ich bin bereit. Sag mir — wie läuft dein Tag?",
+      "bytes": 64409
+    },
+    "greeting:ja:marco": {
+      "audio": "/voice-clips/greeting/ja/marco-f4d6b1df.mp3",
+      "align": "/voice-clips/greeting/ja/marco-f4d6b1df.align.json",
+      "text": "こんにちは、マルコです。準備はいいですか？今日の調子はどうですか？",
+      "bytes": 85307
+    },
+    "greeting:zh:marco": {
+      "audio": "/voice-clips/greeting/zh/marco-abb3dbcd.mp3",
+      "align": "/voice-clips/greeting/zh/marco-abb3dbcd.align.json",
+      "text": "你好，我是马尔科。随时可以开始。说说看，你今天过得怎么样？",
+      "bytes": 122506
+    },
+    "greeting:ko:marco": {
+      "audio": "/voice-clips/greeting/ko/marco-24a6c9d2.mp3",
+      "align": "/voice-clips/greeting/ko/marco-24a6c9d2.align.json",
+      "text": "안녕하세요, 마르코입니다. 준비됐나요? 오늘 하루는 어땠나요?",
+      "bytes": 94084
+    },
+    "greeting:ar:marco": {
+      "audio": "/voice-clips/greeting/ar/marco-fdd98da9.mp3",
+      "align": "/voice-clips/greeting/ar/marco-fdd98da9.align.json",
+      "text": "مرحبًا، أنا ماركو. جاهز متى شئت. أخبرني، كيف يمر يومك؟",
+      "bytes": 100772
+    },
+    "greeting:hi:marco": {
+      "audio": "/voice-clips/greeting/hi/marco-438345eb.mp3",
+      "align": "/voice-clips/greeting/hi/marco-438345eb.align.json",
+      "text": "नमस्ते, मैं मार्को हूँ। मैं तैयार हूँ। बताइए, आपका दिन कैसा जा रहा है?",
+      "bytes": 111221
+    },
+    "greeting:nl:marco": {
+      "audio": "/voice-clips/greeting/nl/marco-b8d39053.mp3",
+      "align": "/voice-clips/greeting/nl/marco-b8d39053.align.json",
+      "text": "Hoi, Marco hier. Ik ben klaar. Vertel — hoe gaat je dag?",
+      "bytes": 63155
+    },
+    "greeting:pl:marco": {
+      "audio": "/voice-clips/greeting/pl/marco-3584b4e5.mp3",
+      "align": "/voice-clips/greeting/pl/marco-3584b4e5.align.json",
+      "text": "Cześć, tu Marco. Gotowy, kiedy ty. No i jak minął twój dzień?",
+      "bytes": 70679
+    },
+    "greeting:tr:marco": {
+      "audio": "/voice-clips/greeting/tr/marco-24ac0d5a.mp3",
+      "align": "/voice-clips/greeting/tr/marco-24ac0d5a.align.json",
+      "text": "Merhaba, ben Marco. Hazırım. Anlat bakalım, günün nasıl geçiyor?",
+      "bytes": 71097
+    },
+    "greeting:id:marco": {
+      "audio": "/voice-clips/greeting/id/marco-22f7845a.mp3",
+      "align": "/voice-clips/greeting/id/marco-22f7845a.align.json",
+      "text": "Hai, Marco di sini. Aku siap. Ceritakan, bagaimana harimu?",
+      "bytes": 82381
+    },
+    "greeting:ru:marco": {
+      "audio": "/voice-clips/greeting/ru/marco-fefc92ce.mp3",
+      "align": "/voice-clips/greeting/ru/marco-fefc92ce.align.json",
+      "text": "Привет, это Марко. Я готов. Расскажи, как проходит твой день?",
+      "bytes": 80292
+    },
+    "greeting:pt:yuki": {
+      "audio": "/voice-clips/greeting/pt/yuki-623bceb3.mp3",
+      "align": "/voice-clips/greeting/pt/yuki-623bceb3.align.json",
+      "text": "Olá, sou a Yuki. Vamos com calma, passo a passo. O que você gostaria de praticar hoje?",
+      "bytes": 90741
+    },
+    "greeting:fr:yuki": {
+      "audio": "/voice-clips/greeting/fr/yuki-0b9419b8.mp3",
+      "align": "/voice-clips/greeting/fr/yuki-0b9419b8.align.json",
+      "text": "Bonjour, c'est Yuki. Allons-y étape par étape. Que veux-tu pratiquer aujourd'hui ?",
+      "bytes": 76530
+    },
+    "greeting:it:yuki": {
+      "audio": "/voice-clips/greeting/it/yuki-14cfb4c6.mp3",
+      "align": "/voice-clips/greeting/it/yuki-14cfb4c6.align.json",
+      "text": "Ciao, sono Yuki. Procediamo con calma, un passo alla volta. Cosa ti va di fare oggi?",
+      "bytes": 95756
+    },
+    "greeting:de:yuki": {
+      "audio": "/voice-clips/greeting/de/yuki-bbb22755.mp3",
+      "align": "/voice-clips/greeting/de/yuki-bbb22755.align.json",
+      "text": "Hallo, hier ist Yuki. Gehen wir es Schritt für Schritt an. Was möchtest du heute üben?",
+      "bytes": 84471
+    },
+    "greeting:ja:yuki": {
+      "audio": "/voice-clips/greeting/ja/yuki-51005a43.mp3",
+      "align": "/voice-clips/greeting/ja/yuki-51005a43.align.json",
+      "text": "こんにちは、ユキです。一歩ずつ、ゆっくり進めましょう。今日は何を練習したいですか？",
+      "bytes": 99518
+    },
+    "greeting:zh:yuki": {
+      "audio": "/voice-clips/greeting/zh/yuki-83dc0115.mp3",
+      "align": "/voice-clips/greeting/zh/yuki-83dc0115.align.json",
+      "text": "你好，我是由纪。我们一步一步慢慢来。今天想练习什么呢？",
+      "bytes": 80292
+    },
+    "greeting:ko:yuki": {
+      "audio": "/voice-clips/greeting/ko/yuki-6a3613cc.mp3",
+      "align": "/voice-clips/greeting/ko/yuki-6a3613cc.align.json",
+      "text": "안녕하세요, 유키예요. 한 걸음씩 천천히 해 봐요. 오늘은 무엇을 연습하고 싶어요?",
+      "bytes": 97846
+    },
+    "greeting:ar:yuki": {
+      "audio": "/voice-clips/greeting/ar/yuki-6417351b.mp3",
+      "align": "/voice-clips/greeting/ar/yuki-6417351b.align.json",
+      "text": "مرحبًا، أنا يوكي. لنمضِ خطوة بخطوة. ماذا تحب أن تتدرب عليه اليوم؟",
+      "bytes": 106205
+    },
+    "greeting:hi:yuki": {
+      "audio": "/voice-clips/greeting/hi/yuki-807788e5.mp3",
+      "align": "/voice-clips/greeting/hi/yuki-807788e5.align.json",
+      "text": "नमस्ते, मैं यूकी हूँ। चलिए एक-एक कदम चलें। आज आप क्या अभ्यास करना चाहेंगे?",
+      "bytes": 100354
+    },
+    "greeting:nl:yuki": {
+      "audio": "/voice-clips/greeting/nl/yuki-9688634e.mp3",
+      "align": "/voice-clips/greeting/nl/yuki-9688634e.align.json",
+      "text": "Hallo, hier is Yuki. Laten we het stap voor stap doen. Wat wil je vandaag oefenen?",
+      "bytes": 80292
+    },
+    "greeting:pl:yuki": {
+      "audio": "/voice-clips/greeting/pl/yuki-06142284.mp3",
+      "align": "/voice-clips/greeting/pl/yuki-06142284.align.json",
+      "text": "Cześć, tu Yuki. Idźmy krok po kroku. Co chciałbyś dziś przećwiczyć?",
+      "bytes": 70679
+    },
+    "greeting:tr:yuki": {
+      "audio": "/voice-clips/greeting/tr/yuki-06009354.mp3",
+      "align": "/voice-clips/greeting/tr/yuki-06009354.align.json",
+      "text": "Merhaba, ben Yuki. Adım adım ilerleyelim. Bugün ne çalışmak istersin?",
+      "bytes": 70679
+    },
+    "greeting:id:yuki": {
+      "audio": "/voice-clips/greeting/id/yuki-7da045ec.mp3",
+      "align": "/voice-clips/greeting/id/yuki-7da045ec.align.json",
+      "text": "Hai, aku Yuki. Ayo pelan-pelan, selangkah demi selangkah. Mau berlatih apa hari ini?",
+      "bytes": 71933
+    },
+    "greeting:ru:yuki": {
+      "audio": "/voice-clips/greeting/ru/yuki-b6fbf552.mp3",
+      "align": "/voice-clips/greeting/ru/yuki-b6fbf552.align.json",
+      "text": "Здравствуйте, это Юки. Идём шаг за шагом. Что бы вы хотели потренировать сегодня?",
+      "bytes": 81546
+    },
+    "greeting:pt:lucas": {
+      "audio": "/voice-clips/greeting/pt/lucas-8fc93407.mp3",
+      "align": "/voice-clips/greeting/pt/lucas-8fc93407.align.json",
+      "text": "E aí! Sou o Lucas. Que bom te ouvir! O que está rolando no seu mundo hoje?",
+      "bytes": 90741
+    },
+    "greeting:fr:lucas": {
+      "audio": "/voice-clips/greeting/fr/lucas-e7435c7f.mp3",
+      "align": "/voice-clips/greeting/fr/lucas-e7435c7f.align.json",
+      "text": "Salut ! Moi c'est Lucas. Content de t'entendre ! Qu'est-ce qui se passe dans ton monde aujourd'hui ?",
+      "bytes": 101608
+    },
+    "greeting:it:lucas": {
+      "audio": "/voice-clips/greeting/it/lucas-c1a085e2.mp3",
+      "align": "/voice-clips/greeting/it/lucas-c1a085e2.align.json",
+      "text": "Ehi! Sono Lucas. Che bello sentirti! Cosa succede nel tuo mondo oggi?",
+      "bytes": 85307
+    },
+    "greeting:de:lucas": {
+      "audio": "/voice-clips/greeting/de/lucas-3fd8698b.mp3",
+      "align": "/voice-clips/greeting/de/lucas-3fd8698b.align.json",
+      "text": "Hey, ich bin Lucas! Schön, dich zu hören! Was geht in deiner Welt heute so?",
+      "bytes": 76530
+    },
+    "greeting:ja:lucas": {
+      "audio": "/voice-clips/greeting/ja/lucas-a73397b6.mp3",
+      "align": "/voice-clips/greeting/ja/lucas-a73397b6.align.json",
+      "text": "やあ！ルーカスだよ。声が聞けて嬉しいな！今日はどんな一日だった？",
+      "bytes": 87397
+    },
+    "greeting:zh:lucas": {
+      "audio": "/voice-clips/greeting/zh/lucas-cd426ebf.mp3",
+      "align": "/voice-clips/greeting/zh/lucas-cd426ebf.align.json",
+      "text": "嘿！我是卢卡斯。真高兴听到你的声音！你的世界今天有什么新鲜事？",
+      "bytes": 127103
+    },
+    "greeting:ko:lucas": {
+      "audio": "/voice-clips/greeting/ko/lucas-a1a4e711.mp3",
+      "align": "/voice-clips/greeting/ko/lucas-a1a4e711.align.json",
+      "text": "안녕! 나는 루카스야. 목소리 들어서 좋아! 오늘 네 하루는 어땠어?",
+      "bytes": 94920
+    },
+    "greeting:ar:lucas": {
+      "audio": "/voice-clips/greeting/ar/lucas-b26f9a3c.mp3",
+      "align": "/voice-clips/greeting/ar/lucas-b26f9a3c.align.json",
+      "text": "مرحبًا! أنا لوكاس. يسعدني سماع صوتك! ما الجديد في عالمك اليوم؟",
+      "bytes": 93666
+    },
+    "greeting:hi:lucas": {
+      "audio": "/voice-clips/greeting/hi/lucas-178893b8.mp3",
+      "align": "/voice-clips/greeting/hi/lucas-178893b8.align.json",
+      "text": "अरे! मैं लुकास हूँ। तुम्हारी आवाज़ सुनकर अच्छा लगा! आज तुम्हारी दुनिया में क्या चल रहा है?",
+      "bytes": 120834
+    },
+    "greeting:nl:lucas": {
+      "audio": "/voice-clips/greeting/nl/lucas-f2c9a5de.mp3",
+      "align": "/voice-clips/greeting/nl/lucas-f2c9a5de.align.json",
+      "text": "Hé, ik ben Lucas! Leuk om je te horen. Wat gebeurt er vandaag in jouw wereld?",
+      "bytes": 92830
+    },
+    "greeting:pl:lucas": {
+      "audio": "/voice-clips/greeting/pl/lucas-93efa204.mp3",
+      "align": "/voice-clips/greeting/pl/lucas-93efa204.align.json",
+      "text": "Hej, tu Lucas! Świetnie cię słyszeć. Co słychać w twoim świecie?",
+      "bytes": 65245
+    },
+    "greeting:tr:lucas": {
+      "audio": "/voice-clips/greeting/tr/lucas-ba61ec62.mp3",
+      "align": "/voice-clips/greeting/tr/lucas-ba61ec62.align.json",
+      "text": "Selam! Ben Lucas. Sesini duymak harika! Bugün senin dünyanda neler oluyor?",
+      "bytes": 94920
+    },
+    "greeting:id:lucas": {
+      "audio": "/voice-clips/greeting/id/lucas-8d62d91b.mp3",
+      "align": "/voice-clips/greeting/id/lucas-8d62d91b.align.json",
+      "text": "Hai! Aku Lucas. Senang dengar suaramu! Ada apa di duniamu hari ini?",
+      "bytes": 87397
+    },
+    "greeting:ru:lucas": {
+      "audio": "/voice-clips/greeting/ru/lucas-756fe35f.mp3",
+      "align": "/voice-clips/greeting/ru/lucas-756fe35f.align.json",
+      "text": "Привет! Я Лукас. Здорово тебя слышать! Что нового в твоём мире сегодня?",
+      "bytes": 69843
+    },
+    "greeting:pt:nina": {
+      "audio": "/voice-clips/greeting/pt/nina-c485cd74.mp3",
+      "align": "/voice-clips/greeting/pt/nina-c485cd74.align.json",
+      "text": "Olá, olá! Sou a Nina. Pronta para uma conversa com graça? Diga, chá ou café hoje?",
+      "bytes": 100354
+    },
+    "greeting:fr:nina": {
+      "audio": "/voice-clips/greeting/fr/nina-5d11692b.mp3",
+      "align": "/voice-clips/greeting/fr/nina-5d11692b.align.json",
+      "text": "Coucou, c'est Nina. Prêt pour un peu d'esprit ? Dis-moi, thé ou café aujourd'hui ?",
+      "bytes": 85307
+    },
+    "greeting:it:nina": {
+      "audio": "/voice-clips/greeting/it/nina-b431776b.mp3",
+      "align": "/voice-clips/greeting/it/nina-b431776b.align.json",
+      "text": "Ciao ciao, sono Nina. Pronta per una chiacchierata brillante? Dimmi, tè o caffè oggi?",
+      "bytes": 104115
+    },
+    "greeting:de:nina": {
+      "audio": "/voice-clips/greeting/de/nina-a77ea34d.mp3",
+      "align": "/voice-clips/greeting/de/nina-a77ea34d.align.json",
+      "text": "Hi hi, hier ist Nina. Bereit für ein bisschen Spritzigkeit? Sag mal — Tee oder Kaffee heute?",
+      "bytes": 100354
+    },
+    "greeting:ja:nina": {
+      "audio": "/voice-clips/greeting/ja/nina-1bbc4f83.mp3",
+      "align": "/voice-clips/greeting/ja/nina-1bbc4f83.align.json",
+      "text": "やっほー、ニナです。きらっとしたおしゃべり、準備はいい？ねえ、今日は紅茶？それともコーヒー？",
+      "bytes": 151345
+    },
+    "greeting:zh:nina": {
+      "audio": "/voice-clips/greeting/zh/nina-a8465383.mp3",
+      "align": "/voice-clips/greeting/zh/nina-a8465383.align.json",
+      "text": "嗨嗨，我是妮娜。来点妙趣聊天怎么样？说说看，今天喝茶还是咖啡？",
+      "bytes": 104115
+    },
+    "greeting:ko:nina": {
+      "audio": "/voice-clips/greeting/ko/nina-6b035593.mp3",
+      "align": "/voice-clips/greeting/ko/nina-6b035593.align.json",
+      "text": "안녕안녕, 나는 니나야. 재미난 대화 준비됐어? 말해 봐, 오늘은 홍차? 커피?",
+      "bytes": 104533
+    },
+    "greeting:ar:nina": {
+      "audio": "/voice-clips/greeting/ar/nina-355591b8.mp3",
+      "align": "/voice-clips/greeting/ar/nina-355591b8.align.json",
+      "text": "مرحبًا مرحبًا! أنا نينا. مستعد لحديث مرح؟ قل لي، شاي أم قهوة اليوم؟",
+      "bytes": 112893
+    },
+    "greeting:hi:nina": {
+      "audio": "/voice-clips/greeting/hi/nina-7d391c22.mp3",
+      "align": "/voice-clips/greeting/hi/nina-7d391c22.align.json",
+      "text": "अरे वाह! मैं नीना हूँ। एक रोचक बातचीत के लिए तैयार? बताइए, आज चाय या कॉफ़ी?",
+      "bytes": 100772
+    },
+    "greeting:nl:nina": {
+      "audio": "/voice-clips/greeting/nl/nina-ded6aa5b.mp3",
+      "align": "/voice-clips/greeting/nl/nina-ded6aa5b.align.json",
+      "text": "Hoi hoi, Nina hier. Klaar voor een sprankje? Zeg eens — thee of koffie vandaag?",
+      "bytes": 86143
+    },
+    "greeting:pl:nina": {
+      "audio": "/voice-clips/greeting/pl/nina-19cb8164.mp3",
+      "align": "/voice-clips/greeting/pl/nina-19cb8164.align.json",
+      "text": "Hej hej, tu Nina. Gotowa na odrobinę iskry? No powiedz — herbata czy kawa dzisiaj?",
+      "bytes": 80710
+    },
+    "greeting:tr:nina": {
+      "audio": "/voice-clips/greeting/tr/nina-58592af3.mp3",
+      "align": "/voice-clips/greeting/tr/nina-58592af3.align.json",
+      "text": "Merhaba merhaba, ben Nina. Biraz keyifli sohbete hazır mısın? Söyle bakalım, bugün çay mı kahve mi?",
+      "bytes": 97428
+    },
+    "greeting:id:nina": {
+      "audio": "/voice-clips/greeting/id/nina-c07af38e.mp3",
+      "align": "/voice-clips/greeting/id/nina-c07af38e.align.json",
+      "text": "Hai hai, aku Nina. Siap untuk obrolan yang seru? Bilang dong, hari ini teh atau kopi?",
+      "bytes": 87397
+    },
+    "greeting:ru:nina": {
+      "audio": "/voice-clips/greeting/ru/nina-a7ad8ea6.mp3",
+      "align": "/voice-clips/greeting/ru/nina-a7ad8ea6.align.json",
+      "text": "Привет-привет, это Нина. Готова к искристой беседе? Скажи-ка, чай или кофе сегодня?",
+      "bytes": 81546
+    }
+  }
+}

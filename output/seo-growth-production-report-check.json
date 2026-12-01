@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 2,
+  "source": "firebase_auth_creation_time",
+  "timeZone": "America/Mexico_City",
+  "days": 1,
+  "completeDays": true,
+  "window": {
+    "startDate": "2026-09-04",
+    "endDate": "2026-09-04"
+  },
+  "targetPerDay": 10,
+  "total": 1,
+  "authRegistrations": 1,
+  "averagePerDay": 1,
+  "latestRolling7Average": 4,
+  "latestGapToTarget": 6,
+  "daily": [
+    {
+      "date": "2026-09-04",
+      "registrations": 1,
+      "authRegistrations": 1,
+      "rolling7Average": 4,
+      "gapToTarget": 6,
+      "metTarget": false,
+      "attributedRegistrations": 1,
+      "unattributedRegistrations": 0,
+      "signupAttributionCoverage": 100,
+      "eligibleRegistrations": 1,
+      "firstPracticeStarted": 1,
+      "firstPracticeRate": 100
+    }
+  ],
+  "dimensionPolicyVersion": "acquisition-dimensions-v1",
+  "asOf": "2026-09-06T01:07:24.288Z",
+  "qualifiedAcquisition": {
+    "schemaVersion": 1,
+    "policyVersion": 1,
+    "classificationVersion": "acquisition-v2",
+    "dimensionPolicyVersion": "acquisition-dimensions-v1",
+    "status": "measuring",
+    "asOf": "2026-09-06T01:07:24.288Z",
+    "measurementStartAt": "2026-09-06T01:07:00.000Z",
+    "windows": {
+      "activationHours": "[0,24)",
+      "d7Hours": "[168,192)",
+      "clock": "elapsed UTC from Firebase Auth creation"
+    },
+    "allChannels": {
+      "registrations": 0,
+      "mature24hRegistrations": 0,
+      "qualified24hUsers": 0,
+      "matureD7ActivatedUsers": 0,
+      "d7RepeatUsers": 0,
+      "activationRate": null,
+      "activationInterval": null,
+      "d7RepeatRate": null,
+      "d7RepeatInterval": null,
+      "observation": "insufficient_sample_extend_observation"
+    },
+    "organicAndAi": {
+      "registrations": 0,
+      "mature24hRegistrations": 0,
+      "qualified24hUsers": 0,
+      "matureD7ActivatedUsers": 0,
+      "d7RepeatUsers": 0,
+      "activationRate": null,
+      "activationInterval": null,
+      "d7RepeatRate": null,
+      "d7RepeatInterval": null,
+      "observation": "insufficient_sample_extend_observation"
+    },
+    "aiReferralProvenance": {
+      "knownAssistedReturns": {
+        "registrations": 0,
+        "mature24hRegistrations": 0,
+        "qualified24hUsers": 0,
+        "matureD7ActivatedUsers": 0,
+        "d7RepeatUsers": 0,
+        "activationRate": null,
+        "activationInterval": null,
+        "d7RepeatRate": null,
+        "d7RepeatInterval": null,
+        "observation": "insufficient_sample_extend_observation"
+      },
+      "unmarkedAiReferrals": {
+        "registrations": 0,
+        "mature24hRegistrations": 0,
+        "qualified24hUsers": 0,
+        "matureD7ActivatedUsers": 0,
+        "d7RepeatUsers": 0,
+        "activationRate": null,
+        "activationInterval": null,
+        "d7RepeatRate": null,
+        "d7RepeatInterval": null,
+        "observation": "insufficient_sample_extend_observation"
+      },
+      "limitation": "An absent assistance marker does not prove an independent referral. Opening or copying a prompt does not prove a citation."
+    },
+    "channels": [],
+    "segments": [],
+    "coverage": {
+      "registrationsWithLandingContext": 0,
+      "registrationsWithoutLandingContext": 0,
+      "beforeMeasurement": 1,
+      "immature24h": 0,
+      "availabilityReceiptVersion": 1,
+      "permittedContextAvailableRegistrations": 0,
+      "permittedContextPersistedRegistrations": 0,
+      "permittedContextUnavailableRegistrations": 0,
+      "availabilityObservedRegistrations": 0,
+      "availabilityUnobservedRegistrations": 0,
+      "availabilityObservationRate": null,
+      "availabilityObservationInterval": null,
+      "availabilityConflicts": 0,
+      "consentEligiblePersistenceRate": null,
+      "consentEligiblePersistenceInterval": null,
+      "persistenceTarget": 0.95,
+      "persistenceTargetMet": null,
+      "limitation": "The denominator uses independent new-signup bootstrap receipts reporting permitted context available. Missing receipts remain unobserved, including opt-outs and failed bootstrap delivery; they do not prove denied consent or direct traffic. Unavailable context is separate from missing attribution."
+    },
+    "limitations": [
+      "Current Auth accounts exclude deleted accounts.",
+      "Historical client milestones are excluded.",
+      "Live reads reflect current records; recordedAt excludes evidence recorded after asOf. Keep aggregate snapshots for immutable history.",
+      "Observational cohorts do not establish causality."
+    ],
+    "registrationWindow": {
+      "completeLocalDays": {
+        "startDate": "2026-09-04",
+        "endDate": "2026-09-04"
+      },
+      "timeZone": "America/Mexico_City"
+    }
+  },
+  "attributedRegistrations": 1,
+  "unattributedRegistrations": 0,
+  "signupAttributionCoverage": 100,
+  "measurementStartDate": "2026-08-03",
+  "firstPracticeCoverage": "full",
+  "eligibleRegistrations": 1,
+  "firstPracticeStarted": 1,
+  "firstPracticeRate": 100,
+  "segments": [
+    {
+      "attribution": "attributed",
+      "landingPath": "/learn/fr/",
+      "contentType": "learn_hub",
+      "contentLocale": "fr",
+      "source": "google",
+      "medium": "organic",
+      "deviceCategory": "tablet",
+      "authRegistrations": 1,
+      "eligibleRegistrations": 1,
+      "firstPracticeStarted": 1,
+      "firstPracticeRate": 100
+    }
+  ]
+}

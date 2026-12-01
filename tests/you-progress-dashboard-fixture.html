@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="pt" data-theme="dark" data-lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>You progress dashboard layout fixture</title>
+  <link rel="stylesheet" href="/fonts.css">
+  <link rel="stylesheet" href="/icons.css">
+  <link rel="stylesheet" href="/tailwind.min.css">
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/course-v3.css?v=3">
+  <style>
+    body.app-shell { min-height: 100dvh; }
+  </style>
+</head>
+<body class="app-shell" data-course-v3="enabled">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="gradient-mesh" aria-hidden="true">
+    <span class="blob-shape blob-1"></span>
+    <span class="blob-shape blob-2"></span>
+    <span class="blob-shape blob-3"></span>
+  </div>
+
+  <header class="app-topbar" role="banner">
+    <a href="#today" class="app-brand" aria-label="HablaYa! home">
+      <img class="brand-logo-img app-brand-logo" src="/icons/hablaya-logo-light.png" alt="HablaYa!" width="118" height="38">
+    </a>
+    <div class="topbar-actions">
+      <button type="button" class="icon-btn" aria-label="Toggle theme">
+        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+      </button>
+      <button type="button" class="user-chip user-chip-btn" aria-label="Profile menu" aria-haspopup="menu" aria-expanded="false">
+        <span class="avatar" aria-hidden="true">A</span>
+        <span class="user-name">Alexandra Internationalizacao Longname Learner</span>
+        <i class="fa-solid fa-chevron-down user-chip-caret" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <nav class="app-sidenav app-sidenav-2026" aria-label="Primary">
+    <ul>
+      <li><a href="#today" data-view="today"><i class="fa-solid fa-sun" aria-hidden="true"></i><span>Today</span></a></li>
+      <li><a href="#learn" data-view="learn"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Learn</span></a></li>
+      <li><a href="#talk?mode=text" data-view="talk"><i class="fa-solid fa-comments" aria-hidden="true"></i><span>Talk</span></a></li>
+      <li><a href="#practice" data-view="practice"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Practice</span></a></li>
+      <li><a class="active" href="#you?tab=progress" data-view="you" aria-current="page"><i class="fa-solid fa-chart-line" aria-hidden="true"></i><span>Progress</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="main" class="app-main" tabindex="-1" data-active-view="you">
+    <section class="view" data-view="you">
+      <div class="you-shell tw:mx-auto tw:w-full tw:max-w-6xl tw:min-w-0" data-active-tab="progress">
+        <nav class="you-tabs" role="tablist" aria-label="You">
+          <button type="button" class="you-tab is-active" data-priority="primary" role="tab" aria-selected="true">
+            <i class="fa-solid fa-chart-line" aria-hidden="true"></i><span>Progresso detalhado</span>
+          </button>
+          <button type="button" class="you-tab" data-priority="primary" role="tab" aria-selected="false">
+            <i class="fa-solid fa-sliders" aria-hidden="true"></i><span>Preferencias do perfil</span>
+          </button>
+        </nav>
+
+        <section id="you-pane" class="you-pane" role="tabpanel">
+          <div class="progress-shell tw:mx-auto tw:w-full tw:max-w-7xl tw:min-w-0">
+            <header class="progress-header glass">
+              <div class="progress-id">
+                <div class="avatar avatar-lg" data-slot="avatar">A</div>
+                <div>
+                  <h1 data-slot="name">Alexandra Internationalizacao Longname Learner</h1>
+                  <p class="muted">Seu progresso de conversacao</p>
+                </div>
+              </div>
+              <div class="progress-header-end">
+                <div class="progress-pillrow">
+                  <span class="streak-chip"><i class="fa-solid fa-fire" aria-hidden="true"></i><strong>28</strong> day streak</span>
+                  <span class="level-badge">
+                    <span class="level-pill">Level 12</span>
+                    <span class="level-track"><span class="level-fill" style="--xp-progress:0.72"></span></span>
+                    <span class="level-xp">820 / 900 XP</span>
+                  </span>
+                </div>
+                <a class="btn btn-ghost btn-sm progress-course-link" href="#today">
+                  <i class="fa-solid fa-sun" aria-hidden="true"></i><span>Today</span>
+                </a>
+              </div>
+            </header>
+
+            <section class="progress-grid progress-grid-primary">
+              <article class="card glass card-radar progress-skill-hero">
+                <header>
+                  <h2>Skills</h2>
+                  <span class="muted small">Your skill breakdown</span>
+                </header>
+                <div class="radar-chart-wrap">
+                  <svg class="radar-chart" viewBox="0 0 120 120" width="220" height="220" aria-hidden="true">
+                    <polygon points="60,12 104,48 88,104 32,104 16,48" fill="none" stroke="currentColor"></polygon>
+                    <polygon class="radar-data" points="60,45 76,55 74,78 45,78 42,55"></polygon>
+                  </svg>
+                </div>
+                <div class="progress-skill-cta">
+                  <p class="muted small">Lowest skill: <strong>Speaking fluency under pressure</strong> - 58/100</p>
+                  <button type="button" class="btn btn-primary btn-sm">
+                    <i class="fa-solid fa-bolt" aria-hidden="true"></i><span>Boost Speaking</span>
+                  </button>
+                </div>
+              </article>
+
+              <article class="card glass card-week">
+                <header><h2>This week</h2></header>
+                <div class="numbers">
+                  <div class="big-num"><strong>4.5</strong><span>Hours</span><span class="sparkline"><svg viewBox="0 0 72 20" width="72" height="20" aria-hidden="true"><polyline points="1,18 14,12 28,15 42,6 56,9 71,2" fill="none" stroke="currentColor" stroke-width="2"></polyline></svg></span></div>
+                  <div class="big-num"><strong>86</strong><span>Words</span><span class="sparkline"><svg viewBox="0 0 72 20" width="72" height="20" aria-hidden="true"><polyline points="1,16 14,15 28,10 42,11 56,5 71,4" fill="none" stroke="currentColor" stroke-width="2"></polyline></svg></span></div>
+                  <div class="big-num"><strong>12</strong><span>Sessions</span><span class="sparkline"><svg viewBox="0 0 72 20" width="72" height="20" aria-hidden="true"><polyline points="1,18 14,16 28,8 42,12 56,7 71,3" fill="none" stroke="currentColor" stroke-width="2"></polyline></svg></span></div>
+                  <div class="big-num"><strong>5</strong><span>Games</span><span class="sparkline"><svg viewBox="0 0 72 20" width="72" height="20" aria-hidden="true"><polyline points="1,17 14,14 28,14 42,9 56,10 71,5" fill="none" stroke="currentColor" stroke-width="2"></polyline></svg></span></div>
+                </div>
+              </article>
+
+              <article class="card glass card-vocab">
+                <header><h2>Vocabulary</h2></header>
+                <div data-slot="vocab-summary">
+                  <div class="empty-state empty-state-inline glass" role="status">
+                    <span class="empty-state-icon" aria-hidden="true"><i class="fa-solid fa-book-open"></i></span>
+                    <div class="empty-state-body">
+                      <strong class="empty-state-title">Your vocab will grow here</strong>
+                      <p class="empty-state-msg">Words you say in chat get saved automatically.</p>
+                    </div>
+                    <a href="#talk?mode=text" class="btn btn-primary btn-sm empty-state-cta">Start a chat</a>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-primary" data-act="open-vocab" data-slot="vocab-review-cta" hidden>
+                  <span>Start spaced review</span>
+                </button>
+              </article>
+            </section>
+
+            <details class="progress-disclosure ui-card glass" data-slot="progress-details">
+              <summary class="progress-disclosure-summary">
+                <span class="progress-disclosure-icon" aria-hidden="true"><i class="fa-solid fa-chart-column"></i></span>
+                <span class="progress-disclosure-copy"><strong>Activity · Achievements</strong><small>More</small></span>
+                <i class="fa-solid fa-chevron-down progress-disclosure-chevron" aria-hidden="true"></i>
+              </summary>
+              <div class="progress-disclosure-grid">
+              <article class="card glass card-streak">
+                <header>
+                  <h2>Streak calendar</h2>
+                  <span class="muted small">3 freezes available</span>
+                </header>
+                <div class="streak-cal" role="img" aria-label="Activity calendar">
+                  <div class="streak-cal-day high today" aria-label="Today, 4 actions"></div>
+                  <div class="streak-cal-day mid" aria-label="Yesterday, 2 actions"></div>
+                  <div class="streak-cal-day high" aria-label="Two days ago, 3 actions"></div>
+                  <div class="streak-cal-day frozen" aria-label="Streak freeze"></div>
+                  <div class="streak-cal-day high" aria-label="Four days ago, 4 actions"></div>
+                  <div class="streak-cal-day mid" aria-label="Five days ago, 1 action"></div>
+                  <div class="streak-cal-day none" aria-label="Six days ago, no actions"></div>
+                  <div class="streak-cal-day mid" aria-label="Last week, 1 action"></div>
+                  <div class="streak-cal-day high" aria-label="Last week, 3 actions"></div>
+                  <div class="streak-cal-day mid" aria-label="Last week, 2 actions"></div>
+                  <div class="streak-cal-day none" aria-label="Last week, no actions"></div>
+                  <div class="streak-cal-day high" aria-label="Last week, 5 actions"></div>
+                  <div class="streak-cal-day mid" aria-label="Last week, 1 action"></div>
+                  <div class="streak-cal-day high" aria-label="Last week, 4 actions"></div>
+                </div>
+                <button type="button" class="btn btn-ghost btn-sm">Use a freeze</button>
+              </article>
+
+              <article class="card glass card-badges">
+                <header><h2>Achievements</h2></header>
+                <div class="badges-grid" role="list">
+                  <div class="badge-tile earned" role="listitem" aria-label="Conversation starter earned">
+                    <div class="badge-icon"><i class="fa-solid fa-comments" aria-hidden="true"></i></div>
+                    <strong class="badge-name">Conversation starter</strong>
+                    <small class="badge-date">Jul 1</small>
+                    <span class="badge-xp">+40 XP</span>
+                  </div>
+                  <div class="badge-tile earned" role="listitem" aria-label="Seven day rhythm earned">
+                    <div class="badge-icon"><i class="fa-solid fa-fire" aria-hidden="true"></i></div>
+                    <strong class="badge-name">Seven day rhythm</strong>
+                    <small class="badge-date">Jul 3</small>
+                    <span class="badge-xp">+75 XP</span>
+                  </div>
+                  <div class="badge-tile locked" role="listitem" aria-label="Pronunciation specialist locked">
+                    <div class="badge-icon"><i class="fa-solid fa-microphone-lines" aria-hidden="true"></i></div>
+                    <strong class="badge-name">Pronunciation specialist</strong>
+                  </div>
+                </div>
+                <h3 class="progress-subhead">Streak milestones</h3>
+                <div class="streak-milestone-grid" data-slot="streak-milestones">
+                  <div class="streak-milestone-tile unlocked"><span class="streak-milestone-tile-flame" aria-hidden="true"><i class="fa-solid fa-fire"></i></span><strong>3</strong><small>Unlocked</small></div>
+                  <div class="streak-milestone-tile unlocked"><span class="streak-milestone-tile-flame" aria-hidden="true"><i class="fa-solid fa-fire"></i></span><strong>7</strong><small>Unlocked</small></div>
+                  <div class="streak-milestone-tile unlocked"><span class="streak-milestone-tile-flame" aria-hidden="true"><i class="fa-solid fa-fire"></i></span><strong>14</strong><small>Unlocked</small></div>
+                  <div class="streak-milestone-tile locked"><span class="streak-milestone-tile-flame" aria-hidden="true"><i class="fa-solid fa-lock"></i></span><strong>30</strong><small>Locked</small></div>
+                  <div class="streak-milestone-tile locked"><span class="streak-milestone-tile-flame" aria-hidden="true"><i class="fa-solid fa-lock"></i></span><strong>60</strong><small>Locked</small></div>
+                  <div class="streak-milestone-tile locked"><span class="streak-milestone-tile-flame" aria-hidden="true"><i class="fa-solid fa-lock"></i></span><strong>100</strong><small>Locked</small></div>
+                </div>
+                <a class="btn btn-ghost btn-sm progress-leagues-link" href="#you?tab=leagues">
+                  <i class="fa-solid fa-trophy" aria-hidden="true"></i>
+                  <span><strong>Classificacoes semanais</strong><small>Earn XP this week to climb the ladder.</small></span>
+                  <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                </a>
+              </article>
+
+              <article class="card glass card-recent">
+                <header><h2>Recent</h2></header>
+                <ol class="recent-list" data-slot="recent">
+                  <li>
+                    <a class="recent-link" href="#talk?mode=text&cid=airport-checkin-long-topic">
+                      <span class="recent-title">Airport check-in roleplay with delayed luggage details</span>
+                      <span class="recent-meta muted">PT - voice - 12 min ago</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="recent-link" href="#talk?mode=text&cid=work-feedback">
+                      <span class="recent-title">Giving constructive work feedback politely</span>
+                      <span class="recent-meta muted">PT - text - yesterday</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="recent-link" href="#talk?mode=text&cid=coffee-smalltalk">
+                      <span class="recent-title">Cafe small talk and pronunciation repair</span>
+                      <span class="recent-meta muted">PT - mixed - 2 days ago</span>
+                    </a>
+                  </li>
+                </ol>
+              </article>
+
+              <article class="card glass card-heat">
+                <header><h2>Activity</h2></header>
+                <div class="heatmap">
+                  <svg viewBox="0 0 192 112" width="192" height="112" aria-hidden="true">
+                    <g transform="translate(0,0)"><rect class="heat-cell heat-1" x="0" y="0" width="12" height="12" rx="3"></rect><rect class="heat-cell heat-2" x="0" y="16" width="12" height="12" rx="3"></rect><rect class="heat-cell heat-3" x="0" y="32" width="12" height="12" rx="3"></rect><rect class="heat-cell heat-4" x="0" y="48" width="12" height="12" rx="3"></rect></g>
+                    <g transform="translate(16,0)"><rect class="heat-cell heat-0" x="0" y="0" width="12" height="12" rx="3"></rect><rect class="heat-cell heat-2" x="0" y="16" width="12" height="12" rx="3"></rect><rect class="heat-cell heat-1" x="0" y="32" width="12" height="12" rx="3"></rect><rect class="heat-cell heat-3" x="0" y="48" width="12" height="12" rx="3"></rect></g>
+                    <g transform="translate(32,0)"><rect class="heat-cell heat-3" x="0" y="0" width="12" height="12" rx="3"></rect><rect class="heat-cell heat-4" x="0" y="16" width="12" height="12" rx="3"></rect><rect class="heat-cell heat-2" x="0" y="32" width="12" height="12" rx="3"></rect><rect class="heat-cell heat-1" x="0" y="48" width="12" height="12" rx="3"></rect></g>
+                    <g transform="translate(48,0)"><rect class="heat-cell heat-2" x="0" y="0" width="12" height="12" rx="3"></rect><rect class="heat-cell heat-0" x="0" y="16" width="12" height="12" rx="3"></rect><rect class="heat-cell heat-4" x="0" y="32" width="12" height="12" rx="3"></rect><rect class="heat-cell heat-2" x="0" y="48" width="12" height="12" rx="3"></rect></g>
+                    <g transform="translate(64,0)"><rect class="heat-cell heat-4" x="0" y="0" width="12" height="12" rx="3"></rect><rect class="heat-cell heat-3" x="0" y="16" width="12" height="12" rx="3"></rect><rect class="heat-cell heat-2" x="0" y="32" width="12" height="12" rx="3"></rect><rect class="heat-cell heat-1" x="0" y="48" width="12" height="12" rx="3"></rect></g>
+                    <g transform="translate(80,0)"><rect class="heat-cell heat-1" x="0" y="0" width="12" height="12" rx="3"></rect><rect class="heat-cell heat-2" x="0" y="16" width="12" height="12" rx="3"></rect><rect class="heat-cell heat-3" x="0" y="32" width="12" height="12" rx="3"></rect><rect class="heat-cell heat-4" x="0" y="48" width="12" height="12" rx="3"></rect></g>
+                  </svg>
+                </div>
+              </article>
+              </div>
+            </details>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <nav class="app-bottombar app-bottombar-2026" role="navigation" aria-label="Mobile primary" data-nav-layout="converged">
+    <a class="bb-tab" href="#today" data-view="today"><i class="fa-solid fa-sun" aria-hidden="true"></i><span>Today</span></a>
+    <a class="bb-tab" href="#learn" data-view="learn"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Learn</span></a>
+    <a class="bb-fab" href="#talk?mode=voice" data-view="talk" aria-label="Talk to your tutor">
+      <span class="bb-fab-glow" aria-hidden="true"></span>
+      <i class="fa-solid fa-microphone" aria-hidden="true"></i>
+      <span class="bb-fab-label">Talk</span>
+    </a>
+    <a class="bb-tab" href="#practice" data-view="practice"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Practice</span></a>
+    <a class="bb-tab active" href="#you?tab=progress" data-view="you"><i class="fa-solid fa-chart-line" aria-hidden="true"></i><span>Progress</span></a>
+  </nav>
+</body>
+</html>

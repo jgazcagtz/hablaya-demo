@@ -1,0 +1,77 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>portrait rig wiring check</title>
+<body>
+<pre id="log">starting…</pre>
+<persona-portrait id="p" variant="full" size="400"></persona-portrait>
+<script type="module">
+import '/app/components/personaPortrait.js';
+import { getPersona } from '/app/lib/personas.js';
+import { getFaceAnchors } from '/app/lib/faceAnchors.js';
+
+const log = (m) => { document.getElementById('log').textContent += `\n${m}`; };
+const failures = [];
+const el = document.getElementById('p');
+el.setPersona(getPersona('sophia'));
+el.setState('idle');
+await new Promise((r) => setTimeout(r, 300));
+
+const face = getFaceAnchors('sophia');
+const sr = el.shadowRoot;
+const read = (sel) => {
+  const node = sr.querySelector(sel);
+  return node ? {
+    cx: Number(node.getAttribute('cx')),
+    cy: Number(node.getAttribute('cy')),
+    r: Number(node.getAttribute('r') || node.getAttribute('rx')),
+  } : null;
+};
+
+function near(actual, expected, what, tol = 0.6) {
+  const ok = Math.abs(actual - expected) <= tol;
+  if (!ok) failures.push(`${what}: got ${actual}, want ~${expected}`);
+  return ok;
+}
+
+const pupilL = read('.pp-pupil-l');
+const pupilR = read('.pp-pupil-r');
+const lidL = read('.pp-eyelid-l');
+const mouth = read('.pp-mouth');
+const viewBox = sr.querySelector('.pp-overlay').getAttribute('viewBox');
+
+near(pupilL.cx, face.leftEyeCx * 100, 'pupilL.cx');
+near(pupilL.cy, face.leftEyeCy * 100, 'pupilL.cy');
+near(pupilR.cx, face.rightEyeCx * 100, 'pupilR.cx');
+near(pupilR.cy, face.rightEyeCy * 100, 'pupilR.cy');
+near(lidL.cx, face.leftEyeCx * 100, 'lidL.cx');
+near(lidL.rx, face.eyeR * 100 * 2.6, 'lidL.rx', 0.3);
+near(mouth.cx, face.mouthCx * 100, 'mouth.cx');
+near(mouth.cy, face.mouthCy * 100, 'mouth.cy');
+
+// Square 400px host → full-frame viewBox expected.
+if (viewBox !== '0 0 100 100') failures.push(`viewBox on square host: got "${viewBox}"`);
+
+// Gaze centers back onto measured bases.
+el._renderGazeCentered();
+const after = read('.pp-pupil-l');
+near(after.cx, face.leftEyeCx * 100, 'pupilL recentered');
+
+// Non-square host → viewBox must track the cover crop (390x844 tall).
+el.style.width = '390px';
+el.style.height = '844px';
+await new Promise((r) => setTimeout(r, 250));
+const vbTall = sr.querySelector('.pp-overlay').getAttribute('viewBox');
+// visible width = 390/844 = 46.2% → x offset = (1-0.4621)*50 = 26.9
+if (!/^2[67]/.test(vbTall)) failures.push(`viewBox on tall host: got "${vbTall}"`);
+el.style.width = '';
+el.style.height = '';
+
+// Emotion tilt reaches the overlay too.
+el.setActing({ emotion: 'curious', gesture: null });
+const overlayRotate = getComputedStyle(sr.querySelector('.pp-overlay')).rotate;
+if (!overlayRotate || overlayRotate === '0deg') failures.push(`overlay tilt not applied: "${overlayRotate}"`);
+el.removeAttribute('data-emotion');
+
+window.__CHECK = { ok: failures.length === 0, failures, pupilL, viewBox };
+log(failures.length ? `FAIL\n${failures.join('\n')}` : `OK — pupils/lids/mouth on measured anchors; viewBox="${viewBox}" → tall="${vbTall}"`);
+</script>

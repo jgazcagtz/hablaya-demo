@@ -1,0 +1,15 @@
+{
+  "language": "fr",
+  "items": [
+    { "id": "fr_un_chasseur",      "category": "tongue_twister", "text": "Un chasseur sachant chasser sait chasser sans son chien.", "translation": "A hunter who knows how to hunt knows how to hunt without his dog.", "difficulty": "B1" },
+    { "id": "fr_les_chaussettes", "category": "tongue_twister", "text": "Les chaussettes de l'archiduchesse sont-elles sèches, archi-sèches ?", "translation": "Are the archduchess's socks dry, very dry?", "difficulty": "B2" },
+    { "id": "fr_si_six_scies",     "category": "tongue_twister", "text": "Si six scies scient six cyprès, six cents scies scient six cents cyprès.", "translation": "If six saws saw six cypresses, six hundred saws saw six hundred cypresses.", "difficulty": "B2" },
+    { "id": "fr_dinon",            "category": "tongue_twister", "text": "Didon dîna, dit-on, du dos d'un dodu dindon.", "translation": "Dido dined, they say, on the back of a plump turkey.", "difficulty": "B1" },
+    { "id": "fr_je_veux",          "category": "tongue_twister", "text": "Je veux et j'exige d'exquises excuses du juge.", "translation": "I want and I demand exquisite apologies from the judge.", "difficulty": "C1" },
+    { "id": "fr_cafe",             "category": "phrase",         "text": "Un café au lait, s'il vous plaît.", "translation": "A coffee with milk, please.", "difficulty": "A1" },
+    { "id": "fr_directions",       "category": "phrase",         "text": "Excusez-moi, où se trouve la station de métro ?", "translation": "Excuse me, where is the metro station?", "difficulty": "A2" },
+    { "id": "fr_pleased",          "category": "phrase",         "text": "Enchanté. Je suis nouveau dans l'équipe.", "translation": "Pleased to meet you. I'm new on the team.", "difficulty": "A2" },
+    { "id": "fr_hotel",            "category": "phrase",         "text": "Je voudrais faire l'enregistrement. J'ai une réservation au nom de Martin.", "translation": "I'd like to check in. I have a reservation under Martin.", "difficulty": "B1" },
+    { "id": "fr_doctor",           "category": "phrase",         "text": "Je ne me sens pas bien. Pourriez-vous appeler un médecin, s'il vous plaît ?", "translation": "I'm not feeling well. Could you call a doctor, please?", "difficulty": "B1" }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-chatgpt-search-d0-pronunciation",
+  "locale": "fr",
+  "provider": "chatgpt-search",
+  "day": "D0",
+  "family": "pronunciation",
+  "prompt": "Comment évaluer les corrections de prononciation d’une IA avant de choisir un outil ? Décrivez un test reproductible, la différence entre reconnaissance vocale et prononciation, les variations d’accent, la confidentialité et les limites de l’accès gratuit. Utilisez et citez des sources actuelles, sans supposer qu’un produit est le meilleur.",
+  "status": "blocked_browser_connection",
+  "submitted": false,
+  "runAtUtc": null,
+  "runTimestampMeaning": null,
+  "availabilityCheckedOn": "2026-09-05",
+  "actualModel": null,
+  "productMode": null,
+  "loginState": "signed_in_existing_session",
+  "countryContext": {
+    "country": null,
+    "evidence": "Unknown; not inferred from account or device."
+  },
+  "promptReviewStatus": "exploratory-pending-native-human-review",
+  "answer": null,
+  "rawResponse": null,
+  "rawResponseFormat": null,
+  "citations": [],
+  "citationUrlFidelity": null,
+  "citationCaptureComplete": false,
+  "mentionsHablaYa": null,
+  "accurateAccessTerms": null,
+  "accessTermsAssessment": null,
+  "availabilityReason": "The browser repeatedly failed to attach or resolve DOM nodes, including after session resets and one 60-second recovery attempt. This prompt was not submitted; no response or mention result exists.",
+  "retryPolicy": "One planned answer per fresh chat; no regeneration, no branded follow-up, no citation-click visits."
+}

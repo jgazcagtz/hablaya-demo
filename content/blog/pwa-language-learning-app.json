@@ -1,0 +1,1418 @@
+{
+  "schemaVersion": 1,
+  "slug": "pwa-language-learning-app",
+  "state": "published",
+  "cornerstone": true,
+  "locales": {
+    "es": {
+      "state": "published",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página del producto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodología editorial de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Pruebas del producto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "Aplicaciones web progresivas de MDN",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"
+        },
+        {
+          "title": "MCER del Consejo de Europa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "App web instalable para aprender idiomas: por qué una PWA importa",
+      "description": "Por qué una PWA reduce fricción para practicar idiomas gratis desde móvil, tablet o laptop.",
+      "answer": "Una PWA ayuda porque pone la práctica en la pantalla de inicio sin obligarte a pasar por una tienda de apps.",
+      "examples": [
+        "En un navegador compatible y limpio, instala el sitio, cierra todas las pestañas y ábrelo desde el icono de inicio. Registra pasos, modo de apertura y tiempo hasta la práctica.",
+        "Después de una carga en línea, activa el modo avión y vuelve a abrir la app instalada. Registra qué aparece, qué acciones explican que necesitan conexión y cómo se recupera al reconectar."
+      ],
+      "sections": [
+        {
+          "id": "install-relaunch",
+          "title": "Método reproducible",
+          "body": "Prueba instalación, apertura independiente, actualización y navegación de regreso en el mismo teléfono y versión de navegador. Incluye red y permisos de almacenamiento en el registro."
+        },
+        {
+          "id": "offline-update",
+          "title": "Qué registrar",
+          "body": "Observa si se ofrece instalar, si desaparece la interfaz del navegador, si vuelve una pantalla segura, cómo explica el modo sin conexión y cuándo aparece una versión nueva."
+        },
+        {
+          "id": "pwa-limits",
+          "title": "Límites de la prueba",
+          "body": "El comportamiento PWA cambia según sistema, navegador, limpieza de almacenamiento, permisos y red. Este protocolo no afirma que la voz en vivo o las respuestas de IA funcionen sin conexión."
+        },
+        {
+          "id": "pwa-criteria",
+          "title": "Criterios de decisión",
+          "body": "Evalúa instalación, fricción de apertura, caché segura, mensajes sin conexión, recuperación de actualizaciones, espacio usado, accesibilidad y paridad con la web normal."
+        }
+      ],
+      "query": "app web instalable para aprender idiomas gratis",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "Una PWA ayuda porque pone la práctica en la pantalla de inicio sin obligarte a pasar por una tienda de apps. Evalúa instalación, fricción de apertura, caché segura, mensajes sin conexión, recuperación de actualizaciones, espacio usado, accesibilidad y paridad con la web normal.",
+      "practicePrompt": "En un navegador compatible y limpio, instala el sitio, cierra todas las pestañas y ábrelo desde el icono de inicio. Registra pasos, modo de apertura y tiempo hasta la práctica. Después de una carga en línea, activa el modo avión y vuelve a abrir la app instalada. Registra qué aparece, qué acciones explican que necesitan conexión y cómo se recupera al reconectar.",
+      "takeaways": [
+        "Método reproducible: Prueba instalación, apertura independiente, actualización y navegación de regreso en el mismo teléfono y versión de navegador",
+        "Qué registrar: Observa si se ofrece instalar, si desaparece la interfaz del navegador, si vuelve una pantalla segura, cómo explica el modo sin conexión y cuándo aparece una versión nueva",
+        "Criterios de decisión: Evalúa instalación, fricción de apertura, caché segura, mensajes sin conexión, recuperación de actualizaciones, espacio usado, accesibilidad y paridad con la web normal"
+      ],
+      "faq": [
+        [
+          "¿Esta prueba demuestra que App web instalable para aprender idiomas: por qué una PWA importa es la mejor opción?",
+          "No. Es una comprobación reproducible del producto, no un estudio de resultados de aprendizaje. Decide con la evidencia registrada y sus límites. El comportamiento PWA cambia según sistema, navegador, limpieza de almacenamiento, permisos y red. Este protocolo no afirma que la voz en vivo o las respuestas de IA funcionen sin conexión."
+        ]
+      ]
+    },
+    "en": {
+      "state": "published",
+      "published": "2026-06-14",
+      "modified": "2026-09-05",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa product surface",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editorial methodology",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa product testing",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "MDN Progressive web apps",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"
+        },
+        {
+          "title": "Council of Europe CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Free installable language learning app: what a PWA adds",
+      "description": "Learn what an installable language learning PWA can and cannot do: fast home-screen access, browser updates, offline boundaries, and no app-store download.",
+      "answer": "A progressive web app, or PWA, is a website that supported browsers can place on your home screen and launch in an app-like window. It can reduce the steps back to daily practice, but installation does not guarantee that live voice or AI features work offline.",
+      "examples": [
+        "On Android with Chrome, open the site, use Install app when offered, close every browser tab, and relaunch from the new home-screen icon. Count the taps to a speaking activity and note whether the page opens without browser controls.",
+        "On iPhone with Safari, use Add to Home Screen, open the icon once online, then retry in airplane mode. Record which saved interface elements appear, how connected features explain their limits, and whether the app recovers after the network returns."
+      ],
+      "sections": [
+        {
+          "id": "pwa-definition",
+          "title": "What “installable” means on the web",
+          "body": "A PWA remains a website, but a supported browser may add it to the home screen, launch it in a standalone window, cache selected files, and update it from the web. There is no separate app-store package to find, although installation steps vary by browser and operating system."
+        },
+        {
+          "id": "install-relaunch",
+          "title": "Test installation and return speed",
+          "body": "Use a supported browser on a clean session, record every install step, close all tabs, and relaunch from the icon. Count taps and seconds to the first useful practice screen, then compare that path with opening a bookmark in the normal browser."
+        },
+        {
+          "id": "offline-recovery",
+          "title": "Check offline boundaries and recovery",
+          "body": "After one successful online visit, reopen the installed app without a connection. Note what safely renders, whether connected actions explain that they need the network, and whether the current screen recovers after reconnecting. Never assume that cached interface files mean AI replies or live voice are available offline."
+        },
+        {
+          "id": "daily-value",
+          "title": "Judge whether installation helps the habit",
+          "body": "The practical value is lower return friction: a visible icon, a predictable launch, and fewer steps to resume. Compare whether the installed experience preserves sign-in, text size, keyboard access, orientation changes, and navigation instead of treating the icon itself as proof of a better learning tool."
+        },
+        {
+          "id": "pwa-limits",
+          "title": "Understand platform and storage limits",
+          "body": "Install prompts, background behavior, notifications, storage, and updates differ across devices. Browsers or operating systems may evict cached data, and private browsing can disable features. Evaluate installability, update recovery, accessibility, clear offline messaging, storage footprint, and parity with the ordinary site."
+        }
+      ],
+      "query": "installable web app to learn languages free",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-31",
+        "clicks": 1,
+        "impressions": 182,
+        "ctr": 0.55,
+        "averagePosition": 6.1
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "Someone looking for a free installable web app to learn languages needs to know what installation actually changes. A useful evaluation checks home-screen access, return speed, standalone behavior, update recovery, accessibility, privacy, and honest offline boundaries rather than assuming every PWA behaves like a native offline app.",
+      "practicePrompt": "Install the site on one supported phone, close every browser tab, and relaunch it from the home-screen icon. Count taps and seconds to reach a speaking activity. Then reopen it in airplane mode, record what remains usable and how connected actions explain the limit, reconnect, and verify recovery.",
+      "takeaways": [
+        "A PWA can add home-screen access and an app-like launch while remaining a browser-delivered website.",
+        "Installation is valuable only if it reduces the steps back to practice and preserves an accessible, reliable experience.",
+        "Cached interface files do not make live AI or voice features offline; test messaging and recovery with the network disabled."
+      ],
+      "faq": [
+        [
+          "What is a PWA language learning app?",
+          "It is a language-learning website with web-app features that supported browsers can install to a device. It may open from a home-screen icon, use a standalone window, cache selected resources, and receive updates from the web without an app-store download."
+        ],
+        [
+          "Can an installable language learning PWA work offline?",
+          "Only the features deliberately built and cached for offline use can work without a connection. Live AI replies, account synchronization, and voice processing may still need the network. Test the exact activity and look for a clear offline message."
+        ],
+        [
+          "Can I install a PWA on Android and iPhone?",
+          "Often, yes, but the method differs. Supported Android browsers may show an install prompt or menu item; Safari on iPhone commonly uses Share and Add to Home Screen. Availability and behavior depend on the browser, operating-system version, and site configuration."
+        ],
+        [
+          "Is a PWA automatically better than a native language app?",
+          "No. A PWA can reduce download and update friction, while a native app may have deeper platform integration. Compare the learning workflow, accessibility, privacy, storage, reliability, offline behavior, and return speed on the device you actually use."
+        ]
+      ]
+    },
+    "pt": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página do produto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editorial da HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Testes do produto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "Aplicativos web progressivos da MDN",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"
+        },
+        {
+          "title": "QECR do Conselho da Europa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Web app instalável para aprender idiomas: por que uma PWA importa",
+      "description": "Por que uma PWA reduz fricção para praticar idiomas grátis no celular, tablet ou laptop.",
+      "answer": "Uma PWA ajuda porque coloca a prática na tela inicial sem obrigar a passar por uma loja de apps.",
+      "examples": [
+        "Instale o site em um navegador compatível e limpo, feche as abas e abra pelo ícone da tela inicial. Registre etapas, modo de abertura e tempo até a prática.",
+        "Depois de carregar online, ative o modo avião e reabra o app. Registre o que aparece, quais ações pedem conexão e como ocorre a recuperação."
+      ],
+      "sections": [
+        {
+          "id": "install-relaunch",
+          "title": "Método reproduzível",
+          "body": "Teste instalação, abertura independente, atualização e retorno no mesmo celular e navegador, registrando rede e permissões de armazenamento."
+        },
+        {
+          "id": "offline-update",
+          "title": "O que registrar",
+          "body": "Observe oferta de instalação, ausência da moldura do navegador, retorno seguro, mensagens offline e atualização depois da reconexão."
+        },
+        {
+          "id": "pwa-limits",
+          "title": "Limites do teste",
+          "body": "O PWA varia com sistema, navegador, limpeza de armazenamento, permissões e rede. O protocolo não afirma que voz ao vivo ou IA funcionem offline."
+        },
+        {
+          "id": "pwa-criteria",
+          "title": "Critérios de decisão",
+          "body": "Avalie instalação, atrito de abertura, cache seguro, aviso offline, recuperação de atualização, armazenamento, acessibilidade e paridade com a web."
+        }
+      ],
+      "query": "web app instalável para aprender idiomas grátis",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 1,
+        "averagePosition": 9
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Uma PWA ajuda porque coloca a prática na tela inicial sem obrigar a passar por uma loja de apps. Avalie instalação, atrito de abertura, cache seguro, aviso offline, recuperação de atualização, armazenamento, acessibilidade e paridade com a web.",
+      "practicePrompt": "Instale o site em um navegador compatível e limpo, feche as abas e abra pelo ícone da tela inicial. Registre etapas, modo de abertura e tempo até a prática. Depois de carregar online, ative o modo avião e reabra o app. Registre o que aparece, quais ações pedem conexão e como ocorre a recuperação.",
+      "takeaways": [
+        "Método reproduzível: Teste instalação, abertura independente, atualização e retorno no mesmo celular e navegador, registrando rede e permissões de armazenamento",
+        "O que registrar: Observe oferta de instalação, ausência da moldura do navegador, retorno seguro, mensagens offline e atualização depois da reconexão",
+        "Critérios de decisão: Avalie instalação, atrito de abertura, cache seguro, aviso offline, recuperação de atualização, armazenamento, acessibilidade e paridade com a web"
+      ],
+      "faq": [
+        [
+          "Este teste prova que Web app instalável para aprender idiomas: por que uma PWA importa é a melhor opção?",
+          "Não. É uma verificação reproduzível do produto, não um estudo de resultados de aprendizagem. Considere os registros e os limites antes de decidir. O PWA varia com sistema, navegador, limpeza de armazenamento, permissões e rede. O protocolo não afirma que voz ao vivo ou IA funcionem offline."
+        ]
+      ]
+    },
+    "fr": {
+      "state": "published",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Page du produit HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Méthodologie éditoriale de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Tests du produit HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "Applications web progressives de MDN",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"
+        },
+        {
+          "title": "CECR du Conseil de l’Europe",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Web app installable pour apprendre les langues : pourquoi une PWA compte",
+      "description": "Pourquoi une PWA réduit la friction pour pratiquer gratuitement sur mobile, tablette ou ordinateur.",
+      "answer": "Une PWA aide parce qu’elle met la pratique sur l’écran d’accueil sans passer par une boutique d’apps.",
+      "examples": [
+        "Dans un navigateur compatible et neuf, installez le site, fermez tous les onglets puis relancez-le depuis l’icône d’accueil. Notez les étapes, le mode d’ouverture et le temps jusqu’à la pratique.",
+        "Après un chargement en ligne, activez le mode avion et rouvrez l’app installée. Notez ce qui s’affiche, les actions qui exigent une connexion et la reprise après reconnexion."
+      ],
+      "sections": [
+        {
+          "id": "install-relaunch",
+          "title": "Méthode reproductible",
+          "body": "Testez installation, relance autonome, mise à jour et navigation de retour sur le même téléphone et navigateur. Consignez l’état du réseau et les autorisations de stockage."
+        },
+        {
+          "id": "offline-update",
+          "title": "Données à noter",
+          "body": "Observez la disponibilité de l’installation, la disparition du cadre du navigateur, le retour à un écran sûr, le message hors ligne et l’arrivée d’une nouvelle version."
+        },
+        {
+          "id": "pwa-limits",
+          "title": "Limites du test",
+          "body": "Le comportement PWA varie selon système, navigateur, éviction du stockage, autorisations et réseau. Ce protocole ne prétend pas que la voix en direct ou l’IA fonctionnent hors ligne."
+        },
+        {
+          "id": "pwa-criteria",
+          "title": "Critères de décision",
+          "body": "Évaluez installation, friction au lancement, sûreté du cache, message hors ligne, reprise des mises à jour, stockage, accessibilité et équivalence avec le site normal."
+        }
+      ],
+      "query": "web app installable gratuite pour apprendre les langues",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 1,
+        "averagePosition": 3
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "Une PWA aide parce qu’elle met la pratique sur l’écran d’accueil sans passer par une boutique d’apps. Évaluez installation, friction au lancement, sûreté du cache, message hors ligne, reprise des mises à jour, stockage, accessibilité et équivalence avec le site normal.",
+      "practicePrompt": "Dans un navigateur compatible et neuf, installez le site, fermez tous les onglets puis relancez-le depuis l’icône d’accueil. Notez les étapes, le mode d’ouverture et le temps jusqu’à la pratique. Après un chargement en ligne, activez le mode avion et rouvrez l’app installée. Notez ce qui s’affiche, les actions qui exigent une connexion et la reprise après reconnexion.",
+      "takeaways": [
+        "Méthode reproductible: Testez installation, relance autonome, mise à jour et navigation de retour sur le même téléphone et navigateur",
+        "Données à noter: Observez la disponibilité de l’installation, la disparition du cadre du navigateur, le retour à un écran sûr, le message hors ligne et l’arrivée d’une nouvelle version",
+        "Critères de décision: Évaluez installation, friction au lancement, sûreté du cache, message hors ligne, reprise des mises à jour, stockage, accessibilité et équivalence avec le site normal"
+      ],
+      "faq": [
+        [
+          "Ce test prouve-t-il que Web app installable pour apprendre les langues : pourquoi une PWA compte est la meilleure option ?",
+          "Non. Il s’agit d’un contrôle reproductible du produit, pas d’une étude des résultats d’apprentissage. Il faut décider à partir des observations et de leurs limites. Le comportement PWA varie selon système, navigateur, éviction du stockage, autorisations et réseau. Ce protocole ne prétend pas que la voix en direct ou l’IA fonctionnent hors ligne."
+        ]
+      ]
+    },
+    "it": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Pagina del prodotto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editoriale di HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Test del prodotto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "App web progressive di MDN",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"
+        },
+        {
+          "title": "QCER del Consiglio d’Europa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Web app installabile per imparare lingue: perché una PWA conta",
+      "description": "Perché una PWA riduce la frizione per praticare gratis da telefono, tablet o laptop.",
+      "answer": "Una PWA aiuta perché porta la pratica sulla schermata iniziale senza passare da uno store.",
+      "examples": [
+        "Installa il sito in un browser compatibile e pulito, chiudi le schede e riaprilo dall’icona iniziale. Registra passaggi, modalità e tempo fino alla pratica.",
+        "Dopo un caricamento online, attiva la modalità aereo e riapri l’app. Registra ciò che appare, le azioni che richiedono rete e il recupero alla riconnessione."
+      ],
+      "sections": [
+        {
+          "id": "install-relaunch",
+          "title": "Metodo riproducibile",
+          "body": "Prova installazione, avvio autonomo, aggiornamento e ritorno sullo stesso telefono e browser, annotando rete e permessi di archiviazione."
+        },
+        {
+          "id": "offline-update",
+          "title": "Cosa registrare",
+          "body": "Osserva disponibilità dell’installazione, assenza della cornice browser, ritorno sicuro, messaggi offline e comparsa della nuova versione."
+        },
+        {
+          "id": "pwa-limits",
+          "title": "Limiti della verifica",
+          "body": "Il comportamento PWA dipende da sistema, browser, pulizia dello spazio, permessi e rete. Non si afferma che voce o IA funzionino offline."
+        },
+        {
+          "id": "pwa-criteria",
+          "title": "Criteri di decisione",
+          "body": "Valuta installabilità, attrito di avvio, cache sicura, messaggi offline, recupero aggiornamenti, spazio, accessibilità e parità con il sito."
+        }
+      ],
+      "query": "web app installabile gratis per imparare lingue",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Una PWA aiuta perché porta la pratica sulla schermata iniziale senza passare da uno store. Valuta installabilità, attrito di avvio, cache sicura, messaggi offline, recupero aggiornamenti, spazio, accessibilità e parità con il sito.",
+      "practicePrompt": "Installa il sito in un browser compatibile e pulito, chiudi le schede e riaprilo dall’icona iniziale. Registra passaggi, modalità e tempo fino alla pratica. Dopo un caricamento online, attiva la modalità aereo e riapri l’app. Registra ciò che appare, le azioni che richiedono rete e il recupero alla riconnessione.",
+      "takeaways": [
+        "Metodo riproducibile: Prova installazione, avvio autonomo, aggiornamento e ritorno sullo stesso telefono e browser, annotando rete e permessi di archiviazione",
+        "Cosa registrare: Osserva disponibilità dell’installazione, assenza della cornice browser, ritorno sicuro, messaggi offline e comparsa della nuova versione",
+        "Criteri di decisione: Valuta installabilità, attrito di avvio, cache sicura, messaggi offline, recupero aggiornamenti, spazio, accessibilità e parità con il sito"
+      ],
+      "faq": [
+        [
+          "Questa verifica dimostra che Web app installabile per imparare lingue: perché una PWA conta è la scelta migliore?",
+          "No. È una verifica riproducibile del prodotto, non uno studio sui risultati di apprendimento. Valuta insieme osservazioni e limiti. Il comportamento PWA dipende da sistema, browser, pulizia dello spazio, permessi e rete. Non si afferma che voce o IA funzionino offline."
+        ]
+      ]
+    },
+    "de": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-Produktseite",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redaktionsmethodik von HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Produkttests von HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "Progressive Web-Apps bei MDN",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"
+        },
+        {
+          "title": "GER des Europarats",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Installierbare Sprachlern-Web-App: Warum eine PWA zählt",
+      "description": "Warum eine PWA die Hürde für kostenlose Übung auf Handy, Tablet oder Laptop senkt.",
+      "answer": "Eine PWA hilft, weil sie Übung auf den Startbildschirm bringt, ohne App-Store-Hürde.",
+      "examples": [
+        "Installiere die Website in einem frischen unterstützten Browser, schließe alle Tabs und starte sie über das Symbol. Notiere Schritte, Startmodus und Zeit bis zur Übung.",
+        "Aktiviere nach einem Online-Laden den Flugmodus und öffne die App erneut. Notiere sichtbare Inhalte, verbindungspflichtige Aktionen und die Erholung nach dem Verbinden."
+      ],
+      "sections": [
+        {
+          "id": "install-relaunch",
+          "title": "Reproduzierbare Methode",
+          "body": "Teste Installation, eigenständigen Start, Update und Rückweg auf demselben Telefon und Browser. Halte Netzwerk und Speicherrechte fest."
+        },
+        {
+          "id": "offline-update",
+          "title": "Was dokumentiert wird",
+          "body": "Beobachte Installierbarkeit, fehlenden Browserrahmen, sichere Rückkehr, Offline-Hinweise und die Übernahme einer neuen Version."
+        },
+        {
+          "id": "pwa-limits",
+          "title": "Grenzen des Tests",
+          "body": "PWA-Verhalten hängt von System, Browser, Speicherbereinigung, Rechten und Netz ab. Live-Sprache oder KI-Antworten werden offline nicht zugesichert."
+        },
+        {
+          "id": "pwa-criteria",
+          "title": "Entscheidungskriterien",
+          "body": "Bewerte Installation, Startaufwand, sicheren Cache, Offline-Erklärung, Update-Erholung, Speicher, Barrierefreiheit und Gleichwertigkeit zur Website."
+        }
+      ],
+      "query": "installierbare Web-App zum kostenlosen Sprachenlernen",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Eine PWA hilft, weil sie Übung auf den Startbildschirm bringt, ohne App-Store-Hürde. Bewerte Installation, Startaufwand, sicheren Cache, Offline-Erklärung, Update-Erholung, Speicher, Barrierefreiheit und Gleichwertigkeit zur Website.",
+      "practicePrompt": "Installiere die Website in einem frischen unterstützten Browser, schließe alle Tabs und starte sie über das Symbol. Notiere Schritte, Startmodus und Zeit bis zur Übung. Aktiviere nach einem Online-Laden den Flugmodus und öffne die App erneut. Notiere sichtbare Inhalte, verbindungspflichtige Aktionen und die Erholung nach dem Verbinden.",
+      "takeaways": [
+        "Reproduzierbare Methode: Teste Installation, eigenständigen Start, Update und Rückweg auf demselben Telefon und Browser",
+        "Was dokumentiert wird: Beobachte Installierbarkeit, fehlenden Browserrahmen, sichere Rückkehr, Offline-Hinweise und die Übernahme einer neuen Version",
+        "Entscheidungskriterien: Bewerte Installation, Startaufwand, sicheren Cache, Offline-Erklärung, Update-Erholung, Speicher, Barrierefreiheit und Gleichwertigkeit zur Website"
+      ],
+      "faq": [
+        [
+          "Beweist dieser Test, dass Installierbare Sprachlern-Web-App: Warum eine PWA zählt die beste Wahl ist?",
+          "Nein. Es ist ein reproduzierbarer Produkttest, keine Studie zu Lernergebnissen. Beobachtungen und Grenzen müssen gemeinsam bewertet werden. PWA-Verhalten hängt von System, Browser, Speicherbereinigung, Rechten und Netz ab. Live-Sprache oder KI-Antworten werden offline nicht zugesichert."
+        ]
+      ]
+    },
+    "ja": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 製品ページ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa の編集方針",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa の製品テスト",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "MDN のプログレッシブウェブアプリ",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"
+        },
+        {
+          "title": "欧州評議会 CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "インストール可能な語学WebアプリとしてPWAが大切な理由",
+      "description": "PWAがスマホ、タブレット、PCで無料練習のハードルを下げる理由。",
+      "answer": "PWAは、アプリストアを通らずに練習をホーム画面へ置けるので役立ちます。",
+      "examples": [
+        "対応する新しいブラウザーでサイトをインストールし、タブを閉じ、ホーム画面のアイコンから起動します。手順、表示方式、練習までの時間を記録します。",
+        "オンラインで一度読み込んだ後に機内モードで再起動し、表示内容、接続が必要な操作、再接続後の回復を記録します。"
+      ],
+      "sections": [
+        {
+          "id": "install-relaunch",
+          "title": "再現できる方法",
+          "body": "同じ端末とブラウザーでインストール、単独起動、更新、戻る操作を試し、通信状態と保存権限も記録します。"
+        },
+        {
+          "id": "offline-update",
+          "title": "記録する項目",
+          "body": "インストール可否、ブラウザー枠の有無、安全な画面への復帰、オフライン説明、再接続後の更新反映を確認します。"
+        },
+        {
+          "id": "pwa-limits",
+          "title": "検証の限界",
+          "body": "PWAの動作はOS、ブラウザー、保存領域の削除、権限、通信で変わります。音声やAI応答がオフラインで動くとは主張しません。"
+        },
+        {
+          "id": "pwa-criteria",
+          "title": "判断基準",
+          "body": "インストール性、起動の手間、安全なキャッシュ、オフライン案内、更新回復、容量、アクセシビリティ、通常サイトとの同等性を評価します。"
+        }
+      ],
+      "query": "無料で使えるインストール可能な語学Webアプリ",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "PWAは、アプリストアを通らずに練習をホーム画面へ置けるので役立ちます。 インストール性、起動の手間、安全なキャッシュ、オフライン案内、更新回復、容量、アクセシビリティ、通常サイトとの同等性を評価します。",
+      "practicePrompt": "対応する新しいブラウザーでサイトをインストールし、タブを閉じ、ホーム画面のアイコンから起動します。手順、表示方式、練習までの時間を記録します。 オンラインで一度読み込んだ後に機内モードで再起動し、表示内容、接続が必要な操作、再接続後の回復を記録します。",
+      "takeaways": [
+        "再現できる方法: 同じ端末とブラウザーでインストール、単独起動、更新、戻る操作を試し、通信状態と保存権限も記録します",
+        "記録する項目: インストール可否、ブラウザー枠の有無、安全な画面への復帰、オフライン説明、再接続後の更新反映を確認します",
+        "判断基準: インストール性、起動の手間、安全なキャッシュ、オフライン案内、更新回復、容量、アクセシビリティ、通常サイトとの同等性を評価します"
+      ],
+      "faq": [
+        [
+          "この検証でインストール可能な語学WebアプリとしてPWAが大切な理由が最良だと証明できますか？",
+          "いいえ。これは再現可能な製品確認であり、学習成果の研究ではありません。記録した事実と限界を合わせて判断します。 PWAの動作はOS、ブラウザー、保存領域の削除、権限、通信で変わります。音声やAI応答がオフラインで動くとは主張しません。"
+        ]
+      ]
+    },
+    "zh": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 产品页面",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 编辑方法",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa 产品测试",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "MDN 渐进式 Web 应用",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"
+        },
+        {
+          "title": "欧洲委员会 CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "为什么可安装的 PWA 对语言学习很重要",
+      "description": "为什么 PWA 能降低在手机、平板或电脑上免费练习语言的阻力。",
+      "answer": "PWA 有用，因为它能把练习放到主屏幕，而不强迫你经过应用商店。",
+      "examples": [
+        "在受支持的全新浏览器中安装网站，关闭所有标签，再从主屏幕图标启动，记录安装步骤、启动模式和到练习页的时间。",
+        "在线加载一次后开启飞行模式并重开应用，记录仍能显示的内容、明确需要联网的操作以及重连后的恢复。"
+      ],
+      "sections": [
+        {
+          "id": "install-relaunch",
+          "title": "可复现的方法",
+          "body": "在同一手机和浏览器版本上测试安装、独立启动、更新和返回导航，同时记录网络状态和存储权限。"
+        },
+        {
+          "id": "offline-update",
+          "title": "需要记录的内容",
+          "body": "观察是否可安装、是否隐藏浏览器边框、是否返回安全页面、离线提示是否清楚以及重连后何时更新。"
+        },
+        {
+          "id": "pwa-limits",
+          "title": "测试的限制",
+          "body": "PWA表现受系统、浏览器、存储清理、权限和网络影响。本方法不声称实时语音或AI回复能离线工作。"
+        },
+        {
+          "id": "pwa-criteria",
+          "title": "判断标准",
+          "body": "评估可安装性、启动阻力、缓存安全、离线说明、更新恢复、存储占用、无障碍和与普通网页的一致性。"
+        }
+      ],
+      "query": "免费的可安装语言学习网页应用",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "PWA 有用，因为它能把练习放到主屏幕，而不强迫你经过应用商店。 评估可安装性、启动阻力、缓存安全、离线说明、更新恢复、存储占用、无障碍和与普通网页的一致性。",
+      "practicePrompt": "在受支持的全新浏览器中安装网站，关闭所有标签，再从主屏幕图标启动，记录安装步骤、启动模式和到练习页的时间。 在线加载一次后开启飞行模式并重开应用，记录仍能显示的内容、明确需要联网的操作以及重连后的恢复。",
+      "takeaways": [
+        "可复现的方法: 在同一手机和浏览器版本上测试安装、独立启动、更新和返回导航，同时记录网络状态和存储权限",
+        "需要记录的内容: 观察是否可安装、是否隐藏浏览器边框、是否返回安全页面、离线提示是否清楚以及重连后何时更新",
+        "判断标准: 评估可安装性、启动阻力、缓存安全、离线说明、更新恢复、存储占用、无障碍和与普通网页的一致性"
+      ],
+      "faq": [
+        [
+          "这项测试能证明为什么可安装的 PWA 对语言学习很重要是最佳选择吗？",
+          "不能。这是可复现的产品检查，不是学习效果研究。应结合记录的证据和限制判断是否适合自己。 PWA表现受系统、浏览器、存储清理、权限和网络影响。本方法不声称实时语音或AI回复能离线工作。"
+        ]
+      ]
+    },
+    "ko": {
+      "state": "published",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 제품 페이지",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 편집 방법론",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa 제품 테스트",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "MDN 프로그레시브 웹 앱",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"
+        },
+        {
+          "title": "유럽 평의회 CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "설치형 언어 학습 웹앱: PWA가 중요한 이유",
+      "description": "PWA가 휴대폰, 태블릿, 노트북에서 무료 언어 연습의 장벽을 낮추는 이유.",
+      "answer": "PWA는 앱스토어를 거치지 않고 연습을 홈 화면에 둘 수 있어 도움이 됩니다.",
+      "examples": [
+        "지원되는 새 브라우저에서 사이트를 설치하고 모든 탭을 닫은 뒤 홈 화면 아이콘으로 다시 엽니다. 설치 단계, 실행 방식과 연습 화면까지 시간을 기록합니다.",
+        "온라인에서 한 번 연 뒤 비행기 모드를 켜고 설치 앱을 다시 엽니다. 표시되는 내용, 연결이 필요하다고 설명하는 동작과 재연결 뒤 복구를 기록합니다."
+      ],
+      "sections": [
+        {
+          "id": "install-relaunch",
+          "title": "재현 가능한 방법",
+          "body": "같은 휴대전화와 브라우저 버전에서 설치, 독립 실행, 업데이트와 뒤로 가기를 검사합니다. 네트워크 상태와 저장 권한도 기록에 포함합니다."
+        },
+        {
+          "id": "offline-update",
+          "title": "기록할 항목",
+          "body": "설치 가능 여부, 브라우저 창 제거, 안전한 마지막 화면 복원, 오프라인 경계 안내와 재연결 뒤 새 버전 반영을 확인합니다."
+        },
+        {
+          "id": "pwa-limits",
+          "title": "검사의 한계",
+          "body": "PWA 동작은 운영체제, 브라우저, 저장 공간 정리, 권한과 네트워크에 따라 달라집니다. 실시간 음성이나 AI 답변이 오프라인에서 된다고 주장하지 않습니다."
+        },
+        {
+          "id": "pwa-criteria",
+          "title": "판단 기준",
+          "body": "설치성, 실행 마찰, 안전한 캐시, 명확한 오프라인 안내, 업데이트 복구, 저장 용량, 접근성과 일반 웹 환경과의 동등성을 평가합니다."
+        }
+      ],
+      "query": "무료 설치형 언어 학습 웹앱",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "PWA는 앱스토어를 거치지 않고 연습을 홈 화면에 둘 수 있어 도움이 됩니다. 설치성, 실행 마찰, 안전한 캐시, 명확한 오프라인 안내, 업데이트 복구, 저장 용량, 접근성과 일반 웹 환경과의 동등성을 평가합니다.",
+      "practicePrompt": "지원되는 새 브라우저에서 사이트를 설치하고 모든 탭을 닫은 뒤 홈 화면 아이콘으로 다시 엽니다. 설치 단계, 실행 방식과 연습 화면까지 시간을 기록합니다. 온라인에서 한 번 연 뒤 비행기 모드를 켜고 설치 앱을 다시 엽니다. 표시되는 내용, 연결이 필요하다고 설명하는 동작과 재연결 뒤 복구를 기록합니다.",
+      "takeaways": [
+        "재현 가능한 방법: 같은 휴대전화와 브라우저 버전에서 설치, 독립 실행, 업데이트와 뒤로 가기를 검사합니다",
+        "기록할 항목: 설치 가능 여부, 브라우저 창 제거, 안전한 마지막 화면 복원, 오프라인 경계 안내와 재연결 뒤 새 버전 반영을 확인합니다",
+        "판단 기준: 설치성, 실행 마찰, 안전한 캐시, 명확한 오프라인 안내, 업데이트 복구, 저장 용량, 접근성과 일반 웹 환경과의 동등성을 평가합니다"
+      ],
+      "faq": [
+        [
+          "이 검사가 설치형 언어 학습 웹앱: PWA가 중요한 이유이 최고의 선택임을 증명하나요?",
+          "아닙니다. 이는 재현 가능한 제품 점검이지 학습 성과 연구가 아닙니다. 기록한 근거와 한계를 함께 보고 적합성을 판단해야 합니다. PWA 동작은 운영체제, 브라우저, 저장 공간 정리, 권한과 네트워크에 따라 달라집니다. 실시간 음성이나 AI 답변이 오프라인에서 된다고 주장하지 않습니다."
+        ]
+      ]
+    },
+    "ar": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "صفحة منتج HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "المنهجية التحريرية لـ HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "اختبار منتج HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "تطبيقات الويب التقدمية على MDN",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"
+        },
+        {
+          "title": "الإطار الأوروبي المرجعي الموحد لمجلس أوروبا",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "تطبيق ويب قابل للتثبيت لتعلم اللغات: لماذا تهم PWA",
+      "description": "لماذا تقلل PWA صعوبة التدريب المجاني على الهاتف والجهاز اللوحي والحاسوب.",
+      "answer": "تساعد PWA لأنها تضع التدريب على الشاشة الرئيسية دون إجبارك على متجر التطبيقات.",
+      "examples": [
+        "ثبت الموقع في متصفح جديد ومدعوم، وأغلق علامات التبويب ثم افتحه من أيقونة الشاشة الرئيسية. سجل الخطوات ووضع التشغيل والوقت حتى التدريب.",
+        "بعد تحميله عبر الإنترنت شغل وضع الطيران وافتح التطبيق، وسجل ما يظهر وما يحتاج اتصالاً وكيف يتعافى بعد إعادة الاتصال."
+      ],
+      "sections": [
+        {
+          "id": "install-relaunch",
+          "title": "منهج قابل للتكرار",
+          "body": "اختبر التثبيت والتشغيل المستقل والتحديث والرجوع على الهاتف والمتصفح نفسيهما، مع تسجيل الشبكة وأذونات التخزين."
+        },
+        {
+          "id": "offline-update",
+          "title": "ما يجب تسجيله",
+          "body": "راقب إتاحة التثبيت واختفاء إطار المتصفح والعودة الآمنة ورسائل عدم الاتصال وظهور النسخة الجديدة بعد الاتصال."
+        },
+        {
+          "id": "pwa-limits",
+          "title": "حدود الاختبار",
+          "body": "يختلف سلوك PWA حسب النظام والمتصفح ومسح التخزين والأذونات والشبكة. لا يدعي الاختبار أن الصوت أو ردود الذكاء تعمل بلا اتصال."
+        },
+        {
+          "id": "pwa-criteria",
+          "title": "معايير القرار",
+          "body": "قيّم سهولة التثبيت واحتكاك البدء وسلامة التخزين ورسائل عدم الاتصال واستعادة التحديث والحجم وإتاحة الوصول والتكافؤ مع الويب."
+        }
+      ],
+      "query": "تطبيق ويب قابل للتثبيت لتعلم اللغات مجاناً",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "تساعد PWA لأنها تضع التدريب على الشاشة الرئيسية دون إجبارك على متجر التطبيقات. قيّم سهولة التثبيت واحتكاك البدء وسلامة التخزين ورسائل عدم الاتصال واستعادة التحديث والحجم وإتاحة الوصول والتكافؤ مع الويب.",
+      "practicePrompt": "ثبت الموقع في متصفح جديد ومدعوم، وأغلق علامات التبويب ثم افتحه من أيقونة الشاشة الرئيسية. سجل الخطوات ووضع التشغيل والوقت حتى التدريب. بعد تحميله عبر الإنترنت شغل وضع الطيران وافتح التطبيق، وسجل ما يظهر وما يحتاج اتصالاً وكيف يتعافى بعد إعادة الاتصال.",
+      "takeaways": [
+        "منهج قابل للتكرار: اختبر التثبيت والتشغيل المستقل والتحديث والرجوع على الهاتف والمتصفح نفسيهما، مع تسجيل الشبكة وأذونات التخزين",
+        "ما يجب تسجيله: راقب إتاحة التثبيت واختفاء إطار المتصفح والعودة الآمنة ورسائل عدم الاتصال وظهور النسخة الجديدة بعد الاتصال",
+        "معايير القرار: قيّم سهولة التثبيت واحتكاك البدء وسلامة التخزين ورسائل عدم الاتصال واستعادة التحديث والحجم وإتاحة الوصول والتكافؤ مع الويب"
+      ],
+      "faq": [
+        [
+          "هل يثبت هذا الاختبار أن تطبيق ويب قابل للتثبيت لتعلم اللغات: لماذا تهم PWA هو الخيار الأفضل؟",
+          "لا. هذا فحص منتج قابل للتكرار وليس دراسة لنتائج التعلم. يجب تقييم الملاحظات والحدود معاً قبل الاختيار. يختلف سلوك PWA حسب النظام والمتصفح ومسح التخزين والأذونات والشبكة. لا يدعي الاختبار أن الصوت أو ردود الذكاء تعمل بلا اتصال."
+        ]
+      ]
+    },
+    "hi": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa उत्पाद पृष्ठ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa की संपादकीय कार्यप्रणाली",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa उत्पाद परीक्षण",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "MDN प्रोग्रेसिव वेब ऐप्स",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"
+        },
+        {
+          "title": "यूरोप परिषद का CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "इंस्टॉल होने वाला मुफ्त AI बोलने का ऐप: PWA क्यों मायने रखता है",
+      "description": "HablaYa को फोन, टैबलेट या लैपटॉप पर मुफ्त AI बोलने के अभ्यास वाले वेब ऐप के रूप में इंस्टॉल करें ताकि दैनिक अभ्यास तेज शुरू हो.",
+      "answer": "PWA मदद करता है क्योंकि यह अभ्यास को ऐप स्टोर से गुजारे बिना होम स्क्रीन पर रखता है.",
+      "examples": [
+        "समर्थित नए ब्राउज़र में साइट इंस्टॉल करें, सभी टैब बंद करें और होम आइकन से खोलें। चरण, खुलने का ढंग और अभ्यास तक का समय दर्ज करें।",
+        "ऑनलाइन लोड के बाद विमान मोड चालू करके ऐप फिर खोलें। क्या दिखता है, किन कामों को कनेक्शन चाहिए और दोबारा जुड़ने पर सुधार दर्ज करें।"
+      ],
+      "sections": [
+        {
+          "id": "install-relaunch",
+          "title": "दोहराने योग्य विधि",
+          "body": "उसी फोन और ब्राउज़र पर इंस्टॉल, स्वतंत्र शुरुआत, अपडेट और वापसी जाँचें तथा नेटवर्क और स्टोरेज अनुमति लिखें।"
+        },
+        {
+          "id": "offline-update",
+          "title": "क्या दर्ज करें",
+          "body": "इंस्टॉल विकल्प, ब्राउज़र फ्रेम, सुरक्षित वापसी, ऑफलाइन संदेश और दोबारा जुड़ने पर नया संस्करण आने का व्यवहार देखें।"
+        },
+        {
+          "id": "pwa-limits",
+          "title": "जाँच की सीमाएँ",
+          "body": "PWA व्यवहार प्रणाली, ब्राउज़र, स्टोरेज सफाई, अनुमति और नेटवर्क से बदलता है। यह आवाज़ या AI के ऑफलाइन चलने का दावा नहीं करता।"
+        },
+        {
+          "id": "pwa-criteria",
+          "title": "निर्णय के मानदंड",
+          "body": "इंस्टॉल, शुरुआत की रुकावट, सुरक्षित कैश, ऑफलाइन संदेश, अपडेट सुधार, स्टोरेज, पहुँच और सामान्य वेब समानता आँकें।"
+        }
+      ],
+      "query": "मुफ्त भाषा सीखने के लिए इंस्टॉल होने वाला वेब ऐप",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "PWA मदद करता है क्योंकि यह अभ्यास को ऐप स्टोर से गुजारे बिना होम स्क्रीन पर रखता है. इंस्टॉल, शुरुआत की रुकावट, सुरक्षित कैश, ऑफलाइन संदेश, अपडेट सुधार, स्टोरेज, पहुँच और सामान्य वेब समानता आँकें।",
+      "practicePrompt": "समर्थित नए ब्राउज़र में साइट इंस्टॉल करें, सभी टैब बंद करें और होम आइकन से खोलें। चरण, खुलने का ढंग और अभ्यास तक का समय दर्ज करें। ऑनलाइन लोड के बाद विमान मोड चालू करके ऐप फिर खोलें। क्या दिखता है, किन कामों को कनेक्शन चाहिए और दोबारा जुड़ने पर सुधार दर्ज करें।",
+      "takeaways": [
+        "दोहराने योग्य विधि: उसी फोन और ब्राउज़र पर इंस्टॉल, स्वतंत्र शुरुआत, अपडेट और वापसी जाँचें तथा नेटवर्क और स्टोरेज अनुमति लिखें।",
+        "क्या दर्ज करें: इंस्टॉल विकल्प, ब्राउज़र फ्रेम, सुरक्षित वापसी, ऑफलाइन संदेश और दोबारा जुड़ने पर नया संस्करण आने का व्यवहार देखें।",
+        "निर्णय के मानदंड: इंस्टॉल, शुरुआत की रुकावट, सुरक्षित कैश, ऑफलाइन संदेश, अपडेट सुधार, स्टोरेज, पहुँच और सामान्य वेब समानता आँकें।"
+      ],
+      "faq": [
+        [
+          "क्या यह जाँच साबित करती है कि इंस्टॉल होने वाला मुफ्त AI बोलने का ऐप: PWA क्यों मायने रखता है सबसे अच्छा विकल्प है?",
+          "नहीं। यह दोहराने योग्य उत्पाद जाँच है, सीखने के परिणामों का अध्ययन नहीं। दर्ज प्रमाण और सीमाओं को साथ देखकर निर्णय लें। PWA व्यवहार प्रणाली, ब्राउज़र, स्टोरेज सफाई, अनुमति और नेटवर्क से बदलता है। यह आवाज़ या AI के ऑफलाइन चलने का दावा नहीं करता।"
+        ]
+      ]
+    },
+    "nl": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-productpagina",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redactionele methodologie van HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Producttests van HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "Progressieve web-apps van MDN",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"
+        },
+        {
+          "title": "ERK van de Raad van Europa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Installeerbare gratis AI-spreekapp: waarom een PWA telt",
+      "description": "Installeer HablaYa als gratis AI-spreekpraktijk op telefoon, tablet of laptop zodat dagelijkse taaloefening sneller start.",
+      "answer": "Een PWA helpt omdat oefening op het startscherm staat zonder dat je langs een appstore moet.",
+      "examples": [
+        "Installeer de site in een nieuwe ondersteunde browser, sluit alle tabbladen en start via het beginschermpictogram. Noteer stappen, startmodus en tijd tot oefenen.",
+        "Schakel na één online lading de vliegtuigstand in en open de app opnieuw. Noteer wat zichtbaar blijft, wat verbinding vraagt en het herstel na verbinden."
+      ],
+      "sections": [
+        {
+          "id": "install-relaunch",
+          "title": "Reproduceerbare methode",
+          "body": "Test installatie, zelfstandig starten, bijwerken en teruggaan op dezelfde telefoon en browser, met netwerkstatus en opslagrechten."
+        },
+        {
+          "id": "offline-update",
+          "title": "Wat je vastlegt",
+          "body": "Observeer installatieaanbod, verdwijnen van browserranden, veilige terugkeer, offline uitleg en het verschijnen van een nieuwe versie."
+        },
+        {
+          "id": "pwa-limits",
+          "title": "Grenzen van de test",
+          "body": "PWA-gedrag varieert door systeem, browser, opslagopschoning, rechten en netwerk. Live spraak of AI-antwoorden worden offline niet beloofd."
+        },
+        {
+          "id": "pwa-criteria",
+          "title": "Besliscriteria",
+          "body": "Beoordeel installeerbaarheid, startwrijving, veilige cache, offline melding, updateherstel, opslag, toegankelijkheid en gelijkheid met de website."
+        }
+      ],
+      "query": "installeerbare webapp om gratis talen te leren",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Een PWA helpt omdat oefening op het startscherm staat zonder dat je langs een appstore moet. Beoordeel installeerbaarheid, startwrijving, veilige cache, offline melding, updateherstel, opslag, toegankelijkheid en gelijkheid met de website.",
+      "practicePrompt": "Installeer de site in een nieuwe ondersteunde browser, sluit alle tabbladen en start via het beginschermpictogram. Noteer stappen, startmodus en tijd tot oefenen. Schakel na één online lading de vliegtuigstand in en open de app opnieuw. Noteer wat zichtbaar blijft, wat verbinding vraagt en het herstel na verbinden.",
+      "takeaways": [
+        "Reproduceerbare methode: Test installatie, zelfstandig starten, bijwerken en teruggaan op dezelfde telefoon en browser, met netwerkstatus en opslagrechten",
+        "Wat je vastlegt: Observeer installatieaanbod, verdwijnen van browserranden, veilige terugkeer, offline uitleg en het verschijnen van een nieuwe versie",
+        "Besliscriteria: Beoordeel installeerbaarheid, startwrijving, veilige cache, offline melding, updateherstel, opslag, toegankelijkheid en gelijkheid met de website"
+      ],
+      "faq": [
+        [
+          "Bewijst deze test dat Installeerbare gratis AI-spreekapp: waarom een PWA telt de beste keuze is?",
+          "Nee. Dit is een reproduceerbare productcontrole, geen onderzoek naar leerresultaten. Beoordeel waarnemingen en beperkingen samen. PWA-gedrag varieert door systeem, browser, opslagopschoning, rechten en netwerk. Live spraak of AI-antwoorden worden offline niet beloofd."
+        ]
+      ]
+    },
+    "pl": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Strona produktu HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia redakcyjna HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Testy produktu HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "Progresywne aplikacje internetowe w MDN",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"
+        },
+        {
+          "title": "ESOKJ Rady Europy",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Instalowana darmowa aplikacja AI do mówienia: dlaczego PWA ma znaczenie",
+      "description": "Zainstaluj HablaYa jako darmową aplikację webową do praktyki mówienia z AI na telefonie, tablecie lub laptopie, aby szybciej zaczynać codzienną naukę.",
+      "answer": "PWA pomaga, bo umieszcza praktykę na ekranie głównym bez przechodzenia przez sklep z aplikacjami.",
+      "examples": [
+        "Zainstaluj stronę w nowej wspieranej przeglądarce, zamknij karty i uruchom z ikony ekranu. Zapisz kroki, tryb oraz czas do ćwiczenia.",
+        "Po wczytaniu online włącz tryb samolotowy i otwórz aplikację. Zapisz widoczne elementy, działania wymagające sieci i powrót po połączeniu."
+      ],
+      "sections": [
+        {
+          "id": "install-relaunch",
+          "title": "Metoda możliwa do powtórzenia",
+          "body": "Sprawdź instalację, samodzielny start, aktualizację i nawigację na tym samym telefonie i przeglądarce, wraz z siecią i uprawnieniami."
+        },
+        {
+          "id": "offline-update",
+          "title": "Co zapisać",
+          "body": "Obserwuj możliwość instalacji, brak ramki przeglądarki, bezpieczny powrót, komunikaty offline i pojawienie się nowej wersji."
+        },
+        {
+          "id": "pwa-limits",
+          "title": "Ograniczenia testu",
+          "body": "PWA zależy od systemu, przeglądarki, czyszczenia pamięci, uprawnień i sieci. Test nie twierdzi, że głos lub AI działa offline."
+        },
+        {
+          "id": "pwa-criteria",
+          "title": "Kryteria decyzji",
+          "body": "Oceń instalację, tarcie startu, bezpieczny cache, komunikat offline, odzyskanie aktualizacji, pamięć, dostępność i zgodność z witryną."
+        }
+      ],
+      "query": "instalowana aplikacja webowa do darmowej nauki języków",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "PWA pomaga, bo umieszcza praktykę na ekranie głównym bez przechodzenia przez sklep z aplikacjami. Oceń instalację, tarcie startu, bezpieczny cache, komunikat offline, odzyskanie aktualizacji, pamięć, dostępność i zgodność z witryną.",
+      "practicePrompt": "Zainstaluj stronę w nowej wspieranej przeglądarce, zamknij karty i uruchom z ikony ekranu. Zapisz kroki, tryb oraz czas do ćwiczenia. Po wczytaniu online włącz tryb samolotowy i otwórz aplikację. Zapisz widoczne elementy, działania wymagające sieci i powrót po połączeniu.",
+      "takeaways": [
+        "Metoda możliwa do powtórzenia: Sprawdź instalację, samodzielny start, aktualizację i nawigację na tym samym telefonie i przeglądarce, wraz z siecią i uprawnieniami",
+        "Co zapisać: Obserwuj możliwość instalacji, brak ramki przeglądarki, bezpieczny powrót, komunikaty offline i pojawienie się nowej wersji",
+        "Kryteria decyzji: Oceń instalację, tarcie startu, bezpieczny cache, komunikat offline, odzyskanie aktualizacji, pamięć, dostępność i zgodność z witryną"
+      ],
+      "faq": [
+        [
+          "Czy ten test dowodzi, że Instalowana darmowa aplikacja AI do mówienia: dlaczego PWA ma znaczenie jest najlepszym wyborem?",
+          "Nie. To powtarzalna kontrola produktu, a nie badanie efektów nauki. Wniosek wymaga zestawienia obserwacji i ograniczeń. PWA zależy od systemu, przeglądarki, czyszczenia pamięci, uprawnień i sieci. Test nie twierdzi, że głos lub AI działa offline."
+        ]
+      ]
+    },
+    "tr": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa ürün sayfası",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editoryal metodolojisi",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa ürün testleri",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "MDN progresif web uygulamaları",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"
+        },
+        {
+          "title": "Avrupa Konseyi CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Kurulabilir ücretsiz AI konuşma uygulaması: PWA neden önemli",
+      "description": "HablaYa’yı telefonda, tablette veya dizüstünde ücretsiz AI konuşma pratiği web uygulaması olarak kurun ve günlük pratiğe daha hızlı başlayın.",
+      "answer": "PWA, uygulama mağazasından geçmeden pratiği ana ekrana koyduğu için yardımcı olur.",
+      "examples": [
+        "Siteyi yeni ve desteklenen bir tarayıcıda kurun, sekmeleri kapatın ve ana ekran simgesinden açın. Adımları, açılış biçimini ve pratik süresini kaydedin.",
+        "Çevrimiçi yüklemeden sonra uçak modunda yeniden açın. Görünenleri, bağlantı isteyen işlemleri ve yeniden bağlanınca toparlanmayı kaydedin."
+      ],
+      "sections": [
+        {
+          "id": "install-relaunch",
+          "title": "Tekrarlanabilir yöntem",
+          "body": "Aynı telefon ve tarayıcıda kurulum, bağımsız açılış, güncelleme ve geri dönüşü; ağ ile depolama izinleriyle birlikte test edin."
+        },
+        {
+          "id": "offline-update",
+          "title": "Kaydedilecek noktalar",
+          "body": "Kurulum seçeneği, tarayıcı çerçevesi, güvenli dönüş, çevrimdışı açıklama ve yeni sürümün gelmesini gözleyin."
+        },
+        {
+          "id": "pwa-limits",
+          "title": "Testin sınırları",
+          "body": "PWA davranışı sistem, tarayıcı, depolama temizliği, izin ve ağa göre değişir. Canlı ses veya AI yanıtlarının çevrimdışı olduğu iddia edilmez."
+        },
+        {
+          "id": "pwa-criteria",
+          "title": "Karar ölçütleri",
+          "body": "Kurulum, açılış yükü, güvenli önbellek, çevrimdışı mesajı, güncelleme toparlanması, depolama, erişilebilirlik ve web eşliğini değerlendirin."
+        }
+      ],
+      "query": "ücretsiz dil öğrenmek için kurulabilir web uygulaması",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 2,
+        "averagePosition": 14.5
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "PWA, uygulama mağazasından geçmeden pratiği ana ekrana koyduğu için yardımcı olur. Kurulum, açılış yükü, güvenli önbellek, çevrimdışı mesajı, güncelleme toparlanması, depolama, erişilebilirlik ve web eşliğini değerlendirin.",
+      "practicePrompt": "Siteyi yeni ve desteklenen bir tarayıcıda kurun, sekmeleri kapatın ve ana ekran simgesinden açın. Adımları, açılış biçimini ve pratik süresini kaydedin. Çevrimiçi yüklemeden sonra uçak modunda yeniden açın. Görünenleri, bağlantı isteyen işlemleri ve yeniden bağlanınca toparlanmayı kaydedin.",
+      "takeaways": [
+        "Tekrarlanabilir yöntem: Aynı telefon ve tarayıcıda kurulum, bağımsız açılış, güncelleme ve geri dönüşü; ağ ile depolama izinleriyle birlikte test edin",
+        "Kaydedilecek noktalar: Kurulum seçeneği, tarayıcı çerçevesi, güvenli dönüş, çevrimdışı açıklama ve yeni sürümün gelmesini gözleyin",
+        "Karar ölçütleri: Kurulum, açılış yükü, güvenli önbellek, çevrimdışı mesajı, güncelleme toparlanması, depolama, erişilebilirlik ve web eşliğini değerlendirin"
+      ],
+      "faq": [
+        [
+          "Bu test Kurulabilir ücretsiz AI konuşma uygulaması: PWA neden önemli seçeneğinin en iyi olduğunu kanıtlar mı?",
+          "Hayır. Bu, tekrarlanabilir bir ürün kontrolüdür; öğrenme sonucu araştırması değildir. Gözlem ve sınırlar birlikte değerlendirilmelidir. PWA davranışı sistem, tarayıcı, depolama temizliği, izin ve ağa göre değişir. Canlı ses veya AI yanıtlarının çevrimdışı olduğu iddia edilmez."
+        ]
+      ]
+    },
+    "id": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Halaman produk HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologi editorial HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Pengujian produk HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "Aplikasi web progresif MDN",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"
+        },
+        {
+          "title": "CEFR Dewan Eropa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Aplikasi latihan berbicara AI gratis yang bisa diinstal: mengapa PWA penting",
+      "description": "Instal HablaYa sebagai aplikasi web latihan berbicara AI gratis di ponsel, tablet, atau laptop agar latihan bahasa harian dimulai lebih cepat.",
+      "answer": "PWA membantu karena menaruh latihan di layar utama tanpa memaksa Anda melewati toko aplikasi.",
+      "examples": [
+        "Pasang situs pada peramban baru yang didukung, tutup semua tab, lalu buka dari ikon layar utama. Catat langkah, mode, dan waktu menuju latihan.",
+        "Setelah satu pemuatan daring, aktifkan mode pesawat dan buka ulang aplikasi. Catat yang tampil, tindakan yang butuh koneksi, dan pemulihan setelah tersambung."
+      ],
+      "sections": [
+        {
+          "id": "install-relaunch",
+          "title": "Metode yang dapat diulang",
+          "body": "Uji pemasangan, peluncuran mandiri, pembaruan, dan navigasi kembali pada ponsel dan peramban yang sama, beserta jaringan dan izin penyimpanan."
+        },
+        {
+          "id": "offline-update",
+          "title": "Hal yang dicatat",
+          "body": "Amati kelayakan pasang, hilangnya bingkai peramban, kembalinya layar aman, pesan luring, dan hadirnya versi baru."
+        },
+        {
+          "id": "pwa-limits",
+          "title": "Batas pengujian",
+          "body": "Perilaku PWA berubah menurut sistem, peramban, pembersihan penyimpanan, izin, dan jaringan. Suara langsung atau AI tidak diklaim bekerja luring."
+        },
+        {
+          "id": "pwa-criteria",
+          "title": "Kriteria keputusan",
+          "body": "Nilai pemasangan, hambatan mulai, cache aman, pesan luring, pemulihan pembaruan, penyimpanan, aksesibilitas, dan kesetaraan dengan web."
+        }
+      ],
+      "query": "aplikasi web yang bisa diinstal untuk belajar bahasa gratis",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "PWA membantu karena menaruh latihan di layar utama tanpa memaksa Anda melewati toko aplikasi. Nilai pemasangan, hambatan mulai, cache aman, pesan luring, pemulihan pembaruan, penyimpanan, aksesibilitas, dan kesetaraan dengan web.",
+      "practicePrompt": "Pasang situs pada peramban baru yang didukung, tutup semua tab, lalu buka dari ikon layar utama. Catat langkah, mode, dan waktu menuju latihan. Setelah satu pemuatan daring, aktifkan mode pesawat dan buka ulang aplikasi. Catat yang tampil, tindakan yang butuh koneksi, dan pemulihan setelah tersambung.",
+      "takeaways": [
+        "Metode yang dapat diulang: Uji pemasangan, peluncuran mandiri, pembaruan, dan navigasi kembali pada ponsel dan peramban yang sama, beserta jaringan dan izin penyimpanan",
+        "Hal yang dicatat: Amati kelayakan pasang, hilangnya bingkai peramban, kembalinya layar aman, pesan luring, dan hadirnya versi baru",
+        "Kriteria keputusan: Nilai pemasangan, hambatan mulai, cache aman, pesan luring, pemulihan pembaruan, penyimpanan, aksesibilitas, dan kesetaraan dengan web"
+      ],
+      "faq": [
+        [
+          "Apakah pengujian ini membuktikan bahwa Aplikasi latihan berbicara AI gratis yang bisa diinstal: mengapa PWA penting adalah pilihan terbaik?",
+          "Tidak. Ini pemeriksaan produk yang dapat diulang, bukan studi hasil belajar. Nilai bukti dan batasnya secara bersamaan. Perilaku PWA berubah menurut sistem, peramban, pembersihan penyimpanan, izin, dan jaringan. Suara langsung atau AI tidak diklaim bekerja luring."
+        ]
+      ]
+    },
+    "ru": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Страница продукта HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Редакционная методология HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Тестирование продукта HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "Прогрессивные веб-приложения MDN",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"
+        },
+        {
+          "title": "CEFR Совета Европы",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Устанавливаемое бесплатное AI-приложение для разговорной практики: зачем нужна…",
+      "description": "Установите HablaYa как бесплатное веб-приложение для разговорной практики с AI на телефоне, планшете или ноутбуке, чтобы быстрее начинать ежедневные занятия.",
+      "answer": "PWA помогает, потому что выносит практику на главный экран без необходимости проходить через магазин приложений.",
+      "examples": [
+        "Установите сайт в новом поддерживаемом браузере, закройте вкладки и запустите с домашнего значка. Запишите шаги, режим и время до практики.",
+        "После загрузки онлайн включите авиарежим и откройте приложение. Запишите видимое, действия с требованием сети и восстановление после подключения."
+      ],
+      "sections": [
+        {
+          "id": "install-relaunch",
+          "title": "Воспроизводимый метод",
+          "body": "Проверьте установку, отдельный запуск, обновление и возврат на одном телефоне и браузере, включая сеть и разрешения хранилища."
+        },
+        {
+          "id": "offline-update",
+          "title": "Что записывать",
+          "body": "Наблюдайте возможность установки, отсутствие рамки браузера, безопасный возврат, офлайн-сообщения и появление новой версии."
+        },
+        {
+          "id": "pwa-limits",
+          "title": "Ограничения проверки",
+          "body": "PWA зависит от системы, браузера, очистки памяти, разрешений и сети. Метод не обещает офлайн-работу живого голоса или AI."
+        },
+        {
+          "id": "pwa-criteria",
+          "title": "Критерии решения",
+          "body": "Оцените установку, трение запуска, безопасный кэш, офлайн-объяснение, восстановление обновления, память, доступность и равенство с сайтом."
+        }
+      ],
+      "query": "устанавливаемое веб-приложение для бесплатного изучения языков",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "PWA помогает, потому что выносит практику на главный экран без необходимости проходить через магазин приложений. Оцените установку, трение запуска, безопасный кэш, офлайн-объяснение, восстановление обновления, память, доступность и равенство с сайтом.",
+      "practicePrompt": "Установите сайт в новом поддерживаемом браузере, закройте вкладки и запустите с домашнего значка. Запишите шаги, режим и время до практики. После загрузки онлайн включите авиарежим и откройте приложение. Запишите видимое, действия с требованием сети и восстановление после подключения.",
+      "takeaways": [
+        "Воспроизводимый метод: Проверьте установку, отдельный запуск, обновление и возврат на одном телефоне и браузере, включая сеть и разрешения хранилища",
+        "Что записывать: Наблюдайте возможность установки, отсутствие рамки браузера, безопасный возврат, офлайн-сообщения и появление новой версии",
+        "Критерии решения: Оцените установку, трение запуска, безопасный кэш, офлайн-объяснение, восстановление обновления, память, доступность и равенство с сайтом"
+      ],
+      "faq": [
+        [
+          "Доказывает ли эта проверка, что Устанавливаемое бесплатное AI-приложение для разговорной практики: зачем нужна… — лучший вариант?",
+          "Нет. Это воспроизводимая проверка продукта, а не исследование результатов обучения. Наблюдения нужно оценивать вместе с ограничениями. PWA зависит от системы, браузера, очистки памяти, разрешений и сети. Метод не обещает офлайн-работу живого голоса или AI."
+        ]
+      ]
+    }
+  }
+}

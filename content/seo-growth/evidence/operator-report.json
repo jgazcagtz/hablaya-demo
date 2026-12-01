@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "type": "foundation_operator_report_verification",
+  "passed": true,
+  "gitSha": "aa368e0fc8171a8733b9a3ab74ec9f890ea60715",
+  "deploymentId": "dpl_FBt98XpqLubrPzMszVZDckE1jqNT",
+  "productionAlias": "https://hablaya.cloud",
+  "buildId": "build-7a6b19ff6857",
+  "reportAsOf": "2026-09-06T01:07:24.288Z",
+  "reportArtifact": "output/seo-growth-production-report-check.json",
+  "reportSha256": "485fdb6831f19a13202203743f14c525832c47e6649c73b352474b346fa0720a",
+  "authorization": "Production-only scoped read-only report token via transient Vercel environment",
+  "authAndFirestoreReadSucceeded": true,
+  "classificationVersion": "acquisition-v2",
+  "dimensionPolicyVersion": "acquisition-dimensions-v1",
+  "reportIsBaselineEvidence": false,
+  "limitations": [
+    "The plumbing report predates Day0 and uses a provisional cutoff.",
+    "Authenticated practice was verified in isolated Firebase, not by creating production test accounts.",
+    "Observed voice and native human content reviews remain outstanding."
+  ]
+}

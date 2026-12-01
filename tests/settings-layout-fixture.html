@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es" dir="ltr" data-theme-preference="dark" data-theme="dark" data-lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Settings production-renderer fixture</title>
+  <script src="/app/language-resolver.js"></script>
+  <script type="importmap">
+    {
+      "imports": {
+        "firebase/app": "/tests/stubs/firebase-app.js",
+        "firebase/auth": "/tests/stubs/firebase-auth.js"
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="/fonts.css">
+  <link rel="stylesheet" href="/icons.css">
+  <link rel="stylesheet" href="/tailwind.min.css">
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/style.min.css">
+  <style>body.app-shell { min-height: 100dvh; }</style>
+</head>
+<body class="app-shell">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="app-topbar" role="banner">
+    <a href="#today" class="app-brand" aria-label="HablaYa! home">
+      <img class="brand-logo-img app-brand-logo" src="/icons/hablaya-logo-light.png" alt="HablaYa!" width="118" height="38">
+    </a>
+    <div class="topbar-actions">
+      <button type="button" class="icon-btn" aria-label="Cambiar tema"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
+    </div>
+  </header>
+
+  <nav class="app-sidenav app-sidenav-2026" aria-label="Principal">
+    <ul>
+       <li><a href="#talk" data-view="talk"><i class="fa-solid fa-comments" aria-hidden="true"></i><span>Hablar</span></a></li>
+      <li><a href="#today" data-view="today"><i class="fa-solid fa-sun" aria-hidden="true"></i><span>Hoy</span></a></li>
+       <li data-course-v3-nav="enabled" hidden><a href="#learn" data-view="learn"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Aprender</span></a></li>
+      <li><a href="#practice" data-view="practice"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Práctica</span></a></li>
+      <li><a href="#games" data-view="games"><i class="fa-solid fa-gamepad" aria-hidden="true"></i><span>Juegos</span></a></li>
+      <li><a href="#you?tab=progress" data-view="you"><i class="fa-solid fa-chart-line" aria-hidden="true"></i><span>Progreso</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="main" class="app-main" tabindex="-1" data-active-view="you">
+    <section class="view active" data-view="you" data-settings-fixture-root>
+      <div class="settings-shell"><p role="status">Cargando ajustes…</p></div>
+    </section>
+  </main>
+
+  <nav class="app-bottombar app-bottombar-2026" role="navigation" aria-label="Principal móvil" data-nav-layout="converged">
+    <a class="bb-tab" href="#today" data-view="today"><i class="fa-solid fa-sun" aria-hidden="true"></i><span>Hoy</span></a>
+    <a class="bb-tab" href="#learn" data-view="learn"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Aprender</span></a>
+    <a class="bb-fab" href="#talk?mode=voice" data-view="talk" aria-label="Habla con tu tutor">
+      <span class="bb-fab-glow" aria-hidden="true"></span>
+      <i class="fa-solid fa-microphone" aria-hidden="true"></i>
+      <span class="bb-fab-label">Hablar</span>
+    </a>
+    <a class="bb-tab" href="#practice" data-view="practice"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Práctica</span></a>
+    <a class="bb-tab" href="#you?tab=progress" data-view="you"><i class="fa-solid fa-chart-line" aria-hidden="true"></i><span>Progreso</span></a>
+  </nav>
+
+   <script type="module">
+     import { initI18n, setLang } from '/i18n/index.js';
+
+     try {
+       await initI18n();
+       await setLang(new URLSearchParams(location.search).get('lang') || 'es');
+       const { __settingsTest } = await import('/app/views/settings.js');
+       const root = document.querySelector('[data-settings-fixture-root]');
+       const params = new URLSearchParams(location.search);
+       const section = params.get('section') || 'account';
+       const fixtureState = params.get('state') === 'error' ? 'error' : 'ready';
+       root.innerHTML = __settingsTest.renderShell(section);
+
+       const shell = root.querySelector('.settings-shell');
+       shell.dataset.hydrationState = fixtureState;
+       const hydration = root.querySelector('[data-slot="settings-hydration-status"]');
+       hydration.dataset.state = fixtureState;
+       hydration.setAttribute('aria-busy', 'false');
+       hydration.querySelector('.settings-hydration-indicator')?.setAttribute('hidden', '');
+       const hydrationCopy = hydration.querySelector('[data-slot="settings-hydration-copy"]');
+       const retry = hydration.querySelector('[data-act="retry-settings-hydration"]');
+       if (fixtureState === 'error') {
+         hydration.setAttribute('role', 'alert');
+         if (hydrationCopy) hydrationCopy.textContent = 'No se pudieron cargar tus ajustes. Tus datos están protegidos hasta que vuelvas a intentarlo.';
+         if (retry) retry.hidden = false;
+       } else {
+         hydration.hidden = true;
+       }
+       root.querySelectorAll('[data-hydration-state]').forEach((card) => {
+         card.dataset.hydrationState = fixtureState;
+         card.setAttribute('aria-busy', 'false');
+         card.querySelectorAll('input, select, button').forEach((control) => {
+           control.disabled = fixtureState !== 'ready';
+         });
+       });
+       const verification = root.querySelector('[data-verification-state]');
+       if (verification) {
+         verification.dataset.verificationState = 'unverified';
+         verification.setAttribute('aria-busy', 'false');
+         const request = verification.querySelector('[data-act="email-verification-request"]');
+         if (request) request.disabled = false;
+       }
+       const newsletter = root.querySelector('[data-newsletter-state]');
+       if (newsletter) {
+         newsletter.dataset.newsletterState = 'pending';
+         newsletter.setAttribute('aria-busy', 'false');
+       }
+       document.documentElement.dataset.fixtureReady = 'true';
+     } catch (error) {
+       document.documentElement.dataset.fixtureError = error?.message || String(error);
+       const root = document.querySelector('[data-settings-fixture-root]');
+       if (root) {
+         root.innerHTML = '<p role="alert" data-fixture-error>No se pudo iniciar el fixture de ajustes.</p>';
+       }
+     }
+   </script>
+</body>
+</html>

@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Chat language picker fixture</title>
+  <link rel="stylesheet" href="/fonts.css">
+  <link rel="stylesheet" href="/icons.css">
+  <link rel="stylesheet" href="/tailwind.min.css">
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/style.min.css">
+  <style>
+    body.app-shell { min-height: 100dvh; }
+  </style>
+</head>
+<body class="app-shell">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="gradient-mesh" aria-hidden="true">
+    <span class="blob-shape blob-1"></span>
+    <span class="blob-shape blob-2"></span>
+    <span class="blob-shape blob-3"></span>
+  </div>
+
+  <header class="app-topbar" role="banner">
+    <a href="#today" class="app-brand" aria-label="HablaYa! home">
+      <img class="brand-logo-img app-brand-logo" src="/icons/hablaya-logo-light.png" alt="HablaYa!" width="118" height="38">
+    </a>
+    <div class="topbar-actions">
+      <button type="button" class="icon-btn" aria-label="Toggle theme">
+        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+      </button>
+      <button type="button" class="user-chip user-chip-btn" aria-label="Profile menu" aria-haspopup="menu" aria-expanded="false">
+        <span class="avatar" aria-hidden="true">A</span>
+        <span class="user-name">Alexandra International Longname</span>
+        <i class="fa-solid fa-chevron-down user-chip-caret" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <nav class="app-sidenav app-sidenav-2026" aria-label="Primary">
+    <ul>
+      <li><a href="#today" data-view="today"><i class="fa-solid fa-sun" aria-hidden="true"></i><span>Today</span></a></li>
+      <li><a href="#learn" data-view="learn"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Learn</span></a></li>
+      <li><a class="active" href="#talk" data-view="talk" aria-current="page"><i class="fa-solid fa-comments" aria-hidden="true"></i><span>Talk</span></a></li>
+      <li><a href="#practice" data-view="practice"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Practice</span></a></li>
+      <li><a href="#you?tab=progress" data-view="you"><i class="fa-solid fa-chart-line" aria-hidden="true"></i><span>Progress</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="main" class="app-main" tabindex="-1" data-active-view="talk" data-talk-mode="text">
+    <section class="view" data-view="talk">
+      <div class="talk-shell">
+        <div class="talk-mode-toggle" role="tablist" aria-label="Conversation mode">
+          <button type="button" class="talk-mode-btn" role="tab" aria-selected="false" tabindex="-1" aria-label="Switch to voice">
+            <i class="fa-solid fa-microphone" aria-hidden="true"></i>
+            <span>Voice</span>
+          </button>
+          <button type="button" class="talk-mode-btn is-active" role="tab" aria-selected="true" tabindex="0" aria-label="Switch to text">
+            <i class="fa-solid fa-keyboard" aria-hidden="true"></i>
+            <span>Text</span>
+          </button>
+        </div>
+
+        <div class="talk-host">
+          <div class="chat-shell chat-shell-2026 chat-shell-2026b tw:mx-auto tw:w-full tw:max-w-7xl tw:min-w-0 tw:overflow-hidden" data-density="ultra-minimal" style="--persona-accent: #22c55e;">
+            <div class="chat-history-host tw:min-w-0" data-slot="history">
+              <aside class="conv-list glass" aria-label="Conversation history">
+                <div class="conv-list-head">
+                  <h3>History</h3>
+                  <button type="button" class="icon-btn" aria-label="New chat">
+                    <i class="fa-solid fa-plus" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <label class="conv-list-search">
+                  <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                  <input class="conv-search-input" type="search" value="" placeholder="Search" aria-label="Search conversations">
+                </label>
+                <div class="conv-list-scroll">
+                  <div class="conv-list-group-label">Today</div>
+                  <button type="button" class="conv-item active">
+                    <span class="conv-item-title">Cafe check-in</span>
+                    <span class="conv-item-meta">Portuguese · A2</span>
+                  </button>
+                  <button type="button" class="conv-item">
+                    <span class="conv-item-title">Weekend plans</span>
+                    <span class="conv-item-meta">Spanish · B1</span>
+                  </button>
+                </div>
+                <button type="button" class="btn btn-primary conv-list-new">
+                  <i class="fa-solid fa-plus" aria-hidden="true"></i>
+                  <span>New chat</span>
+                </button>
+              </aside>
+            </div>
+
+            <div class="chat-main tw:min-w-0">
+              <header class="chat-topbar chat-topbar-2026 glass">
+                <button type="button" class="icon-btn chat-history-toggle" data-act="toggle-history" aria-controls="chat-history-drawer" aria-haspopup="dialog" aria-expanded="false" aria-label="History">
+                  <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                </button>
+                <button type="button" class="chat-persona-chip" data-act="chat-settings-open" aria-controls="chat-settings-dialog" aria-label="Change tutor" aria-haspopup="dialog" aria-expanded="false">
+                  <span class="chat-persona-avatar" aria-hidden="true"><span>AI</span></span>
+                  <span class="chat-persona-meta">
+                    <strong>Lucia</strong>
+                    <small>Conversation practice</small>
+                  </span>
+                  <i class="fa-solid fa-chevron-down chat-persona-cue" aria-hidden="true"></i>
+                </button>
+                <div class="chat-topbar-spacer"></div>
+                <button type="button" class="chip-btn chat-settings-btn" data-act="chat-settings-open" aria-controls="chat-settings-dialog" aria-haspopup="dialog" aria-expanded="false" aria-label="Settings">
+                  <i class="fa-solid fa-sliders" aria-hidden="true"></i>
+                </button>
+              </header>
+
+              <div class="chat-mode-bar" data-slot="modes">
+                <button type="button" class="chat-mode-current" data-act="chat-mode-menu" aria-haspopup="menu" aria-expanded="false">
+                  <i class="fa-solid fa-comment-dots" aria-hidden="true"></i>
+                  <span data-slot="mode-label">Chat</span>
+                  <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                </button>
+                <div class="chat-mode-menu glass" data-slot="mode-menu" role="menu" hidden>
+                  <button type="button" class="chat-mode-tab active" role="menuitemradio" aria-checked="true" data-mode="free">
+                    <i class="fa-solid fa-comment-dots" aria-hidden="true"></i>
+                    <span>Chat</span>
+                  </button>
+                  <button type="button" class="chat-mode-tab" role="menuitemradio" aria-checked="false" data-mode="translate">
+                    <i class="fa-solid fa-language" aria-hidden="true"></i>
+                    <span>Translate</span>
+                  </button>
+                  <button type="button" class="chat-mode-tab" role="menuitemradio" aria-checked="false" data-mode="explain">
+                    <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+                    <span>Explain</span>
+                  </button>
+                  <button type="button" class="chat-mode-tab" role="menuitemradio" aria-checked="false" data-mode="correct">
+                    <i class="fa-solid fa-spell-check" aria-hidden="true"></i>
+                    <span>Correct</span>
+                  </button>
+                </div>
+              </div>
+
+              <ol class="message-stream" role="log" aria-live="polite" aria-relevant="additions" aria-label="Conversation">
+                <li class="bubble bubble-assistant">
+                  <span class="avatar-tutor" aria-hidden="true">L</span>
+                  <div class="bubble-body glass">
+                    <div class="bubble-content">
+                      <p>Oi! Vamos practice a simple cafe order. What would you like to drink?</p>
+                    </div>
+                    <div class="bubble-footer">
+                      <span class="bubble-meta">Lucia</span>
+                      <button type="button" class="bubble-more" aria-label="Message actions" aria-haspopup="menu" aria-expanded="false">
+                        <i class="fa-solid fa-ellipsis" aria-hidden="true"></i>
+                      </button>
+                      <span class="bubble-actions" role="menu">
+                        <button type="button" role="menuitem" aria-label="Translate"><i class="fa-solid fa-language" aria-hidden="true"></i></button>
+                        <button type="button" role="menuitem" aria-label="Explain"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></button>
+                        <button type="button" role="menuitem" aria-label="Fix grammar"><i class="fa-solid fa-spell-check" aria-hidden="true"></i></button>
+                        <button type="button" role="menuitem" aria-label="Copy"><i class="fa-solid fa-copy" aria-hidden="true"></i></button>
+                        <button type="button" role="menuitem" aria-label="Play message"><i class="fa-solid fa-volume-high" aria-hidden="true"></i></button>
+                      </span>
+                    </div>
+                  </div>
+                </li>
+                <li class="bubble bubble-user">
+                  <div class="bubble-body">
+                    <div class="bubble-content">
+                      <p>Eu quero um cafe e um pao de queijo, por favor.</p>
+                    </div>
+                  </div>
+                </li>
+                <li class="bubble bubble-assistant">
+                  <span class="avatar-tutor" aria-hidden="true">L</span>
+                  <div class="bubble-body glass">
+                    <div class="bubble-content">
+                      <p>Great. Say: "Eu queria um cafe e um pao de queijo, por favor" for a softer, polite order.</p>
+                    </div>
+                    <div class="bubble-footer">
+                      <span class="bubble-meta">Lucia</span>
+                      <button type="button" class="bubble-more" aria-label="Message actions" aria-haspopup="menu" aria-expanded="false">
+                        <i class="fa-solid fa-ellipsis" aria-hidden="true"></i>
+                      </button>
+                      <span class="bubble-actions" role="menu">
+                        <button type="button" role="menuitem" aria-label="Translate"><i class="fa-solid fa-language" aria-hidden="true"></i></button>
+                        <button type="button" role="menuitem" aria-label="Explain"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></button>
+                        <button type="button" role="menuitem" aria-label="Copy"><i class="fa-solid fa-copy" aria-hidden="true"></i></button>
+                        <button type="button" role="menuitem" aria-label="Play message"><i class="fa-solid fa-volume-high" aria-hidden="true"></i></button>
+                      </span>
+                    </div>
+                  </div>
+                </li>
+              </ol>
+
+              <div class="chat-composer-host">
+                <form class="composer glass" aria-label="Compose message">
+                  <div class="quick-actions" role="menu" aria-label="Quick actions" hidden>
+                    <button type="button" class="qa-chip" role="menuitem"><span class="qa-chip-icon" aria-hidden="true"><i class="fa-solid fa-microphone-lines"></i></span><span>Voice</span></button>
+                    <button type="button" class="qa-chip" role="menuitem"><span class="qa-chip-icon" aria-hidden="true"><i class="fa-solid fa-microphone"></i></span><span>Dictate</span></button>
+                    <button type="button" class="qa-chip" role="menuitem"><span class="qa-chip-icon" aria-hidden="true"><i class="fa-solid fa-lightbulb"></i></span><span>Prompts</span></button>
+                    <button type="button" class="qa-chip" role="menuitem"><span class="qa-chip-icon" aria-hidden="true"><i class="fa-solid fa-paperclip"></i></span><span>Clip Coach</span></button>
+                    <button type="button" class="qa-chip" role="menuitem"><span class="qa-chip-icon" aria-hidden="true"><i class="fa-solid fa-language"></i></span><span>Translate</span></button>
+                    <button type="button" class="qa-chip" role="menuitem"><span class="qa-chip-icon" aria-hidden="true"><i class="fa-solid fa-wand-magic-sparkles"></i></span><span>Explain</span></button>
+                    <button type="button" class="qa-chip" role="menuitem"><span class="qa-chip-icon" aria-hidden="true"><i class="fa-solid fa-spell-check"></i></span><span>Fix grammar</span></button>
+                    <button type="button" class="qa-chip" role="menuitem"><span class="qa-chip-icon" aria-hidden="true"><i class="fa-solid fa-gamepad"></i></span><span>Play as game</span></button>
+                  </div>
+                  <div class="composer-row">
+                    <button type="button" class="composer-actions-btn" aria-label="Composer actions" aria-haspopup="menu" aria-expanded="false">
+                      <i class="fa-solid fa-plus" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="mic-btn" aria-pressed="false" aria-label="Voice input">
+                      <span class="mic-icon"><i class="fa-solid fa-microphone" aria-hidden="true"></i></span>
+                    </button>
+                    <textarea class="composer-input" rows="1" placeholder="Message Lucia..." enterkeyhint="send" aria-label="Message Lucia"></textarea>
+                    <button type="submit" class="send-btn" aria-label="Send">
+                      <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+            <wa-drawer id="chat-history-drawer" class="chat-history-drawer" data-slot="history-drawer" data-ui-overlay="chat-history" data-overlay-state="closed" placement="start" light-dismiss label="Conversation history">
+              <div class="chat-history-drawer-content" data-slot="history-drawer-content" data-history-surface="drawer"></div>
+            </wa-drawer>
+            <wa-dialog id="chat-settings-dialog" class="chat-settings-sheet glass" data-slot="chat-settings" data-ui-overlay="chat-settings" data-overlay-state="closed" light-dismiss label="Settings">
+              <div class="chat-settings-content">
+                <button type="button" class="chat-settings-persona" data-act="cycle-persona">
+                  <span class="chat-persona-avatar" aria-hidden="true"><span>AI</span></span>
+                  <span><strong>Lucia</strong><small>Conversation practice</small></span>
+                  <i class="fa-solid fa-shuffle" aria-hidden="true"></i>
+                </button>
+                <div class="chat-settings-row">
+                  <span>Practice language</span>
+                  <div data-slot="lang"></div>
+                </div>
+                <button type="button" class="chip-btn chat-level-chip" aria-label="Level">
+                  <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                  <span>A2</span>
+                </button>
+              </div>
+            </wa-dialog>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="app-bottombar app-bottombar-2026" role="navigation" aria-label="Mobile primary">
+    <a class="bb-tab" href="#today" data-view="today"><i class="fa-solid fa-sun" aria-hidden="true"></i><span>Today</span></a>
+    <a class="bb-tab" href="#learn" data-view="learn"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Learn</span></a>
+    <a class="bb-fab active" href="#talk?mode=voice" data-view="talk" aria-label="Talk to your tutor">
+      <span class="bb-fab-glow" aria-hidden="true"></span>
+      <i class="fa-solid fa-microphone" aria-hidden="true"></i>
+      <span class="bb-fab-label">Talk</span>
+    </a>
+    <a class="bb-tab" href="#practice" data-view="practice"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Practice</span></a>
+    <a class="bb-tab" href="#you?tab=progress" data-view="you"><i class="fa-solid fa-chart-line" aria-hidden="true"></i><span>Progress</span></a>
+  </nav>
+
+  <script type="module">
+    import { createLangPicker } from '/app/components/langPicker.js';
+
+    const manifest = await fetch('/asset-manifest.json', { cache: 'no-store' }).then((response) => response.json());
+    // style.min.css already contains the source fixture's HablaYa-owned WA
+    // token/part layer. Mark it as bundled so the adapter does not request the
+    // node_modules-only source theme from the dist-backed fixture server.
+    document.querySelector('link[href="/style.min.css"]').dataset.hablayaWebawesomeTheme = 'bundled';
+    const adapterPath = manifest.appChunks?.find((path) => /\/uiPrimitives-[^/]+\.js$/.test(path));
+    if (!adapterPath) throw new Error('The fixture requires the built UI-primitives chunk.');
+    const { bindOverlay, loadUiPrimitives } = await import(adapterPath);
+    await loadUiPrimitives(['drawer', 'dialog']);
+
+    const picker = createLangPicker({
+      value: 'pt',
+      exclude: ['es'],
+      compact: true,
+      labels: {
+        searchPlaceholder: 'Search languages...',
+        searchLabel: 'Search languages',
+        noMatches: 'No languages match "{query}".',
+        voiceReady: 'Voice ready',
+        toneBeta: 'Tone beta',
+        chooseLanguage: 'Practice language',
+      },
+      onChange: (code) => {
+        document.body.dataset.selectedLanguage = code;
+      },
+    });
+
+    picker.el.classList.add('chat-lang-picker');
+    document.querySelector('[data-slot="lang"]').appendChild(picker.el);
+
+    const shell = document.querySelector('.chat-shell-2026b');
+    const history = document.querySelector('.conv-list');
+    const historyHost = document.querySelector('[data-slot="history"]');
+    const historyDrawerHost = document.querySelector('[data-slot="history-drawer-content"]');
+    const historyMedia = matchMedia('(max-width: 1023px), (max-height: 640px)');
+    const historyOverlay = bindOverlay({
+      element: document.querySelector('[data-slot="history-drawer"]'),
+      trigger: () => document.querySelectorAll('[data-act="toggle-history"]'),
+      initialFocus: '.conv-search-input',
+    });
+    const settingsOverlay = bindOverlay({
+      element: document.querySelector('[data-slot="chat-settings"]'),
+      trigger: () => document.querySelectorAll('[data-act="chat-settings-open"]'),
+      initialFocus: '[data-act="cycle-persona"]',
+    });
+    const syncHistoryPlacement = () => {
+      const inDrawer = historyMedia.matches;
+      shell.dataset.historyMode = inDrawer ? 'compact' : 'inline';
+      history.dataset.historyContext = inDrawer ? 'drawer' : 'sidebar';
+      const header = history.querySelector('.conv-list-head');
+      if (header) header.hidden = inDrawer;
+      (inDrawer ? historyDrawerHost : historyHost).appendChild(history);
+      if (!inDrawer) historyOverlay.close({ reason: 'viewport-change', restoreFocus: false });
+    };
+    historyMedia.addEventListener('change', syncHistoryPlacement);
+    syncHistoryPlacement();
+
+    shell.addEventListener('click', (event) => {
+      const button = event.target.closest('button');
+      if (!button) return;
+      if (button.matches('[data-act="chat-settings-open"]')) {
+        historyOverlay.close({ reason: 'settings-open', restoreFocus: false });
+        settingsOverlay.open(button);
+      }
+      if (button.matches('[data-act="toggle-history"]')) {
+        settingsOverlay.close({ reason: 'history-open', restoreFocus: false });
+        historyOverlay.toggle(button);
+      }
+      if (button.matches('[data-act="chat-mode-menu"]')) {
+        const menu = document.querySelector('[data-slot="mode-menu"]');
+        const nextOpen = menu.hidden;
+        menu.hidden = !nextOpen;
+        button.setAttribute('aria-expanded', String(nextOpen));
+      }
+      if (button.matches('.composer-actions-btn')) {
+        const menu = document.querySelector('.quick-actions');
+        const nextOpen = menu.hidden;
+        menu.hidden = !nextOpen;
+        button.setAttribute('aria-expanded', String(nextOpen));
+      }
+      if (button.matches('.bubble-more')) {
+        const bubble = button.closest('.bubble');
+        const nextOpen = !bubble.classList.contains('bubble-actions-open');
+        bubble.classList.toggle('bubble-actions-open', nextOpen);
+        button.setAttribute('aria-expanded', String(nextOpen));
+      }
+    });
+  </script>
+</body>
+</html>

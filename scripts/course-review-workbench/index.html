@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="referrer" content="no-referrer">
+  <title>Course review workbench | HablaYa</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#review-workspace">Skip to current review</a>
+
+  <div class="app-shell" id="app" data-status="loading">
+    <header class="site-header">
+      <div class="brand-lockup">
+        <span class="brand-mark" aria-hidden="true">H!</span>
+        <div>
+          <p class="eyebrow">HablaYa editorial</p>
+          <h1>Course review workbench</h1>
+        </div>
+      </div>
+      <div class="header-actions">
+        <span class="private-chip"><span aria-hidden="true">●</span> Local and private</span>
+        <button class="button button-quiet" id="help-button" type="button" aria-haspopup="dialog">Keyboard help</button>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="privacy-notice" aria-labelledby="privacy-heading">
+        <div class="notice-symbol" aria-hidden="true">!</div>
+        <div>
+          <h2 id="privacy-heading">Private review material</h2>
+          <p>This workbench runs only on this computer. Do not upload, publish, forward, or screen-share its course material or audio. Every decision must reflect your own review.</p>
+        </div>
+      </section>
+
+      <section class="session-card" aria-labelledby="session-heading">
+        <div class="session-topline">
+          <div>
+            <p class="eyebrow">Active assignment</p>
+            <h2 id="session-heading">Reviewer identity</h2>
+          </div>
+          <div class="reviewer-identity">
+            <span class="identity-label">Opaque reviewer ID</span>
+            <output id="reviewer-id" class="identity-value" aria-live="polite">Loading…</output>
+          </div>
+        </div>
+
+        <div class="competence-block" aria-labelledby="competence-heading">
+          <div class="section-heading-row">
+            <div>
+              <h3 id="competence-heading">Language competence</h3>
+              <p>Select your real proficiency and explicitly attest it. Nothing is selected for you.</p>
+            </div>
+          </div>
+          <div class="competence-grid" id="competence-fields" aria-live="polite"></div>
+        </div>
+
+        <div class="progress-grid" aria-label="Assignment progress">
+          <article class="progress-card">
+            <div class="progress-copy">
+              <span>Audio reviews</span>
+              <strong id="audio-progress-copy">0 of 0</strong>
+            </div>
+            <div class="progress-track" role="progressbar" id="audio-progress" aria-label="Audio review progress" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0">
+              <span></span>
+            </div>
+          </article>
+          <article class="progress-card">
+            <div class="progress-copy">
+              <span>Curriculum reviews</span>
+              <strong id="curriculum-progress-copy">0 of 0</strong>
+            </div>
+            <div class="progress-track" role="progressbar" id="curriculum-progress" aria-label="Curriculum review progress" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0">
+              <span></span>
+            </div>
+          </article>
+          <article class="progress-card progress-card-total">
+            <div class="progress-copy">
+              <span>Entire assignment</span>
+              <strong id="total-progress-copy">0%</strong>
+            </div>
+            <div class="progress-track" role="progressbar" id="total-progress" aria-label="Entire assignment progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <span></span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="workbench-card" id="workbench-card" aria-labelledby="workbench-heading" aria-busy="false">
+        <div class="workbench-header">
+          <div>
+            <p class="eyebrow">One decision at a time</p>
+            <h2 id="workbench-heading" tabindex="-1">Review queue</h2>
+          </div>
+          <div class="save-status" id="save-status" role="status" aria-live="polite">
+            <span class="save-dot" aria-hidden="true"></span>
+            <span>Loading assignment…</span>
+          </div>
+        </div>
+
+        <div class="tab-list" role="tablist" aria-label="Review type">
+          <button class="tab-button" id="audio-tab" type="button" role="tab" aria-selected="true" aria-controls="review-workspace" data-tab="audio">
+            Audio
+            <span class="tab-count" id="audio-tab-count">0</span>
+          </button>
+          <button class="tab-button" id="curriculum-tab" type="button" role="tab" aria-selected="false" aria-controls="review-workspace" data-tab="curriculum" tabindex="-1">
+            Curriculum
+            <span class="tab-count" id="curriculum-tab-count">0</span>
+          </button>
+        </div>
+
+        <div class="sequential-mode-bar">
+          <label class="sequential-mode-toggle" for="sequential-mode">
+            <input id="sequential-mode" type="checkbox" aria-describedby="sequential-mode-description" disabled>
+            <span>
+              <strong>Sequential review mode</strong>
+              <span>One explicit clean approval, then the next pending item.</span>
+            </span>
+          </label>
+          <p id="sequential-mode-description">Session-only and off by default. Audio still requires complete playback; existing failed checks or issues block the fast action.</p>
+        </div>
+
+        <form class="filter-bar" id="filter-form" aria-label="Queue filters" autocomplete="off">
+          <label>
+            <span>Language</span>
+            <select id="language-filter" name="language">
+              <option value="all">All assigned</option>
+            </select>
+          </label>
+          <label>
+            <span>Level</span>
+            <select id="level-filter" name="level">
+              <option value="all">All levels</option>
+            </select>
+          </label>
+          <label>
+            <span>Status</span>
+            <select id="status-filter" name="status">
+              <option value="all">All statuses</option>
+              <option value="pending">Pending</option>
+              <option value="complete">Complete</option>
+              <option value="approved">Approved</option>
+              <option value="rejected">Rejected</option>
+              <option value="changes_requested">Changes requested</option>
+            </select>
+          </label>
+          <label class="search-field">
+            <span>Find by ID or metadata</span>
+            <input id="search-filter" name="search" type="search" placeholder="Search this queue" spellcheck="false">
+          </label>
+          <button class="button button-quiet clear-button" id="clear-filters" type="button">Clear filters</button>
+        </form>
+
+        <div class="workspace-grid">
+          <aside class="queue-panel" aria-labelledby="queue-heading">
+            <div class="queue-heading-row">
+              <h3 id="queue-heading">Items</h3>
+              <output id="queue-count">0 shown</output>
+            </div>
+            <ol class="queue-list" id="queue-list"></ol>
+          </aside>
+
+          <section class="review-panel" id="review-workspace" role="tabpanel" tabindex="-1" aria-labelledby="audio-tab">
+            <div class="loading-state" id="loading-state">
+              <div class="loading-spinner" aria-hidden="true"></div>
+              <h3 id="current-item-heading">Loading your private assignment</h3>
+              <p>Preparing packets, media, and any saved draft.</p>
+            </div>
+          </section>
+        </div>
+
+        <div class="workbench-actions">
+          <div class="navigation-actions">
+            <button class="button button-secondary" id="previous-item" type="button" disabled><span aria-hidden="true">←</span> Previous</button>
+            <button class="button button-secondary" id="next-item" type="button" disabled>Next <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="submission-actions">
+            <button class="button button-secondary" id="save-draft" type="button" disabled>Save draft</button>
+            <button class="button button-primary" id="export-review" type="button" disabled>Export completed review</button>
+          </div>
+        </div>
+        <p class="export-requirement" id="export-requirement">Export unlocks only after every assigned item has a valid explicit decision.</p>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast-region" id="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <dialog class="help-dialog" id="help-dialog" aria-labelledby="help-heading">
+    <div class="dialog-header">
+      <div>
+        <p class="eyebrow">Keyboard navigation</p>
+        <h2 id="help-heading">Move efficiently without rushing decisions</h2>
+      </div>
+      <button class="icon-button" id="close-help" type="button" aria-label="Close keyboard help">×</button>
+    </div>
+    <dl class="shortcut-list">
+      <div><dt><kbd>J</kbd> or <kbd>→</kbd></dt><dd>Next visible item</dd></div>
+      <div><dt><kbd>K</kbd> or <kbd>←</kbd></dt><dd>Previous visible item</dd></div>
+      <div><dt><kbd>1</kbd></dt><dd>Open Audio queue</dd></div>
+      <div><dt><kbd>2</kbd></dt><dd>Open Curriculum queue</dd></div>
+      <div><dt><kbd>Space</kbd></dt><dd>Play or pause audio when focus is outside a form control</dd></div>
+      <div><dt><kbd>S</kbd></dt><dd>Save draft when focus is outside a form control</dd></div>
+    </dl>
+    <p class="dialog-note">There is no global approval shortcut and no bulk approval action. Sequential mode confirms only the visible item after its evidence requirements are met.</p>
+  </dialog>
+
+  <noscript>
+    <div class="noscript-message">JavaScript is required to use this private review workbench.</div>
+  </noscript>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

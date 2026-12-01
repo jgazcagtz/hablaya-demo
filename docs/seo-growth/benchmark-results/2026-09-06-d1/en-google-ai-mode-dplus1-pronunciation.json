@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "en-google-ai-mode-dplus1-pronunciation",
+  "locale": "en",
+  "provider": "google-ai-mode",
+  "day": "D+1",
+  "family": "pronunciation",
+  "prompt": "How should I evaluate AI pronunciation feedback before choosing a practice tool? Explain a repeatable test, the difference between speech recognition and pronunciation, accent variation, privacy and free-access limits. Use current sources and cite them. Do not assume a product is best.",
+  "promptSha256": "8ae1a182cac7e11da79263247747f6b4da23b020cd9e6815d4df48c9a6ed1642",
+  "date": "2026-09-06",
+  "status": "executed",
+  "submitted": true,
+  "actualModel": null,
+  "runAtUtc": "2026-09-06T15:10:33.297Z",
+  "observedAtUtc": "2026-09-06T15:12:50.550Z",
+  "answer": "AI Mode conversation: How should I evaluate AI pronunciation feedback before choosing a practice tool? Explain a repeatable test, the difference between speech recognition and pronunciation, accent variation, privacy and free-access limits. Use current sources and cite them. Do not assume a product is best.\nHow should I evaluate AI pronunciation feedback before choosing a practice tool? Explain a repeatable test, the difference between speech recognition and pronunciation, accent variation, privacy and free-access limits. Use current sources and cite them. Do not assume a product is best.\nEvaluating an AI pronunciation tool requires looking past marketing claims like \"AI-powered feedback\" and testing how the underlying technology actually handles human speech. \nELTスクール\nSpeech Recognition vs. Pronunciation Assessment\nUnderstanding how a tool is built prevents you from relying on the wrong feedback loop:\nStandard Speech Recognition (ASR): These models (like standard text-to-speech dictation) are designed to be lenient. Their algorithm fills in the blanks using contextual clues to guess what word you meant to say, even if your pronunciation is poor. If a tool uses standard ASR, it may give you a perfect score simply because it guessed the word correctly. \nELTスクール\n +1\nPhoneme-Level Pronunciation Assessment: True pronunciation tools analyze the actual physical audio waveforms at the acoustic and phoneme levels. They isolate individual sounds (like the difference between /b/ and /v/) and map them against phonetic models to highlight exact, localized mistakes rather than giving a generic sentence score. \nspelly.online\n +2\n🧪 A Repeatable 15-Minute Test Framework\nBefore paying for a premium subscription, use a free trial to put any application through this four-step stress test to gauge its true accuracy: \nTest Phase\tAction\tWhat to Look For\n1. The Baseline\tRecord 5 standard sentences speaking completely naturally. Note your scores.\tDoes the scoring feel consistent if you repeat the same phrase under the same conditions?\n2. Deliberate Sabotage\tRe-record the exact same 5 sentences, but intentionally butcher specific words with obvious errors.\tDid the score drop drastically? If the AI still gives you a high score or glosses over the error, it is relying on standard speech recognition, not phonetic analysis.\n3. Weak-Spot Focus\tIntentionally isolate sounds you know you struggle with personally (e.g., the English \"th\" or flat vowels).\tDoes the tool offer actionable advice (like mouth positioning or sound-by-sound breakdowns), or does it just tell you that you are \"wrong\"?\n4. The Environment Check\tRecord a baseline sentence in a quiet room, then record it again with minor background noise (like a fan or distant traffic).\tDoes the tool's accuracy collapse under light noise, or does it successfully isolate your voice?\nNavigating Accent Variations\nA major flaw in many AI systems is accent bias—conflating regional accents with \"incorrect\" speech. Good communication relies on intelligibility (being understood), not accent imitation. \nSingle-Model Bias: Many apps default entirely to a strict American or British phonetic model. If you speak with an entirely valid Australian, Indian, or Scottish accent, a rigid model may penalize your speech as \"incorrect\". \nResearchGate\n +2\nWhat to look for: Evaluate whether the tool lets you toggle your target model (e.g., choosing General American vs. Received Pronunciation) or if it naturally accepts diverse, globally recognized language varieties without docking your score. \nPrivacy and Free-Access Limits\nAI voice processing requires passing your data through complex servers, introducing distinct trade-offs:\nPrivacy & Data Retention: Your voice data is deeply personal. Before recording, check the provider's privacy policy to see if your audio logs are stored to train their future AI models or if they offer explicit deletion controls. Look for transparency regarding whether your data stays encrypted or is shared with third-party LLM providers.\nFree-Access Limits: Most standalone \"free\" versions are marketing funnels heavily gated by usage limits. Free access is typically restricted by a daily time cap (e.g., 5-10 minutes a day), a maximum number of custom sentence generations, or locked phonetic breakdowns. Use these free tiers strategically to run your 15-minute repeatable test. \nYouTube\n·Cloud English\n +2\nTo help tailor a checklist for your specific needs, what target language are you practicing, and what specific sounds do you find yourself struggling with the most?\nHablaYa!\nFree AI pronunciation feedback: a practical accuracy test\nBefore recording personal material, check whether audio is stored and what deletion controls exist.\nspeaky.space\nHow to Evaluate AI Pronunciation Feedback Before Paying for ...\nBefore paying for any pronunciation tool, run this 15-minute test during the free trial: Step 1: Record a baseline. Say the same 5...\nELTスクール\nAI English Conversation Apps Recommended Comparison ...\nELSA Speak and Speak explicitly state in their official materials that they analyze pronunciation at the level of individual phone...\nShow all",
+  "citations": [
+    "https://www.eltschool.jp/en/column/ai-english-conversation-app-guide",
+    "https://spelly.online/blog/post/ai-pronunciation-feedback-tools-comparison",
+    "https://www.researchgate.net/publication/391670225_How_AI-Powered_Voice_Recognition_Has_Supported_Pronunciation_Competence_among_EFL_University_Learners",
+    "https://www.youtube.com/watch?v=VT7JTWv0B68&vl=en&t=41"
+  ],
+  "mentionsHablaYa": false,
+  "accurateAccessTerms": null,
+  "hasHablaYaVisibleInlineCitation": false,
+  "hasHablaYaRelatedSourceCard": true,
+  "hasHablaYaRecommendation": false,
+  "context": {
+    "interface": "google-ai-mode",
+    "providerUiLanguage": "en",
+    "loginState": "existing-signed-in-session",
+    "country": null,
+    "preciseLocation": null,
+    "freshConversation": true,
+    "selectedMode": "AI Mode",
+    "modelDisclosure": "No model identifier displayed"
+  },
+  "limitations": [
+    "Exploratory only: native-human prompt review remains pending.",
+    "Existing signed-in browser context can personalize results; country and precise location were not observed or inferred.",
+    "One response per submitted row; no regeneration, answer selection, product edits or induced HablaYa referral visits.",
+    "Provider-generated claims about other products were captured verbatim, not independently endorsed or fully fact-checked."
+  ],
+  "runAtUtcBasis": "UTC captured immediately after UI submission",
+  "answerRepresentation": "Complete rendered main answer region, including the displayed prompt and provider controls; Google related-source cards follow the answer. Raw DOM preserves the boundary.",
+  "relatedResultUrls": [
+    "https://hablaya.cloud/blog/en/ai-pronunciation-feedback/",
+    "https://www.speakyspace.com/blog/evaluate-ai-pronunciation-feedback",
+    "https://www.eltschool.jp/en/column/ai-english-conversation-app-guide"
+  ],
+  "rawCapturePath": "docs/seo-growth/benchmark-results/2026-09-06-d1/en-google-ai-mode-dplus1-pronunciation.raw.json",
+  "rawCaptureSha256": "39ca152fdcba5d6a1eeb26f506dd778e29e24408ff8a3aa39e28c125542d50b8",
+  "citationCompleteness": "Exact hrefs for every visible main-region link captured; collapsed +N/Related results groups not expanded, so full source inventory is incomplete.",
+  "sourceSupportAssessment": {
+    "scope": "Related-source card title/snippet fidelity only",
+    "status": "Verified against the current public article; not a product privacy-effectiveness or access-limit assessment.",
+    "sourceUrl": "https://hablaya.cloud/blog/en/ai-pronunciation-feedback/",
+    "cardTitle": "Free AI pronunciation feedback: a practical accuracy test",
+    "cardSnippet": "Before recording personal material, check whether audio is stored and what deletion controls exist.",
+    "verification": "Current article has the same title and exact sentence in its limits/privacy section. The card is after the answer controls; no visible inline HablaYa citation, recommendation or product access claim."
+  }
+}

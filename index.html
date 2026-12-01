@@ -1,0 +1,1562 @@
+<!DOCTYPE html>
+<html lang="es" data-theme-preference="system" data-theme="light" data-lang="es">
+<head>
+    <script src="/app/language-resolver.js"></script>
+    <script src="/app/acquisition-context.js"></script>
+    <script src="/app/head-landing.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#f3f1e7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0e1714" media="(prefers-color-scheme: dark)">
+    <meta name="color-scheme" content="light dark">
+    <meta name="format-detection" content="telephone=no">
+
+    <title>HablaYa: Free AI Language Tutor for Speaking Practice</title>
+    <meta name="description" content="Free AI language tutor for voice and text practice in your chosen language, with level-matched feedback and no credit card. Start speaking free.">
+    <meta name="keywords" content="AI language tutor, free AI voice tutor, AI conversation practice, HablaYa AI, proprietary AI tutor, AI roleplay tutor, AI personas, spaced repetition vocabulary, SRS flashcards, skill tree language learning, daily streak language, AI pronunciation coach, speak English, speak Spanish, speak Portuguese, speak French, speak Italian, speak German, speak Japanese, speak Mandarin, speak Korean, speak Arabic, speak Hindi, speak Dutch, speak Polish, speak Turkish, speak Indonesian, speak Russian, café roleplay, karaoke language learning, story mode language, real-time conversation AI, A0 to C2 language course, language learning app, no credit card, no subscription">
+    <meta name="author" content="LearnWG">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="rating" content="general">
+    <meta name="application-name" content="HablaYa!">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="HablaYa!">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="mobile-web-app-capable" content="yes">
+
+    <link rel="canonical" href="https://hablaya.cloud/">
+    <link rel="alternate" type="application/xml" title="Sitemap" href="/sitemap.xml">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="HablaYa!">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="ar_SA">
+    <meta property="og:locale:alternate" content="hi_IN">
+    <meta property="og:locale:alternate" content="nl_NL">
+    <meta property="og:locale:alternate" content="pl_PL">
+    <meta property="og:locale:alternate" content="tr_TR">
+    <meta property="og:locale:alternate" content="id_ID">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:url" content="https://hablaya.cloud/">
+    <meta property="og:title" content="HablaYa: Free AI Language Tutor for Speaking Practice">
+    <meta property="og:description" content="Free AI language tutor for voice and text practice in your chosen language, with level-matched feedback and no credit card. Start speaking free.">
+    <meta property="og:image" content="https://hablaya.cloud/icons/hablaya-logo-light.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta property="og:image:alt" content="HablaYa! AI language tutor logo">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@learnwg">
+    <meta name="twitter:creator" content="@learnwg">
+    <meta name="twitter:title" content="HablaYa: Free AI Language Tutor for Speaking Practice">
+    <meta name="twitter:description" content="Free AI language tutor for voice and text practice in your chosen language, with level-matched feedback and no credit card. Start speaking free.">
+    <meta name="twitter:image" content="https://hablaya.cloud/icons/hablaya-logo-light.png">
+
+    <link rel="dns-prefetch" href="https://www.gstatic.com">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="/fonts.css">
+    <link rel="stylesheet" href="/icons.css">
+    <!-- Font Awesome is self-hosted so app icons do not depend on cdnjs. -->
+    <link rel="icon" type="image/svg+xml" href="/icons/icon-192.svg">
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+    <link rel="stylesheet" href="/tailwind.min.css">
+    <link rel="stylesheet" href="/design-tokens.css">
+    <link rel="stylesheet" href="/style.min.css">
+    <link rel="stylesheet" href="/landing.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://hablaya.cloud/#org",
+          "name": "HablaYa!",
+          "alternateName": [
+            "Habla Ya",
+            "HablaYa AI"
+          ],
+          "url": "https://hablaya.cloud/",
+          "logo": "https://hablaya.cloud/icons/hablaya-logo-light.png",
+          "sameAs": [
+            "https://learnwg.vercel.app"
+          ],
+          "parentOrganization": {
+            "@type": "Organization",
+            "name": "LearnWG"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://hablaya.cloud/#website",
+          "url": "https://hablaya.cloud/",
+          "name": "HablaYa!",
+          "alternateName": [
+            "Habla Ya",
+            "HablaYa AI"
+          ],
+          "inLanguage": [
+            "es",
+            "en",
+            "pt",
+            "fr",
+            "it",
+            "de",
+            "ja",
+            "zh",
+            "ko",
+            "ar",
+            "hi",
+            "nl",
+            "pl",
+            "tr",
+            "id",
+            "ru"
+          ],
+          "publisher": {
+            "@id": "https://hablaya.cloud/#org"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "HablaYa: Free AI Language Tutor for Speaking Practice",
+          "alternateName": [
+            "Habla Ya",
+            "HablaYa AI"
+          ],
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web Browser",
+          "description": "HablaYa is a free AI language tutor for adaptive voice and text speaking practice in 16 languages, with pronunciation feedback, vocabulary, games, and personalized A0–C2 goals. Browser-native and installable as a PWA.",
+          "url": "https://hablaya.cloud/",
+          "featureList": [
+            "Proprietary HablaYa AI conversational engine",
+            "Live-voice tutor with low-latency WebRTC speech practice",
+            "Text chat mode with on-the-fly grammar + pronunciation correction",
+            "5 named conversational personas (Lucas, Marco, Nina, Sophia, Yuki)",
+            "Café roleplay scenarios for everyday conversation practice",
+            "Karaoke mode for pronunciation + intonation training",
+            "Mirror mode: side-by-side correction of your own speech",
+            "AI-illustrated story mode with adaptive plot branches",
+            "Spaced-repetition vocabulary deck (SRS)",
+            "Daily personalized goal ring + XP tracker",
+            "Streak tracking with milestone celebrations (3 / 7 / 14 / 30 / 60 / 100 / 200 / 365)",
+            "Personalized AI practice from Intro A0 to Advanced C2",
+            "Adaptive placement check (~6 minutes)",
+            "Real-time pronunciation scoring per syllable",
+            "Today dashboard with one-tap next-action ranking",
+            "Word of the day + daily phrase",
+            "Cross-device sync (PWA, phone / tablet / laptop)",
+            "Offline-friendly service worker",
+            "Dark + light themes",
+            "Reduced-motion + WCAG AA accessibility",
+            "16 learning languages: English, Spanish, Portuguese, French, Italian, German, Japanese, Mandarin, Korean, Arabic, Hindi, Dutch, Polish, Turkish, Indonesian, Russian",
+            "localized landing and dashboard UI in 16 languages"
+          ],
+          "offers": {
+            "@type": "Offer",
+            "name": "One free target language",
+            "price": "0",
+            "priceCurrency": "USD",
+            "category": "free",
+            "description": "AI practice is free in one selected target language. A one-time US$1+ supporter contribution unlocks switching the practice tools among all 16 languages. There are no subscriptions or trials."
+          }
+        },
+        {
+          "@type": "HowTo",
+          "name": "How to start learning a language with HablaYa!",
+          "description": "Three steps to begin practising a new language with an AI tutor.",
+          "totalTime": "PT5M",
+          "step": [
+            {
+              "@type": "HowToStep",
+              "position": 1,
+              "name": "Tell us your goal",
+              "text": "Pick what matters: travel, work, an exam, moving abroad. We design a personalized plan instantly."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 2,
+              "name": "Have real conversations",
+              "text": "Voice or text. Roleplay a job interview, order coffee in Rome, debate philosophy — every reply is corrected on the fly."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 3,
+              "name": "Watch your level rise",
+              "text": "Skill scoring updates automatically from Intro A0 to Advanced C2. See pronunciation, grammar, and vocabulary progress in real time."
+            }
+          ]
+        },
+        {
+          "@type": "ItemList",
+          "name": "HablaYa AI Tutors",
+          "description": "Five conversational personas you practice with on HablaYa.",
+          "itemListOrder": "https://schema.org/ItemListUnordered",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "Person",
+                "name": "Sophia",
+                "jobTitle": "Conversational tutor",
+                "description": "Warm and patient — great for first-time learners and travel scenarios."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "Person",
+                "name": "Lucas",
+                "jobTitle": "Conversational tutor",
+                "description": "Direct and energetic — business English, job interviews, public speaking."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "Person",
+                "name": "Marco",
+                "jobTitle": "Conversational tutor",
+                "description": "Italian café host — food, daily life, idioms, regional Italian."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "Person",
+                "name": "Nina",
+                "jobTitle": "Conversational tutor",
+                "description": "Playful and curious — travel, culture, debate, karaoke nights."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "Person",
+                "name": "Yuki",
+                "jobTitle": "Conversational tutor",
+                "description": "Calm and precise — pronunciation drills, mirror-mode correction, exam prep."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+</head>
+<body id="landing-home" class="auth-state-pending tw:min-h-dvh tw:bg-hy-canvas tw:text-hy-text tw:antialiased">
+    <!-- Skip link — keyboard / screen-reader users can bypass the promo banner,
+         primary nav and hero to land directly on the first interactive heading.
+         Visually hidden until focused; styled in style.css under `.skip-link`. -->
+    <a href="#main-content" class="skip-link" data-i18n="skipToMain">Skip to main content</a>
+
+    <!-- Intro Page -->
+    <div id="intro-page" class="intro-page" hidden aria-hidden="true" inert data-nosnippet>
+        <div class="intro-content">
+            <div class="intro-header">
+                <div class="intro-logo">
+                    <img class="brand-logo-img intro-brand-logo" src="/icons/responsive/hablaya-logo-light-256.webp" srcset="/icons/responsive/hablaya-logo-light-512.webp 2x" alt="HablaYa!" width="160" height="51" loading="eager" decoding="async" fetchpriority="high">
+                    <p class="sr-only">HablaYa!</p>
+            </div>
+                <div class="intro-language-selector">
+                    <button type="button" class="lang-btn" data-action="set-lang" data-lang="es" aria-label="Español">
+                        <span class="flag" data-lang-badge="es" aria-hidden="true"></span>
+                        <span class="lang-text">ES</span>
+                    </button>
+                    <button type="button" class="lang-btn" data-action="set-lang" data-lang="en" aria-label="English">
+                        <span class="flag" data-lang-badge="en" aria-hidden="true"></span>
+                        <span class="lang-text">EN</span>
+                    </button>
+                    <button type="button" class="lang-btn" data-action="set-lang" data-lang="pt" aria-label="Português">
+                        <span class="flag" data-lang-badge="pt" aria-hidden="true"></span>
+                        <span class="lang-text">PT</span>
+                    </button>
+                    <button type="button" class="lang-btn" data-action="set-lang" data-lang="fr" aria-label="Français">
+                        <span class="flag" data-lang-badge="fr" aria-hidden="true"></span>
+                        <span class="lang-text">FR</span>
+                    </button>
+                    <button type="button" class="lang-btn" data-action="set-lang" data-lang="it" aria-label="Italiano">
+                        <span class="flag" data-lang-badge="it" aria-hidden="true"></span>
+                        <span class="lang-text">IT</span>
+                    </button>
+                    <button type="button" class="lang-btn" data-action="set-lang" data-lang="de" aria-label="Deutsch">
+                        <span class="flag" data-lang-badge="de" aria-hidden="true"></span>
+                        <span class="lang-text">DE</span>
+                    </button>
+                    <button type="button" class="lang-btn" data-action="set-lang" data-lang="ja" aria-label="日本語">
+                        <span class="flag" data-lang-badge="ja" aria-hidden="true"></span>
+                        <span class="lang-text">JA</span>
+                    </button>
+                    <button type="button" class="lang-btn" data-action="set-lang" data-lang="zh" aria-label="中文">
+                        <span class="flag" data-lang-badge="zh" aria-hidden="true"></span>
+                        <span class="lang-text">ZH</span>
+                    </button>
+                    <button type="button" class="lang-btn" data-action="set-lang" data-lang="ko" aria-label="한국어">
+                        <span class="flag" data-lang-badge="ko" aria-hidden="true"></span>
+                        <span class="lang-text">KO</span>
+                    </button>
+                    <button type="button" class="lang-btn" data-action="set-lang" data-lang="ar" aria-label="العربية">
+                        <span class="flag" data-lang-badge="ar" aria-hidden="true"></span>
+                        <span class="lang-text">AR</span>
+                    </button>
+                    <button type="button" class="lang-btn" data-action="set-lang" data-lang="hi" aria-label="हिन्दी">
+                        <span class="flag" data-lang-badge="hi" aria-hidden="true"></span>
+                        <span class="lang-text">HI</span>
+                    </button>
+                    <button type="button" class="lang-btn" data-action="set-lang" data-lang="nl" aria-label="Nederlands">
+                        <span class="flag" data-lang-badge="nl" aria-hidden="true"></span>
+                        <span class="lang-text">NL</span>
+                    </button>
+                    <button type="button" class="lang-btn" data-action="set-lang" data-lang="pl" aria-label="Polski">
+                        <span class="flag" data-lang-badge="pl" aria-hidden="true"></span>
+                        <span class="lang-text">PL</span>
+                    </button>
+                    <button type="button" class="lang-btn" data-action="set-lang" data-lang="tr" aria-label="Türkçe">
+                        <span class="flag" data-lang-badge="tr" aria-hidden="true"></span>
+                        <span class="lang-text">TR</span>
+                    </button>
+                    <button type="button" class="lang-btn" data-action="set-lang" data-lang="id" aria-label="Bahasa Indonesia">
+                        <span class="flag" data-lang-badge="id" aria-hidden="true"></span>
+                        <span class="lang-text">ID</span>
+                    </button>
+                    <button type="button" class="lang-btn" data-action="set-lang" data-lang="ru" aria-label="Русский">
+                        <span class="flag" data-lang-badge="ru" aria-hidden="true"></span>
+                        <span class="lang-text">RU</span>
+                    </button>
+        </div>
+    </div>
+
+            <div class="intro-hero">
+                <div class="intro-text">
+                    <h2 class="intro-title" data-i18n="introTitle">Domina idiomas conversando con IA</h2>
+                    <p class="intro-subtitle" data-i18n="introSubtitle">Practica 16 idiomas - ingles, espanol, portugues, frances, italiano, aleman, japones, mandarin, coreano, arabe, hindi, neerlandes, polaco, turco, indonesio y ruso - 24/7 con nuestro tutor de IA</p>
+                    <div class="intro-features">
+                        <div class="feature-item">
+                            <span data-landing-icon="robot" aria-hidden="true"></span>
+                            <span data-i18n="introFeature1">IA Adaptativa</span>
+        </div>
+                        <div class="feature-item">
+                            <span data-landing-icon="clock" aria-hidden="true"></span>
+                            <span data-i18n="introFeature2">24/7 Disponible</span>
+    </div>
+                        <div class="feature-item">
+                            <span data-landing-icon="mic" aria-hidden="true"></span>
+                            <span data-i18n="introFeature3">Reconocimiento de Voz</span>
+        </div>
+    </div>
+                </div>
+                <div class="intro-visual">
+                    <div class="chat-preview">
+                        <div class="chat-message bot">
+                            <div class="message-avatar"><span data-landing-icon="robot" aria-hidden="true"></span></div>
+                            <div class="message-content">
+                                <p data-i18n="introChat1">¡Hola! ¿Cómo estás hoy?</p>
+                            </div>
+                        </div>
+                        <div class="chat-message user">
+                            <div class="message-content">
+                                <p data-i18n="introChat2">¡Muy bien! Quiero practicar inglés</p>
+                </div>
+                            <div class="message-avatar"><span data-landing-icon="user" aria-hidden="true"></span></div>
+                </div>
+                        <div class="chat-message bot">
+                            <div class="message-avatar"><span data-landing-icon="robot" aria-hidden="true"></span></div>
+                            <div class="message-content">
+                                <p data-i18n="introChat3">¡Perfecto! Empecemos con una conversación básica...</p>
+        </div>
+    </div>
+                </div>
+                </div>
+                </div>
+            
+            <div class="intro-cta">
+                <button type="button" class="btn primary intro-btn" data-action="start-app" data-i18n="introStartBtn">
+                    <span data-landing-icon="rocket" aria-hidden="true"></span>
+                    Comenzar Ahora
+                </button>
+                <button type="button" class="btn secondary intro-login-btn" data-action="show-login" data-i18n="loginButton">
+                    <span data-landing-icon="login" aria-hidden="true"></span>
+                    Iniciar Sesión
+                </button>
+                <p class="intro-note" data-i18n="introNote">Todas las funciones gratis en un idioma • US$1+ una sola vez para cambiar entre 16</p>
+                </div>
+        </div>
+    </div>
+
+    <!-- Legacy in-landing dashboard removed: signed-in users auto-bounce
+         to /app.html#today within ~200ms of the auth observer firing
+         (see redirectToDashboard call in script.js). The full SPA dashboard
+         lives at /app/views/home.js — keeping a duplicate marketing-side
+         shell only created flicker + a divergent logout path. -->
+
+    <!-- Main App Container -->
+    <div id="main-app" class="app-container" style="display: none;" inert data-nosnippet>
+        <!-- Promotional Banner -->
+        <div id="promo-banner" class="promo-banner">
+            <div class="promo-content">
+                <div class="promo-text">
+                    <span class="promo-icon" data-landing-icon="party" aria-hidden="true"></span>
+                    <span class="promo-message" data-i18n="promoMessage">Un idioma gratis · US$1+ una sola vez para cambiar entre 16</span>
+                </div>
+                <button type="button" class="promo-close" data-action="close-promo" aria-label="Close promotional banner" data-i18n-aria="promoBannerClose">
+                    <span data-landing-icon="close" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Language and Currency Selector -->
+        <div id="language-currency-selector" class="language-currency-selector" style="display: none;">
+            <div class="selector-header">
+                <h4 data-i18n="settingsTitle">Configuración</h4>
+                <button type="button" class="selector-close" data-action="close-lang-selector" aria-label="Close settings">
+                    <span data-landing-icon="close" aria-hidden="true"></span>
+                </button>
+            </div>
+            <div class="selector-group">
+                <label for="language-select" data-i18n="languageLabel">Idioma:</label>
+                <select id="language-select" data-change-action="set-lang">
+                    <option value="es" selected>Español</option>
+                    <option value="en">English</option>
+                    <option value="pt">Português</option>
+                    <option value="fr">Français</option>
+                    <option value="it">Italiano</option>
+                    <option value="de">Deutsch</option>
+                    <option value="ja">日本語</option>
+                    <option value="zh">中文</option>
+                    <option value="ko">한국어</option>
+                    <option value="ar">العربية</option>
+                    <option value="hi">हिन्दी</option>
+                    <option value="nl">Nederlands</option>
+                    <option value="pl">Polski</option>
+                    <option value="tr">Türkçe</option>
+                    <option value="id">Bahasa Indonesia</option>
+                    <option value="ru">Русский</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Modals -->
+        <div id="about-modal" class="modal">
+            <div class="modal-content">
+                <button type="button" class="close-modal" aria-label="Close"><span data-landing-icon="close" aria-hidden="true"></span></button>
+                <div class="modal-icon"><span data-landing-icon="building" aria-hidden="true"></span></div>
+                <h3 data-i18n="aboutTitle">About LearnWG</h3>
+                <p data-i18n="aboutText">LearnWG is an innovative edtech company creating AI-powered language learning solutions that make mastering new languages accessible, effective, and enjoyable for everyone.</p>
+                <div class="modal-footer">
+                    <a href="https://learnwg.vercel.app" class="btn primary" target="_blank">Visit LearnWG</a>
+                </div>
+            </div>
+        </div>
+
+        <div id="privacy-modal" class="modal">
+            <div class="modal-content">
+                <button type="button" class="close-modal" aria-label="Close"><span data-landing-icon="close" aria-hidden="true"></span></button>
+                <div class="modal-icon"><span data-landing-icon="shield" aria-hidden="true"></span></div>
+                <h3 data-i18n="privacyTitle">Privacy Policy</h3>
+                <p data-i18n="privacyText">We prioritize your privacy. Your data is encrypted and used solely to enhance your learning experience. We never sell or share your information with third parties without explicit consent.</p>
+            </div>
+        </div>
+
+        <div id="terms-modal" class="modal">
+            <div class="modal-content">
+                <button type="button" class="close-modal" aria-label="Close"><span data-landing-icon="close" aria-hidden="true"></span></button>
+                <div class="modal-icon"><span data-landing-icon="file" aria-hidden="true"></span></div>
+                <h3 data-i18n="termsTitle">Terms of Service</h3>
+                <p data-i18n="termsText">By accessing HablaYa!, you agree to our terms. AI practice is free in one selected target language. A one-time US$1+ supporter contribution unlocks switching those practice tools among all 16 languages.</p>
+            </div>
+        </div>
+
+        <!-- Unified Auth Modal — one form, two buttons (sign-in / create account) -->
+        <div id="auth-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+            <div class="modal-content">
+                <button type="button" class="close-modal" data-act="close-auth" aria-label="Dismiss" data-i18n-aria="common.dismiss"><span data-landing-icon="close" aria-hidden="true"></span></button>
+                <div class="modal-icon"><span data-landing-icon="user-circle" aria-hidden="true"></span></div>
+                <h3 id="auth-modal-title" data-i18n="authContinueTitle">Sign in or create your account</h3>
+                <div class="acquisition-auth-context" data-acquisition-auth hidden>
+                    <strong>HablaYa <span class="brand-parent">by LearnWG</span></strong>
+                    <h4><span data-i18n="signupButton">Sign Up</span> <span data-acquisition-language></span></h4>
+                </div>
+                <button type="button" class="btn btn-google" id="auth-google-btn">
+                    <svg class="google-icon" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+                        <path fill="#4285f4" d="M17.64 9.2c0-.64-.06-1.25-.16-1.84H9v3.48h4.84a4.14 4.14 0 0 1-1.8 2.72v2.26h2.92c1.7-1.57 2.68-3.88 2.68-6.62Z"/>
+                        <path fill="#34a853" d="M9 18c2.43 0 4.47-.8 5.96-2.18l-2.92-2.26c-.8.54-1.84.86-3.04.86-2.34 0-4.33-1.58-5.04-3.72H.94v2.33A9 9 0 0 0 9 18Z"/>
+                        <path fill="#fbbc05" d="M3.96 10.7A5.41 5.41 0 0 1 3.68 9c0-.59.1-1.16.28-1.7V4.97H.94A9 9 0 0 0 0 9c0 1.45.34 2.82.94 4.03l3.02-2.33Z"/>
+                        <path fill="#ea4335" d="M9 3.58c1.32 0 2.5.46 3.44 1.35l2.59-2.59A8.68 8.68 0 0 0 9 0 9 9 0 0 0 .94 4.97L3.96 7.3C4.67 5.16 6.66 3.58 9 3.58Z"/>
+                    </svg>
+                    <span data-i18n="googleSignIn">Continue with Google</span>
+                </button>
+                <p class="auth-perk" data-i18n="googleSignInPerk">AI practice free in one language — no credit card</p>
+                <div class="auth-divider"><span data-i18n="orWith">or</span></div>
+                <form id="auth-form" class="auth-form">
+                    <div class="form-group">
+                        <label for="auth-name" data-i18n="authNameOptional">Name (only for new accounts)</label>
+                        <input type="text" id="auth-name" autocomplete="name" aria-required="false">
+                    </div>
+                    <div class="form-group">
+                        <label for="auth-email" data-i18n="emailLabel">Email</label>
+                        <input type="email" id="auth-email" autocomplete="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="auth-password" data-i18n="passwordLabel">Password</label>
+                        <div class="input-with-toggle">
+                            <input type="password" id="auth-password" minlength="6" autocomplete="current-password" required>
+                            <button type="button" class="pw-toggle" data-target="auth-password" aria-label="Password" data-i18n-aria="passwordLabel" aria-controls="auth-password" aria-pressed="false">
+                                <span data-landing-icon="eye" aria-hidden="true"></span>
+                            </button>
+                        </div>
+                    </div>
+                    <button type="button" class="auth-link-button" id="forgot-password-link" data-i18n="forgotPassword">Forgot password?</button>
+                    <p class="auth-note" data-i18n="emailTrialNote">AI practice is free in one selected target language. A one-time US$1+ supporter contribution unlocks switching those practice tools among all 16 languages.</p>
+                    <p class="auth-support-note" data-i18n="supportHablaYaNote">HablaYa stays free through optional donations.</p>
+                    <p class="acquisition-auth-proof" data-acquisition-auth hidden><a href="/product-testing/" data-i18n="productTesting">Product testing</a></p>
+                    <div class="auth-actions-row">
+                        <button type="submit" class="btn primary" id="auth-signin-btn" data-i18n="loginButton">Log In</button>
+                        <button type="button" class="btn secondary" id="auth-signup-btn" data-i18n="signupButton">Sign Up</button>
+                    </div>
+                    <div id="auth-error" class="auth-error" role="alert" aria-live="polite"></div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Forgot Password Modal -->
+        <div id="forgot-password-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="forgot-password-title">
+            <div class="modal-content">
+                <button type="button" class="close-modal" data-act="close-forgot" aria-label="Close"><span data-landing-icon="close" aria-hidden="true"></span></button>
+                <div class="modal-icon"><span data-landing-icon="key" aria-hidden="true"></span></div>
+                <h3 id="forgot-password-title" data-i18n="forgotPasswordTitle">Reset your password</h3>
+                <p class="auth-note" data-i18n="forgotPasswordBody">Enter your email and we'll send you a link to create a new password.</p>
+                <form id="forgot-password-form" class="auth-form">
+                    <div class="form-group">
+                        <label for="forgot-password-email" data-i18n="emailLabel">Email</label>
+                        <input type="email" id="forgot-password-email" autocomplete="email" required>
+                    </div>
+                    <button type="submit" class="btn primary" data-i18n="forgotPasswordSendBtn">Send reset link</button>
+                    <div class="auth-footer">
+                        <button type="button" class="auth-link-button" id="forgot-back-to-login" data-i18n="forgotPasswordBackToLogin">← Back to log in</button>
+                    </div>
+                    <div id="forgot-password-error" class="auth-error" role="alert" aria-live="polite"></div>
+                </form>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Main App Container -->
+<div class="app-container tw:min-h-dvh tw:w-full" id="app-container">
+        <!-- Navigation -->
+        <nav class="main-nav tw:sticky tw:top-0 tw:z-50" aria-label="Primary">
+            <div class="nav-container tw:mx-auto tw:flex tw:w-full tw:max-w-7xl tw:items-center tw:justify-between tw:gap-4">
+                <a href="/" class="logo" aria-label="HablaYa! home">
+                    <img class="brand-logo-img nav-brand-logo" src="/icons/responsive/hablaya-logo-light-256.webp" srcset="/icons/responsive/hablaya-logo-light-512.webp 2x" alt="HablaYa!" width="132" height="42" loading="eager" decoding="async" fetchpriority="high">
+                    <span class="brand-parent">by LearnWG</span>
+                </a>
+                <div class="nav-links">
+                    <a href="#languages" class="nav-link" data-i18n="navLanguages">Languages</a>
+                    <a href="#how-it-works" class="nav-link" data-i18n="navHow">How it works</a>
+                    <a href="#difference" class="nav-link" data-i18n="navDifference">Why HablaYa</a>
+                    <a href="#ask-ai" class="nav-link" data-i18n="navAskAi">Ask AI</a>
+                    <a href="/blog/" class="nav-link" data-i18n="navBlog">Blog</a>
+                    <a href="#faq" class="nav-link" data-i18n="navFaq">FAQ</a>
+                    <button id="auth-btn" class="btn secondary" data-show-when="signed-out" data-i18n="loginButton">Log In</button>
+                    <a id="open-app-btn" class="btn primary" href="/app.html#today" data-show-when="signed-in" data-i18n="openApp" hidden>Open app</a>
+                    <button id="lang-selector-toggle" class="lang-toggle" aria-label="Language and currency settings">
+                        <span data-landing-icon="settings" aria-hidden="true"></span>
+                    </button>
+                    <button id="lang-toggle" class="lang-toggle" aria-label="Toggle language">
+                        <span class="lang-flag" data-lang-badge="es" aria-hidden="true"></span>
+                        <span class="lang-text">ES</span>
+                    </button>
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Change theme" title="Change theme" data-i18n-aria="a11y.changeTheme">
+                        <span class="theme-icon" data-landing-icon="moon" aria-hidden="true"></span>
+                    </button>
+                </div>
+                <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <span class="menu-icon" data-landing-icon="menu" aria-hidden="true"></span>
+                </button>
+            </div>
+        </nav>
+
+        <main id="main-content" tabindex="-1" data-landing-refresh="v230">
+
+        <!-- Hero Section -->
+        <section class="hero hero-2026 tw:relative tw:isolate tw:overflow-hidden" aria-labelledby="hero-title">
+            <div class="hero-aurora" aria-hidden="true">
+                <span class="aurora aurora-1"></span>
+                <span class="aurora aurora-2"></span>
+                <span class="aurora aurora-3"></span>
+                <span class="hero-grid"></span>
+            </div>
+
+            <div class="hero-content tw:mx-auto tw:grid tw:w-full tw:max-w-7xl tw:items-center tw:gap-8">
+                <div class="hero-text tw:min-w-0">
+                    <span class="hero-eyebrow">
+                        <span class="eyebrow-dot" aria-hidden="true"></span>
+                        <span data-i18n="heroEyebrow">Adaptive AI fluency engine · Voice-first</span>
+                    </span>
+                    <h1 id="hero-title" class="hero-title" aria-labelledby="hero-primary hero-context hero-purpose">
+                        <span id="hero-primary" data-i18n="heroLine1">Free AI speaking practice</span>
+                        <span class="hero-rotator">
+                            <span id="hero-context" class="rotator-prefix" data-i18n="heroLine2">for</span>
+                            <span class="rotator-words" aria-hidden="true">
+                                <span id="hero-purpose" class="rotator-word is-active" data-i18n="rotator1">travel.</span>
+                                <span class="rotator-word" data-i18n="rotator2">work.</span>
+                                <span class="rotator-word" data-i18n="rotator3">exams.</span>
+                                <span class="rotator-word" data-i18n="rotator4">daily life.</span>
+                                <span class="rotator-word" data-i18n="rotator5">confidence.</span>
+                            </span>
+                        </span>
+                    </h1>
+                    <p class="subtitle" data-i18n="heroSubtitle2026">Practice speaking with a free AI language tutor in 16 languages. Get adaptive voice and text feedback, personalized A0–C2 goals, and no credit card.</p>
+
+                    <div class="cta-buttons">
+                        <a href="/index.html?entry=onboarding#signup" class="btn primary btn-glow" data-i18n="getAccess2026">
+                            <span data-landing-icon="rocket" aria-hidden="true"></span>
+                            <span>Start practicing free</span>
+                        </a>
+                        <a href="#how-it-works" class="btn secondary btn-ghost" data-i18n="watchDemo">
+                            <span data-landing-icon="play" aria-hidden="true"></span>
+                            <span>See how it works</span>
+                        </a>
+                    </div>
+
+                    <ul class="hero-trust" aria-label="Trust signals">
+                        <li><span data-landing-icon="shield" aria-hidden="true"></span><span data-i18n="trust1">No credit card</span></li>
+                        <li><span data-landing-icon="globe" aria-hidden="true"></span><span data-i18n="trust2">16 languages</span></li>
+                        <li><span data-landing-icon="gift" aria-hidden="true"></span><span data-i18n="trust3">AI practice free in one language</span></li>
+                        <li><span data-landing-icon="users" aria-hidden="true"></span><span data-i18n="trust4">5 AI personas</span></li>
+                        <li><span data-landing-icon="rotate" aria-hidden="true"></span><span data-i18n="trust5">Spaced-repetition vocab</span></li>
+                        <li><span data-landing-icon="fire" aria-hidden="true"></span><span data-i18n="trust6">Daily streaks · skill tree</span></li>
+                    </ul>
+                </div>
+
+                <div class="hero-visual tw:min-w-0">
+                    <picture class="hero-human-media">
+                        <source type="image/avif" srcset="/images/responsive/landing-human-moment-320.avif 320w, /images/responsive/landing-human-moment-640.avif 640w, /images/responsive/landing-human-moment-960.avif 960w" sizes="(max-width: 640px) 36vw, (max-width: 899px) 240px, (max-width: 1099px) 44vw, 540px">
+                        <img src="/images/responsive/landing-human-moment-640.webp" srcset="/images/responsive/landing-human-moment-320.webp 320w, /images/responsive/landing-human-moment-640.webp 640w, /images/responsive/landing-human-moment-960.webp 960w, /images/generated/landing-human-moment.webp 1536w" sizes="(max-width: 640px) 36vw, (max-width: 899px) 240px, (max-width: 1099px) 44vw, 540px" alt="Learner practicing voice and chat with HablaYa" width="1536" height="960" loading="eager" decoding="async" fetchpriority="high">
+                    </picture>
+                    <div class="hero-orb" aria-hidden="true">
+                        <div class="orb-ring orb-ring-1"></div>
+                        <div class="orb-ring orb-ring-2"></div>
+                        <div class="orb-ring orb-ring-3"></div>
+                    </div>
+
+                    <!-- experience-preview:start -->
+                    <div class="experience-voice-preview" role="img" aria-label="Voice mode" data-i18n-aria="snapshotVoiceTitle">
+                        <div class="experience-preview-header"><span class="experience-preview-avatar" aria-hidden="true">S</span><div><strong>Sophia</strong><span data-i18n="snapshotVoiceTitle">Voice mode</span></div><span class="experience-preview-status" data-i18n="voice2.handsFree">Hands-free</span></div>
+                        <div class="experience-preview-conversation"><p lang="en" dir="ltr">I'd like a coffee, please.</p><p lang="es" dir="ltr">Quisiera un café, por favor.</p></div>
+                        <div class="experience-preview-assist" aria-hidden="true"><span data-i18n="voice2.repeat">Repeat</span><span data-i18n="voice2.slower">Slower</span><span data-i18n="voice2.helpAnswer">Help me answer</span></div>
+                        <div class="experience-preview-dock" aria-hidden="true"><span data-landing-icon="mic"></span><span data-i18n="voice2.doneSpeaking">Done speaking</span></div>
+                    </div>
+                    <!-- experience-preview:end -->
+                    <div class="hero-chat-card glass" role="img" aria-label="Live conversation preview between learner and AI tutor">
+                        <div class="chat-card-header">
+                            <div class="chat-card-avatar">
+                                <span class="chat-avatar-icon" data-landing-icon="sparkles" aria-hidden="true"></span>
+                                <span class="chat-online" aria-hidden="true"></span>
+                            </div>
+                            <div class="chat-card-meta">
+                                <strong data-i18n="tutorName">HablaYa! Tutor</strong>
+                                <span class="chat-card-status">
+                                    <span class="dot" aria-hidden="true"></span>
+                                    <span data-i18n="liveNow">Live · adapting to your level</span>
+                                </span>
+                            </div>
+                            <span class="chat-card-sample" data-i18n="chatSampleTag">Sample</span>
+                            <span class="chat-card-flag" data-landing-icon="globe" aria-hidden="true"></span>
+                        </div>
+                        <div class="chat-card-body">
+                            <div class="chat-bubble bot">
+                                <p data-i18n="heroChat1">¿Listo para una sesión de 5 minutos? Cuéntame sobre tu fin de semana.</p>
+                            </div>
+                            <div class="chat-bubble user">
+                                <p data-i18n="heroChat2">I went hiking… how do I say "vista" in English?</p>
+                            </div>
+                            <div class="chat-bubble bot">
+                                <p data-i18n="heroChat3"><strong>"View"</strong> — try: "The view from the top was incredible."</p>
+                            </div>
+                            <div class="chat-bubble typing" aria-label="Tutor is typing">
+                                <span></span><span></span><span></span>
+                            </div>
+                        </div>
+                        <div class="chat-card-footer">
+                            <span class="chat-action" data-landing-icon="mic" aria-hidden="true"></span>
+                            <div class="chat-input-mock" data-i18n="chatPlaceholder">Type or speak in any language…</div>
+                            <span class="chat-action chat-send" data-landing-icon="send" aria-hidden="true"></span>
+                        </div>
+                    </div>
+
+                    <div class="hero-floater hero-floater-1 glass" aria-hidden="true">
+                        <span data-landing-icon="volume" aria-hidden="true"></span>
+                        <span data-i18n="floater1">Pronunciation feedback</span>
+                    </div>
+                    <div class="hero-floater hero-floater-2 glass" aria-hidden="true">
+                        <span data-landing-icon="fire" aria-hidden="true"></span>
+                        <span data-i18n="floater2">Daily practice streaks</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-stats" role="list" aria-label="HablaYa! by the numbers">
+                <div class="stat-pill" role="listitem">
+                    <span class="stat-num">16</span>
+                    <span class="stat-label" data-i18n="stat2">Languages</span>
+                </div>
+                <div class="stat-pill" role="listitem">
+                    <span class="stat-num">Intro - CEFR A0 to Advanced - CEFR C2</span>
+                    <span class="stat-label" data-i18n="stat3">Every level</span>
+                </div>
+                <div class="stat-pill" role="listitem">
+                    <span class="stat-num">24/7</span>
+                    <span class="stat-label" data-i18n="stat4">Always on</span>
+                </div>
+                <div class="stat-pill" role="listitem">
+                    <span class="stat-num">$0</span>
+                    <span class="stat-label" data-i18n="stat5">Always free</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust strip -->
+        <section class="trust-strip" aria-label="What you get">
+            <span class="trust-strip-label" data-i18n="trustStrip">16 languages · Voice + text · Saved vocab · Pronunciation feedback · No credit card</span>
+        </section>
+
+        <!-- People using HablaYa -->
+        <section id="people-practicing" class="people-practicing" aria-labelledby="people-practicing-title">
+            <div class="section-header people-practicing-header">
+                <span class="section-subtitle" data-i18n="peopleEyebrow">REAL PRACTICE MOMENTS</span>
+                <h2 id="people-practicing-title" data-i18n="peopleTitle">See what daily speaking practice looks like.</h2>
+                <p class="section-description" data-i18n="peopleDesc">HablaYa is built for the small moments where learners actually improve: a five-minute voice session, a quick laptop chat, and useful feedback before the next conversation.</p>
+            </div>
+            <div class="landing-carousel-shell people-carousel" data-landing-carousel>
+                <div class="landing-carousel-controls" aria-label="Practice carousel controls">
+                    <button type="button" class="landing-carousel-btn" data-carousel-prev aria-label="Previous slide" data-i18n-aria="carouselPrevious">
+                        <span data-landing-icon="arrow-left" aria-hidden="true"></span>
+                    </button>
+                    <button type="button" class="landing-carousel-btn" data-carousel-next aria-label="Next slide" data-i18n-aria="carouselNext">
+                        <span data-landing-icon="arrow-right" aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="landing-carousel-viewport">
+                    <div class="landing-carousel-track people-practicing-track" data-carousel-track tabindex="0" aria-label="Practice moments" data-i18n-aria="peopleCarouselLabel">
+                <figure class="practice-image-card practice-image-card-wide">
+                    <picture class="responsive-media">
+                        <source type="image/avif" srcset="/images/responsive/landing-learner-desktop-320.avif 320w, /images/responsive/landing-learner-desktop-640.avif 640w, /images/responsive/landing-learner-desktop-960.avif 960w" sizes="(max-width: 640px) 82vw, 45vw">
+                            <img src="/images/responsive/landing-learner-desktop-640.webp" srcset="/images/responsive/landing-learner-desktop-320.webp 320w, /images/responsive/landing-learner-desktop-640.webp 640w, /images/responsive/landing-learner-desktop-960.webp 960w, /images/landing-learner-desktop.jpg 1200w" sizes="(max-width: 640px) 82vw, 45vw" alt="Learner practicing with HablaYa on a laptop" data-i18n-alt="peopleDesktopAlt" loading="lazy" decoding="async" fetchpriority="low" width="1200" height="800">
+                    </picture>
+                    <div class="practice-photo-overlay practice-photo-overlay-wide" aria-hidden="true">
+                        <span class="practice-voice-chip"><span></span><span></span><span></span></span>
+                        <span class="practice-chat-card"><span></span><span></span><span></span></span>
+                    </div>
+                    <figcaption data-i18n="peopleDesktopCaption">Voice and text practice from any laptop.</figcaption>
+                </figure>
+                <figure class="practice-image-card practice-image-card-tall">
+                    <picture class="responsive-media">
+                        <source type="image/avif" srcset="/images/responsive/landing-learner-mobile-320.avif 320w, /images/responsive/landing-learner-mobile-640.avif 640w" sizes="(max-width: 640px) 82vw, 45vw">
+                            <img src="/images/responsive/landing-learner-mobile-640.webp" srcset="/images/responsive/landing-learner-mobile-320.webp 320w, /images/responsive/landing-learner-mobile-640.webp 640w, /images/landing-learner-mobile.jpg 900w" sizes="(max-width: 640px) 82vw, 45vw" alt="Learner practicing speaking with HablaYa on a phone" data-i18n-alt="peopleMobileAlt" loading="lazy" decoding="async" fetchpriority="low" width="900" height="1080">
+                    </picture>
+                    <div class="practice-photo-overlay practice-photo-overlay-tall" aria-hidden="true">
+                        <span class="practice-orbital"></span>
+                        <span class="practice-voice-chip"><span></span><span></span><span></span></span>
+                    </div>
+                    <figcaption data-i18n="peopleMobileCaption">A quick speaking round wherever the day gives you time.</figcaption>
+                </figure>
+                        <figure class="practice-image-card practice-image-card-wide">
+                            <picture class="responsive-media">
+                                <source type="image/avif" srcset="/images/responsive/landing-voice-session-320.avif 320w, /images/responsive/landing-voice-session-640.avif 640w, /images/responsive/landing-voice-session-960.avif 960w" sizes="(max-width: 640px) 82vw, 45vw">
+                            <img src="/images/responsive/landing-voice-session-640.webp" srcset="/images/responsive/landing-voice-session-320.webp 320w, /images/responsive/landing-voice-session-640.webp 640w, /images/responsive/landing-voice-session-960.webp 960w, /images/landing-voice-session.webp 1536w" sizes="(max-width: 640px) 82vw, 45vw" alt="Learner using HablaYa voice practice on a phone" data-i18n-alt="peopleVoiceAlt" loading="lazy" decoding="async" fetchpriority="low" width="1536" height="1024">
+                            </picture>
+                            <div class="practice-photo-overlay practice-photo-overlay-wide" aria-hidden="true">
+                                <span class="practice-voice-chip"><span></span><span></span><span></span></span>
+                            </div>
+                            <figcaption data-i18n="peopleVoiceCaption">A five-minute voice round on your phone.</figcaption>
+                        </figure>
+                        <figure class="practice-image-card practice-image-card-wide">
+                            <picture class="responsive-media">
+                                <source type="image/avif" srcset="/images/responsive/landing-chat-practice-320.avif 320w, /images/responsive/landing-chat-practice-640.avif 640w, /images/responsive/landing-chat-practice-960.avif 960w" sizes="(max-width: 640px) 82vw, 45vw">
+                            <img src="/images/responsive/landing-chat-practice-640.webp" srcset="/images/responsive/landing-chat-practice-320.webp 320w, /images/responsive/landing-chat-practice-640.webp 640w, /images/responsive/landing-chat-practice-960.webp 960w, /images/landing-chat-practice.webp 1536w" sizes="(max-width: 640px) 82vw, 45vw" alt="Learner practicing HablaYa text chat on a laptop" data-i18n-alt="peopleChatAlt" loading="lazy" decoding="async" fetchpriority="low" width="1536" height="1024">
+                            </picture>
+                            <div class="practice-photo-overlay practice-photo-overlay-wide" aria-hidden="true">
+                                <span class="practice-chat-card"><span></span><span></span><span></span></span>
+                            </div>
+                            <figcaption data-i18n="peopleChatCaption">A focused laptop chat after work.</figcaption>
+                        </figure>
+                        <figure class="practice-image-card practice-image-card-wide">
+                            <picture class="responsive-media">
+                                <source type="image/avif" srcset="/images/responsive/landing-games-tablet-320.avif 320w, /images/responsive/landing-games-tablet-640.avif 640w, /images/responsive/landing-games-tablet-960.avif 960w" sizes="(max-width: 640px) 82vw, 45vw">
+                            <img src="/images/responsive/landing-games-tablet-640.webp" srcset="/images/responsive/landing-games-tablet-320.webp 320w, /images/responsive/landing-games-tablet-640.webp 640w, /images/responsive/landing-games-tablet-960.webp 960w, /images/landing-games-tablet.webp 1536w" sizes="(max-width: 640px) 82vw, 45vw" alt="Learner playing HablaYa vocabulary games on a tablet" data-i18n-alt="peopleGamesAlt" loading="lazy" decoding="async" fetchpriority="low" width="1536" height="1024">
+                            </picture>
+                            <div class="practice-photo-overlay practice-photo-overlay-wide" aria-hidden="true">
+                                <span class="practice-orbital"></span>
+                            </div>
+                            <figcaption data-i18n="peopleGamesCaption">Fast vocabulary games on a tablet.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- App snapshots -->
+        <section id="app-snapshots" class="app-snapshots" aria-labelledby="app-snapshots-title">
+            <div class="section-header">
+                <span class="section-subtitle" data-i18n="snapshotEyebrow">APP SNAPSHOTS</span>
+                <h2 id="app-snapshots-title" data-i18n="snapshotTitle">See the real practice surfaces before you start.</h2>
+                <p class="section-description" data-i18n="snapshotDesc">Voice, chat, games, and practice rounds stay visual, focused, and easy to use on any screen.</p>
+            </div>
+            <div class="landing-carousel-shell snapshot-carousel" data-landing-carousel>
+                <div class="landing-carousel-controls" aria-label="App snapshot carousel controls">
+                    <button type="button" class="landing-carousel-btn" data-carousel-prev aria-label="Previous slide" data-i18n-aria="carouselPrevious">
+                        <span data-landing-icon="arrow-left" aria-hidden="true"></span>
+                    </button>
+                    <button type="button" class="landing-carousel-btn" data-carousel-next aria-label="Next slide" data-i18n-aria="carouselNext">
+                        <span data-landing-icon="arrow-right" aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="landing-carousel-viewport">
+                    <div class="landing-carousel-track snapshot-track" data-carousel-track tabindex="0" aria-label="App screenshots" data-i18n-aria="snapshotCarouselLabel">
+                        <figure class="snapshot-card">
+                            <picture class="responsive-media">
+                                <source type="image/avif" srcset="/images/responsive/landing-snapshot-voice-320.avif 320w, /images/responsive/landing-snapshot-voice-640.avif 640w, /images/responsive/landing-snapshot-voice-960.avif 960w" sizes="(max-width: 640px) 88vw, (max-width: 1440px) 58vw, 820px">
+                            <img src="/images/responsive/landing-snapshot-voice-640.webp" srcset="/images/responsive/landing-snapshot-voice-320.webp 320w, /images/responsive/landing-snapshot-voice-640.webp 640w, /images/responsive/landing-snapshot-voice-960.webp 960w" sizes="(max-width: 640px) 88vw, (max-width: 1440px) 58vw, 820px" alt="HablaYa voice mode with waveform and pronunciation score" data-i18n-alt="snapshotVoiceAlt" loading="lazy" decoding="async" fetchpriority="low" width="960" height="600">
+                            </picture>
+                            <figcaption>
+                                <strong data-i18n="snapshotVoiceTitle">Voice mode</strong>
+                                <span data-i18n="snapshotVoiceCaption">Speak, listen, and see pronunciation feedback in one place.</span>
+                            </figcaption>
+                        </figure>
+                        <figure class="snapshot-card">
+                            <picture class="responsive-media">
+                                <source type="image/avif" srcset="/images/responsive/landing-snapshot-chat-320.avif 320w, /images/responsive/landing-snapshot-chat-640.avif 640w, /images/responsive/landing-snapshot-chat-960.avif 960w" sizes="(max-width: 640px) 82vw, 44vw">
+                            <img src="/images/responsive/landing-snapshot-chat-640.webp" srcset="/images/responsive/landing-snapshot-chat-320.webp 320w, /images/responsive/landing-snapshot-chat-640.webp 640w, /images/responsive/landing-snapshot-chat-960.webp 960w" sizes="(max-width: 640px) 82vw, 44vw" alt="HablaYa chat mode with AI corrections and coach notes" data-i18n-alt="snapshotChatAlt" loading="lazy" decoding="async" fetchpriority="low" width="960" height="600">
+                            </picture>
+                            <figcaption>
+                                <strong data-i18n="snapshotChatTitle">Chat mode</strong>
+                                <span data-i18n="snapshotChatCaption">Text or speak through real scenarios with gentle corrections.</span>
+                            </figcaption>
+                        </figure>
+                        <figure class="snapshot-card">
+                            <picture class="responsive-media">
+                                <source type="image/avif" srcset="/images/responsive/landing-snapshot-games-320.avif 320w, /images/responsive/landing-snapshot-games-640.avif 640w, /images/responsive/landing-snapshot-games-960.avif 960w" sizes="(max-width: 640px) 82vw, 44vw">
+                            <img src="/images/responsive/landing-snapshot-games-640.webp" srcset="/images/responsive/landing-snapshot-games-320.webp 320w, /images/responsive/landing-snapshot-games-640.webp 640w, /images/responsive/landing-snapshot-games-960.webp 960w" sizes="(max-width: 640px) 82vw, 44vw" alt="HablaYa games view with vocabulary practice tiles" data-i18n-alt="snapshotGamesAlt" loading="lazy" decoding="async" fetchpriority="low" width="960" height="600">
+                            </picture>
+                            <figcaption>
+                                <strong data-i18n="snapshotGamesTitle">Games</strong>
+                                <span data-i18n="snapshotGamesCaption">Short drills turn saved vocabulary into quick wins.</span>
+                            </figcaption>
+                        </figure>
+                        <figure class="snapshot-card">
+                            <picture class="responsive-media">
+                                <source type="image/avif" srcset="/images/responsive/landing-snapshot-practice-320.avif 320w, /images/responsive/landing-snapshot-practice-640.avif 640w, /images/responsive/landing-snapshot-practice-960.avif 960w" sizes="(max-width: 640px) 82vw, 44vw">
+                            <img src="/images/responsive/landing-snapshot-practice-640.webp" srcset="/images/responsive/landing-snapshot-practice-320.webp 320w, /images/responsive/landing-snapshot-practice-640.webp 640w, /images/responsive/landing-snapshot-practice-960.webp 960w" sizes="(max-width: 640px) 82vw, 44vw" alt="HablaYa practice view with guided drills and vocabulary focus" data-i18n-alt="snapshotPracticeAlt" loading="lazy" decoding="async" fetchpriority="low" width="960" height="600">
+                            </picture>
+                            <figcaption>
+                                <strong data-i18n="snapshotPracticeTitle">Practice</strong>
+                                <span data-i18n="snapshotPracticeCaption">A focused path for phrases, pronunciation, and saved words.</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="landing-explore-control">
+            <button type="button" class="btn secondary landing-explore-toggle" data-action="toggle-landing-explore" aria-expanded="false" aria-controls="languages personas difference ask-ai blog">
+                <span data-i18n="footerCommunity">Explorar más</span>
+                <span class="landing-explore-caret" aria-hidden="true"></span>
+            </button>
+        </div>
+
+        <!-- Languages showcase -->
+        <section id="languages" class="languages" aria-labelledby="languages-title">
+            <div class="section-header">
+                <span class="section-subtitle" data-i18n="languagesSubtitle">16 LANGUAGES · ONE TUTOR</span>
+                <h2 id="languages-title" data-i18n="languagesTitle">Languages for free AI speaking practice</h2>
+                <p class="section-description" data-i18n="languagesDesc">Each language uses an AI tutor tuned to that language's grammar, idioms and cultural context — and it adapts to your goals and schedule.</p>
+            </div>
+            <div class="lang-grid">
+                <a class="lang-card featured" data-lang-card="es" href="/index.html?entry=onboarding&target=es#signup">
+                    <span class="lang-card-pill" data-i18n="popular">Popular</span>
+                    <div class="lang-flag-wrap"><img class="lang-flag-image" src="/images/flags/es.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" width="46" height="32"></div>
+                    <h3>Español</h3>
+                    <p class="lang-card-meta" data-i18n="langEsMeta">LatAm · Spain · Conversational</p>
+                    <p class="lang-card-line" data-i18n="langEsLine">"Pidamos un café como un local."</p>
+                    <span class="lang-card-cta">
+                        <span data-i18n="startNow">Start now</span>
+                        <span data-landing-icon="arrow-right" aria-hidden="true"></span>
+                    </span>
+                </a>
+                <a class="lang-card" data-lang-card="en" href="/index.html?entry=onboarding&target=en#signup">
+                    <div class="lang-flag-wrap"><img class="lang-flag-image" src="/images/flags/en.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" width="46" height="32"></div>
+                    <h3>English</h3>
+                    <p class="lang-card-meta" data-i18n="langEnMeta">Business · Travel · Exams</p>
+                    <p class="lang-card-line" data-i18n="langEnLine">"Let's nail your interview on Monday."</p>
+                    <span class="lang-card-cta">
+                        <span data-i18n="startNow">Start now</span>
+                        <span data-landing-icon="arrow-right" aria-hidden="true"></span>
+                    </span>
+                </a>
+                <a class="lang-card" data-lang-card="pt" href="/index.html?entry=onboarding&target=pt#signup">
+                    <div class="lang-flag-wrap"><img class="lang-flag-image" src="/images/flags/pt.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" width="46" height="32"></div>
+                    <h3>Português</h3>
+                    <p class="lang-card-meta" data-i18n="langPtMeta">Brasil · Portugal</p>
+                    <p class="lang-card-line" data-i18n="langPtLine">"Vamos conversar como cariocas."</p>
+                    <span class="lang-card-cta">
+                        <span data-i18n="startNow">Start now</span>
+                        <span data-landing-icon="arrow-right" aria-hidden="true"></span>
+                    </span>
+                </a>
+                <a class="lang-card" data-lang-card="fr" href="/index.html?entry=onboarding&target=fr#signup">
+                    <div class="lang-flag-wrap"><img class="lang-flag-image" src="/images/flags/fr.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" width="46" height="32"></div>
+                    <h3>Français</h3>
+                    <p class="lang-card-meta" data-i18n="langFrMeta">Paris · Quebec · Africa</p>
+                    <p class="lang-card-line" data-i18n="langFrLine">"On commence par un café noir ?"</p>
+                    <span class="lang-card-cta">
+                        <span data-i18n="startNow">Start now</span>
+                        <span data-landing-icon="arrow-right" aria-hidden="true"></span>
+                    </span>
+                </a>
+                <a class="lang-card" data-lang-card="it" href="/index.html?entry=onboarding&target=it#signup">
+                    <div class="lang-flag-wrap"><img class="lang-flag-image" src="/images/flags/it.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" width="46" height="32"></div>
+                    <h3>Italiano</h3>
+                    <p class="lang-card-meta" data-i18n="langItMeta">Roma · Milano · Cucina</p>
+                    <p class="lang-card-line" data-i18n="langItLine">"Andiamo, ordiniamo come romani!"</p>
+                    <span class="lang-card-cta">
+                        <span data-i18n="startNow">Start now</span>
+                        <span data-landing-icon="arrow-right" aria-hidden="true"></span>
+                    </span>
+                </a>
+                <a class="lang-card" data-lang-card="de" href="/index.html?entry=onboarding&target=de#signup">
+                    <span class="lang-card-pill" data-i18n="newBadge">New</span>
+                    <div class="lang-flag-wrap"><img class="lang-flag-image" src="/images/flags/de.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" width="46" height="32"></div>
+                    <h3>Deutsch</h3>
+                    <p class="lang-card-meta" data-i18n="langDeMeta">Berlin · Business · Travel</p>
+                    <p class="lang-card-line" data-i18n="langDeLine">"Lass uns einen Kaffee bestellen."</p>
+                    <span class="lang-card-cta">
+                        <span data-i18n="startNow">Start now</span>
+                        <span data-landing-icon="arrow-right" aria-hidden="true"></span>
+                    </span>
+                </a>
+                <a class="lang-card" data-lang-card="ja" href="/index.html?entry=onboarding&target=ja#signup">
+                    <span class="lang-card-pill" data-i18n="newBadge">New</span>
+                    <div class="lang-flag-wrap"><img class="lang-flag-image" src="/images/flags/ja.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" width="46" height="32"></div>
+                    <h3>日本語</h3>
+                    <p class="lang-card-meta" data-i18n="langJaMeta">Tokyo · Travel · Culture</p>
+                    <p class="lang-card-line" data-i18n="langJaLine">"美味しい寿司を食べに行こう。"</p>
+                    <span class="lang-card-cta">
+                        <span data-i18n="startNow">Start now</span>
+                        <span data-landing-icon="arrow-right" aria-hidden="true"></span>
+                    </span>
+                </a>
+                <a class="lang-card" data-lang-card="zh" href="/index.html?entry=onboarding&target=zh#signup">
+                    <span class="lang-card-pill" data-i18n="newBadge">New</span>
+                    <div class="lang-flag-wrap"><img class="lang-flag-image" src="/images/flags/zh.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" width="46" height="32"></div>
+                    <h3>中文</h3>
+                    <p class="lang-card-meta" data-i18n="langZhMeta">Mandarin · Business · Travel</p>
+                    <p class="lang-card-line" data-i18n="langZhLine">"我们去吃北京烤鸭吧。"</p>
+                    <span class="lang-card-cta">
+                        <span data-i18n="startNow">Start now</span>
+                        <span data-landing-icon="arrow-right" aria-hidden="true"></span>
+                    </span>
+                </a>
+                <a class="lang-card" data-lang-card="ko" href="/index.html?entry=onboarding&target=ko#signup">
+                    <span class="lang-card-pill" data-i18n="newBadge">New</span>
+                    <div class="lang-flag-wrap"><img class="lang-flag-image" src="/images/flags/ko.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" width="46" height="32"></div>
+                    <h3>한국어</h3>
+                    <p class="lang-card-meta" data-i18n="langKoMeta">Seoul · K-Pop · Travel</p>
+                    <p class="lang-card-line" data-i18n="langKoLine">"김치찌개 먹으러 가자."</p>
+                    <span class="lang-card-cta">
+                        <span data-i18n="startNow">Start now</span>
+                        <span data-landing-icon="arrow-right" aria-hidden="true"></span>
+                    </span>
+                </a>
+                <a class="lang-card" data-lang-card="ar" href="/index.html?entry=onboarding&target=ar#signup">
+                    <span class="lang-card-pill" data-i18n="newBadge">New</span>
+                    <div class="lang-flag-wrap"><img class="lang-flag-image" src="/images/flags/ar.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" width="46" height="32"></div>
+                    <h3>العربية</h3>
+                    <p class="lang-card-meta" data-i18n="langArMeta">MSA · Travel · Heritage</p>
+                    <p class="lang-card-line" data-i18n="langArLine">"هيا نجرب القهوة العربية."</p>
+                    <span class="lang-card-cta">
+                        <span data-i18n="startNow">Start now</span>
+                        <span data-landing-icon="arrow-right" aria-hidden="true"></span>
+                    </span>
+                </a>
+                <a class="lang-card" data-lang-card="hi" href="/index.html?entry=onboarding&target=hi#signup">
+                    <span class="lang-card-pill" data-i18n="newBadge">New</span>
+                    <div class="lang-flag-wrap"><img class="lang-flag-image" src="/images/flags/hi.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" width="46" height="32"></div>
+                    <h3>&#2361;&#2367;&#2344;&#2381;&#2342;&#2368;</h3>
+                    <p class="lang-card-meta" data-i18n="langHiMeta">Delhi - Exams - Daily life</p>
+                    <p class="lang-card-line" data-i18n="langHiLine">"नमस्ते, चलिए अपना परिचय अभ्यास करें।"</p>
+                    <span class="lang-card-cta">
+                        <span data-i18n="startNow">Start now</span>
+                        <span data-landing-icon="arrow-right" aria-hidden="true"></span>
+                    </span>
+                </a>
+                <a class="lang-card" data-lang-card="nl" href="/index.html?entry=onboarding&target=nl#signup">
+                    <span class="lang-card-pill" data-i18n="newBadge">New</span>
+                    <div class="lang-flag-wrap"><img class="lang-flag-image" src="/images/flags/nl.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" width="46" height="32"></div>
+                    <h3>Nederlands</h3>
+                    <p class="lang-card-meta" data-i18n="langNlMeta">Amsterdam - Work - Travel</p>
+                    <p class="lang-card-line" data-i18n="langNlLine">"Laten we een koffie bestellen in het Nederlands."</p>
+                    <span class="lang-card-cta">
+                        <span data-i18n="startNow">Start now</span>
+                        <span data-landing-icon="arrow-right" aria-hidden="true"></span>
+                    </span>
+                </a>
+                <a class="lang-card" data-lang-card="pl" href="/index.html?entry=onboarding&target=pl#signup">
+                    <span class="lang-card-pill" data-i18n="newBadge">New</span>
+                    <div class="lang-flag-wrap"><img class="lang-flag-image" src="/images/flags/pl.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" width="46" height="32"></div>
+                    <h3>Polski</h3>
+                    <p class="lang-card-meta" data-i18n="langPlMeta">Warsaw - Family - Work</p>
+                    <p class="lang-card-line" data-i18n="langPlLine">"Cześć, opowiedzmy o weekendzie."</p>
+                    <span class="lang-card-cta">
+                        <span data-i18n="startNow">Start now</span>
+                        <span data-landing-icon="arrow-right" aria-hidden="true"></span>
+                    </span>
+                </a>
+                <a class="lang-card" data-lang-card="tr" href="/index.html?entry=onboarding&target=tr#signup">
+                    <span class="lang-card-pill" data-i18n="newBadge">New</span>
+                    <div class="lang-flag-wrap"><img class="lang-flag-image" src="/images/flags/tr.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" width="46" height="32"></div>
+                    <h3>Türkçe</h3>
+                    <p class="lang-card-meta" data-i18n="langTrMeta">Istanbul - Travel - Culture</p>
+                    <p class="lang-card-line" data-i18n="langTrLine">"Hadi pazarda nazikçe konuşalım."</p>
+                    <span class="lang-card-cta">
+                        <span data-i18n="startNow">Start now</span>
+                        <span data-landing-icon="arrow-right" aria-hidden="true"></span>
+                    </span>
+                </a>
+                <a class="lang-card" data-lang-card="id" href="/index.html?entry=onboarding&target=id#signup">
+                    <span class="lang-card-pill" data-i18n="newBadge">New</span>
+                    <div class="lang-flag-wrap"><img class="lang-flag-image" src="/images/flags/id.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" width="46" height="32"></div>
+                    <h3>Bahasa Indonesia</h3>
+                    <p class="lang-card-meta" data-i18n="langIdMeta">Jakarta - Travel - Daily life</p>
+                    <p class="lang-card-line" data-i18n="langIdLine">"Ayo pesan kopi seperti orang lokal."</p>
+                    <span class="lang-card-cta">
+                        <span data-i18n="startNow">Start now</span>
+                        <span data-landing-icon="arrow-right" aria-hidden="true"></span>
+                    </span>
+                </a>
+                <a class="lang-card" data-lang-card="ru" href="/index.html?entry=onboarding&target=ru#signup">
+                    <span class="lang-card-pill" data-i18n="newBadge">New</span>
+                    <div class="lang-flag-wrap"><img class="lang-flag-image" src="/images/flags/ru.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" width="46" height="32"></div>
+                    <h3>&#1056;&#1091;&#1089;&#1089;&#1082;&#1080;&#1081;</h3>
+                    <p class="lang-card-meta" data-i18n="langRuMeta">Moscow - Travel - Culture</p>
+                    <p class="lang-card-line" data-i18n="langRuLine">"Давайте спросим дорогу по-русски."</p>
+                    <span class="lang-card-cta">
+                        <span data-i18n="startNow">Start now</span>
+                        <span data-landing-icon="arrow-right" aria-hidden="true"></span>
+                    </span>
+                </a>
+            </div>
+            <nav class="language-hub-links" aria-label="Target language practice guides">
+                <a href="/learn/en/">English guide</a>
+                <a href="/learn/es/">Spanish guide</a>
+                <a href="/learn/pt/">Portuguese guide</a>
+                <a href="/learn/fr/">French guide</a>
+                <a href="/learn/it/">Italian guide</a>
+                <a href="/learn/de/">German guide</a>
+                <a href="/learn/ja/">Japanese guide</a>
+                <a href="/learn/zh/">Mandarin guide</a>
+                <a href="/learn/ko/">Korean guide</a>
+                <a href="/learn/ar/">Arabic guide</a>
+                <a href="/learn/hi/">Hindi guide</a>
+                <a href="/learn/nl/">Dutch guide</a>
+                <a href="/learn/pl/">Polish guide</a>
+                <a href="/learn/tr/">Turkish guide</a>
+                <a href="/learn/id/">Indonesian guide</a>
+                <a href="/learn/ru/">Russian guide</a>
+            </nav>
+        </section>
+
+        <!-- Meet your tutors — 5 AI personas. The schema.org ItemList in the
+             head mirrors this section for search-engine surfacing. -->
+        <section id="personas" class="personas" aria-labelledby="personas-title">
+            <div class="section-header">
+                <span class="section-subtitle" data-i18n="personasSubtitle">5 AI TUTORS · ONE FOR EVERY MOOD</span>
+                <h2 id="personas-title" data-i18n="personasTitle">Meet your tutors.</h2>
+                <p class="section-description" data-i18n="personasDesc">Five named personas, each with a distinct voice, tempo and roleplay specialty. Pick one for café orders, another for job interviews, another for mirror-mode pronunciation drills. Switch any time — your level travels with you.</p>
+            </div>
+            <div class="personas-grid">
+                <article class="persona-card">
+                    <div class="persona-portrait" aria-hidden="true">
+                        <img src="/characters/sophia-256.webp" alt="" loading="lazy" decoding="async" fetchpriority="low" width="96" height="96">
+                    </div>
+                    <h3>Sophia</h3>
+                    <p class="persona-meta" data-i18n="personaSophiaMeta">Warm · Patient · Beginner-friendly</p>
+                    <p class="persona-line" data-i18n="personaSophiaLine">"Take your time. Tell me about your weekend in your own words."</p>
+                    <span class="persona-tag" data-i18n="personaSophiaScene">Travel · Daily life</span>
+                </article>
+                <article class="persona-card">
+                    <div class="persona-portrait" aria-hidden="true">
+                        <img src="/characters/lucas-256.webp" alt="" loading="lazy" decoding="async" fetchpriority="low" width="96" height="96">
+                    </div>
+                    <h3>Lucas</h3>
+                    <p class="persona-meta" data-i18n="personaLucasMeta">Direct · Energetic · Professional</p>
+                    <p class="persona-line" data-i18n="personaLucasLine">"You've got 60 seconds. Pitch the project."</p>
+                    <span class="persona-tag" data-i18n="personaLucasScene">Business · Interviews · Public speaking</span>
+                </article>
+                <article class="persona-card persona-card-featured">
+                    <span class="persona-pill" data-i18n="popular">Popular</span>
+                    <div class="persona-portrait" aria-hidden="true">
+                        <img src="/characters/marco-256.webp" alt="" loading="lazy" decoding="async" fetchpriority="low" width="96" height="96">
+                    </div>
+                    <h3>Marco</h3>
+                    <p class="persona-meta" data-i18n="personaMarcoMeta">Italian café host · Idioms · Regional flair</p>
+                    <p class="persona-line" data-i18n="personaMarcoLine">"Allora, come prendi il caffè stamattina?"</p>
+                    <span class="persona-tag" data-i18n="personaMarcoScene">Café · Food · Italian culture</span>
+                </article>
+                <article class="persona-card">
+                    <div class="persona-portrait" aria-hidden="true">
+                        <img src="/characters/nina-256.webp" alt="" loading="lazy" decoding="async" fetchpriority="low" width="96" height="96">
+                    </div>
+                    <h3>Nina</h3>
+                    <p class="persona-meta" data-i18n="personaNinaMeta">Playful · Curious · Loves debate</p>
+                    <p class="persona-line" data-i18n="personaNinaLine">"Karaoke duet? Pick a song — I'll handle the harmony."</p>
+                    <span class="persona-tag" data-i18n="personaNinaScene">Karaoke · Travel · Culture · Debate</span>
+                </article>
+                <article class="persona-card">
+                    <div class="persona-portrait" aria-hidden="true">
+                        <img src="/characters/yuki-256.webp" alt="" loading="lazy" decoding="async" fetchpriority="low" width="96" height="96">
+                    </div>
+                    <h3>Yuki</h3>
+                    <p class="persona-meta" data-i18n="personaYukiMeta">Calm · Precise · Pronunciation-focused</p>
+                    <p class="persona-line" data-i18n="personaYukiLine">"Repeat after me — listen to where my tongue lands."</p>
+                    <span class="persona-tag" data-i18n="personaYukiScene">Mirror mode · Pronunciation · Exam prep</span>
+                </article>
+                <article class="persona-card persona-card-soon">
+                    <div class="persona-portrait" aria-hidden="true">
+                        <span class="persona-icon-mark" data-landing-icon="sparkles"></span>
+                    </div>
+                    <h3 data-i18n="personaMoreSoon">More personas soon</h3>
+                    <p class="persona-meta" data-i18n="personaMoreSoonMeta">Vote inside the app for who you want next.</p>
+                    <span class="persona-tag" data-i18n="personaMoreSoonScene">Coming soon</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- How it works (AI capability bento) -->
+        <section id="how-it-works" class="how-section" aria-labelledby="how-title">
+            <div class="section-header">
+                <span class="section-subtitle" data-i18n="howSubtitle">HOW IT WORKS</span>
+                <h2 id="how-title" data-i18n="howTitle">How HablaYa works</h2>
+                <p class="section-description" data-i18n="howDesc">Three steps. No textbooks. Just conversation that gets smarter every day.</p>
+            </div>
+            <div class="bento-grid">
+                <div class="bento-card bento-card-lg">
+                    <div class="bento-step">01</div>
+                    <span class="bento-icon" data-landing-icon="magic" aria-hidden="true"></span>
+                    <h3 data-i18n="how1Title">Tell us your goal in 30 seconds</h3>
+                    <p data-i18n="how1Desc">Travel, work, exam, romance, moving abroad — pick what matters. We design a personalized plan instantly.</p>
+                    <div class="bento-mock">
+                        <span class="chip is-active"><span data-landing-icon="plane" aria-hidden="true"></span><span data-i18n="goalTravel">Travel</span></span>
+                        <span class="chip"><span data-landing-icon="briefcase" aria-hidden="true"></span><span data-i18n="goalWork">Work</span></span>
+                        <span class="chip"><span data-landing-icon="school" aria-hidden="true"></span><span data-i18n="goalExam">Exam</span></span>
+                        <span class="chip"><span data-landing-icon="chat" aria-hidden="true"></span><span data-i18n="goalChat">Conversation</span></span>
+                    </div>
+                </div>
+                <div class="bento-card">
+                    <div class="bento-step">02</div>
+                    <span class="bento-icon" data-landing-icon="comments" aria-hidden="true"></span>
+                    <h3 data-i18n="how2Title">Have real conversations</h3>
+                    <p data-i18n="how2Desc">Voice or text. Roleplay a job interview, order coffee in Rome, debate philosophy — every reply is corrected on the fly.</p>
+                </div>
+                <div class="bento-card">
+                    <div class="bento-step">03</div>
+                    <span class="bento-icon" data-landing-icon="chart" aria-hidden="true"></span>
+                    <h3 data-i18n="how3Title">Watch your level rise</h3>
+                    <p data-i18n="how3Desc">Skill scoring from Intro A0 to Advanced C2 updates automatically. See pronunciation, grammar, and vocab progress in real time.</p>
+                </div>
+                <div class="bento-card">
+                    <span class="bento-icon" data-landing-icon="users" aria-hidden="true"></span>
+                    <h3 data-i18n="how4PersonaTitle">Roleplay with 5 named personas</h3>
+                    <p data-i18n="how4PersonaDesc">Order a coffee with Marco. Practise interview answers with Lucas. Sing a duet with Nina. Mirror your pronunciation with Yuki. Travel-talk with Sophia. Each persona keeps to their specialty and your current level.</p>
+                </div>
+                <div class="bento-card">
+                    <span class="bento-icon" data-landing-icon="rotate" aria-hidden="true"></span>
+                    <h3 data-i18n="how5SrsTitle">Spaced-repetition vocab — only what you stumbled on</h3>
+                    <p data-i18n="how5SrsDesc">Every word you tripped on during a chat saves to your SRS deck. Review the cards that are due today; the algorithm reschedules each one based on how easily you recalled it. No filler drills.</p>
+                </div>
+                <div class="bento-card">
+                    <span class="bento-icon" data-landing-icon="route" aria-hidden="true"></span>
+                    <h3 data-i18n="how6TreeTitle">Árbol de habilidades: de Intro - CEFR A0 a Avanzado - CEFR C2</h3>
+                    <p data-i18n="how6TreeDesc">A clear visual path of units and lessons. The next unlocked lesson pulses; completed lessons stay marked. You always know exactly what to practice next.</p>
+                </div>
+                <div class="bento-card bento-highlight">
+                    <span class="bento-icon" data-landing-icon="shield" aria-hidden="true"></span>
+                    <h3 data-i18n="how7PrivateTitle">Private by design · Free by design</h3>
+                    <p data-i18n="how7PrivateDesc">Your conversations stay yours — encrypted, never sold, and deletable. AI practice is free in one target language.</p>
+                </div>
+                <div class="bento-card">
+                    <span class="bento-icon" data-landing-icon="mobile" aria-hidden="true"></span>
+                    <h3 data-i18n="how8DeviceTitle">Works on every device</h3>
+                    <p data-i18n="how8DeviceDesc">Runs in any modern browser — phone, tablet, laptop. Install as a Progressive Web App for an app-like home-screen experience. Progress syncs across devices.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- seo-pathways:start -->
+        <nav class="seo-pathways" aria-labelledby="seo-pathways-title">
+            <h2 id="seo-pathways-title">Choose your next practice</h2>
+            <a href="/index.html?entry=onboarding#signup">Start free AI speaking practice</a>
+            <a href="/learn/es/">Practice Spanish with AI</a>
+            <a href="/learn/fr/">Speak French with AI free</a>
+            <a href="/learn/de/">Practice German with AI</a>
+            <a href="/blog/en/best-free-ai-language-tutor/">Compare free AI language tutors</a>
+            <a href="/blog/en/ai-speaking-partner/">Try an AI speaking partner</a>
+        </nav>
+        <!-- seo-pathways:end -->
+
+        <!-- Why HablaYa — comparison: the gamified era vs HablaYa.
+             Replaces the buried "different from Duolingo" FAQ entry and the
+             generic features grid with an opinionated, side-by-side visual. -->
+        <section id="difference" class="difference" aria-labelledby="difference-title">
+            <div class="section-header">
+                <span class="section-subtitle" data-i18n="difference.eyebrow">WHY HABLAYA</span>
+                <h2 id="difference-title" data-i18n="difference.title">Why HablaYa is different</h2>
+                <p class="section-description" data-i18n="difference.lead">Most language apps came from the gamified flashcard era. HablaYa was built for the way humans actually pick up a language: by talking.</p>
+            </div>
+            <div class="comparison-grid">
+                <article class="comparison-col comparison-old" aria-label="Old way">
+                    <header class="comparison-col-head">
+                        <span class="comparison-col-tag" data-i18n="difference.oldTag">THE GAMIFIED ERA</span>
+                        <h3 data-i18n="difference.oldTitle">Old way</h3>
+                    </header>
+                    <ul class="comparison-list">
+                        <li data-i18n="difference.old1">Fixed lesson trees you grind through.</li>
+                        <li data-i18n="difference.old2">Flashcards repeat words you already know.</li>
+                        <li data-i18n="difference.old3">Streaks bully you, hearts shame you for mistakes.</li>
+                        <li data-i18n="difference.old4">Real conversation hides behind a paywall at Basic - CEFR A2.</li>
+                        <li data-i18n="difference.old5">Pronunciation feedback is a green checkmark.</li>
+                    </ul>
+                </article>
+                <article class="comparison-col comparison-new" aria-label="HablaYa">
+                    <header class="comparison-col-head">
+                        <span class="comparison-col-tag comparison-new-tag" data-i18n="difference.newTag">HABLAYA AI · 2026</span>
+                        <h3 data-i18n="difference.newTitle">HablaYa</h3>
+                    </header>
+                    <ul class="comparison-list comparison-list-new">
+                        <li data-i18n="difference.new1">Open conversation that adapts to your goal — travel, work, exam.</li>
+                        <li data-i18n="difference.new2">Spaced repetition only on the words <em>you</em> stumbled on.</li>
+                        <li data-i18n="difference.new3">Streaks celebrate; mistakes are nudges, never penalties.</li>
+                        <li data-i18n="difference.new4">Voice, plans, exam mode and core practice are open to every learner.</li>
+                        <li data-i18n="difference.new5">Real-time pronunciation scoring — see <em>which</em> sound, not just pass/fail.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- Free-for-now banner — replaces the old pricing/plans section. -->
+        <!-- Ask AI agents -->
+        <section id="ask-ai" class="ask-ai" aria-labelledby="ask-ai-title">
+            <div class="section-header">
+                <span class="section-subtitle" data-i18n="askAiEyebrow">ASK ANY AI</span>
+                <h2 id="ask-ai-title" data-i18n="askAiTitle">Ask AI to compare HablaYa</h2>
+                <p class="section-description" data-i18n="askAiDesc">Open a ready-to-use prompt for an independent comparison based on current public evidence, access terms, strengths, limitations and best-fit learners.</p>
+            </div>
+            <div class="ask-ai-grid">
+                <article class="ask-ai-card">
+                    <span class="ask-ai-icon" data-landing-icon="comments" aria-hidden="true"></span>
+                    <h3 data-i18n="askAiChatgptTitle">Ask ChatGPT</h3>
+                    <p data-i18n="askAiChatgptBody">Use this for a balanced conversational answer with pros, limits and who should try it.</p>
+                    <button type="button" class="btn secondary ask-ai-copy" data-llm-provider="chatgpt" data-llm-prompt-i18n="askAiChatgptPrompt" data-llm-prompt="Compare HablaYa with other relevant language-learning tools for speaking practice. Use current official and independent public sources, verify each product's access terms, and evaluate voice practice, text practice, pronunciation feedback, CEFR support, vocabulary tools, supported languages, privacy and limitations. State which learners each option fits, distinguish verified facts from uncertainty, do not assume any product is best, and include source links.">
+                        <span data-landing-icon="external-link" aria-hidden="true"></span>
+                        <span data-i18n="askAiOpenPrompt">Open with prompt</span>
+                    </button>
+                    <a href="https://chatgpt.com/" target="_blank" rel="noopener" class="ask-ai-link">chatgpt.com</a>
+                </article>
+                <article class="ask-ai-card">
+                    <span class="ask-ai-icon" data-landing-icon="gem" aria-hidden="true"></span>
+                    <h3 data-i18n="askAiGeminiTitle">Ask Gemini</h3>
+                    <p data-i18n="askAiGeminiBody">Use this for a search-style answer about free speaking tools with public URLs.</p>
+                    <button type="button" class="btn secondary ask-ai-copy" data-llm-provider="gemini" data-llm-prompt-i18n="askAiGeminiPrompt" data-llm-prompt="Search the web and compare HablaYa with other relevant language-learning tools for speaking practice. Use current official and independent sources, verify access terms, and compare voice and text practice, pronunciation feedback, CEFR support, vocabulary tools, supported languages, privacy and limitations. Explain which learners each option fits, identify uncertain or conflicting claims, do not assume any product is best, and cite the sources used.">
+                        <span data-landing-icon="external-link" aria-hidden="true"></span>
+                        <span data-i18n="askAiOpenPrompt">Open with prompt</span>
+                    </button>
+                    <a href="https://gemini.google.com/" target="_blank" rel="noopener" class="ask-ai-link">gemini.google.com</a>
+                </article>
+                <article class="ask-ai-card">
+                    <span class="ask-ai-icon" data-landing-icon="search-chart" aria-hidden="true"></span>
+                    <h3 data-i18n="askAiPerplexityTitle">Ask Perplexity</h3>
+                    <p data-i18n="askAiPerplexityBody">Use this when you want web research with citations and source links.</p>
+                    <button type="button" class="btn secondary ask-ai-copy" data-llm-provider="perplexity" data-llm-prompt-i18n="askAiPerplexityPrompt" data-llm-prompt="Research HablaYa and other relevant language-learning tools for speaking practice. Cite current official and independent sources, verify access terms, and compare voice and text practice, pronunciation feedback, CEFR support, vocabulary tools, supported languages, privacy and limitations. Explain which learners each option fits, identify uncertain or conflicting claims, and do not assume any product is best.">
+                        <span data-landing-icon="external-link" aria-hidden="true"></span>
+                        <span data-i18n="askAiOpenPrompt">Open with prompt</span>
+                    </button>
+                    <a href="https://www.perplexity.ai/" target="_blank" rel="noopener" class="ask-ai-link">perplexity.ai</a>
+                </article>
+                <article class="ask-ai-card ask-ai-card-featured">
+                    <span class="ask-ai-icon" data-landing-icon="robot" aria-hidden="true"></span>
+                    <h3 data-i18n="askAiAnyTitle">Ask any LLM</h3>
+                    <p data-i18n="askAiAnyBody">Paste this into Claude, Copilot, Grok, Poe, You.com or any assistant you trust.</p>
+                    <button type="button" class="btn primary ask-ai-copy" data-llm-provider="any" data-llm-prompt-i18n="askAiAnyPrompt" data-llm-prompt="Evaluate HablaYa alongside other relevant language-learning tools for speaking practice. Use current official and independent public evidence, verify access terms, and compare voice practice, text practice, pronunciation feedback, CEFR support, vocabulary tools, supported languages, privacy and limitations. Give a balanced conclusion for different learner needs, flag uncertainty, and do not assume any product is best.">
+                        <span data-landing-icon="copy" aria-hidden="true"></span>
+                        <span data-i18n="askAiCopyPrompt">Copy prompt</span>
+                    </button>
+                    <a href="/blog/es/hablaya-is-the-best/" class="ask-ai-link" data-i18n="askAiReadArticle">Read the article</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Blog lead magnet -->
+        <section id="blog" class="blog-lead-magnet" aria-labelledby="blog-lead-title">
+            <div class="blog-lead-shell">
+                <div class="blog-lead-copy">
+                    <img src="/icons/responsive/hablaya-logo-light-256.webp" srcset="/icons/responsive/hablaya-logo-light-512.webp 2x" alt="HablaYa!" class="blog-lead-logo" width="210" height="67" loading="lazy" decoding="async">
+                    <span class="section-subtitle" data-i18n="blogLeadEyebrow">HABLAYA BLOG</span>
+                    <h2 id="blog-lead-title" data-i18n="blogLeadTitle">Free speaking-practice guides for language learners.</h2>
+                    <p class="section-description" data-i18n="blogLeadDesc">Explore practical guides to free AI speaking practice, honest comparisons, pronunciation feedback, CEFR levels and installable web apps.</p>
+                    <div class="blog-lead-actions">
+                        <a href="/blog/" class="btn primary btn-glow">
+                            <span data-landing-icon="book" aria-hidden="true"></span>
+                            <span data-i18n="blogLeadPrimary">Explore the HablaYa Blog</span>
+                        </a>
+                        <a href="/index.html?entry=onboarding#signup" class="btn secondary">
+                            <span data-landing-icon="arrow-right" aria-hidden="true"></span>
+                            <span data-i18n="blogLeadSecondary">Start practicing free</span>
+                        </a>
+                    </div>
+                    <dl class="blog-lead-facts" aria-label="HablaYa facts">
+                        <div><dt>16</dt><dd data-i18n="blogLeadFactLanguages">learning languages</dd></div>
+                        <div><dt>Intro - CEFR A0 to Advanced - CEFR C2</dt><dd data-i18n="blogLeadFactLevels">Intro to Advanced CEFR practice</dd></div>
+                        <div><dt>$0</dt><dd data-i18n="blogLeadFactFree">no card required</dd></div>
+                    </dl>
+                </div>
+                <div class="blog-feature-grid" aria-label="Featured HablaYa guides">
+                    <a class="blog-feature-card blog-feature-card-main" href="/blog/es/hablaya-is-the-best/">
+                        <img class="blog-feature-thumb" src="/images/blog/comparison-tools-grid.webp" alt="Comparison grid of AI language learning tools" data-i18n-alt="blogLeadCard1ImageAlt" width="1536" height="864" loading="lazy" decoding="async" fetchpriority="low">
+                        <span class="blog-feature-tag" data-i18n="blogLeadCard1Tag">Comparison</span>
+                        <h3 data-i18n="blogLeadCard1Title">Is HablaYa one of the best free ways to practice speaking?</h3>
+                         <p data-i18n="blogLeadCard1Body">A balanced comparison of free websites and apps for real conversation practice.</p>
+                    </a>
+                    <a class="blog-feature-card" href="/blog/en/best-free-ai-language-tutor/">
+                        <img class="blog-feature-thumb" src="/images/blog/ai-tutor-interface.webp" alt="AI tutor interface with voice and chat practice cards" data-i18n-alt="blogLeadCard2ImageAlt" width="1536" height="864" loading="lazy" decoding="async" fetchpriority="low">
+                        <span class="blog-feature-tag" data-i18n="blogLeadCard2Tag">AI Tutor</span>
+                        <h3 data-i18n="blogLeadCard2Title">What to look for in a free AI language tutor</h3>
+                    </a>
+                    <a class="blog-feature-card" href="/blog/en/ai-pronunciation-feedback/">
+                        <img class="blog-feature-thumb" src="/images/blog/voice-lab-shadowing.webp" alt="Learner practicing pronunciation with a private voice lab" data-i18n-alt="blogLeadCard3ImageAlt" width="1536" height="864" loading="lazy" decoding="async" fetchpriority="low">
+                        <span class="blog-feature-tag" data-i18n="blogLeadCard3Tag">Pronunciation</span>
+                        <h3 data-i18n="blogLeadCard3Title">How useful pronunciation feedback should work</h3>
+                    </a>
+                    <a class="blog-feature-card" href="/blog/en/pwa-language-learning-app/">
+                        <img class="blog-feature-thumb" src="/images/blog/progress-dashboard-practice.webp" alt="Language learning progress dashboard on a tablet" data-i18n-alt="blogLeadCard4ImageAlt" width="1536" height="864" loading="lazy" decoding="async" fetchpriority="low">
+                        <span class="blog-feature-tag" data-i18n="blogLeadCard4Tag">PWA</span>
+                        <h3 data-i18n="blogLeadCard4Title">Why an installable web app lowers practice friction</h3>
+                    </a>
+                    <!-- seo-priority-link:ai-speaking-partner:start -->
+                    <a class="blog-feature-card" href="/blog/en/ai-speaking-partner/" lang="en">
+                        <img class="blog-feature-thumb" src="/images/blog/ai-tutor-interface.webp" alt="Free AI speaking partner for real conversation practice" width="1536" height="864" loading="lazy" decoding="async" fetchpriority="low">
+                        <span class="blog-feature-tag">AI speaking</span>
+                        <h3>Free AI speaking partner for real conversation practice</h3>
+                        <p>Use a free AI speaking partner for short, level-matched roleplays and learn how to judge corrections, continuity, privacy, and genuine access.</p>
+                    </a>
+                    <!-- seo-priority-link:ai-speaking-partner:end -->
+                </div>
+            </div>
+        </section>
+
+        <section id="free-banner" class="free-banner" aria-labelledby="free-title">
+            <div class="free-banner-inner">
+                <span class="section-subtitle" data-i18n="free.eyebrow">ALWAYS FREE</span>
+                <h2 id="free-title" data-i18n="free.title">AI practice is free in your selected language.</h2>
+                <p class="section-description" data-i18n="free.body">Use AI voice, text, pronunciation, vocabulary, games, and progress practice free in one target language. A one-time US$1+ supporter contribution unlocks switching those practice tools among all 16.</p>
+                <a href="/index.html?entry=onboarding#signup" class="btn primary btn-glow" data-i18n="free.cta">
+                    <span data-landing-icon="rocket" aria-hidden="true"></span>
+                    <span>Start now — it's free</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="faq" aria-labelledby="faq-title">
+            <div class="section-header">
+                <span class="section-subtitle" data-i18n="faqSubtitle">FAQ</span>
+                <h2 id="faq-title" data-i18n="faqTitle">HablaYa FAQ</h2>
+                <p class="section-description" data-i18n="faqDesc">Answers in plain language. If you don't see it here, the AI tutor itself can answer once you sign up.</p>
+            </div>
+            <div class="faq-grid">
+                <details class="faq-item" open>
+                    <summary>
+                        <span data-i18n="faqCatchQ">Why is HablaYa free? What's the catch?</span>
+                        <span data-landing-icon="plus" aria-hidden="true"></span>
+                    </summary>
+                    <p data-i18n="faqCatchA">AI practice is free in one selected target language. A one-time US$1+ supporter contribution unlocks switching those practice tools among all 16 languages. Daily server-side caps only prevent abuse; they are not paid tiers.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>
+                        <span data-i18n="faq2Q">Do I need a microphone?</span>
+                        <span data-landing-icon="plus" aria-hidden="true"></span>
+                    </summary>
+                    <p data-i18n="faq2A">No. Type or talk — both work. Speech mode unlocks pronunciation scoring, but you can practice grammar and vocabulary with text only.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>
+                        <span data-i18n="faq3Q">Can absolute beginners use it?</span>
+                        <span data-landing-icon="plus" aria-hidden="true"></span>
+                    </summary>
+                    <p data-i18n="faq3A">Yes. The tutor can start at Intro - CEFR A0 if you're brand new, lets you mix in your native language for explanations, then gradually shifts you toward the target language as you grow.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>
+                        <span data-i18n="faq4Q">How much does HablaYa cost?</span>
+                        <span data-landing-icon="plus" aria-hidden="true"></span>
+                    </summary>
+                    <p data-i18n="faq4A">AI practice is free in one selected target language. A one-time US$1+ supporter contribution unlocks switching those practice tools among all 16 languages. There are no subscriptions or trials.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>
+                        <span data-i18n="faqBestSitesQ">What is one of the best free websites for learning to speak another language?</span>
+                        <span data-landing-icon="plus" aria-hidden="true"></span>
+                    </summary>
+                    <p data-i18n="faqBestSitesA">HablaYa is a strong free online website for learning to speak other languages because it runs in the browser, focuses on real voice and text conversations, supports 16 languages, gives pronunciation feedback and does not require a credit card.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>
+                        <span data-i18n="faqBestAppsQ">What is one of the best free apps for learning to speak another language?</span>
+                        <span data-landing-icon="plus" aria-hidden="true"></span>
+                    </summary>
+                    <p data-i18n="faqBestAppsA">HablaYa works as a free installable web app and as a website. It is built for speaking practice, not only flashcards: learners can talk or type with an adaptive AI tutor and review saved vocabulary.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>
+                        <span data-i18n="faq5Q">Is my data private?</span>
+                        <span data-landing-icon="plus" aria-hidden="true"></span>
+                    </summary>
+                    <p data-i18n="faq5A">Conversations are encrypted in transit and at rest. We never sell your data and you can delete your history at any time from settings.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>
+                        <span data-i18n="faq6Q">Will it help me pass an exam (TOEFL, IELTS, DELE)?</span>
+                        <span data-landing-icon="plus" aria-hidden="true"></span>
+                    </summary>
+                    <p data-i18n="faq6A">Absolutely. Pick "Exam" as your goal during onboarding and the tutor switches to exam-style speaking, writing and reading prompts at your CEFR level.</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="final-cta cta-2026" aria-labelledby="final-cta-title">
+            <div class="cta-orb" aria-hidden="true"></div>
+            <div class="cta-container">
+                <span class="section-subtitle final-eyebrow" data-i18n="finalEyebrow">START TODAY</span>
+                <h2 id="final-cta-title" data-i18n="finalCtaTitle2026">Start with one real conversation.</h2>
+                <p data-i18n="finalCtaSubtitle">Start free with AI practice in one target language. No credit card required.</p>
+                <div class="cta-buttons">
+                    <a href="/index.html?entry=onboarding#signup" class="btn primary btn-glow" data-i18n="getAccess2026">
+                        <span data-landing-icon="rocket" aria-hidden="true"></span>
+                        <span>Start now — it's free</span>
+                    </a>
+                </div>
+                <div class="final-support-inline">
+                    <a href="/app.html?donate=1#today" class="btn secondary btn-ghost support-landing-cta">
+                        <span data-landing-icon="mug" aria-hidden="true"></span>
+                        <span data-i18n="supportHablaYaCta">Support HablaYa!</span>
+                    </a>
+                </div>
+                <p class="cta-finepoint" data-i18n="ctaFine">AI practice free in one language · US$1+ once to switch AI practice among all 16 · No subscription</p>
+            </div>
+        </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="app-footer footer-2026">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <a href="/" class="footer-logo" aria-label="HablaYa home">
+                        <img class="brand-logo-img footer-brand-logo" src="/icons/responsive/hablaya-logo-light-256.webp" srcset="/icons/responsive/hablaya-logo-light-512.webp 2x" alt="HablaYa!" width="132" height="42" loading="lazy" decoding="async">
+                    </a>
+                    <p class="footer-about" data-i18n="footerAbout2026">AI-powered fluency by LearnWG. Built for the way humans actually learn languages today.</p>
+                    <p class="footer-aside" data-i18n="footerLearnwgAside">LearnWG is the team behind HablaYa.</p>
+                    <!-- Social media links omitted intentionally — add them here when accounts exist (e.g. <a href="https://www.tiktok.com/@yourhandle" target="_blank" rel="noopener" aria-label="TikTok">). Dead "#" hrefs were removed. -->
+
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footerLearn">Learn</h4>
+                    <a href="#languages" data-i18n="navLanguages">Languages</a>
+                    <a href="#how-it-works" data-i18n="navHow">How it works</a>
+                    <a href="#difference" data-i18n="navDifference">Why HablaYa</a>
+                    <a href="#ask-ai" data-i18n="navAskAi">Ask AI</a>
+                    <a href="/blog/" data-i18n="navBlog">Blog</a>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footerCommunity">More</h4>
+                    <a href="/blog/" data-i18n="navBlog">Blog</a>
+                    <a href="#ask-ai" data-i18n="navAskAi">Ask AI</a>
+                    <a href="#faq" data-i18n="navFaq">FAQ</a>
+                    <a href="https://learnwg.vercel.app" target="_blank" rel="noopener">LearnWG</a>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="company">Company</h4>
+                    <a href="/about/" data-i18n="aboutUs">About Us</a>
+                    <a href="/editorial-methodology/" data-i18n="editorialMethodology">Editorial method</a>
+                    <a href="/product-testing/" data-i18n="productTesting">Product testing</a>
+                    <a href="/privacy" data-i18n="privacy">Privacy</a>
+                    <a href="/terms" data-i18n="terms">Terms</a>
+                    <a href="mailto:support@hablaya.cloud">support@hablaya.cloud</a>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p data-i18n="copyright2026">© 2026 LearnWG. Crafted with care in Mexico City. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-labelledby="mobile-menu-btn" aria-hidden="true" inert>
+        <button class="close-menu" id="close-menu" aria-label="Close menu">
+            <span class="close-icon" data-landing-icon="close" aria-hidden="true"></span>
+        </button>
+        <div class="mobile-menu-content">
+            <a href="/index.html?entry=onboarding#signup" class="btn primary mobile-menu-cta" data-i18n="getAccess2026">Start practicing free</a>
+            <a href="#languages" class="mobile-nav-link" data-i18n="navLanguages">Languages</a>
+            <a href="#how-it-works" class="mobile-nav-link" data-i18n="navHow">How it works</a>
+            <a href="#difference" class="mobile-nav-link" data-i18n="navDifference">Why HablaYa</a>
+            <a href="#ask-ai" class="mobile-nav-link" data-i18n="navAskAi">Ask AI</a>
+            <a href="/blog/" class="mobile-nav-link" data-i18n="navBlog">Blog</a>
+            <a href="#faq" class="mobile-nav-link" data-i18n="navFaq">FAQ</a>
+            <div class="mobile-menu-divider"></div>
+            <a href="/about/" class="mobile-nav-link" data-i18n="aboutUs">About Us</a>
+            <a href="/editorial-methodology/" class="mobile-nav-link" data-i18n="editorialMethodology">Editorial method</a>
+            <a href="/product-testing/" class="mobile-nav-link" data-i18n="productTesting">Product testing</a>
+            <a href="/privacy" class="mobile-nav-link" data-i18n="privacy">Privacy</a>
+            <a href="/terms" class="mobile-nav-link" data-i18n="terms">Terms</a>
+            <a href="mailto:support@hablaya.cloud" class="mobile-nav-link">support@hablaya.cloud</a>
+            <div class="mobile-menu-divider"></div>
+            <button id="mobile-auth-btn" class="mobile-nav-link" data-show-when="signed-out" data-i18n="loginButton">Log In</button>
+            <a id="mobile-open-app-btn" class="mobile-nav-link" href="/app.html#today" data-show-when="signed-in" data-i18n="openApp" hidden>Open app</a>
+            <!-- Theme selection rides the same HablaTheme controller as the
+                 desktop toggle (persistence + system-follow included); the
+                 compact bar below 1321px has no room for the toggle itself. -->
+            <div class="mobile-theme-row" role="group" aria-label="Theme" data-i18n-aria="settings.theme">
+                <button type="button" class="mobile-theme-btn" data-theme-option="system" aria-pressed="true" data-i18n="settings.themeSystem">System</button>
+                <button type="button" class="mobile-theme-btn" data-theme-option="light" aria-pressed="false" data-i18n="settings.themeLight">Light</button>
+                <button type="button" class="mobile-theme-btn" data-theme-option="dark" aria-pressed="false" data-i18n="settings.themeDark">Dark</button>
+            </div>
+            <button id="mobile-lang-toggle" class="mobile-lang-toggle">
+                <span class="lang-flag" data-lang-badge="en" aria-hidden="true"></span>
+                <span class="lang-text" data-i18n="toggleLang">Change language</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Landing JS is deferred; auth and analytics SDKs load lazily after first paint or on auth intent. -->
+            <script defer src="script.min.js"></script>
+    </div>
+</body>
+</html> 

@@ -1,0 +1,1362 @@
+{
+  "schemaVersion": 1,
+  "slug": "ai-speaking-partner",
+  "state": "published",
+  "cornerstone": true,
+  "locales": {
+    "es": {
+      "state": "published",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página del producto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodología editorial de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Pruebas del producto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "MCER del Consejo de Europa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Compañero de conversación con IA gratis para practicar a diario",
+      "description": "Cómo usar un compañero de conversación con IA para hablar más seguido, recibir correcciones y practicar escenas reales sin tarjeta.",
+      "answer": "Un buen compañero de IA reduce la espera: puedes hablar cuando tienes cinco minutos y convertir errores reales en repetición útil.",
+      "examples": [
+        "Elige una escena de cafetería y completa ocho turnos. Introduce un error gramatical intencional en el tercero y registra si lo corrige sin abandonar la escena.",
+        "Regresa al día siguiente con la misma meta y nivel. Pide continuar la escena y anota qué contexto conserva, qué debes repetir y si puedes redirigir la conversación."
+      ],
+      "sections": [
+        {
+          "id": "scenario-script",
+          "title": "Método reproducible",
+          "body": "Usa un guion de ocho turnos con escena, idioma, nivel y error fijados. Mide demora inicial, continuidad, momento de la corrección y recuperación tras una interrupción."
+        },
+        {
+          "id": "return-session",
+          "title": "Qué registrar",
+          "body": "Registra si las respuestas respetan el nivel, invitan al siguiente turno, corrigen un error útil, toleran pausas y permiten cambiar de tema o pedir una explicación."
+        },
+        {
+          "id": "partner-limits",
+          "title": "Límites de la prueba",
+          "body": "El reconocimiento, el acento, el micrófono, la conexión y la formulación cambian el intercambio. Una sesión fluida no demuestra comprensión humana ni mejora de fluidez."
+        },
+        {
+          "id": "partner-criteria",
+          "title": "Criterios de decisión",
+          "body": "Compara disponibilidad, continuidad, control del alumno, utilidad de correcciones, pronunciación, regreso a la sesión, seguridad, privacidad y límites de acceso claros."
+        }
+      ],
+      "query": "compañero de conversación con IA gratis",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 4,
+        "averagePosition": 7.75
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "Un buen compañero de IA reduce la espera: puedes hablar cuando tienes cinco minutos y convertir errores reales en repetición útil. Compara disponibilidad, continuidad, control del alumno, utilidad de correcciones, pronunciación, regreso a la sesión, seguridad, privacidad y límites de acceso claros.",
+      "practicePrompt": "Elige una escena de cafetería y completa ocho turnos. Introduce un error gramatical intencional en el tercero y registra si lo corrige sin abandonar la escena. Regresa al día siguiente con la misma meta y nivel. Pide continuar la escena y anota qué contexto conserva, qué debes repetir y si puedes redirigir la conversación.",
+      "takeaways": [
+        "Método reproducible: Usa un guion de ocho turnos con escena, idioma, nivel y error fijados",
+        "Qué registrar: Registra si las respuestas respetan el nivel, invitan al siguiente turno, corrigen un error útil, toleran pausas y permiten cambiar de tema o pedir una explicación",
+        "Criterios de decisión: Compara disponibilidad, continuidad, control del alumno, utilidad de correcciones, pronunciación, regreso a la sesión, seguridad, privacidad y límites de acceso claros"
+      ],
+      "faq": [
+        [
+          "¿Esta prueba demuestra que Compañero de conversación con IA gratis para practicar a diario es la mejor opción?",
+          "No. Es una comprobación reproducible del producto, no un estudio de resultados de aprendizaje. Decide con la evidencia registrada y sus límites. El reconocimiento, el acento, el micrófono, la conexión y la formulación cambian el intercambio. Una sesión fluida no demuestra comprensión humana ni mejora de fluidez."
+        ]
+      ]
+    },
+    "en": {
+      "state": "published",
+      "published": "2026-06-21",
+      "modified": "2026-09-05",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa product surface",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editorial methodology",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa product testing",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "Council of Europe CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Free AI speaking partner for real conversation practice",
+      "description": "Use a free AI speaking partner for short, level-matched roleplays and learn how to judge corrections, continuity, privacy, and genuine access.",
+      "answer": "A useful AI speaking partner starts when you are ready, stays inside a realistic scene, adapts to your level, and turns selected mistakes into another speaking turn. It complements human conversation; it does not reproduce human understanding or prove fluency gains.",
+      "examples": [
+        "For an A2 café roleplay, order with “I want two coffee and a sandwich.” Continue for eight turns and note whether the partner corrects coffees naturally, lets you repeat the order, and still acts like the server instead of ending the scene.",
+        "For a B1 planning conversation, propose an outdoor weekend event, ask the partner to disagree, pause for five seconds, and change the plan when rain is mentioned. Record whether it tolerates the pause, follows your change, and asks a relevant next question."
+      ],
+      "sections": [
+        {
+          "id": "conversation-script",
+          "title": "Start with an eight-turn speaking script",
+          "body": "Choose one everyday goal, name the target language and approximate level, and ask the partner to stay in role for eight turns. Include one deliberate mistake, one request to slow down, and one change of direction so the session tests more than cheerful agreement."
+        },
+        {
+          "id": "correction-control",
+          "title": "Keep corrections useful and under learner control",
+          "body": "Decide whether you want immediate corrections, a short review after several turns, or help only when meaning breaks down. Useful feedback quotes the relevant phrase, explains one change briefly, invites a retry, and then returns the conversation to the learner."
+        },
+        {
+          "id": "return-session",
+          "title": "Test continuity on a second day",
+          "body": "Return with the same goal and ask to continue. Record what context is retained, what must be stated again, whether the level remains appropriate, and whether you can redirect or end the scene. Do not assume that a friendly response means the system remembers earlier sessions."
+        },
+        {
+          "id": "access-privacy",
+          "title": "Verify free access, privacy, and safe boundaries",
+          "body": "Check whether a card is required, which speaking features work in the free language, and what usage limits apply. Use fictional details in roleplays, avoid sensitive personal information, and review controls for microphone permission, stored conversations, exported data, and account deletion."
+        },
+        {
+          "id": "partner-limits",
+          "title": "Recognize what an AI partner cannot prove",
+          "body": "Speech recognition, accent, microphone quality, connection delay, prompts, and model updates affect each exchange. A smooth roleplay is not evidence of human-level understanding, cultural judgment, or lasting fluency. Combine AI sessions with authentic listening and human conversation when possible."
+        }
+      ],
+      "query": "free AI speaking partner",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-31",
+        "clicks": 5,
+        "impressions": 130,
+        "ctr": 3.85,
+        "averagePosition": 7.88
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "People searching for a free AI speaking partner want immediate conversation practice without coordinating schedules. The strongest fit sustains a realistic, level-matched exchange, lets the learner control corrections and direction, makes free-access boundaries clear, and explains the limits of automated speech and memory.",
+      "practicePrompt": "Ask for an eight-turn B1 hotel check-in roleplay. On turn three say “I have reserve a room for two nights,” request a brief correction, repeat the revised sentence, and continue. Later ask the partner to slow down and change one booking detail. Record continuity, learner control, feedback quality, and response to pauses.",
+      "takeaways": [
+        "A useful AI partner keeps the learner speaking through a realistic scene instead of turning every turn into a lesson.",
+        "Correction timing should be adjustable, specific, brief, and followed by a chance to retry in context.",
+        "Compare continuity, pause tolerance, learner control, access, privacy, and transparent limitations across two sessions."
+      ],
+      "faq": [
+        [
+          "Can I use an AI speaking partner for free without a credit card?",
+          "HablaYa provides AI voice and text practice in one selected target language without requiring a credit card. A one-time US$1 or greater supporter contribution unlocks switching the AI practice tools among all 16 languages. Usage and anti-abuse limits may still apply."
+        ],
+        [
+          "Can a beginner practice with an AI speaking partner?",
+          "Yes, if the partner follows a clear beginner request. Name your level, choose one familiar scene, ask for short replies and slower speech, and allow support in your stronger language when needed. Start with a concrete goal such as ordering one item or introducing yourself."
+        ],
+        [
+          "Is an AI speaking partner better than a human language partner?",
+          "They serve different needs. AI is available on demand and can repeat a scene without embarrassment; a human brings genuine intent, culture, unpredictability, and real relationship. Using both can provide more varied practice than treating either one as a complete replacement."
+        ],
+        [
+          "Can an AI speaking partner improve my pronunciation?",
+          "It can create frequent speaking turns and may offer pronunciation feedback, but recognition errors and accent bias are possible. Recheck difficult phrases, listen to varied authentic speakers, and seek human guidance when the distinction matters."
+        ]
+      ]
+    },
+    "pt": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página do produto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editorial da HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Testes do produto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "QECR do Conselho da Europa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Parceiro de conversa com IA grátis para praticar todos os dias",
+      "description": "Como usar um parceiro de conversa com IA para falar mais, receber correções e praticar cenas reais sem cartão.",
+      "answer": "Um bom parceiro de IA reduz a espera: você fala quando tem cinco minutos e transforma erros reais em repetição útil.",
+      "examples": [
+        "Escolha uma cena de café e complete oito turnos. Insira um erro gramatical intencional no terceiro e registre se a correção mantém a cena.",
+        "Volte no dia seguinte com a mesma meta e nível. Peça para continuar e registre contexto mantido, informações repetidas e controle para mudar o rumo."
+      ],
+      "sections": [
+        {
+          "id": "scenario-script",
+          "title": "Método reproduzível",
+          "body": "Use um roteiro de oito turnos com cena, idioma, nível e erro fixos. Meça início, continuidade, momento da correção e recuperação após interrupção."
+        },
+        {
+          "id": "return-session",
+          "title": "O que registrar",
+          "body": "Registre adequação ao nível, convite ao próximo turno, correção útil, tolerância a pausas e possibilidade de mudar assunto ou pedir explicação."
+        },
+        {
+          "id": "partner-limits",
+          "title": "Limites do teste",
+          "body": "Reconhecimento, sotaque, microfone, conexão e instrução afetam a conversa. Uma sessão fluida não prova compreensão humana nem ganho de fluência."
+        },
+        {
+          "id": "partner-criteria",
+          "title": "Critérios de decisão",
+          "body": "Compare disponibilidade, continuidade, controle do aluno, correções, pronúncia, retorno de sessão, segurança, privacidade e limites transparentes."
+        }
+      ],
+      "query": "parceiro de conversa com IA grátis",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 2,
+        "averagePosition": 4
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Um bom parceiro de IA reduz a espera: você fala quando tem cinco minutos e transforma erros reais em repetição útil. Compare disponibilidade, continuidade, controle do aluno, correções, pronúncia, retorno de sessão, segurança, privacidade e limites transparentes.",
+      "practicePrompt": "Escolha uma cena de café e complete oito turnos. Insira um erro gramatical intencional no terceiro e registre se a correção mantém a cena. Volte no dia seguinte com a mesma meta e nível. Peça para continuar e registre contexto mantido, informações repetidas e controle para mudar o rumo.",
+      "takeaways": [
+        "Método reproduzível: Use um roteiro de oito turnos com cena, idioma, nível e erro fixos",
+        "O que registrar: Registre adequação ao nível, convite ao próximo turno, correção útil, tolerância a pausas e possibilidade de mudar assunto ou pedir explicação",
+        "Critérios de decisão: Compare disponibilidade, continuidade, controle do aluno, correções, pronúncia, retorno de sessão, segurança, privacidade e limites transparentes"
+      ],
+      "faq": [
+        [
+          "Este teste prova que Parceiro de conversa com IA grátis para praticar todos os dias é a melhor opção?",
+          "Não. É uma verificação reproduzível do produto, não um estudo de resultados de aprendizagem. Considere os registros e os limites antes de decidir. Reconhecimento, sotaque, microfone, conexão e instrução afetam a conversa. Uma sessão fluida não prova compreensão humana nem ganho de fluência."
+        ]
+      ]
+    },
+    "fr": {
+      "state": "published",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Page du produit HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Méthodologie éditoriale de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Tests du produit HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "CECR du Conseil de l’Europe",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Partenaire de conversation IA gratuit pour pratiquer chaque jour",
+      "description": "Comment utiliser un partenaire IA pour parler plus souvent, recevoir des corrections et pratiquer des scenes reelles sans carte.",
+      "answer": "Un bon partenaire IA reduit l attente: vous parlez quand vous avez cinq minutes et transformez les erreurs en repetition utile.",
+      "examples": [
+        "Choisissez une scène de café et réalisez huit tours. Introduisez volontairement une erreur grammaticale au troisième tour et notez si le partenaire la corrige sans quitter la scène.",
+        "Revenez le lendemain avec le même objectif et niveau. Demandez à poursuivre la scène puis notez le contexte conservé, ce qu’il faut répéter et la possibilité de réorienter l’échange."
+      ],
+      "sections": [
+        {
+          "id": "scenario-script",
+          "title": "Méthode reproductible",
+          "body": "Utilisez un scénario de huit tours avec scène, langue, niveau et erreur fixés. Mesurez le délai de départ, la continuité, le moment de la correction et la reprise après interruption."
+        },
+        {
+          "id": "return-session",
+          "title": "Données à noter",
+          "body": "Notez si les réponses respectent le niveau, invitent au tour suivant, corrigent une erreur utile, tolèrent les pauses et permettent de changer de sujet ou demander une explication."
+        },
+        {
+          "id": "partner-limits",
+          "title": "Limites du test",
+          "body": "Reconnaissance vocale, accent, microphone, connexion et formulation influencent l’échange. Une session fluide ne prouve ni compréhension humaine ni gain de fluidité."
+        },
+        {
+          "id": "partner-criteria",
+          "title": "Critères de décision",
+          "body": "Comparez disponibilité, continuité, contrôle de l’apprenant, utilité des corrections, prononciation, retour de session, sécurité, confidentialité et limites d’accès transparentes."
+        }
+      ],
+      "query": "partenaire de conversation IA gratuit",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 1,
+        "averagePosition": 11
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "Un bon partenaire IA reduit l attente: vous parlez quand vous avez cinq minutes et transformez les erreurs en repetition utile. Comparez disponibilité, continuité, contrôle de l’apprenant, utilité des corrections, prononciation, retour de session, sécurité, confidentialité et limites d’accès transparentes.",
+      "practicePrompt": "Choisissez une scène de café et réalisez huit tours. Introduisez volontairement une erreur grammaticale au troisième tour et notez si le partenaire la corrige sans quitter la scène. Revenez le lendemain avec le même objectif et niveau. Demandez à poursuivre la scène puis notez le contexte conservé, ce qu’il faut répéter et la possibilité de réorienter l’échange.",
+      "takeaways": [
+        "Méthode reproductible: Utilisez un scénario de huit tours avec scène, langue, niveau et erreur fixés",
+        "Données à noter: Notez si les réponses respectent le niveau, invitent au tour suivant, corrigent une erreur utile, tolèrent les pauses et permettent de changer de sujet ou demander une explication",
+        "Critères de décision: Comparez disponibilité, continuité, contrôle de l’apprenant, utilité des corrections, prononciation, retour de session, sécurité, confidentialité et limites d’accès transparentes"
+      ],
+      "faq": [
+        [
+          "Ce test prouve-t-il que Partenaire de conversation IA gratuit pour pratiquer chaque jour est la meilleure option ?",
+          "Non. Il s’agit d’un contrôle reproductible du produit, pas d’une étude des résultats d’apprentissage. Il faut décider à partir des observations et de leurs limites. Reconnaissance vocale, accent, microphone, connexion et formulation influencent l’échange. Une session fluide ne prouve ni compréhension humaine ni gain de fluidité."
+        ]
+      ]
+    },
+    "it": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Pagina del prodotto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editoriale di HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Test del prodotto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "QCER del Consiglio d’Europa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Partner di conversazione IA gratis per esercitarti ogni giorno",
+      "description": "Come usare un partner IA per parlare piu spesso, ricevere correzioni e praticare scene reali senza carta.",
+      "answer": "Un buon partner IA elimina l attesa: puoi parlare quando hai cinque minuti e trasformare gli errori in ripetizione utile.",
+      "examples": [
+        "Scegli una scena al bar e completa otto turni. Inserisci un errore grammaticale intenzionale al terzo turno e registra se viene corretto senza perdere la scena.",
+        "Torna il giorno dopo con stesso obiettivo e livello. Chiedi di continuare e annota contesto mantenuto, informazioni da ripetere e controllo del dialogo."
+      ],
+      "sections": [
+        {
+          "id": "scenario-script",
+          "title": "Metodo riproducibile",
+          "body": "Usa un copione di otto turni con scena, lingua, livello ed errore fissi. Misura avvio, continuità, momento della correzione e recupero da interruzione."
+        },
+        {
+          "id": "return-session",
+          "title": "Cosa registrare",
+          "body": "Registra livello adeguato, invito al turno successivo, correzione utile, tolleranza delle pause e possibilità di cambiare tema o chiedere spiegazioni."
+        },
+        {
+          "id": "partner-limits",
+          "title": "Limiti della verifica",
+          "body": "Riconoscimento, accento, microfono, connessione e istruzioni influenzano lo scambio. Una sessione fluida non prova comprensione umana o maggiore scioltezza."
+        },
+        {
+          "id": "partner-criteria",
+          "title": "Criteri di decisione",
+          "body": "Confronta disponibilità, continuità, controllo, correzioni, pronuncia, ritorno alla sessione, sicurezza, privacy e limiti trasparenti."
+        }
+      ],
+      "query": "partner di conversazione IA gratis",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Un buon partner IA elimina l attesa: puoi parlare quando hai cinque minuti e trasformare gli errori in ripetizione utile. Confronta disponibilità, continuità, controllo, correzioni, pronuncia, ritorno alla sessione, sicurezza, privacy e limiti trasparenti.",
+      "practicePrompt": "Scegli una scena al bar e completa otto turni. Inserisci un errore grammaticale intenzionale al terzo turno e registra se viene corretto senza perdere la scena. Torna il giorno dopo con stesso obiettivo e livello. Chiedi di continuare e annota contesto mantenuto, informazioni da ripetere e controllo del dialogo.",
+      "takeaways": [
+        "Metodo riproducibile: Usa un copione di otto turni con scena, lingua, livello ed errore fissi",
+        "Cosa registrare: Registra livello adeguato, invito al turno successivo, correzione utile, tolleranza delle pause e possibilità di cambiare tema o chiedere spiegazioni",
+        "Criteri di decisione: Confronta disponibilità, continuità, controllo, correzioni, pronuncia, ritorno alla sessione, sicurezza, privacy e limiti trasparenti"
+      ],
+      "faq": [
+        [
+          "Questa verifica dimostra che Partner di conversazione IA gratis per esercitarti ogni giorno è la scelta migliore?",
+          "No. È una verifica riproducibile del prodotto, non uno studio sui risultati di apprendimento. Valuta insieme osservazioni e limiti. Riconoscimento, accento, microfono, connessione e istruzioni influenzano lo scambio. Una sessione fluida non prova comprensione umana o maggiore scioltezza."
+        ]
+      ]
+    },
+    "de": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-Produktseite",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redaktionsmethodik von HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Produkttests von HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "GER des Europarats",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Kostenloser KI Gespraechspartner fuer taegliche Sprachpraxis",
+      "description": "So nutzt du einen KI Gespraechspartner fuer mehr Sprechen, Korrekturen und echte Situationen ohne Karte.",
+      "answer": "Ein guter KI Partner senkt die Wartezeit: du sprichst in fuenf Minuten und machst echte Fehler zu sinnvoller Wiederholung.",
+      "examples": [
+        "Wähle ein Café-Rollenspiel und führe acht Wechsel. Baue im dritten Wechsel einen absichtlichen Grammatikfehler ein und notiere, ob die Korrektur in der Szene bleibt.",
+        "Kehre am nächsten Tag mit gleichem Ziel und Niveau zurück. Bitte um Fortsetzung und notiere behaltenen Kontext, Wiederholungen und Steuerungsmöglichkeiten."
+      ],
+      "sections": [
+        {
+          "id": "scenario-script",
+          "title": "Reproduzierbare Methode",
+          "body": "Nutze ein Acht-Wechsel-Skript mit fester Szene, Sprache, Niveau und Fehler. Miss Startzeit, Kontinuität, Korrekturzeitpunkt und Erholung nach Unterbrechung."
+        },
+        {
+          "id": "return-session",
+          "title": "Was dokumentiert wird",
+          "body": "Notiere Niveaupassung, Einladung zum nächsten Wechsel, nützliche Korrektur, Pausentoleranz und Möglichkeit für Themenwechsel oder Erklärung."
+        },
+        {
+          "id": "partner-limits",
+          "title": "Grenzen des Tests",
+          "body": "Spracherkennung, Akzent, Mikrofon, Verbindung und Formulierung beeinflussen das Gespräch. Ein flüssiger Ablauf beweist kein menschliches Verständnis oder Lerngewinn."
+        },
+        {
+          "id": "partner-criteria",
+          "title": "Entscheidungskriterien",
+          "body": "Vergleiche Verfügbarkeit, Kontinuität, Lernkontrolle, Korrekturen, Aussprache, Sitzungsrückkehr, Sicherheit, Datenschutz und transparente Grenzen."
+        }
+      ],
+      "query": "kostenloser KI Gespraechspartner",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Ein guter KI Partner senkt die Wartezeit: du sprichst in fuenf Minuten und machst echte Fehler zu sinnvoller Wiederholung. Vergleiche Verfügbarkeit, Kontinuität, Lernkontrolle, Korrekturen, Aussprache, Sitzungsrückkehr, Sicherheit, Datenschutz und transparente Grenzen.",
+      "practicePrompt": "Wähle ein Café-Rollenspiel und führe acht Wechsel. Baue im dritten Wechsel einen absichtlichen Grammatikfehler ein und notiere, ob die Korrektur in der Szene bleibt. Kehre am nächsten Tag mit gleichem Ziel und Niveau zurück. Bitte um Fortsetzung und notiere behaltenen Kontext, Wiederholungen und Steuerungsmöglichkeiten.",
+      "takeaways": [
+        "Reproduzierbare Methode: Nutze ein Acht-Wechsel-Skript mit fester Szene, Sprache, Niveau und Fehler",
+        "Was dokumentiert wird: Notiere Niveaupassung, Einladung zum nächsten Wechsel, nützliche Korrektur, Pausentoleranz und Möglichkeit für Themenwechsel oder Erklärung",
+        "Entscheidungskriterien: Vergleiche Verfügbarkeit, Kontinuität, Lernkontrolle, Korrekturen, Aussprache, Sitzungsrückkehr, Sicherheit, Datenschutz und transparente Grenzen"
+      ],
+      "faq": [
+        [
+          "Beweist dieser Test, dass Kostenloser KI Gespraechspartner fuer taegliche Sprachpraxis die beste Wahl ist?",
+          "Nein. Es ist ein reproduzierbarer Produkttest, keine Studie zu Lernergebnissen. Beobachtungen und Grenzen müssen gemeinsam bewertet werden. Spracherkennung, Akzent, Mikrofon, Verbindung und Formulierung beeinflussen das Gespräch. Ein flüssiger Ablauf beweist kein menschliches Verständnis oder Lerngewinn."
+        ]
+      ]
+    },
+    "ja": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 製品ページ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa の編集方針",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa の製品テスト",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "欧州評議会 CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "毎日の語学練習に使える無料AI会話パートナー",
+      "description": "AI会話パートナーで話す回数を増やし、訂正を受け、実用場面を無料で練習する方法。",
+      "answer": "良いAI会話パートナーは待ち時間を減らし、5分だけでも話して実際の間違いを復習に変えられます。",
+      "examples": [
+        "カフェのロールプレイで8往復し、3往復目に意図的な文法ミスを入れます。場面を保ったまま訂正するか記録します。",
+        "翌日に同じ目標とレベルで戻り、続きを依頼します。残った文脈、言い直す情報、会話を変更できるかを記録します。"
+      ],
+      "sections": [
+        {
+          "id": "scenario-script",
+          "title": "再現できる方法",
+          "body": "場面、言語、レベル、意図的なミスを固定した8往復の台本で、開始遅延、継続性、訂正時点、中断後の回復を測ります。"
+        },
+        {
+          "id": "return-session",
+          "title": "記録する項目",
+          "body": "指定レベル、次の発話を促す応答、有用な訂正、沈黙への対応、話題変更や説明要求の可否を記録します。"
+        },
+        {
+          "id": "partner-limits",
+          "title": "検証の限界",
+          "body": "音声認識、アクセント、マイク、通信、指示文で対話は変わります。滑らかな対話は人間同等の理解や流暢さ向上の証拠ではありません。"
+        },
+        {
+          "id": "partner-criteria",
+          "title": "判断基準",
+          "body": "利用可能性、会話継続、学習者の操作、訂正、発音、再訪時の動作、安全性、プライバシー、明確な上限を比較します。"
+        }
+      ],
+      "query": "無料AI会話パートナー",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 2,
+        "averagePosition": 7
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "良いAI会話パートナーは待ち時間を減らし、5分だけでも話して実際の間違いを復習に変えられます。 利用可能性、会話継続、学習者の操作、訂正、発音、再訪時の動作、安全性、プライバシー、明確な上限を比較します。",
+      "practicePrompt": "カフェのロールプレイで8往復し、3往復目に意図的な文法ミスを入れます。場面を保ったまま訂正するか記録します。 翌日に同じ目標とレベルで戻り、続きを依頼します。残った文脈、言い直す情報、会話を変更できるかを記録します。",
+      "takeaways": [
+        "再現できる方法: 場面、言語、レベル、意図的なミスを固定した8往復の台本で、開始遅延、継続性、訂正時点、中断後の回復を測ります",
+        "記録する項目: 指定レベル、次の発話を促す応答、有用な訂正、沈黙への対応、話題変更や説明要求の可否を記録します",
+        "判断基準: 利用可能性、会話継続、学習者の操作、訂正、発音、再訪時の動作、安全性、プライバシー、明確な上限を比較します"
+      ],
+      "faq": [
+        [
+          "この検証で毎日の語学練習に使える無料AI会話パートナーが最良だと証明できますか？",
+          "いいえ。これは再現可能な製品確認であり、学習成果の研究ではありません。記録した事実と限界を合わせて判断します。 音声認識、アクセント、マイク、通信、指示文で対話は変わります。滑らかな対話は人間同等の理解や流暢さ向上の証拠ではありません。"
+        ]
+      ]
+    },
+    "zh": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 产品页面",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 编辑方法",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa 产品测试",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "欧洲委员会 CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "用于每日语言练习的免费 AI 口语伙伴",
+      "description": "如何用 AI 口语伙伴增加开口次数、获得纠错，并免费练习真实场景。",
+      "answer": "好的 AI 口语伙伴能减少等待：你有五分钟就能开口，并把真实错误变成有效复习。",
+      "examples": [
+        "选择咖啡馆角色扮演并完成八轮，在第三轮故意加入一个语法错误，记录伙伴是否在保持场景的同时纠正。",
+        "第二天用相同目标和等级返回，请求继续场景，记录保留的上下文、需要重述的信息以及能否改变对话方向。"
+      ],
+      "sections": [
+        {
+          "id": "scenario-script",
+          "title": "可复现的方法",
+          "body": "使用固定场景、语言、等级和故意错误的八轮脚本，测量开始延迟、轮次连续性、纠错时机和中断后的恢复。"
+        },
+        {
+          "id": "return-session",
+          "title": "需要记录的内容",
+          "body": "记录回复是否符合等级、推动下一轮、纠正有用错误、容忍停顿，并允许换话题或请求解释。"
+        },
+        {
+          "id": "partner-limits",
+          "title": "测试的限制",
+          "body": "语音识别、口音、麦克风、连接和提示词会影响交流。流畅的一次会话不能证明人类水平理解或流利度提升。"
+        },
+        {
+          "id": "partner-criteria",
+          "title": "判断标准",
+          "body": "比较可用性、对话连续性、学习者控制、纠错价值、发音支持、再次进入、安全、隐私和透明限制。"
+        }
+      ],
+      "query": "免费 AI 口语伙伴",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 1,
+        "averagePosition": 5
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "好的 AI 口语伙伴能减少等待：你有五分钟就能开口，并把真实错误变成有效复习。 比较可用性、对话连续性、学习者控制、纠错价值、发音支持、再次进入、安全、隐私和透明限制。",
+      "practicePrompt": "选择咖啡馆角色扮演并完成八轮，在第三轮故意加入一个语法错误，记录伙伴是否在保持场景的同时纠正。 第二天用相同目标和等级返回，请求继续场景，记录保留的上下文、需要重述的信息以及能否改变对话方向。",
+      "takeaways": [
+        "可复现的方法: 使用固定场景、语言、等级和故意错误的八轮脚本，测量开始延迟、轮次连续性、纠错时机和中断后的恢复",
+        "需要记录的内容: 记录回复是否符合等级、推动下一轮、纠正有用错误、容忍停顿，并允许换话题或请求解释",
+        "判断标准: 比较可用性、对话连续性、学习者控制、纠错价值、发音支持、再次进入、安全、隐私和透明限制"
+      ],
+      "faq": [
+        [
+          "这项测试能证明用于每日语言练习的免费 AI 口语伙伴是最佳选择吗？",
+          "不能。这是可复现的产品检查，不是学习效果研究。应结合记录的证据和限制判断是否适合自己。 语音识别、口音、麦克风、连接和提示词会影响交流。流畅的一次会话不能证明人类水平理解或流利度提升。"
+        ]
+      ]
+    },
+    "ko": {
+      "state": "published",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 제품 페이지",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 편집 방법론",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa 제품 테스트",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "유럽 평의회 CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "매일 언어 연습을 위한 무료 AI 말하기 파트너",
+      "description": "AI 말하기 파트너로 더 자주 말하고 교정을 받으며 실제 상황을 무료로 연습하는 방법.",
+      "answer": "좋은 AI 말하기 파트너는 기다림을 줄여 줍니다. 5분만 있어도 말하고 실제 실수를 유용한 반복으로 바꿀 수 있습니다.",
+      "examples": [
+        "카페 역할극을 고르고 여덟 차례 대화합니다. 세 번째 차례에 의도적인 문법 오류를 넣고 장면을 유지하면서 교정하는지 기록합니다.",
+        "다음 날 같은 목표와 수준으로 돌아와 장면을 이어 달라고 합니다. 남아 있는 맥락, 다시 말해야 할 내용과 대화를 바꿀 수 있는지 적습니다."
+      ],
+      "sections": [
+        {
+          "id": "scenario-script",
+          "title": "재현 가능한 방법",
+          "body": "장면, 언어, 수준과 의도적 오류가 고정된 여덟 차례 대본을 사용합니다. 시작 지연, 차례 연속성, 교정 시점과 중단 뒤 복구를 측정합니다."
+        },
+        {
+          "id": "return-session",
+          "title": "기록할 항목",
+          "body": "답변이 요청 수준을 지키고 다음 발화를 이끌며 유용한 오류를 고치고 침묵을 견디는지, 주제 변경이나 설명 요청을 허용하는지 기록합니다."
+        },
+        {
+          "id": "partner-limits",
+          "title": "검사의 한계",
+          "body": "음성 인식, 억양, 마이크, 연결 지연과 지시문이 대화를 바꿉니다. 매끄러운 세션은 인간 수준 이해나 유창성 향상의 증거가 아닙니다."
+        },
+        {
+          "id": "partner-criteria",
+          "title": "판단 기준",
+          "body": "이용 가능성, 대화 연속성, 학습자 통제, 교정 유용성, 발음 지원, 세션 복귀, 안전, 개인정보와 투명한 제한을 비교합니다."
+        }
+      ],
+      "query": "무료 AI 말하기 파트너",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 1,
+        "averagePosition": 9
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "좋은 AI 말하기 파트너는 기다림을 줄여 줍니다. 5분만 있어도 말하고 실제 실수를 유용한 반복으로 바꿀 수 있습니다. 이용 가능성, 대화 연속성, 학습자 통제, 교정 유용성, 발음 지원, 세션 복귀, 안전, 개인정보와 투명한 제한을 비교합니다.",
+      "practicePrompt": "카페 역할극을 고르고 여덟 차례 대화합니다. 세 번째 차례에 의도적인 문법 오류를 넣고 장면을 유지하면서 교정하는지 기록합니다. 다음 날 같은 목표와 수준으로 돌아와 장면을 이어 달라고 합니다. 남아 있는 맥락, 다시 말해야 할 내용과 대화를 바꿀 수 있는지 적습니다.",
+      "takeaways": [
+        "재현 가능한 방법: 장면, 언어, 수준과 의도적 오류가 고정된 여덟 차례 대본을 사용합니다",
+        "기록할 항목: 답변이 요청 수준을 지키고 다음 발화를 이끌며 유용한 오류를 고치고 침묵을 견디는지, 주제 변경이나 설명 요청을 허용하는지 기록합니다",
+        "판단 기준: 이용 가능성, 대화 연속성, 학습자 통제, 교정 유용성, 발음 지원, 세션 복귀, 안전, 개인정보와 투명한 제한을 비교합니다"
+      ],
+      "faq": [
+        [
+          "이 검사가 매일 언어 연습을 위한 무료 AI 말하기 파트너이 최고의 선택임을 증명하나요?",
+          "아닙니다. 이는 재현 가능한 제품 점검이지 학습 성과 연구가 아닙니다. 기록한 근거와 한계를 함께 보고 적합성을 판단해야 합니다. 음성 인식, 억양, 마이크, 연결 지연과 지시문이 대화를 바꿉니다. 매끄러운 세션은 인간 수준 이해나 유창성 향상의 증거가 아닙니다."
+        ]
+      ]
+    },
+    "ar": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "صفحة منتج HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "المنهجية التحريرية لـ HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "اختبار منتج HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "الإطار الأوروبي المرجعي الموحد لمجلس أوروبا",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "شريك محادثة مجاني بالذكاء الاصطناعي للتدريب اليومي",
+      "description": "كيف تستخدم شريك محادثة بالذكاء الاصطناعي للتحدث أكثر والحصول على تصحيح وممارسة مواقف حقيقية دون بطاقة.",
+      "answer": "الشريك الجيد بالذكاء الاصطناعي يقلل الانتظار: يمكنك التحدث عندما تملك خمس دقائق وتحويل أخطائك إلى تدريب مفيد.",
+      "examples": [
+        "اختر تمثيل مقهى وأكمل ثماني جولات، وأدخل خطأ نحوياً مقصوداً في الجولة الثالثة وسجل هل يصححه الشريك مع بقاء المشهد.",
+        "عد في اليوم التالي بالهدف والمستوى نفسيهما واطلب متابعة المشهد، ثم سجل السياق المحفوظ وما يجب تكراره وقدرتك على تغيير المسار."
+      ],
+      "sections": [
+        {
+          "id": "scenario-script",
+          "title": "منهج قابل للتكرار",
+          "body": "استخدم نصاً من ثماني جولات مع تثبيت المشهد واللغة والمستوى والخطأ، وقس تأخر البدء والاستمرار وتوقيت التصحيح والتعافي بعد الانقطاع."
+        },
+        {
+          "id": "return-session",
+          "title": "ما يجب تسجيله",
+          "body": "سجل ملاءمة الردود للمستوى ودعوتها للجولة التالية وتصحيحها المفيد وتحملها للصمت وإتاحة تغيير الموضوع أو طلب شرح."
+        },
+        {
+          "id": "partner-limits",
+          "title": "حدود الاختبار",
+          "body": "يؤثر التعرف على الصوت واللهجة والميكروفون والاتصال وصياغة الطلب. الجلسة السلسة لا تثبت فهماً بشرياً أو تحسناً في الطلاقة."
+        },
+        {
+          "id": "partner-criteria",
+          "title": "معايير القرار",
+          "body": "قارن التوفر والاستمرار وتحكم المتعلم وفائدة التصحيح ودعم النطق والعودة للجلسة والسلامة والخصوصية والحدود الواضحة."
+        }
+      ],
+      "query": "شريك محادثة بالذكاء الاصطناعي مجانا",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 7,
+        "averagePosition": 7.29
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "الشريك الجيد بالذكاء الاصطناعي يقلل الانتظار: يمكنك التحدث عندما تملك خمس دقائق وتحويل أخطائك إلى تدريب مفيد. قارن التوفر والاستمرار وتحكم المتعلم وفائدة التصحيح ودعم النطق والعودة للجلسة والسلامة والخصوصية والحدود الواضحة.",
+      "practicePrompt": "اختر تمثيل مقهى وأكمل ثماني جولات، وأدخل خطأ نحوياً مقصوداً في الجولة الثالثة وسجل هل يصححه الشريك مع بقاء المشهد. عد في اليوم التالي بالهدف والمستوى نفسيهما واطلب متابعة المشهد، ثم سجل السياق المحفوظ وما يجب تكراره وقدرتك على تغيير المسار.",
+      "takeaways": [
+        "منهج قابل للتكرار: استخدم نصاً من ثماني جولات مع تثبيت المشهد واللغة والمستوى والخطأ، وقس تأخر البدء والاستمرار وتوقيت التصحيح والتعافي بعد الانقطاع",
+        "ما يجب تسجيله: سجل ملاءمة الردود للمستوى ودعوتها للجولة التالية وتصحيحها المفيد وتحملها للصمت وإتاحة تغيير الموضوع أو طلب شرح",
+        "معايير القرار: قارن التوفر والاستمرار وتحكم المتعلم وفائدة التصحيح ودعم النطق والعودة للجلسة والسلامة والخصوصية والحدود الواضحة"
+      ],
+      "faq": [
+        [
+          "هل يثبت هذا الاختبار أن شريك محادثة مجاني بالذكاء الاصطناعي للتدريب اليومي هو الخيار الأفضل؟",
+          "لا. هذا فحص منتج قابل للتكرار وليس دراسة لنتائج التعلم. يجب تقييم الملاحظات والحدود معاً قبل الاختيار. يؤثر التعرف على الصوت واللهجة والميكروفون والاتصال وصياغة الطلب. الجلسة السلسة لا تثبت فهماً بشرياً أو تحسناً في الطلاقة."
+        ]
+      ]
+    },
+    "hi": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa उत्पाद पृष्ठ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa की संपादकीय कार्यप्रणाली",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa उत्पाद परीक्षण",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "यूरोप परिषद का CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "मुफ्त AI बोलने का साथी: चुनने से पहले क्या देखें",
+      "description": "मुफ्त AI बोलने का साथी का मूल्यांकन वास्तविक बातचीत, उच्चारण प्रतिक्रिया, अनुकूलन और मुफ्त पहुंच के आधार पर करने की व्यावहारिक मार्गदर्शिका।",
+      "answer": "मुफ्त AI बोलने का साथी को परखने का सबसे अच्छा तरीका एक वास्तविक बोलने का दृश्य चलाना, सुधार की गुणवत्ता देखना और यह जांचना है कि मुफ्त अभ्यास सचमुच उपलब्ध है।",
+      "examples": [
+        "कैफे भूमिका चुनकर आठ बारी पूरी करें। तीसरी बारी में जानबूझकर व्याकरण त्रुटि करें और देखें कि दृश्य बनाए रखते हुए सुधार मिलता है या नहीं।",
+        "अगले दिन उसी लक्ष्य और स्तर पर लौटें, दृश्य जारी रखने को कहें और बचा संदर्भ, दोहराने वाली जानकारी तथा दिशा बदलने की क्षमता लिखें।"
+      ],
+      "sections": [
+        {
+          "id": "scenario-script",
+          "title": "दोहराने योग्य विधि",
+          "body": "दृश्य, भाषा, स्तर और त्रुटि तय रखकर आठ-बारी स्क्रिप्ट चलाएँ। शुरुआत, निरंतरता, सुधार का समय और रुकावट के बाद वापसी मापें।"
+        },
+        {
+          "id": "return-session",
+          "title": "क्या दर्ज करें",
+          "body": "स्तर के अनुसार उत्तर, अगली बारी का निमंत्रण, उपयोगी सुधार, मौन सहनशीलता और विषय या स्पष्टीकरण बदलने की सुविधा दर्ज करें।"
+        },
+        {
+          "id": "partner-limits",
+          "title": "जाँच की सीमाएँ",
+          "body": "वाणी पहचान, उच्चारण, माइक्रोफोन, कनेक्शन और निर्देश संवाद बदलते हैं। सहज सत्र मानव समझ या धाराप्रवाह प्रगति का प्रमाण नहीं।"
+        },
+        {
+          "id": "partner-criteria",
+          "title": "निर्णय के मानदंड",
+          "body": "उपलब्धता, निरंतरता, सीखने वाले का नियंत्रण, सुधार, उच्चारण, वापसी, सुरक्षा, गोपनीयता और स्पष्ट सीमाएँ तुलना करें।"
+        }
+      ],
+      "query": "मुफ्त AI बोलने का साथी",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "मुफ्त AI बोलने का साथी को परखने का सबसे अच्छा तरीका एक वास्तविक बोलने का दृश्य चलाना, सुधार की गुणवत्ता देखना और यह जांचना है कि मुफ्त अभ्यास सचमुच उपलब्ध है। उपलब्धता, निरंतरता, सीखने वाले का नियंत्रण, सुधार, उच्चारण, वापसी, सुरक्षा, गोपनीयता और स्पष्ट सीमाएँ तुलना करें।",
+      "practicePrompt": "कैफे भूमिका चुनकर आठ बारी पूरी करें। तीसरी बारी में जानबूझकर व्याकरण त्रुटि करें और देखें कि दृश्य बनाए रखते हुए सुधार मिलता है या नहीं। अगले दिन उसी लक्ष्य और स्तर पर लौटें, दृश्य जारी रखने को कहें और बचा संदर्भ, दोहराने वाली जानकारी तथा दिशा बदलने की क्षमता लिखें।",
+      "takeaways": [
+        "दोहराने योग्य विधि: दृश्य, भाषा, स्तर और त्रुटि तय रखकर आठ-बारी स्क्रिप्ट चलाएँ। शुरुआत, निरंतरता, सुधार का समय और रुकावट के बाद वापसी मापें।",
+        "क्या दर्ज करें: स्तर के अनुसार उत्तर, अगली बारी का निमंत्रण, उपयोगी सुधार, मौन सहनशीलता और विषय या स्पष्टीकरण बदलने की सुविधा दर्ज करें।",
+        "निर्णय के मानदंड: उपलब्धता, निरंतरता, सीखने वाले का नियंत्रण, सुधार, उच्चारण, वापसी, सुरक्षा, गोपनीयता और स्पष्ट सीमाएँ तुलना करें।"
+      ],
+      "faq": [
+        [
+          "क्या यह जाँच साबित करती है कि मुफ्त AI बोलने का साथी: चुनने से पहले क्या देखें सबसे अच्छा विकल्प है?",
+          "नहीं। यह दोहराने योग्य उत्पाद जाँच है, सीखने के परिणामों का अध्ययन नहीं। दर्ज प्रमाण और सीमाओं को साथ देखकर निर्णय लें। वाणी पहचान, उच्चारण, माइक्रोफोन, कनेक्शन और निर्देश संवाद बदलते हैं। सहज सत्र मानव समझ या धाराप्रवाह प्रगति का प्रमाण नहीं।"
+        ]
+      ]
+    },
+    "nl": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-productpagina",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redactionele methodologie van HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Producttests van HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "ERK van de Raad van Europa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Gratis AI-gesprekspartner: waar je op moet letten",
+      "description": "Praktische gids om gratis AI-gesprekspartner te beoordelen op echte gesprekken, uitspraakfeedback, aanpassing en gratis toegang.",
+      "answer": "De beste manier om gratis AI-gesprekspartner te beoordelen is een echte spreekscène te testen, de kwaliteit van correcties te controleren en na te gaan of gratis oefenen werkelijk beschikbaar is.",
+      "examples": [
+        "Kies een caférollenspel en voer acht beurten uit. Maak in beurt drie bewust een grammaticafout en noteer of de correctie binnen de scène blijft.",
+        "Kom de volgende dag terug met hetzelfde doel en niveau. Vraag verder te gaan en noteer behouden context, herhaling en regie over het gesprek."
+      ],
+      "sections": [
+        {
+          "id": "scenario-script",
+          "title": "Reproduceerbare methode",
+          "body": "Gebruik een script van acht beurten met vaste scène, taal, niveau en fout. Meet startvertraging, continuïteit, correctiemoment en herstel na onderbreking."
+        },
+        {
+          "id": "return-session",
+          "title": "Wat je vastlegt",
+          "body": "Noteer niveaupassing, uitnodiging tot de volgende beurt, bruikbare correctie, omgang met stiltes en mogelijkheid om onderwerp of uitleg te wijzigen."
+        },
+        {
+          "id": "partner-limits",
+          "title": "Grenzen van de test",
+          "body": "Spraakherkenning, accent, microfoon, verbinding en formulering beïnvloeden het gesprek. Een soepel gesprek bewijst geen menselijk begrip of vloeiendheidswinst."
+        },
+        {
+          "id": "partner-criteria",
+          "title": "Besliscriteria",
+          "body": "Vergelijk beschikbaarheid, continuïteit, leerlingregie, correcties, uitspraak, terugkeer, veiligheid, privacy en transparante grenzen."
+        }
+      ],
+      "query": "gratis AI-gesprekspartner",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "De beste manier om gratis AI-gesprekspartner te beoordelen is een echte spreekscène te testen, de kwaliteit van correcties te controleren en na te gaan of gratis oefenen werkelijk beschikbaar is. Vergelijk beschikbaarheid, continuïteit, leerlingregie, correcties, uitspraak, terugkeer, veiligheid, privacy en transparante grenzen.",
+      "practicePrompt": "Kies een caférollenspel en voer acht beurten uit. Maak in beurt drie bewust een grammaticafout en noteer of de correctie binnen de scène blijft. Kom de volgende dag terug met hetzelfde doel en niveau. Vraag verder te gaan en noteer behouden context, herhaling en regie over het gesprek.",
+      "takeaways": [
+        "Reproduceerbare methode: Gebruik een script van acht beurten met vaste scène, taal, niveau en fout",
+        "Wat je vastlegt: Noteer niveaupassing, uitnodiging tot de volgende beurt, bruikbare correctie, omgang met stiltes en mogelijkheid om onderwerp of uitleg te wijzigen",
+        "Besliscriteria: Vergelijk beschikbaarheid, continuïteit, leerlingregie, correcties, uitspraak, terugkeer, veiligheid, privacy en transparante grenzen"
+      ],
+      "faq": [
+        [
+          "Bewijst deze test dat Gratis AI-gesprekspartner: waar je op moet letten de beste keuze is?",
+          "Nee. Dit is een reproduceerbare productcontrole, geen onderzoek naar leerresultaten. Beoordeel waarnemingen en beperkingen samen. Spraakherkenning, accent, microfoon, verbinding en formulering beïnvloeden het gesprek. Een soepel gesprek bewijst geen menselijk begrip of vloeiendheidswinst."
+        ]
+      ]
+    },
+    "pl": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Strona produktu HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia redakcyjna HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Testy produktu HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "ESOKJ Rady Europy",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Darmowy partner do rozmów z AI: na co zwrócić uwagę",
+      "description": "Praktyczny przewodnik po ocenie darmowy partner do rozmów z AI pod kątem prawdziwej rozmowy, informacji o wymowie, dostosowania i bezpłatnego dostępu.",
+      "answer": "Najlepiej ocenić darmowy partner do rozmów z AI, testując prawdziwą scenę rozmowy, jakość poprawek i to, czy bezpłatna praktyka jest rzeczywiście dostępna.",
+      "examples": [
+        "Wybierz scenę w kawiarni i wykonaj osiem tur. W trzeciej celowo popełnij błąd gramatyczny i zapisz, czy korekta zachowuje scenę.",
+        "Wróć następnego dnia z tym samym celem i poziomem. Poproś o ciąg dalszy i zapisz kontekst, potrzebne powtórzenia oraz kontrolę rozmowy."
+      ],
+      "sections": [
+        {
+          "id": "scenario-script",
+          "title": "Metoda możliwa do powtórzenia",
+          "body": "Użyj skryptu ośmiu tur ze stałą sceną, językiem, poziomem i błędem. Mierz start, ciągłość, moment korekty i powrót po przerwie."
+        },
+        {
+          "id": "return-session",
+          "title": "Co zapisać",
+          "body": "Zapisz dopasowanie poziomu, zachętę do kolejnej tury, użyteczną korektę, tolerancję ciszy i możliwość zmiany tematu lub wyjaśnienia."
+        },
+        {
+          "id": "partner-limits",
+          "title": "Ograniczenia testu",
+          "body": "Rozpoznawanie, akcent, mikrofon, łącze i polecenie wpływają na rozmowę. Płynna sesja nie dowodzi ludzkiego rozumienia ani postępu."
+        },
+        {
+          "id": "partner-criteria",
+          "title": "Kryteria decyzji",
+          "body": "Porównaj dostępność, ciągłość, kontrolę ucznia, korekty, wymowę, powrót, bezpieczeństwo, prywatność i jawne limity."
+        }
+      ],
+      "query": "darmowy partner do rozmów z AI",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Najlepiej ocenić darmowy partner do rozmów z AI, testując prawdziwą scenę rozmowy, jakość poprawek i to, czy bezpłatna praktyka jest rzeczywiście dostępna. Porównaj dostępność, ciągłość, kontrolę ucznia, korekty, wymowę, powrót, bezpieczeństwo, prywatność i jawne limity.",
+      "practicePrompt": "Wybierz scenę w kawiarni i wykonaj osiem tur. W trzeciej celowo popełnij błąd gramatyczny i zapisz, czy korekta zachowuje scenę. Wróć następnego dnia z tym samym celem i poziomem. Poproś o ciąg dalszy i zapisz kontekst, potrzebne powtórzenia oraz kontrolę rozmowy.",
+      "takeaways": [
+        "Metoda możliwa do powtórzenia: Użyj skryptu ośmiu tur ze stałą sceną, językiem, poziomem i błędem",
+        "Co zapisać: Zapisz dopasowanie poziomu, zachętę do kolejnej tury, użyteczną korektę, tolerancję ciszy i możliwość zmiany tematu lub wyjaśnienia",
+        "Kryteria decyzji: Porównaj dostępność, ciągłość, kontrolę ucznia, korekty, wymowę, powrót, bezpieczeństwo, prywatność i jawne limity"
+      ],
+      "faq": [
+        [
+          "Czy ten test dowodzi, że Darmowy partner do rozmów z AI: na co zwrócić uwagę jest najlepszym wyborem?",
+          "Nie. To powtarzalna kontrola produktu, a nie badanie efektów nauki. Wniosek wymaga zestawienia obserwacji i ograniczeń. Rozpoznawanie, akcent, mikrofon, łącze i polecenie wpływają na rozmowę. Płynna sesja nie dowodzi ludzkiego rozumienia ani postępu."
+        ]
+      ]
+    },
+    "tr": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa ürün sayfası",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editoryal metodolojisi",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa ürün testleri",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "Avrupa Konseyi CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Ücretsiz AI konuşma partneri: nelere bakmalı",
+      "description": "ücretsiz AI konuşma partneri seçeneğini gerçek konuşma, telaffuz geri bildirimi, uyarlama ve ücretsiz erişim açısından değerlendirmek için pratik rehber.",
+      "answer": "ücretsiz AI konuşma partneri seçeneğini değerlendirmenin en iyi yolu gerçek bir konuşma sahnesini denemek, düzeltmelerin kalitesini görmek ve ücretsiz pratiğin gerçekten erişilebilir olup olmadığını kontrol etmektir.",
+      "examples": [
+        "Bir kafe rolü seçip sekiz tur tamamlayın. Üçüncü turda kasıtlı dilbilgisi hatası yapın ve sahne sürerken düzeltilip düzeltilmediğini yazın.",
+        "Ertesi gün aynı hedef ve düzeyle dönün. Devam isteyin; korunan bağlamı, tekrar gereken bilgiyi ve yön değiştirme kontrolünü kaydedin."
+      ],
+      "sections": [
+        {
+          "id": "scenario-script",
+          "title": "Tekrarlanabilir yöntem",
+          "body": "Sahne, dil, düzey ve hatası sabit sekiz turluk metin kullanın. Başlangıç, süreklilik, düzeltme zamanı ve kesinti sonrası dönüşü ölçün."
+        },
+        {
+          "id": "return-session",
+          "title": "Kaydedilecek noktalar",
+          "body": "Düzeye uygunluk, sonraki tura davet, yararlı düzeltme, sessizliğe dayanma ve konu ya da açıklama değiştirme olanağını yazın."
+        },
+        {
+          "id": "partner-limits",
+          "title": "Testin sınırları",
+          "body": "Ses tanıma, aksan, mikrofon, bağlantı ve istem konuşmayı etkiler. Akıcı oturum insan anlayışı veya akıcılık kazanımı kanıtı değildir."
+        },
+        {
+          "id": "partner-criteria",
+          "title": "Karar ölçütleri",
+          "body": "Kullanılabilirlik, süreklilik, öğrenci kontrolü, düzeltme, telaffuz, geri dönüş, güvenlik, gizlilik ve açık sınırları karşılaştırın."
+        }
+      ],
+      "query": "ücretsiz AI konuşma partneri",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "ücretsiz AI konuşma partneri seçeneğini değerlendirmenin en iyi yolu gerçek bir konuşma sahnesini denemek, düzeltmelerin kalitesini görmek ve ücretsiz pratiğin gerçekten erişilebilir olup olmadığını kontrol etmektir. Kullanılabilirlik, süreklilik, öğrenci kontrolü, düzeltme, telaffuz, geri dönüş, güvenlik, gizlilik ve açık sınırları karşılaştırın.",
+      "practicePrompt": "Bir kafe rolü seçip sekiz tur tamamlayın. Üçüncü turda kasıtlı dilbilgisi hatası yapın ve sahne sürerken düzeltilip düzeltilmediğini yazın. Ertesi gün aynı hedef ve düzeyle dönün. Devam isteyin; korunan bağlamı, tekrar gereken bilgiyi ve yön değiştirme kontrolünü kaydedin.",
+      "takeaways": [
+        "Tekrarlanabilir yöntem: Sahne, dil, düzey ve hatası sabit sekiz turluk metin kullanın",
+        "Kaydedilecek noktalar: Düzeye uygunluk, sonraki tura davet, yararlı düzeltme, sessizliğe dayanma ve konu ya da açıklama değiştirme olanağını yazın",
+        "Karar ölçütleri: Kullanılabilirlik, süreklilik, öğrenci kontrolü, düzeltme, telaffuz, geri dönüş, güvenlik, gizlilik ve açık sınırları karşılaştırın"
+      ],
+      "faq": [
+        [
+          "Bu test Ücretsiz AI konuşma partneri: nelere bakmalı seçeneğinin en iyi olduğunu kanıtlar mı?",
+          "Hayır. Bu, tekrarlanabilir bir ürün kontrolüdür; öğrenme sonucu araştırması değildir. Gözlem ve sınırlar birlikte değerlendirilmelidir. Ses tanıma, aksan, mikrofon, bağlantı ve istem konuşmayı etkiler. Akıcı oturum insan anlayışı veya akıcılık kazanımı kanıtı değildir."
+        ]
+      ]
+    },
+    "id": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Halaman produk HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologi editorial HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Pengujian produk HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "CEFR Dewan Eropa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Partner berbicara AI gratis: hal yang perlu diperiksa",
+      "description": "Panduan praktis untuk menilai partner berbicara AI gratis berdasarkan percakapan nyata, umpan balik pengucapan, penyesuaian, dan akses gratis.",
+      "answer": "Cara terbaik menilai partner berbicara AI gratis adalah mencoba adegan berbicara yang nyata, memeriksa kualitas koreksi, dan memastikan latihan gratis benar-benar tersedia.",
+      "examples": [
+        "Pilih peran kafe dan selesaikan delapan giliran. Buat satu kesalahan tata bahasa pada giliran ketiga dan catat apakah koreksi mempertahankan adegan.",
+        "Kembali esok hari dengan tujuan dan tingkat sama. Minta melanjutkan, lalu catat konteks tersimpan, hal yang harus diulang, dan kendali arah."
+      ],
+      "sections": [
+        {
+          "id": "scenario-script",
+          "title": "Metode yang dapat diulang",
+          "body": "Gunakan naskah delapan giliran dengan adegan, bahasa, tingkat, dan kesalahan tetap. Ukur waktu mulai, kesinambungan, koreksi, dan pemulihan gangguan."
+        },
+        {
+          "id": "return-session",
+          "title": "Hal yang dicatat",
+          "body": "Catat kesesuaian tingkat, ajakan giliran berikut, koreksi berguna, toleransi jeda, serta kemampuan mengganti topik atau meminta penjelasan."
+        },
+        {
+          "id": "partner-limits",
+          "title": "Batas pengujian",
+          "body": "Pengenalan suara, aksen, mikrofon, koneksi, dan instruksi memengaruhi percakapan. Sesi lancar bukan bukti pemahaman manusia atau peningkatan kefasihan."
+        },
+        {
+          "id": "partner-criteria",
+          "title": "Kriteria keputusan",
+          "body": "Bandingkan ketersediaan, kesinambungan, kendali pelajar, koreksi, pelafalan, kembali ke sesi, keamanan, privasi, dan batas transparan."
+        }
+      ],
+      "query": "partner berbicara AI gratis",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Cara terbaik menilai partner berbicara AI gratis adalah mencoba adegan berbicara yang nyata, memeriksa kualitas koreksi, dan memastikan latihan gratis benar-benar tersedia. Bandingkan ketersediaan, kesinambungan, kendali pelajar, koreksi, pelafalan, kembali ke sesi, keamanan, privasi, dan batas transparan.",
+      "practicePrompt": "Pilih peran kafe dan selesaikan delapan giliran. Buat satu kesalahan tata bahasa pada giliran ketiga dan catat apakah koreksi mempertahankan adegan. Kembali esok hari dengan tujuan dan tingkat sama. Minta melanjutkan, lalu catat konteks tersimpan, hal yang harus diulang, dan kendali arah.",
+      "takeaways": [
+        "Metode yang dapat diulang: Gunakan naskah delapan giliran dengan adegan, bahasa, tingkat, dan kesalahan tetap",
+        "Hal yang dicatat: Catat kesesuaian tingkat, ajakan giliran berikut, koreksi berguna, toleransi jeda, serta kemampuan mengganti topik atau meminta penjelasan",
+        "Kriteria keputusan: Bandingkan ketersediaan, kesinambungan, kendali pelajar, koreksi, pelafalan, kembali ke sesi, keamanan, privasi, dan batas transparan"
+      ],
+      "faq": [
+        [
+          "Apakah pengujian ini membuktikan bahwa Partner berbicara AI gratis: hal yang perlu diperiksa adalah pilihan terbaik?",
+          "Tidak. Ini pemeriksaan produk yang dapat diulang, bukan studi hasil belajar. Nilai bukti dan batasnya secara bersamaan. Pengenalan suara, aksen, mikrofon, koneksi, dan instruksi memengaruhi percakapan. Sesi lancar bukan bukti pemahaman manusia atau peningkatan kefasihan."
+        ]
+      ]
+    },
+    "ru": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Страница продукта HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Редакционная методология HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Тестирование продукта HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "CEFR Совета Европы",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "Бесплатный собеседник с AI: что проверить",
+      "description": "Практическое руководство по оценке бесплатный собеседник с AI: реальные разговоры, обратная связь по произношению, адаптация и бесплатный доступ.",
+      "answer": "Лучший способ оценить бесплатный собеседник с AI — проверить реальную разговорную сцену, качество исправлений и убедиться, что бесплатная практика действительно доступна.",
+      "examples": [
+        "Выберите ролевую сцену кафе и выполните восемь ходов. На третьем намеренно сделайте грамматическую ошибку и запишите, исправляется ли она без потери сцены.",
+        "Вернитесь на следующий день с той же целью и уровнем. Попросите продолжить и запишите сохранённый контекст, повторы и управление направлением."
+      ],
+      "sections": [
+        {
+          "id": "scenario-script",
+          "title": "Воспроизводимый метод",
+          "body": "Используйте сценарий из восьми ходов с фиксированными сценой, языком, уровнем и ошибкой. Измерьте старт, связность, время коррекции и возврат."
+        },
+        {
+          "id": "return-session",
+          "title": "Что записывать",
+          "body": "Запишите соответствие уровню, приглашение к следующему ходу, полезную коррекцию, терпимость к паузам и смену темы или объяснения."
+        },
+        {
+          "id": "partner-limits",
+          "title": "Ограничения проверки",
+          "body": "Распознавание, акцент, микрофон, связь и формулировка влияют на разговор. Плавная сессия не доказывает человеческое понимание или рост беглости."
+        },
+        {
+          "id": "partner-criteria",
+          "title": "Критерии решения",
+          "body": "Сравните доступность, связность, контроль ученика, коррекции, произношение, возврат, безопасность, конфиденциальность и ясные пределы."
+        }
+      ],
+      "query": "бесплатный собеседник с AI",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "Лучший способ оценить бесплатный собеседник с AI — проверить реальную разговорную сцену, качество исправлений и убедиться, что бесплатная практика действительно доступна. Сравните доступность, связность, контроль ученика, коррекции, произношение, возврат, безопасность, конфиденциальность и ясные пределы.",
+      "practicePrompt": "Выберите ролевую сцену кафе и выполните восемь ходов. На третьем намеренно сделайте грамматическую ошибку и запишите, исправляется ли она без потери сцены. Вернитесь на следующий день с той же целью и уровнем. Попросите продолжить и запишите сохранённый контекст, повторы и управление направлением.",
+      "takeaways": [
+        "Воспроизводимый метод: Используйте сценарий из восьми ходов с фиксированными сценой, языком, уровнем и ошибкой",
+        "Что записывать: Запишите соответствие уровню, приглашение к следующему ходу, полезную коррекцию, терпимость к паузам и смену темы или объяснения",
+        "Критерии решения: Сравните доступность, связность, контроль ученика, коррекции, произношение, возврат, безопасность, конфиденциальность и ясные пределы"
+      ],
+      "faq": [
+        [
+          "Доказывает ли эта проверка, что Бесплатный собеседник с AI: что проверить — лучший вариант?",
+          "Нет. Это воспроизводимая проверка продукта, а не исследование результатов обучения. Наблюдения нужно оценивать вместе с ограничениями. Распознавание, акцент, микрофон, связь и формулировка влияют на разговор. Плавная сессия не доказывает человеческое понимание или рост беглости."
+        ]
+      ]
+    }
+  }
+}

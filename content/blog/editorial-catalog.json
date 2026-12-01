@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "topicExpansionFrozen": true,
+  "allowedStates": [
+    "draft",
+    "published",
+    "redirect"
+  ],
+  "topicFiles": [
+    "hablaya-is-the-best.json",
+    "best-free-ai-language-tutor.json",
+    "practice-speaking-online-free.json",
+    "ai-pronunciation-feedback.json",
+    "cefr-conversation-practice.json",
+    "pwa-language-learning-app.json",
+    "chatgpt-language-learning-alternative.json",
+    "duolingo-speaking-practice-alternative.json",
+    "ai-language-tutor-vs-language-exchange-apps.json",
+    "ai-speaking-partner.json",
+    "free-ai-conversation-tutor.json",
+    "language-roleplay-practice.json",
+    "learn-languages-without-subscription.json",
+    "how-to-learn-a-language-with-ai.json",
+    "best-language-learning-routine.json",
+    "free-speaking-practice-for-beginners.json",
+    "daily-speaking-practice-routine.json",
+    "shadowing-technique-language-learning.json",
+    "minimal-pairs-pronunciation-practice.json",
+    "language-learning-through-culture.json",
+    "common-cultural-mistakes-language-learners.json",
+    "polite-conversation-in-another-language.json",
+    "travel-language-practice-with-ai.json",
+    "business-language-practice-with-ai.json",
+    "how-to-measure-language-progress.json",
+    "english-pronunciation-for-spanish-speakers.json",
+    "spanish-ser-estar-speaking-practice.json",
+    "language-practice-games-vocabulary.json",
+    "dele-ielts-speaking-exam-practice-with-ai.json",
+    "speaking-anxiety-how-to-overcome.json"
+  ],
+  "surfaces": {
+    "home": {
+      "modified": "2026-08-15"
+    },
+    "blogIndex": {
+      "modified": "2026-08-15"
+    },
+    "blogHubs": {
+      "es": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "en": {
+        "state": "published",
+        "modified": "2026-08-01"
+      },
+      "pt": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "fr": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "it": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "de": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "ja": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "zh": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "ko": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "ar": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "hi": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "nl": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "pl": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "tr": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "id": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "ru": {
+        "state": "published",
+        "modified": "2026-07-14"
+      }
+    },
+    "learnHubs": {
+      "es": {
+        "state": "published",
+        "modified": "2026-08-15"
+      },
+      "en": {
+        "state": "published",
+        "modified": "2026-08-15"
+      },
+      "pt": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "fr": {
+        "state": "published",
+        "modified": "2026-08-15"
+      },
+      "it": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "de": {
+        "state": "published",
+        "modified": "2026-08-15"
+      },
+      "ja": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "zh": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "ko": {
+        "state": "published",
+        "modified": "2026-08-15"
+      },
+      "ar": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "hi": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "nl": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "pl": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "tr": {
+        "state": "published",
+        "modified": "2026-08-01"
+      },
+      "id": {
+        "state": "published",
+        "modified": "2026-07-14"
+      },
+      "ru": {
+        "state": "published",
+        "modified": "2026-07-14"
+      }
+    },
+    "about": {
+      "modified": "2026-09-19"
+    },
+    "editorialMethodology": {
+      "modified": "2026-09-19"
+    },
+    "productTesting": {
+      "modified": "2026-09-19"
+    },
+    "privacy": {
+      "modified": "2026-07-14"
+    },
+    "terms": {
+      "modified": "2026-06-21"
+    }
+  }
+}

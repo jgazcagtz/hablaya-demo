@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mounted saved conversation continuation</title>
+  <script src="/app/language-resolver.js"></script>
+  <link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/icons.css"><link rel="stylesheet" href="/tailwind.min.css">
+  <link rel="stylesheet" href="/design-tokens.css"><link rel="stylesheet" href="/style.min.css"><link rel="stylesheet" href="/experience.css">
+  <script type="importmap">{"imports":{
+    "/app/api.js":"/tests/stubs/voice-resume.js", "/app/auth.js":"/tests/stubs/voice-resume.js",
+    "/app/router.js":"/tests/stubs/voice-resume.js", "/app/lib/analytics.js":"/tests/stubs/voice-resume.js"
+  }}</script>
+</head>
+<body class="app-shell">
+  <header class="app-topbar"><a class="app-brand" href="#talk">HABLAYA</a></header>
+  <main class="app-main" data-active-view="talk"><section class="view active" data-view="talk" id="fixture-root"></section></main>
+  <script type="module">
+    import { initI18n, setLang, t } from '/i18n/index.js';
+    import { configureExperience } from '/app/lib/experience.js';
+    import { installMicrophoneFixture } from '/tests/stubs/voice-runtime.js';
+    const mode = new URLSearchParams(location.search).get('mode') || 'voice';
+    localStorage.clear(); sessionStorage.clear();
+    configureExperience({ enabled: true, version: '3', rolloutPercent: 100 }, 'fixture-user');
+    window.__voiceFixture = { calls: [], events: [], navigations: [], audioAborts: 0, micRequests: 0, trackStops: 0, recordingStarts: 0, recordingStops: 0,
+      profile: { nativeLanguage: 'es', targetLanguage: 'en', cefrLevel: 'A1', languageAccess: { allLanguages: true },
+        activeTrack: { targetLanguage: 'en', nativeLanguage: 'es', cefrLevel: 'A1', voicePreferences: { speechSpeed: null, thinkingTimeMs: null, inputMode: 'push-to-talk' } } } };
+    window.__habla = { config: { courseV3: { targetLanguages: [] }, supportPrompts: { enabled: false } } };
+    try {
+      installMicrophoneFixture(); await initI18n(); await setLang('en'); window.__habla.t = t;
+      const talk = await import('/app/views/talk.js');
+      const { conversationStore } = await import('/app/state/conversation.js');
+      const root = document.querySelector('#fixture-root');
+      history.replaceState(null, '', `${location.pathname}${location.search}#talk?mode=${mode}&cid=A`);
+      conversationStore.set({ conversationId: 'unrelated', language: 'en', nativeLanguage: 'es', level: 'B2', messages: [{ role: 'user', content: 'UNRELATED HISTORY' }] });
+      Object.assign(__voiceFixture, { getConversation: conversationStore.get, unmount: () => { talk.unmount(); root.replaceChildren(); } });
+      await talk.mount(root, { mode, cid: 'A' });
+      window.addEventListener('hashchange', async () => {
+        try {
+          talk.unmount();
+          await talk.mount(root, Object.fromEntries(new URLSearchParams(location.hash.split('?')[1])));
+        } catch (error) { document.documentElement.dataset.fixtureError = error.message; }
+      });
+      document.documentElement.dataset.fixtureReady = 'true';
+    } catch (error) { document.documentElement.dataset.fixtureError = error.message; document.querySelector('#fixture-root').textContent = error.stack; }
+  </script>
+</body></html>

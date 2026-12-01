@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mounted lesson behavior fixture</title>
+  <script src="/app/language-resolver.js"></script>
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/course-v3.css">
+  <style>body { font-family: system-ui; margin: 24px; } [hidden] { display: none !important; } .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; } button, input, textarea, select { font: inherit; } :focus-visible { outline: 2px solid blue; }</style>
+  <script type="importmap">{"imports":{
+    "/app/api.js":"/tests/lesson-runtime-stub.js",
+    "/app/router.js":"/tests/lesson-runtime-stub.js",
+    "/app/lib/profilePrefs.js":"/tests/lesson-runtime-stub.js",
+    "/app/lib/audio.js":"/tests/lesson-runtime-stub.js",
+    "/app/components/toast.js":"/tests/lesson-runtime-stub.js"
+  }}</script>
+</head>
+<body class="app-shell">
+  <main id="fixture-root"></main>
+  <script type="module">
+    import { initI18n, setLang } from '/i18n/index.js';
+    import { mount, unmount } from '/app/views/lesson.js';
+    const params = new URLSearchParams(location.search);
+    if (params.get('experience') === 'next') document.documentElement.dataset.experience = 'next';
+    const root = document.querySelector('#fixture-root');
+    const lessonParams = { lang: 'en', nativeLanguage: 'es', level: 'A0', chapterId: 'chapter-one', lessonId: 'lesson-one' };
+    window.__lessonFixture = {
+      calls: [], navigations: [], toasts: [], starts: 0, mode: params.get('mode') || 'text',
+      gradeQueue: [], gradePending: [], gradeDeferred: false,
+      mount: (overrides = {}) => mount(root, { ...lessonParams, ...overrides }),
+      unmount: () => { unmount(); root.replaceChildren(); },
+    };
+    try {
+      await initI18n(); await setLang('en');
+      await window.__lessonFixture.mount();
+      document.documentElement.dataset.fixtureReady = 'true';
+    } catch (error) {
+      document.documentElement.dataset.fixtureError = error.message;
+      root.textContent = error.stack;
+    }
+  </script>
+</body>
+</html>

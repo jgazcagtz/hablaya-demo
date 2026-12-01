@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang='en' data-theme='dark' data-lang='en'>
+<head>
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1, viewport-fit=cover'>
+  <title>Lesson V3 responsive fixture</title>
+  <link rel='stylesheet' href='/fonts.css'>
+  <link rel='stylesheet' href='/icons.css'>
+  <link rel='stylesheet' href='/tailwind.min.css'>
+  <link rel='stylesheet' href='/design-tokens.css'>
+  <link rel='stylesheet' href='/style.min.css'>
+  <link rel='stylesheet' href='/course-v3.css?v=3'>
+</head>
+<body class='app-shell' data-course-v3='enabled'>
+  <a class='skip-link' href='#main'>Skip to content</a>
+
+  <header class='app-topbar' role='banner'>
+    <a href='#today' class='app-brand' aria-label='HablaYa home'>
+      <img class='brand-logo-img app-brand-logo' src='/icons/hablaya-logo-light.png' alt='HablaYa' width='118' height='38'>
+    </a>
+    <div class='topbar-actions'>
+      <button type='button' class='icon-btn' aria-label='Toggle theme'><i class='fa-solid fa-moon' aria-hidden='true'></i></button>
+      <button type='button' class='user-chip user-chip-btn' aria-label='Profile menu'><span class='avatar' aria-hidden='true'>A</span><span class='user-name'>Alexandra Learner</span></button>
+    </div>
+  </header>
+
+  <nav class='app-sidenav app-sidenav-2026' aria-label='Primary'>
+    <ul>
+      <li><a href='#today'><i class='fa-solid fa-sun' aria-hidden='true'></i><span>Today</span></a></li>
+      <li><a class='active' href='#learn' aria-current='page'><i class='fa-solid fa-graduation-cap' aria-hidden='true'></i><span>Learn</span></a></li>
+      <li><a href='#talk'><i class='fa-solid fa-comments' aria-hidden='true'></i><span>Talk</span></a></li>
+      <li><a href='#practice'><i class='fa-solid fa-puzzle-piece' aria-hidden='true'></i><span>Practice</span></a></li>
+      <li><a href='#you'><i class='fa-solid fa-user' aria-hidden='true'></i><span>You</span></a></li>
+    </ul>
+  </nav>
+
+  <main id='main' class='app-main' tabindex='-1'>
+    <section class='view' data-view='lesson'>
+      <section class='lesson-v3-shell tw:mx-auto tw:w-full tw:max-w-6xl tw:min-w-0' data-lesson-v3>
+        <header class='lesson-v3-topbar'>
+          <button type='button' class='icon-btn lesson-v3-back' aria-label='Back to course'><i class='fa-solid fa-arrow-left' aria-hidden='true'></i></button>
+          <div class='lesson-v3-breadcrumb'>
+            <span>English A2 · Travel essentials</span>
+            <div class='lesson-v3-title-line'>
+              <strong>Handle a delayed train with confidence</strong>
+              <span class='lesson-course-beta-badge' data-course-beta-badge><i class='fa-solid fa-flask' aria-hidden='true'></i>Free beta</span>
+            </div>
+          </div>
+          <span class='lesson-v3-mode'><i class='fa-solid fa-headphones-simple' aria-hidden='true'></i>Listening</span>
+        </header>
+
+        <nav class='lesson-v3-steps' aria-label='Chapter lessons'>
+          <button type='button' class='lesson-step is-complete'><span class='lesson-step-icon'><i class='fa-solid fa-check'></i></span><span class='lesson-step-label'>Notice</span></button>
+          <button type='button' class='lesson-step is-active' aria-current='step'><span class='lesson-step-icon'><i class='fa-solid fa-headphones'></i></span><span class='lesson-step-label'>Listen</span></button>
+          <button type='button' class='lesson-step'><span class='lesson-step-icon'><i class='fa-solid fa-book-open'></i></span><span class='lesson-step-label'>Read</span></button>
+          <button type='button' class='lesson-step'><span class='lesson-step-icon'><i class='fa-solid fa-comments'></i></span><span class='lesson-step-label'>Respond</span></button>
+          <button type='button' class='lesson-step'><span class='lesson-step-icon'><i class='fa-solid fa-pen'></i></span><span class='lesson-step-label'>Write</span></button>
+          <button type='button' class='lesson-step' disabled><span class='lesson-step-icon'><i class='fa-solid fa-lock'></i></span><span class='lesson-step-label'>Review</span></button>
+        </nav>
+
+        <section class='lesson-v3-stage' aria-live='polite'>
+          <aside class='lesson-can-do-banner'><i class='fa-solid fa-bullseye' aria-hidden='true'></i><div><span>Lesson goal</span><strong>Identify a platform change and request a practical alternative.</strong></div></aside>
+
+          <div data-fixture-stage='listening'>
+            <section class='lesson-content-card lesson-listening-card'>
+              <span class='lesson-content-kicker'><i class='fa-solid fa-headphones-simple' aria-hidden='true'></i>Listen</span>
+              <h2>A natural station conversation</h2>
+              <p class='lesson-lead'>Listen to two speakers solve a travel problem, then confirm the time and platform.</p>
+              <div class='lesson-listen-controls'><button type='button' class='btn btn-primary lesson-play-button'><i class='fa-solid fa-play' aria-hidden='true'></i><span>Play dialogue</span></button><span>42 sec</span></div>
+              <button type='button' class='btn btn-secondary' aria-expanded='true'><i class='fa-regular fa-closed-captioning' aria-hidden='true'></i>Hide transcript</button>
+              <div class='lesson-transcript' lang='en' dir='auto'>The train now leaves from platform fourteen. Thank you. Is the departure still at nine thirty? Yes, but please arrive five minutes early.</div>
+            </section>
+          </div>
+
+          <div data-fixture-stage='assessment' hidden>
+            <section class='lesson-check-card'>
+              <header><div><span class='lesson-content-kicker'>Check understanding</span><h3>Which detail changed?</h3></div><span>1 of 3</span></header>
+              <form>
+                <p class='lesson-exercise-prompt'>Choose the detail announced by the station agent.</p>
+                <fieldset class='lesson-answer-options'>
+                  <label><input type='radio' name='answer'><span>The departure time</span></label>
+                  <label><input type='radio' name='answer'><span>The platform number</span></label>
+                  <label><input type='radio' name='answer'><span>The ticket price</span></label>
+                </fieldset>
+                <button type='button' class='btn btn-primary'>Check answer</button>
+              </form>
+            </section>
+          </div>
+
+          <div data-fixture-stage='completion' hidden>
+            <section class='lesson-complete-card' tabindex='-1' data-slot='completion'>
+              <i class='fa-solid fa-circle-check' aria-hidden='true'></i>
+              <div><h3>Lesson complete</h3><p>Your verified result is saved. Keep going while the pattern is fresh.</p><div class='lesson-complete-actions'><button type='button' class='btn btn-secondary'>Review dialogue</button><button type='button' class='btn btn-primary'>Continue to speaking</button></div></div>
+            </section>
+          </div>
+
+          <footer class='lesson-v3-footer'><button type='button' class='btn btn-secondary'><i class='fa-solid fa-arrow-left' aria-hidden='true'></i>Previous</button><span>2 / 6</span><button type='button' class='btn btn-primary'>Next<i class='fa-solid fa-arrow-right' aria-hidden='true'></i></button></footer>
+        </section>
+      </section>
+    </section>
+  </main>
+
+  <nav class='app-bottombar app-bottombar-2026' aria-label='Mobile primary'>
+    <a class='bb-tab' href='#today'><i class='fa-solid fa-sun' aria-hidden='true'></i><span>Today</span></a>
+    <a class='bb-tab active' href='#learn' aria-current='page'><i class='fa-solid fa-graduation-cap' aria-hidden='true'></i><span>Learn</span></a>
+    <a class='bb-fab' href='#talk?mode=voice' aria-label='Talk to your tutor'><span class='bb-fab-glow' aria-hidden='true'></span><i class='fa-solid fa-microphone' aria-hidden='true'></i><span class='bb-fab-label'>Talk</span></a>
+    <a class='bb-tab' href='#practice'><i class='fa-solid fa-puzzle-piece' aria-hidden='true'></i><span>Practice</span></a>
+    <a class='bb-tab' href='#you'><i class='fa-solid fa-user' aria-hidden='true'></i><span>You</span></a>
+  </nav>
+
+  <script>
+    const params = new URLSearchParams(location.search);
+    const state = ['listening', 'assessment', 'completion'].includes(params.get('state')) ? params.get('state') : 'listening';
+    document.body.dataset.fixtureState = state;
+    document.querySelectorAll('[data-fixture-stage]').forEach((stage) => { stage.hidden = stage.dataset.fixtureStage !== state; });
+    if (params.get('rtl') === '1') {
+      document.documentElement.dir = 'rtl';
+      document.documentElement.lang = 'ar';
+    }
+  </script>
+</body>
+</html>

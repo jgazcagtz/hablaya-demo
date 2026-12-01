@@ -1,0 +1,866 @@
+{
+  "schemaVersion": 1,
+  "slug": "practice-speaking-online-free",
+  "state": "published",
+  "cornerstone": false,
+  "locales": {
+    "es": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página del producto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodología editorial de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Pruebas del producto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "practicar hablar inglés español francés online gratis",
+      "title": "Practicar hablar online gratis: guía para empezar hoy",
+      "description": "Un plan práctico para practicar conversación online gratis con voz, texto, situaciones reales y repetición diaria.",
+      "answer": "La práctica oral funciona mejor cuando el primer minuto es fácil y el tema se parece a tu vida real.",
+      "examples": [
+        "Usa «practicar hablar inglés español francés online gratis» como tarea. Completa cinco turnos en el idioma objetivo, guarda la primera corrección específica y vuelve a decir la frase corregida.",
+        "Repite la misma tarea 24 horas después con el mismo dispositivo y nivel. Compara el tiempo de inicio, la claridad de la corrección, la utilidad para la pronunciación y si el siguiente turno mantiene «practicar hablar inglés español francés online gratis»."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Prueba controlada de cinco turnos",
+          "body": "Para probar «practicar hablar inglés español francés online gratis», mantén iguales el idioma objetivo, el nivel CEFR, el dispositivo, la situación y los cinco turnos. Registra el tiempo de inicio y la primera corrección concreta en lugar de confiar en una impresión general."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "en": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa product surface",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editorial methodology",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa product testing",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "practice speaking English Spanish French online free",
+      "title": "Practice speaking online free: a guide to starting today",
+      "description": "A practical plan for free online conversation practice with voice, text, real situations, and daily repetition.",
+      "answer": "Speaking practice works best when the first minute is easy and the topic resembles your real life.",
+      "examples": [
+        "Use “practice speaking English Spanish French online free” as the task. Complete five turns in the target language, save the first specific correction, and say the revised sentence once more.",
+        "Repeat the same task after 24 hours on the same device and level. Compare start time, correction clarity, pronunciation usefulness, and whether the next turn still serves “practice speaking English Spanish French online free”."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Controlled five-turn check",
+          "body": "To test “practice speaking English Spanish French online free”, keep the target language, CEFR level, device, scenario, and five-turn length fixed. Record start time and the first concrete correction instead of relying on a general impression."
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 8,
+        "averagePosition": 6.12
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "pt": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página do produto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editorial da HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Testes do produto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "praticar fala em inglês espanhol francês online grátis",
+      "title": "Praticar fala online grátis: guia para começar hoje",
+      "description": "Um plano prático para conversa online grátis com voz, texto, situações reais e repetição diária.",
+      "answer": "A prática oral funciona melhor quando o primeiro minuto é fácil e o tema parece com sua vida real.",
+      "examples": [
+        "Use «praticar fala em inglês espanhol francês online grátis» como tarefa. Complete cinco turnos no idioma-alvo, salve a primeira correção específica e diga novamente a frase corrigida.",
+        "Repita a mesma tarefa após 24 horas no mesmo dispositivo e nível. Compare o tempo para começar, a clareza da correção, a utilidade para pronúncia e se o próximo turno ainda atende a «praticar fala em inglês espanhol francês online grátis»."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Teste controlado de cinco turnos",
+          "body": "Para testar «praticar fala em inglês espanhol francês online grátis», mantenha iguais o idioma-alvo, o nível CEFR, o dispositivo, a situação e os cinco turnos. Registre o tempo para começar e a primeira correção concreta, sem depender de uma impressão geral."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "fr": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Page du produit HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Méthodologie éditoriale de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Tests du produit HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "pratiquer l’oral anglais espagnol français en ligne gratuitement",
+      "title": "Pratiquer l’oral en ligne gratuitement : guide pour commencer",
+      "description": "Un plan pratique pour converser gratuitement en ligne avec voix, texte, situations réelles et répétition quotidienne.",
+      "answer": "La pratique orale fonctionne mieux quand la première minute est simple et que le sujet ressemble à votre vraie vie.",
+      "examples": [
+        "Utilisez « pratiquer l’oral anglais espagnol français en ligne gratuitement » comme tâche. Effectuez cinq tours dans la langue cible, conservez la première correction précise puis répétez la phrase corrigée.",
+        "Refaites la même tâche 24 heures plus tard avec le même appareil et le même niveau. Comparez le délai de démarrage, la clarté de la correction, l'aide à la prononciation et la continuité de « pratiquer l’oral anglais espagnol français en ligne gratuitement »."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Test contrôlé en cinq tours",
+          "body": "Pour tester « pratiquer l’oral anglais espagnol français en ligne gratuitement », gardez la langue cible, le niveau CECR, l'appareil, la situation et cinq tours identiques. Notez le délai de démarrage et la première correction concrète plutôt qu'une impression générale."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "it": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Pagina del prodotto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editoriale di HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Test del prodotto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "praticare parlato inglese spagnolo francese online gratis",
+      "title": "Praticare il parlato online gratis: guida per iniziare oggi",
+      "description": "Un piano pratico per conversare online gratis con voce, testo, situazioni reali e ripetizione quotidiana.",
+      "answer": "La pratica orale funziona meglio quando il primo minuto è facile e il tema somiglia alla tua vita reale.",
+      "examples": [
+        "Usa «praticare parlato inglese spagnolo francese online gratis» come compito. Completa cinque turni nella lingua obiettivo, salva la prima correzione specifica e ripeti la frase corretta.",
+        "Ripeti lo stesso compito dopo 24 ore con lo stesso dispositivo e livello. Confronta il tempo di avvio, la chiarezza della correzione, l'utilità per la pronuncia e la continuità di «praticare parlato inglese spagnolo francese online gratis»."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Verifica controllata in cinque turni",
+          "body": "Per verificare «praticare parlato inglese spagnolo francese online gratis», mantieni uguali lingua obiettivo, livello QCER, dispositivo, situazione e cinque turni. Registra il tempo di avvio e la prima correzione concreta invece di affidarti a un'impressione generale."
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 5,
+        "averagePosition": 9
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "de": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-Produktseite",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redaktionsmethodik von HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Produkttests von HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "Englisch Spanisch Französisch sprechen online kostenlos üben",
+      "title": "Online kostenlos sprechen üben: So startest du heute",
+      "description": "Ein praktischer Plan für kostenlose Online-Konversation mit Stimme, Text, echten Situationen und täglicher Wiederholung.",
+      "answer": "Sprechpraxis funktioniert am besten, wenn die erste Minute leicht ist und das Thema deinem echten Leben ähnelt.",
+      "examples": [
+        "Nutze „Englisch Spanisch Französisch sprechen online kostenlos üben“ als Aufgabe. Führe fünf Runden in der Zielsprache durch, speichere die erste konkrete Korrektur und sprich den verbesserten Satz erneut.",
+        "Wiederhole dieselbe Aufgabe nach 24 Stunden auf demselben Gerät und Niveau. Vergleiche Startzeit, Klarheit der Korrektur, Nutzen für die Aussprache und ob die nächste Runde „Englisch Spanisch Französisch sprechen online kostenlos üben“ weiterverfolgt."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Kontrollierter Test mit fünf Runden",
+          "body": "Teste „Englisch Spanisch Französisch sprechen online kostenlos üben“ mit gleicher Zielsprache, gleichem GER-Niveau, Gerät, Szenario und fünf Runden. Notiere die Startzeit und die erste konkrete Korrektur, statt dich auf einen allgemeinen Eindruck zu verlassen."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "ja": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 製品ページ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa の編集方針",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa の製品テスト",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "英語 スペイン語 フランス語 会話 無料 オンライン",
+      "title": "無料オンラインで会話練習を始める方法",
+      "description": "音声、テキスト、実際の場面、毎日の反復で無料オンライン会話を練習する実用プラン。",
+      "answer": "会話練習は、最初の1分が簡単で、テーマが自分の生活に近いと続きやすくなります。",
+      "examples": [
+        "「英語 スペイン語 フランス語 会話 無料 オンライン」を課題にして、対象言語で5ターン続け、最初の具体的な訂正を保存してから、直した文をもう一度発話します。",
+        "24時間後に同じ端末とレベルで同じ課題を繰り返し、開始時間、訂正の明確さ、発音への有用性、次のターンが「英語 スペイン語 フランス語 会話 無料 オンライン」を保つかを比べます。"
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "5ターンの統制テスト",
+          "body": "「英語 スペイン語 フランス語 会話 無料 オンライン」を試すときは、対象言語、CEFRレベル、端末、場面、5ターンという条件をそろえます。全体的な印象ではなく、開始までの時間と最初の具体的な訂正を記録します。"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "zh": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 产品页面",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 编辑方法",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa 产品测试",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "免费在线练习英语西班牙语法语口语",
+      "title": "如何免费在线开始口语练习",
+      "description": "用语音、文字、真实场景和每日重复进行免费在线会话练习的实用计划。",
+      "answer": "口语练习在第一分钟足够简单、主题接近真实生活时最有效。",
+      "examples": [
+        "把“免费在线练习英语西班牙语法语口语”设为任务，用目标语言完成五轮对话，保存第一条具体纠正，并再次说出修改后的句子。",
+        "24小时后在相同设备和级别下重复同一任务，比较启动时间、纠正是否清晰、发音帮助是否有用，以及下一轮是否继续围绕“免费在线练习英语西班牙语法语口语”。"
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "五轮受控测试",
+          "body": "测试“免费在线练习英语西班牙语法语口语”时，保持目标语言、CEFR级别、设备、场景和五轮对话完全一致。记录启动时间和第一条具体纠正，不要只依赖笼统印象。"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "ko": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 제품 페이지",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 편집 방법론",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa 제품 테스트",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "영어 스페인어 프랑스어 말하기 온라인 무료 연습",
+      "title": "무료 온라인 말하기 연습을 오늘 시작하는 법",
+      "description": "음성, 텍스트, 실제 상황, 매일 반복으로 무료 온라인 대화를 연습하는 실용 계획.",
+      "answer": "말하기 연습은 첫 1분이 쉽고 주제가 실제 생활과 닮았을 때 가장 잘 이어집니다.",
+      "examples": [
+        "“영어 스페인어 프랑스어 말하기 온라인 무료 연습”를 과제로 정하고 목표 언어로 다섯 차례 대화한 뒤, 첫 번째 구체적 교정을 저장하고 수정한 문장을 다시 말하세요.",
+        "24시간 뒤 같은 기기와 수준에서 같은 과제를 반복하세요. 시작 시간, 교정의 명확성, 발음 도움의 유용성, 다음 대화가 “영어 스페인어 프랑스어 말하기 온라인 무료 연습”를 이어 가는지 비교하세요."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "5회 통제 테스트",
+          "body": "“영어 스페인어 프랑스어 말하기 온라인 무료 연습”를 시험할 때 목표 언어, CEFR 수준, 기기, 상황, 다섯 차례 대화 조건을 같게 유지하세요. 막연한 인상 대신 시작 시간과 첫 번째 구체적 교정을 기록하세요."
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 1,
+        "averagePosition": 6
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "ar": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "صفحة منتج HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "المنهجية التحريرية لـ HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "اختبار منتج HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "التدرب على التحدث بالإنجليزية والإسبانية والفرنسية مجاناً عبر الإنترنت",
+      "title": "التدرب على التحدث عبر الإنترنت مجاناً: دليل للبدء اليوم",
+      "description": "خطة عملية للتدرب على المحادثة مجاناً عبر الإنترنت بالصوت والنص والمواقف الحقيقية والتكرار اليومي.",
+      "answer": "ينجح تدريب الكلام أكثر عندما تكون الدقيقة الأولى سهلة والموضوع قريباً من حياتك الحقيقية.",
+      "examples": [
+        "استخدم «التدرب على التحدث بالإنجليزية والإسبانية والفرنسية مجاناً عبر الإنترنت» كمهمة. أكمل خمس جولات باللغة المستهدفة، واحفظ أول تصحيح محدد، ثم قل الجملة المصححة مرة أخرى.",
+        "كرر المهمة نفسها بعد 24 ساعة على الجهاز والمستوى نفسيهما. قارن وقت البدء ووضوح التصحيح وفائدته للنطق وما إذا كانت الجولة التالية تواصل «التدرب على التحدث بالإنجليزية والإسبانية والفرنسية مجاناً عبر الإنترنت»."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "اختبار مضبوط من خمس جولات",
+          "body": "لاختبار «التدرب على التحدث بالإنجليزية والإسبانية والفرنسية مجاناً عبر الإنترنت»، ثبّت اللغة المستهدفة ومستوى CEFR والجهاز والموقف وعدد الجولات الخمس. سجّل وقت البدء وأول تصحيح ملموس بدلاً من الاعتماد على انطباع عام."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "hi": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa उत्पाद पृष्ठ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa की संपादकीय कार्यप्रणाली",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa उत्पाद परीक्षण",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "ऑनलाइन मुफ्त बोलने का अभ्यास",
+      "title": "ऑनलाइन मुफ्त बोलने का अभ्यास: आज शुरू करने की गाइड",
+      "description": "आवाज, टेक्स्ट, वास्तविक स्थितियों और दैनिक दोहराव के साथ मुफ्त ऑनलाइन बातचीत अभ्यास की व्यावहारिक योजना.",
+      "answer": "बोलने का अभ्यास तब बेहतर चलता है जब पहला मिनट आसान हो और विषय आपकी वास्तविक जिंदगी जैसा लगे.",
+      "examples": [
+        "“ऑनलाइन मुफ्त बोलने का अभ्यास” को कार्य बनाएं। लक्ष्य भाषा में पाँच दौर पूरे करें, पहला ठोस सुधार सुरक्षित करें और सुधारा हुआ वाक्य दोबारा बोलें।",
+        "24 घंटे बाद उसी डिवाइस और स्तर पर वही कार्य दोहराएं। शुरू होने का समय, सुधार की स्पष्टता, उच्चारण में उपयोगिता और अगला दौर “ऑनलाइन मुफ्त बोलने का अभ्यास” पर बना रहता है या नहीं, इसकी तुलना करें।"
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "पाँच दौर की नियंत्रित जाँच",
+          "body": "“ऑनलाइन मुफ्त बोलने का अभ्यास” की जाँच करते समय लक्ष्य भाषा, CEFR स्तर, डिवाइस, परिस्थिति और पाँच दौर समान रखें। सामान्य धारणा के बजाय शुरू होने का समय और पहला ठोस सुधार दर्ज करें।"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "nl": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-productpagina",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redactionele methodologie van HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Producttests van HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "gratis online spreken oefenen",
+      "title": "Gratis online spreken oefenen: gids om vandaag te starten",
+      "description": "Een praktisch plan voor gratis online conversatieoefening met stem, tekst, echte situaties en dagelijkse herhaling.",
+      "answer": "Spreekoefening werkt het best wanneer de eerste minuut makkelijk is en het onderwerp op je echte leven lijkt.",
+      "examples": [
+        "Gebruik ‘gratis online spreken oefenen’ als opdracht. Rond vijf beurten af in de doeltaal, bewaar de eerste concrete correctie en spreek de verbeterde zin opnieuw uit.",
+        "Herhaal dezelfde opdracht na 24 uur op hetzelfde apparaat en niveau. Vergelijk de starttijd, duidelijkheid van de correctie, hulp bij uitspraak en of de volgende beurt ‘gratis online spreken oefenen’ blijft volgen."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Gecontroleerde test van vijf beurten",
+          "body": "Test ‘gratis online spreken oefenen’ met dezelfde doeltaal, hetzelfde ERK-niveau, apparaat, scenario en vijf beurten. Noteer de starttijd en de eerste concrete correctie in plaats van op een algemene indruk te vertrouwen."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "pl": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Strona produktu HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia redakcyjna HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Testy produktu HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "darmowa praktyka mówienia online",
+      "title": "Darmowa praktyka mówienia online: przewodnik na dziś",
+      "description": "Praktyczny plan darmowej rozmowy online z głosem, tekstem, realnymi sytuacjami i codziennym powtarzaniem.",
+      "answer": "Praktyka mówienia działa najlepiej, gdy pierwsza minuta jest łatwa, a temat przypomina prawdziwe życie.",
+      "examples": [
+        "Użyj „darmowa praktyka mówienia online” jako zadania. Wykonaj pięć tur w języku docelowym, zapisz pierwszą konkretną poprawkę i ponownie wypowiedz poprawione zdanie.",
+        "Powtórz to samo zadanie po 24 godzinach na tym samym urządzeniu i poziomie. Porównaj czas rozpoczęcia, jasność poprawki, pomoc w wymowie i to, czy kolejna tura nadal realizuje „darmowa praktyka mówienia online”."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Kontrolowany test pięciu tur",
+          "body": "Aby sprawdzić „darmowa praktyka mówienia online”, zachowaj ten sam język docelowy, poziom CEFR, urządzenie, sytuację i pięć tur. Zapisz czas rozpoczęcia oraz pierwszą konkretną poprawkę zamiast polegać na ogólnym wrażeniu."
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 1,
+        "averagePosition": 6
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "tr": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa ürün sayfası",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editoryal metodolojisi",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa ürün testleri",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "online ücretsiz konuşma pratiği",
+      "title": "Online ücretsiz konuşma pratiği: bugün başlama rehberi",
+      "description": "Ses, metin, gerçek durumlar ve günlük tekrar ile ücretsiz online konuşma pratiği için pratik plan.",
+      "answer": "Konuşma pratiği, ilk dakika kolay olduğunda ve konu gerçek hayatınıza benzediğinde en iyi çalışır.",
+      "examples": [
+        "“online ücretsiz konuşma pratiği” konusunu görev olarak kullanın. Hedef dilde beş tur tamamlayın, ilk somut düzeltmeyi kaydedin ve düzeltilen cümleyi yeniden söyleyin.",
+        "Aynı görevi 24 saat sonra aynı cihaz ve düzeyde tekrarlayın. Başlama süresini, düzeltmenin açıklığını, telaffuz yararını ve sonraki turun “online ücretsiz konuşma pratiği” amacını sürdürüp sürdürmediğini karşılaştırın."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Beş turluk kontrollü test",
+          "body": "“online ücretsiz konuşma pratiği” konusunu test ederken hedef dili, CEFR düzeyini, cihazı, senaryoyu ve beş turu aynı tutun. Genel izlenim yerine başlama süresini ve ilk somut düzeltmeyi kaydedin."
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 13,
+        "averagePosition": 5.77
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "id": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Halaman produk HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologi editorial HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Pengujian produk HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "latihan berbicara online gratis",
+      "title": "Latihan berbicara online gratis: panduan mulai hari ini",
+      "description": "Rencana praktis untuk latihan percakapan online gratis dengan suara, teks, situasi nyata, dan pengulangan harian.",
+      "answer": "Latihan berbicara bekerja paling baik ketika menit pertama mudah dan topiknya mirip dengan kehidupan nyata Anda.",
+      "examples": [
+        "Gunakan “latihan berbicara online gratis” sebagai tugas. Selesaikan lima giliran dalam bahasa target, simpan koreksi spesifik pertama, lalu ucapkan kembali kalimat yang sudah diperbaiki.",
+        "Ulangi tugas yang sama setelah 24 jam dengan perangkat dan tingkat yang sama. Bandingkan waktu mulai, kejelasan koreksi, manfaat untuk pelafalan, dan apakah giliran berikutnya tetap mendukung “latihan berbicara online gratis”."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Uji terkontrol lima giliran",
+          "body": "Untuk menguji “latihan berbicara online gratis”, pertahankan bahasa target, tingkat CEFR, perangkat, situasi, dan lima giliran yang sama. Catat waktu mulai serta koreksi konkret pertama, bukan hanya kesan umum."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "ru": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Страница продукта HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Редакционная методология HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Тестирование продукта HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "бесплатная разговорная практика онлайн",
+      "title": "Бесплатная разговорная практика онлайн: как начать сегодня",
+      "description": "Практичный план бесплатной онлайн-разговорной практики с голосом, текстом, реальными ситуациями и ежедневным повторением.",
+      "answer": "Разговорная практика работает лучше всего, когда первая минута проста, а тема похожа на реальную жизнь.",
+      "examples": [
+        "Используйте «бесплатная разговорная практика онлайн» как задание. Выполните пять реплик на изучаемом языке, сохраните первое конкретное исправление и снова произнесите исправленную фразу.",
+        "Повторите то же задание через 24 часа на том же устройстве и уровне. Сравните время запуска, ясность исправления, пользу для произношения и то, продолжает ли следующая реплика задачу «бесплатная разговорная практика онлайн»."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Контролируемая проверка из пяти реплик",
+          "body": "Чтобы проверить «бесплатная разговорная практика онлайн», сохраните один язык, уровень CEFR, устройство, ситуацию и пять реплик. Запишите время запуска и первое конкретное исправление вместо общей субъективной оценки."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    }
+  }
+}

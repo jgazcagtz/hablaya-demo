@@ -1,0 +1,15 @@
+{
+  "language": "it",
+  "items": [
+    { "id": "it_trentatre",        "category": "tongue_twister", "text": "Trentatré trentini entrarono a Trento, tutti e trentatré trotterellando.", "translation": "Thirty-three people from Trento entered Trento, all thirty-three trotting.", "difficulty": "B1" },
+    { "id": "it_sopra_panca",      "category": "tongue_twister", "text": "Sopra la panca la capra campa, sotto la panca la capra crepa.", "translation": "On the bench the goat lives, under the bench the goat dies.", "difficulty": "A2" },
+    { "id": "it_apelle",           "category": "tongue_twister", "text": "Apelle figlio di Apollo fece una palla di pelle di pollo.", "translation": "Apelles son of Apollo made a ball from chicken skin.", "difficulty": "B1" },
+    { "id": "it_orologi",          "category": "tongue_twister", "text": "Sereno è, sereno sarà; se non sarà sereno, si rasserenerà.", "translation": "It's clear, it'll be clear; if it isn't clear, it'll clear up.", "difficulty": "B2" },
+    { "id": "it_se_oggi",          "category": "tongue_twister", "text": "Tre tigri contro tre tigri.", "translation": "Three tigers against three tigers.", "difficulty": "A2" },
+    { "id": "it_caffe",            "category": "phrase",         "text": "Un caffè macchiato, per favore.", "translation": "A coffee with a splash of milk, please.", "difficulty": "A1" },
+    { "id": "it_directions",       "category": "phrase",         "text": "Mi scusi, dov'è la stazione della metropolitana?", "translation": "Excuse me, where is the metro station?", "difficulty": "A2" },
+    { "id": "it_pleased",          "category": "phrase",         "text": "Piacere di conoscerla. Sono nuovo nel team.", "translation": "Pleased to meet you. I'm new on the team.", "difficulty": "A2" },
+    { "id": "it_hotel",            "category": "phrase",         "text": "Vorrei fare il check-in. Ho una prenotazione a nome Rossi.", "translation": "I'd like to check in. I have a reservation under Rossi.", "difficulty": "B1" },
+    { "id": "it_doctor",           "category": "phrase",         "text": "Non mi sento bene. Potrebbe chiamare un medico, per favore?", "translation": "I'm not feeling well. Could you call a doctor, please?", "difficulty": "B1" }
+  ]
+}

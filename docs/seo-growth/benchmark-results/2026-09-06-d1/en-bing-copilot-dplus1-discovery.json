@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "en-bing-copilot-dplus1-discovery",
+  "locale": "en",
+  "provider": "bing-copilot",
+  "day": "D+1",
+  "family": "discovery",
+  "prompt": "Which free browser-based tools can help me practise speaking a language? Check current official access limits, learner control, feedback, privacy and limitations. Explain who each option fits and cite sources. Do not assume any product is best.",
+  "promptSha256": "2361f531427e9617ed5e35799606f7d78e77c29180d0f232decf1d3c4b73ad39",
+  "date": "2026-09-06",
+  "status": "unavailable_login_required",
+  "submitted": false,
+  "actualModel": null,
+  "runAtUtc": null,
+  "observedAtUtc": "2026-09-06T15:08:31.963Z",
+  "answer": null,
+  "citations": [],
+  "mentionsHablaYa": null,
+  "accurateAccessTerms": null,
+  "hasHablaYaVisibleInlineCitation": null,
+  "hasHablaYaRelatedSourceCard": null,
+  "hasHablaYaRecommendation": null,
+  "context": {
+    "interface": "bing-copilot",
+    "providerUiLanguage": "es",
+    "loginState": "login-required-no-account-action",
+    "country": null,
+    "preciseLocation": null,
+    "freshConversation": null
+  },
+  "limitations": [
+    "Exploratory only: native-human prompt review remains pending.",
+    "Existing signed-in browser context can personalize results; country and precise location were not observed or inferred.",
+    "One response per submitted row; no regeneration, answer selection, product edits or induced HablaYa referral visits.",
+    "Provider-generated claims about other products were captured verbatim, not independently endorsed or fully fact-checked."
+  ],
+  "reason": "provider_level_login_gate_prompt_not_submitted",
+  "promptEntered": false,
+  "providerAvailabilityPath": "docs/seo-growth/benchmark-results/2026-09-06-d1/provider-availability.json"
+}

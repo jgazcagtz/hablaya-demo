@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "cohort": "seo-qualified-growth-2026-09-v1",
+  "state": "pending",
+  "candidatesHash": "1d3bb48edbc347c99cd64b906ad10c8256c23a4dccaa16074b77984ce10d88f4",
+  "selectedUrls": [],
+  "approvedAtUtc": null,
+  "foundation": {
+    "gitSha": "aa368e0fc8171a8733b9a3ab74ec9f890ea60715",
+    "deploymentId": "dpl_FBt98XpqLubrPzMszVZDckE1jqNT",
+    "productionAlias": "https://hablaya.cloud",
+    "verifiedAtUtc": "2026-09-06T01:08:01.089Z",
+    "evidenceHash": "8de1df98ffc35824544a8696492e1a9ffe2d0375ae7f4b377d267190db752a8d",
+    "evidencePath": "evidence/foundation-release.json"
+  },
+  "baseline": {
+    "startUtc": null,
+    "endUtc": null,
+    "verifiedAtUtc": null,
+    "evidenceHash": null,
+    "qualificationVersion": "qualified_practice_v1",
+    "classificationVersion": null,
+    "evidencePath": null
+  },
+  "reviews": []
+}

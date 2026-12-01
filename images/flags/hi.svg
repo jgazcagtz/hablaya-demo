@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 48" role="img" aria-label="Hindi flag">
+  <rect width="72" height="16" fill="#ff9933"/>
+  <rect y="16" width="72" height="16" fill="#fff"/>
+  <rect y="32" width="72" height="16" fill="#138808"/>
+  <circle cx="36" cy="24" r="6.2" fill="none" stroke="#000080" stroke-width="1.4"/>
+  <g stroke="#000080" stroke-width=".65" stroke-linecap="round">
+    <path d="M36 17.8v12.4M29.8 24h12.4M31.6 19.6l8.8 8.8M40.4 19.6l-8.8 8.8"/>
+    <path d="M33.1 18.6l5.8 10.8M38.9 18.6l-5.8 10.8M30.6 21.1l10.8 5.8M41.4 21.1l-10.8 5.8"/>
+  </g>
+</svg>

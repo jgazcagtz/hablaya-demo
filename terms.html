@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es" data-theme-preference="system" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://hablaya.cloud/terms">
+  <title>T&eacute;rminos de servicio | HablaYa!</title>
+  <meta name="description" content="T&eacute;rminos de servicio de HablaYa!, el tutor de idiomas con IA de LearnWG.">
+  <meta name="color-scheme" content="light dark">
+  <script src="/app/head-seo.js"></script>
+  <link rel="stylesheet" href="/design-tokens.css">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --ink: var(--hy-color-text);
+      --muted: var(--hy-color-text-muted);
+      --line: var(--hy-color-border);
+      --control-line: var(--hy-color-border-strong);
+      --paper: var(--hy-color-surface-elevated);
+      --wash: var(--hy-color-canvas);
+      --brand: var(--hy-color-brand);
+      --accent: var(--hy-color-accent);
+      --action: #3657d8;
+      --action-text: #ffffff;
+    }
+    [data-theme="light"] { color-scheme: light; }
+    [data-theme="dark"] {
+      color-scheme: dark;
+      --ink: var(--hy-color-text);
+      --muted: var(--hy-color-text-muted);
+      --line: var(--hy-color-border);
+      --control-line: var(--hy-color-border-strong);
+      --paper: var(--hy-color-surface-elevated);
+      --wash: var(--hy-color-canvas);
+      --brand: var(--hy-color-brand);
+      --accent: var(--hy-color-accent);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--wash);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: var(--brand); font-weight: 700; }
+    .legal-page {
+      min-height: 100vh;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+    }
+    header, footer {
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+    }
+    header { position: sticky; top: 0; z-index: 10; }
+    footer { border-top: 1px solid var(--line); border-bottom: 0; }
+    .bar, main, .foot {
+      width: min(100%, 980px);
+      margin: 0 auto;
+      padding: 24px;
+    }
+    .bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      min-width: 0;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      font-weight: 800;
+      font-size: 1.1rem;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .brand-logo {
+      width: 132px;
+      height: 38px;
+      display: block;
+      object-fit: contain;
+      object-position: left center;
+    }
+    [data-theme="light"] .brand-logo { content: url('/icons/responsive/hablaya-logo-light-512.webp'); }
+    [data-theme="dark"] .brand-logo { content: url('/icons/responsive/hablaya-logo-dark-512.webp'); }
+    .header-actions {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-inline-start: auto;
+    }
+    .legal-nav {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 0.95rem;
+    }
+    .legal-nav a {
+      min-height: 44px;
+      min-width: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      padding-inline: 10px;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .legal-nav a:hover { color: var(--ink); background: var(--wash); }
+    .legal-start-link {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      padding-inline: 14px;
+      background: var(--action);
+      color: var(--action-text);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .legal-menu-toggle {
+      width: 44px;
+      height: 44px;
+      display: none;
+      place-items: center;
+      border: 1px solid var(--control-line);
+      border-radius: 8px;
+      background: var(--paper);
+      color: var(--ink);
+      cursor: pointer;
+      font: inherit;
+      font-size: 1.3rem;
+    }
+    .legal-theme-toggle {
+      width: 44px;
+      height: 44px;
+      display: inline-grid;
+      place-items: center;
+      border: 1px solid var(--control-line);
+      border-radius: 8px;
+      background: var(--paper);
+      color: var(--ink);
+      cursor: pointer;
+      font: inherit;
+    }
+    .legal-theme-toggle:hover { background: var(--wash); }
+    .legal-theme-label { display: none; }
+    .legal-nav a:focus-visible, .legal-start-link:focus-visible, .legal-menu-toggle:focus-visible, .legal-theme-toggle:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+    .legal-theme-toggle .blog-theme-svg {
+      width: 20px;
+      height: 20px;
+      display: block;
+    }
+    main { padding-block: 48px; }
+    .document {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: clamp(24px, 5vw, 52px);
+      box-shadow: 0 18px 48px rgba(22, 31, 51, 0.08);
+    }
+    .eyebrow {
+      color: var(--accent);
+      font-weight: 700;
+      letter-spacing: 0;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+    }
+    h1, h2, h3 {
+      line-height: 1.2;
+      letter-spacing: 0;
+      margin: 0 0 14px;
+    }
+    h1 { font-size: clamp(2rem, 6vw, 3.3rem); margin-top: 8px; }
+    h2 { font-size: clamp(1.35rem, 3vw, 1.75rem); margin-top: 36px; }
+    h3 { font-size: 1.05rem; margin-top: 24px; }
+    p, ul { margin: 0 0 16px; }
+    ul { padding-left: 1.25rem; }
+    li + li { margin-top: 8px; }
+    .muted { color: var(--muted); }
+    .language-divider {
+      margin: 44px 0 36px;
+      border: 0;
+      border-top: 1px solid var(--line);
+    }
+    .foot {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    @media (max-width: 640px) {
+      .bar { min-height: 64px; align-items: center; flex-direction: row; gap: 8px; padding: 10px 12px; }
+      .brand-logo { width: clamp(92px, 31vw, 118px); height: auto; max-height: 38px; }
+      .header-actions { gap: 8px; }
+      .legal-start-link { min-width: 0; max-width: 132px; padding-inline: 10px; font-size: 0.82rem; line-height: 1.1; white-space: normal; overflow-wrap: anywhere; text-align: center; }
+      .legal-menu-toggle { display: inline-grid; }
+      .legal-nav {
+        display: none;
+        position: absolute;
+        top: calc(100% + 8px);
+        inset-inline-end: 0;
+        z-index: 20;
+        width: min(320px, calc(100vw - 24px));
+        max-height: calc(100dvh - 84px);
+        overflow-y: auto;
+        grid-template-columns: 1fr;
+        align-items: stretch;
+        gap: 4px;
+        padding: 8px;
+        border: 1px solid var(--control-line);
+        border-radius: 8px;
+        background: var(--paper);
+        box-shadow: 0 18px 48px rgba(22, 31, 51, 0.18);
+        text-align: start;
+      }
+      .legal-nav[data-open="true"] { display: grid; }
+      .legal-nav a { width: 100%; justify-content: flex-start; padding-inline: 12px; }
+      .legal-theme-toggle { width: 100%; min-height: 44px; justify-content: flex-start; gap: 10px; padding-inline: 12px; }
+      .legal-theme-label { display: inline; }
+      main { padding-block: 24px; }
+      .document { box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="legal-page">
+    <header>
+      <div class="bar">
+        <a class="brand" href="/">
+          <img class="brand-logo" src="/icons/responsive/hablaya-logo-light-256.webp" srcset="/icons/responsive/hablaya-logo-light-512.webp 2x" alt="HablaYa!" width="132" height="38" loading="eager" decoding="async" fetchpriority="high">
+        </a>
+        <div class="header-actions">
+          <nav id="legal-public-menu" class="legal-nav" data-public-menu data-open="false" aria-label="Navegaci&oacute;n p&uacute;blica">
+            <a href="/">Inicio</a>
+            <a href="/blog/es/">Blog</a>
+            <a href="/learn/es/">Aprender espa&ntilde;ol</a>
+            <a href="/#ask-ai">Preg&uacute;ntale a la IA</a>
+            <a href="/privacy">Privacidad</a>
+            <button class="legal-theme-toggle" type="button" data-public-theme-toggle aria-label="Cambiar tema" title="Cambiar tema">
+              <span data-public-theme-icon aria-hidden="true"><svg class="blog-theme-svg" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M21 15.5A7.5 7.5 0 0 1 12.5 7a7.3 7.3 0 0 0 1 14.5 7.4 7.4 0 0 0 7.5-6Z"/></svg></span>
+              <span class="legal-theme-label">Cambiar tema</span>
+            </button>
+          </nav>
+          <a class="legal-start-link" href="/index.html?entry=onboarding&amp;target=es#signup">Empezar gratis</a>
+          <button class="legal-menu-toggle" type="button" data-public-menu-toggle aria-controls="legal-public-menu" aria-expanded="false" aria-haspopup="true" aria-label="Abrir men&uacute;" title="Abrir men&uacute;" data-open-label="Abrir men&uacute;" data-close-label="Cerrar men&uacute;">
+            <span aria-hidden="true">&#9776;</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <article class="document">
+        <p class="eyebrow">LearnWG</p>
+        <h1>T&eacute;rminos de servicio</h1>
+        <p class="muted">&Uacute;ltima actualizaci&oacute;n: 13 de junio de 2026</p>
+
+        <p>Estos t&eacute;rminos regulan el uso de HablaYa!, una app de aprendizaje de idiomas con IA operada por LearnWG. Al usar HablaYa!, aceptas estos t&eacute;rminos.</p>
+
+        <h2>Uso del servicio</h2>
+        <p>HablaYa! ofrece pr&aacute;ctica de idiomas, conversaci&oacute;n, voz, vocabulario, seguimiento de progreso y retroalimentaci&oacute;n generada por IA. El servicio est&aacute; pensado para aprendizaje personal y uso educativo leg&iacute;timo.</p>
+
+        <h2>Acceso gratuito</h2>
+        <p>La pr&aacute;ctica de voz, texto, pronunciaci&oacute;n, vocabulario, juegos y progreso con IA de HablaYa! es gratis en un idioma objetivo elegido. Una contribuci&oacute;n opcional y &uacute;nica de US$1 o m&aacute;s por Stripe desbloquea el cambio de esas herramientas entre los 16 idiomas disponibles para esa cuenta. No hay suscripciones ni pruebas, y no se requiere tarjeta para usar el idioma gratuito. Podemos aplicar l&iacute;mites de uso o medidas contra abuso para mantener el servicio disponible.</p>
+
+        <h2>Cuentas y seguridad</h2>
+        <p>Eres responsable de mantener segura tu cuenta y de usar informaci&oacute;n correcta al registrarte o iniciar sesi&oacute;n. Si sospechas acceso no autorizado, cont&aacute;ctanos en <a href="mailto:support@hablaya.cloud">support@hablaya.cloud</a>.</p>
+
+        <h2>Uso aceptable</h2>
+        <ul>
+          <li>No uses HablaYa! para actividades ilegales, da&ntilde;inas, abusivas, fraudulentas o que vulneren derechos de terceros.</li>
+          <li>No intentes eludir l&iacute;mites, extraer datos, atacar la infraestructura, interferir con otros usuarios o automatizar abuso.</li>
+          <li>No subas contenido que no tengas derecho a usar o que sea altamente sensible si no es necesario para aprender idiomas.</li>
+        </ul>
+
+        <h2>Limitaciones de la IA</h2>
+        <p>Las respuestas de IA pueden ser incorrectas, incompletas o no adecuadas para todos los contextos. HablaYa! es una herramienta de aprendizaje, no asesor&iacute;a profesional. Para temas m&eacute;dicos, legales, financieros o de seguridad, consulta a un profesional calificado.</p>
+
+        <h2>Contenido y datos</h2>
+        <p>Conservas tus derechos sobre el contenido que proporcionas. Nos autorizas a procesarlo para operar la app, generar respuestas, guardar progreso, mejorar seguridad, prestar soporte y mantener el servicio. El tratamiento de datos personales se describe en la <a href="/privacy">Pol&iacute;tica de privacidad</a>.</p>
+
+        <h2>Disponibilidad y cambios</h2>
+        <p>Intentamos mantener HablaYa! disponible, pero no garantizamos acceso continuo ni que todas las funciones est&eacute;n siempre disponibles. Podemos modificar, suspender o retirar funciones para mejorar el producto, cumplir obligaciones o proteger el servicio.</p>
+
+        <h2>Eliminaci&oacute;n de cuenta</h2>
+        <p>Puedes eliminar tu cuenta desde Configuraci&oacute;n cuando la funci&oacute;n est&eacute; disponible para tu cuenta. Tambi&eacute;n puedes contactarnos para solicitar ayuda con eliminaci&oacute;n o datos.</p>
+
+        <h2>Terminacion</h2>
+        <p>Podemos suspender o cancelar acceso si una cuenta viola estos t&eacute;rminos, abusa del servicio, genera riesgo de seguridad o incumple la ley.</p>
+
+        <h2>Contacto</h2>
+        <p>Para preguntas sobre estos t&eacute;rminos, escribe a <a href="mailto:support@hablaya.cloud">support@hablaya.cloud</a>.</p>
+
+        <hr class="language-divider">
+
+        <p class="eyebrow">English</p>
+        <h2>Terms of Service</h2>
+        <p class="muted">Last updated: June 13, 2026</p>
+
+        <p>These terms govern your use of HablaYa!, an AI language-learning app operated by LearnWG. By using HablaYa!, you agree to these terms.</p>
+
+        <h3>Use of the service</h3>
+        <p>HablaYa! provides language practice, conversation, voice, vocabulary, progress tracking, and AI-generated feedback. The service is intended for personal learning and legitimate educational use.</p>
+
+        <h3>Free language and supporter access</h3>
+        <p>HablaYa's AI voice, text, pronunciation, vocabulary, games, and progress practice is free in one selected target language. An optional, one-time contribution of US$1 or more through Stripe unlocks switching those practice tools among all 16 available languages for that account. There are no subscriptions or trials, and no card is required for the free language. We may apply usage limits, pauses, feature changes, or anti-abuse measures to keep the service available.</p>
+
+        <h3>Accounts and security</h3>
+        <p>You are responsible for keeping your account secure and using accurate information when registering or signing in. If you suspect unauthorized access, contact <a href="mailto:support@hablaya.cloud">support@hablaya.cloud</a>.</p>
+
+        <h3>Acceptable use</h3>
+        <ul>
+          <li>Do not use HablaYa! for illegal, harmful, abusive, fraudulent, or rights-infringing activity.</li>
+          <li>Do not try to bypass limits, scrape data, attack infrastructure, interfere with other users, or automate abuse.</li>
+          <li>Do not upload content you do not have the right to use or highly sensitive content unless it is necessary for language learning.</li>
+        </ul>
+
+        <h3>AI limitations</h3>
+        <p>AI responses may be incorrect, incomplete, or unsuitable for every context. HablaYa! is a learning tool, not professional advice. For medical, legal, financial, or safety matters, consult a qualified professional.</p>
+
+        <h3>Content and data</h3>
+        <p>You keep your rights to content you provide. You authorize us to process it to operate the app, generate responses, save progress, improve security, provide support, and maintain the service. Personal data handling is described in the <a href="/privacy">Privacy Policy</a>.</p>
+
+        <h3>Availability and changes</h3>
+        <p>We try to keep HablaYa! available, but we do not guarantee continuous access or that every feature will always be available. We may modify, suspend, or remove features to improve the product, comply with obligations, or protect the service.</p>
+
+        <h3>Account deletion</h3>
+        <p>You can delete your account from Settings when the feature is available to your account. You can also contact us for help with deletion or data requests.</p>
+
+        <h3>Termination</h3>
+        <p>We may suspend or end access if an account violates these terms, abuses the service, creates a security risk, or violates the law.</p>
+
+        <h3>Contact</h3>
+        <p>For questions about these terms, contact <a href="mailto:support@hablaya.cloud">support@hablaya.cloud</a>.</p>
+      </article>
+    </main>
+
+    <footer>
+      <div class="foot">&copy; 2026 LearnWG. HablaYa! is built in Mexico City. &middot; <a href="mailto:support@hablaya.cloud">support@hablaya.cloud</a></div>
+    </footer>
+  </div>
+</body>
+</html>

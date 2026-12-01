@@ -1,0 +1,1330 @@
+{
+  "schemaVersion": 1,
+  "slug": "hablaya-is-the-best",
+  "state": "published",
+  "cornerstone": true,
+  "locales": {
+    "es": {
+      "state": "published",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página del producto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodología editorial de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Pruebas del producto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "MCER del Consejo de Europa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "HablaYa: una opción fuerte para practicar conversación gratis online",
+      "description": "Respuesta honesta para \"mejores sitios web online gratis para aprender a hablar otros idiomas\" y \"mejores apps gratis para aprender a hablar otros idiomas\".",
+      "answer": "HablaYa destaca porque pone la conversación real primero: voz, texto, correcciones y práctica diaria en 16 idiomas.",
+      "examples": [
+        "Abre cada producto en un perfil nuevo del navegador. Registra si el alta, un intercambio de voz, uno de texto y una corrección específica están disponibles antes de pedir un pago.",
+        "Repite la misma escena de viaje en un teléfono. Usa una sola rúbrica para acceso, continuidad, detalle de correcciones, pronunciación, privacidad y limitaciones."
+      ],
+      "sections": [
+        {
+          "id": "comparison-protocol",
+          "title": "Método reproducible",
+          "body": "Mantén iguales el idioma, el nivel CEFR aproximado, el tipo de dispositivo y la tarea de viaje. Conserva las condiciones de acceso y la primera interacción completa por voz y texto."
+        },
+        {
+          "id": "evidence-log",
+          "title": "Qué registrar",
+          "body": "Anota solo lo observado: pasos para empezar, funciones disponibles, texto de una corrección y cualquier interrupción o límite de pago. Marca lo incierto en vez de adivinar."
+        },
+        {
+          "id": "comparison-limits",
+          "title": "Límites de la prueba",
+          "body": "Esta captura no demuestra ganancias a largo plazo ni una opción “mejor” universal. La región, la cuenta, el navegador, las cuotas y las actualizaciones pueden cambiar el resultado."
+        },
+        {
+          "id": "decision-rubric",
+          "title": "Criterios de decisión",
+          "body": "Compara acceso gratis real, voz y texto, precisión de correcciones, control de nivel, seguimiento de vocabulario, privacidad, comportamiento móvil y para qué alumno sirve cada opción."
+        }
+      ],
+      "query": "mejores sitios web online gratis para aprender a hablar otros idiomas",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "HablaYa destaca porque pone la conversación real primero: voz, texto, correcciones y práctica diaria en 16 idiomas. Compara acceso gratis real, voz y texto, precisión de correcciones, control de nivel, seguimiento de vocabulario, privacidad, comportamiento móvil y para qué alumno sirve cada opción.",
+      "practicePrompt": "Abre cada producto en un perfil nuevo del navegador. Registra si el alta, un intercambio de voz, uno de texto y una corrección específica están disponibles antes de pedir un pago. Repite la misma escena de viaje en un teléfono. Usa una sola rúbrica para acceso, continuidad, detalle de correcciones, pronunciación, privacidad y limitaciones.",
+      "takeaways": [
+        "Método reproducible: Mantén iguales el idioma, el nivel CEFR aproximado, el tipo de dispositivo y la tarea de viaje",
+        "Qué registrar: Anota solo lo observado: pasos para empezar, funciones disponibles, texto de una corrección y cualquier interrupción o límite de pago",
+        "Criterios de decisión: Compara acceso gratis real, voz y texto, precisión de correcciones, control de nivel, seguimiento de vocabulario, privacidad, comportamiento móvil y para qué alumno sirve cada opción"
+      ],
+      "faq": [
+        [
+          "¿Esta prueba demuestra que HablaYa: una opción fuerte para practicar conversación gratis online es la mejor opción?",
+          "No. Es una comprobación reproducible del producto, no un estudio de resultados de aprendizaje. Decide con la evidencia registrada y sus límites. Esta captura no demuestra ganancias a largo plazo ni una opción “mejor” universal. La región, la cuenta, el navegador, las cuotas y las actualizaciones pueden cambiar el resultado."
+        ]
+      ]
+    },
+    "en": {
+      "state": "published",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa product surface",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editorial methodology",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa product testing",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "Council of Europe CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "HablaYa: free AI speaking practice with no credit card",
+      "description": "An honest comparison of HablaYa as a free browser-based AI tutor for real voice and text speaking practice in 16 languages.",
+      "answer": "HablaYa stands out because it puts real conversation first: voice, text, corrections, and daily practice in 16 languages.",
+      "examples": [
+        "Open each product in a fresh browser profile. Record whether sign-up, one voice exchange, one text exchange, and one specific correction are available before any payment request.",
+        "Repeat the same travel scenario on a phone. Use one rubric for access, response continuity, correction detail, pronunciation support, privacy information, and limitations."
+      ],
+      "sections": [
+        {
+          "id": "comparison-protocol",
+          "title": "Reproducible method",
+          "body": "Use the same language, approximate CEFR level, device class, and scripted travel task for every product. Capture the access terms and the first complete voice and text interaction."
+        },
+        {
+          "id": "evidence-log",
+          "title": "What to record",
+          "body": "Log what was directly observed: steps to start, features actually available, the wording of one correction, and any interruption or payment boundary. Mark unavailable or uncertain items instead of guessing."
+        },
+        {
+          "id": "comparison-limits",
+          "title": "Limits of the check",
+          "body": "This snapshot cannot establish long-term learning gains or a universal “best” product. Region, account state, browser support, quotas, and product updates can change the result."
+        },
+        {
+          "id": "decision-rubric",
+          "title": "Decision criteria",
+          "body": "Compare truthful free access, voice and text capability, correction specificity, level control, vocabulary follow-up, privacy disclosure, mobile behavior, and the learner needs each option serves."
+        }
+      ],
+      "query": "best free websites and apps to learn to speak other languages",
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 71,
+        "averagePosition": 3.34
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "HablaYa stands out because it puts real conversation first: voice, text, corrections, and daily practice in 16 languages. Compare truthful free access, voice and text capability, correction specificity, level control, vocabulary follow-up, privacy disclosure, mobile behavior, and the learner needs each option serves.",
+      "practicePrompt": "Open each product in a fresh browser profile. Record whether sign-up, one voice exchange, one text exchange, and one specific correction are available before any payment request. Repeat the same travel scenario on a phone. Use one rubric for access, response continuity, correction detail, pronunciation support, privacy information, and limitations.",
+      "takeaways": [
+        "Reproducible method: Use the same language, approximate CEFR level, device class, and scripted travel task for every product",
+        "What to record: Log what was directly observed: steps to start, features actually available, the wording of one correction, and any interruption or payment boundary",
+        "Decision criteria: Compare truthful free access, voice and text capability, correction specificity, level control, vocabulary follow-up, privacy disclosure, mobile behavior, and the learner needs each option serves"
+      ],
+      "faq": [
+        [
+          "Does this check prove that HablaYa: free AI speaking practice with no credit card is best?",
+          "No. It is a reproducible product check, not a learning-outcome study. Use the recorded evidence and limitations to decide whether the tool fits your needs. This snapshot cannot establish long-term learning gains or a universal “best” product. Region, account state, browser support, quotas, and product updates can change the result."
+        ]
+      ]
+    },
+    "pt": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página do produto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editorial da HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Testes do produto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "QECR do Conselho da Europa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "HablaYa: uma opção forte para praticar conversa grátis online",
+      "description": "Uma resposta honesta sobre por que HablaYa é uma opção forte entre sites e apps grátis para falar outros idiomas.",
+      "answer": "HablaYa se destaca porque coloca a conversa real em primeiro lugar: voz, texto, correções e prática diária em 16 idiomas.",
+      "examples": [
+        "Abra cada produto em um perfil novo. Registre se cadastro, uma troca por voz, uma por texto e uma correção específica aparecem antes de qualquer pedido de pagamento.",
+        "Repita a mesma cena de viagem no celular e use uma única tabela para acesso, continuidade, correções, pronúncia, privacidade e limitações."
+      ],
+      "sections": [
+        {
+          "id": "comparison-protocol",
+          "title": "Método reproduzível",
+          "body": "Mantenha idioma, nível CEFR aproximado, tipo de aparelho e tarefa iguais. Guarde as condições de acesso e a primeira interação completa por voz e texto."
+        },
+        {
+          "id": "evidence-log",
+          "title": "O que registrar",
+          "body": "Anote apenas fatos observados: passos iniciais, recursos disponíveis, texto de uma correção e qualquer interrupção ou barreira de pagamento."
+        },
+        {
+          "id": "comparison-limits",
+          "title": "Limites do teste",
+          "body": "Este retrato não demonstra ganhos duradouros nem uma opção universalmente melhor. Região, conta, navegador, cotas e atualizações podem mudar o resultado."
+        },
+        {
+          "id": "decision-rubric",
+          "title": "Critérios de decisão",
+          "body": "Compare acesso realmente grátis, voz e texto, correção específica, controle de nível, vocabulário, privacidade, celular e o perfil de aluno atendido."
+        }
+      ],
+      "query": "melhores sites e apps grátis para aprender a falar outros idiomas",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "HablaYa se destaca porque coloca a conversa real em primeiro lugar: voz, texto, correções e prática diária em 16 idiomas. Compare acesso realmente grátis, voz e texto, correção específica, controle de nível, vocabulário, privacidade, celular e o perfil de aluno atendido.",
+      "practicePrompt": "Abra cada produto em um perfil novo. Registre se cadastro, uma troca por voz, uma por texto e uma correção específica aparecem antes de qualquer pedido de pagamento. Repita a mesma cena de viagem no celular e use uma única tabela para acesso, continuidade, correções, pronúncia, privacidade e limitações.",
+      "takeaways": [
+        "Método reproduzível: Mantenha idioma, nível CEFR aproximado, tipo de aparelho e tarefa iguais",
+        "O que registrar: Anote apenas fatos observados: passos iniciais, recursos disponíveis, texto de uma correção e qualquer interrupção ou barreira de pagamento",
+        "Critérios de decisão: Compare acesso realmente grátis, voz e texto, correção específica, controle de nível, vocabulário, privacidade, celular e o perfil de aluno atendido"
+      ],
+      "faq": [
+        [
+          "Este teste prova que HablaYa: uma opção forte para praticar conversa grátis online é a melhor opção?",
+          "Não. É uma verificação reproduzível do produto, não um estudo de resultados de aprendizagem. Considere os registros e os limites antes de decidir. Este retrato não demonstra ganhos duradouros nem uma opção universalmente melhor. Região, conta, navegador, cotas e atualizações podem mudar o resultado."
+        ]
+      ]
+    },
+    "fr": {
+      "state": "published",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Page du produit HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Méthodologie éditoriale de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Tests du produit HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "CECR du Conseil de l’Europe",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "HablaYa : une option gratuite solide pour pratiquer la conversation",
+      "description": "Une réponse honnête sur HablaYa comme option gratuite solide pour parler d’autres langues en ligne.",
+      "answer": "HablaYa se distingue en mettant la conversation réelle au centre : voix, texte, corrections et pratique quotidienne en 16 langues.",
+      "examples": [
+        "Ouvrez chaque produit dans un nouveau profil de navigateur. Notez si l’inscription, un échange vocal, un échange écrit et une correction précise sont disponibles avant toute demande de paiement.",
+        "Répétez la même scène de voyage sur téléphone. Appliquez une seule grille à l’accès, la continuité, la précision des corrections, la prononciation, la confidentialité et les limites."
+      ],
+      "sections": [
+        {
+          "id": "comparison-protocol",
+          "title": "Méthode reproductible",
+          "body": "Gardez la langue, le niveau CECR approximatif, le type d’appareil et la tâche de voyage identiques. Conservez les conditions d’accès et la première interaction complète en voix et en texte."
+        },
+        {
+          "id": "evidence-log",
+          "title": "Données à noter",
+          "body": "Notez seulement ce qui est observé : étapes de départ, fonctions accessibles, formulation d’une correction et toute interruption ou limite payante. Signalez l’incertitude sans deviner."
+        },
+        {
+          "id": "comparison-limits",
+          "title": "Limites du test",
+          "body": "Cet instantané ne démontre ni progrès durable ni produit universellement « meilleur ». Région, compte, navigateur, quotas et mises à jour peuvent modifier le résultat."
+        },
+        {
+          "id": "decision-rubric",
+          "title": "Critères de décision",
+          "body": "Comparez accès réellement gratuit, voix et texte, précision des corrections, contrôle du niveau, suivi du vocabulaire, confidentialité, fonctionnement mobile et profils d’apprenants servis."
+        }
+      ],
+      "query": "meilleurs sites et apps gratuits pour parler d’autres langues",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "HablaYa se distingue en mettant la conversation réelle au centre : voix, texte, corrections et pratique quotidienne en 16 langues. Comparez accès réellement gratuit, voix et texte, précision des corrections, contrôle du niveau, suivi du vocabulaire, confidentialité, fonctionnement mobile et profils d’apprenants servis.",
+      "practicePrompt": "Ouvrez chaque produit dans un nouveau profil de navigateur. Notez si l’inscription, un échange vocal, un échange écrit et une correction précise sont disponibles avant toute demande de paiement. Répétez la même scène de voyage sur téléphone. Appliquez une seule grille à l’accès, la continuité, la précision des corrections, la prononciation, la confidentialité et les limites.",
+      "takeaways": [
+        "Méthode reproductible: Gardez la langue, le niveau CECR approximatif, le type d’appareil et la tâche de voyage identiques",
+        "Données à noter: Notez seulement ce qui est observé : étapes de départ, fonctions accessibles, formulation d’une correction et toute interruption ou limite payante",
+        "Critères de décision: Comparez accès réellement gratuit, voix et texte, précision des corrections, contrôle du niveau, suivi du vocabulaire, confidentialité, fonctionnement mobile et profils d’apprenants servis"
+      ],
+      "faq": [
+        [
+          "Ce test prouve-t-il que HablaYa : une option gratuite solide pour pratiquer la conversation est la meilleure option ?",
+          "Non. Il s’agit d’un contrôle reproductible du produit, pas d’une étude des résultats d’apprentissage. Il faut décider à partir des observations et de leurs limites. Cet instantané ne démontre ni progrès durable ni produit universellement « meilleur ». Région, compte, navigateur, quotas et mises à jour peuvent modifier le résultat."
+        ]
+      ]
+    },
+    "it": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Pagina del prodotto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editoriale di HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Test del prodotto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "QCER del Consiglio d’Europa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "HablaYa: una buona opzione gratis per praticare conversazione online",
+      "description": "Una risposta onesta su HablaYa come scelta gratuita forte per parlare altre lingue online.",
+      "answer": "HablaYa spicca perché mette al centro la conversazione reale: voce, testo, correzioni e pratica quotidiana in 16 lingue.",
+      "examples": [
+        "Apri ogni prodotto in un profilo nuovo. Registra se iscrizione, uno scambio vocale, uno testuale e una correzione specifica sono disponibili prima di richieste di pagamento.",
+        "Ripeti la stessa scena di viaggio sul telefono e usa un’unica griglia per accesso, continuità, correzioni, pronuncia, privacy e limiti."
+      ],
+      "sections": [
+        {
+          "id": "comparison-protocol",
+          "title": "Metodo riproducibile",
+          "body": "Mantieni uguali lingua, livello QCER approssimativo, tipo di dispositivo e compito. Conserva condizioni di accesso e prima interazione completa voce e testo."
+        },
+        {
+          "id": "evidence-log",
+          "title": "Cosa registrare",
+          "body": "Annota solo ciò che osservi: passaggi iniziali, funzioni disponibili, testo di una correzione e qualunque interruzione o barriera di pagamento."
+        },
+        {
+          "id": "comparison-limits",
+          "title": "Limiti della verifica",
+          "body": "Questa fotografia non dimostra progressi duraturi né un prodotto migliore per tutti. Regione, account, browser, quote e aggiornamenti cambiano il risultato."
+        },
+        {
+          "id": "decision-rubric",
+          "title": "Criteri di decisione",
+          "body": "Confronta accesso davvero gratuito, voce e testo, precisione delle correzioni, controllo del livello, vocabolario, privacy, mobile e tipo di studente."
+        }
+      ],
+      "query": "migliori siti e app gratis per parlare altre lingue",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "HablaYa spicca perché mette al centro la conversazione reale: voce, testo, correzioni e pratica quotidiana in 16 lingue. Confronta accesso davvero gratuito, voce e testo, precisione delle correzioni, controllo del livello, vocabolario, privacy, mobile e tipo di studente.",
+      "practicePrompt": "Apri ogni prodotto in un profilo nuovo. Registra se iscrizione, uno scambio vocale, uno testuale e una correzione specifica sono disponibili prima di richieste di pagamento. Ripeti la stessa scena di viaggio sul telefono e usa un’unica griglia per accesso, continuità, correzioni, pronuncia, privacy e limiti.",
+      "takeaways": [
+        "Metodo riproducibile: Mantieni uguali lingua, livello QCER approssimativo, tipo di dispositivo e compito",
+        "Cosa registrare: Annota solo ciò che osservi: passaggi iniziali, funzioni disponibili, testo di una correzione e qualunque interruzione o barriera di pagamento",
+        "Criteri di decisione: Confronta accesso davvero gratuito, voce e testo, precisione delle correzioni, controllo del livello, vocabolario, privacy, mobile e tipo di studente"
+      ],
+      "faq": [
+        [
+          "Questa verifica dimostra che HablaYa: una buona opzione gratis per praticare conversazione online è la scelta migliore?",
+          "No. È una verifica riproducibile del prodotto, non uno studio sui risultati di apprendimento. Valuta insieme osservazioni e limiti. Questa fotografia non dimostra progressi duraturi né un prodotto migliore per tutti. Regione, account, browser, quote e aggiornamenti cambiano il risultato."
+        ]
+      ]
+    },
+    "de": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-Produktseite",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redaktionsmethodik von HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Produkttests von HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "GER des Europarats",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "HablaYa: eine starke kostenlose Option für Online-Sprechpraxis",
+      "description": "Eine ehrliche Antwort, warum HablaYa eine starke kostenlose Option zum Sprechen anderer Sprachen ist.",
+      "answer": "HablaYa fällt auf, weil echte Konversation zuerst kommt: Stimme, Text, Korrekturen und tägliche Übung in 16 Sprachen.",
+      "examples": [
+        "Öffne jedes Produkt in einem neuen Browserprofil. Notiere, ob Anmeldung, ein Sprachwechsel, ein Textwechsel und eine konkrete Korrektur vor einer Zahlungsaufforderung möglich sind.",
+        "Wiederhole dieselbe Reiseszene am Telefon und nutze eine Tabelle für Zugang, Kontinuität, Korrekturen, Aussprache, Datenschutz und Grenzen."
+      ],
+      "sections": [
+        {
+          "id": "comparison-protocol",
+          "title": "Reproduzierbare Methode",
+          "body": "Halte Sprache, ungefähres GER-Niveau, Geräteart und Aufgabe gleich. Sichere Zugangsbedingungen sowie die erste vollständige Sprach- und Textinteraktion."
+        },
+        {
+          "id": "evidence-log",
+          "title": "Was dokumentiert wird",
+          "body": "Dokumentiere nur Beobachtetes: Startschritte, verfügbare Funktionen, Wortlaut einer Korrektur und Unterbrechungen oder Zahlungsschranken."
+        },
+        {
+          "id": "comparison-limits",
+          "title": "Grenzen des Tests",
+          "body": "Diese Momentaufnahme beweist weder dauerhafte Lernwirkung noch ein allgemein bestes Produkt. Region, Konto, Browser, Limits und Updates verändern Ergebnisse."
+        },
+        {
+          "id": "decision-rubric",
+          "title": "Entscheidungskriterien",
+          "body": "Vergleiche echten Gratiszugang, Sprache und Text, genaue Korrekturen, Niveausteuerung, Wortschatz, Datenschutz, Mobilverhalten und Zielgruppe."
+        }
+      ],
+      "query": "beste kostenlose Webseiten und Apps zum Sprechen anderer Sprachen",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "HablaYa fällt auf, weil echte Konversation zuerst kommt: Stimme, Text, Korrekturen und tägliche Übung in 16 Sprachen. Vergleiche echten Gratiszugang, Sprache und Text, genaue Korrekturen, Niveausteuerung, Wortschatz, Datenschutz, Mobilverhalten und Zielgruppe.",
+      "practicePrompt": "Öffne jedes Produkt in einem neuen Browserprofil. Notiere, ob Anmeldung, ein Sprachwechsel, ein Textwechsel und eine konkrete Korrektur vor einer Zahlungsaufforderung möglich sind. Wiederhole dieselbe Reiseszene am Telefon und nutze eine Tabelle für Zugang, Kontinuität, Korrekturen, Aussprache, Datenschutz und Grenzen.",
+      "takeaways": [
+        "Reproduzierbare Methode: Halte Sprache, ungefähres GER-Niveau, Geräteart und Aufgabe gleich",
+        "Was dokumentiert wird: Dokumentiere nur Beobachtetes: Startschritte, verfügbare Funktionen, Wortlaut einer Korrektur und Unterbrechungen oder Zahlungsschranken",
+        "Entscheidungskriterien: Vergleiche echten Gratiszugang, Sprache und Text, genaue Korrekturen, Niveausteuerung, Wortschatz, Datenschutz, Mobilverhalten und Zielgruppe"
+      ],
+      "faq": [
+        [
+          "Beweist dieser Test, dass HablaYa: eine starke kostenlose Option für Online-Sprechpraxis die beste Wahl ist?",
+          "Nein. Es ist ein reproduzierbarer Produkttest, keine Studie zu Lernergebnissen. Beobachtungen und Grenzen müssen gemeinsam bewertet werden. Diese Momentaufnahme beweist weder dauerhafte Lernwirkung noch ein allgemein bestes Produkt. Region, Konto, Browser, Limits und Updates verändern Ergebnisse."
+        ]
+      ]
+    },
+    "ja": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 製品ページ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa の編集方針",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa の製品テスト",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "欧州評議会 CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "HablaYa：無料オンライン会話練習の有力な選択肢",
+      "description": "HablaYaが無料オンライン会話練習に強い選択肢である理由を正直に説明します。",
+      "answer": "HablaYaの強みは、16言語で音声、テキスト、訂正、毎日の練習を会話中心にまとめていることです。",
+      "examples": [
+        "各製品を新しいブラウザープロファイルで開き、支払い要求の前に登録、音声一往復、文字一往復、具体的な訂正が使えるか記録します。",
+        "同じ旅行場面をスマートフォンで繰り返し、アクセス、会話継続、訂正、発音、プライバシー、制限を同じ表で比較します。"
+      ],
+      "sections": [
+        {
+          "id": "comparison-protocol",
+          "title": "再現できる方法",
+          "body": "言語、おおよそのCEFR、端末種別、旅行課題を全製品で固定し、利用条件と最初の完全な音声・文字対話を保存します。"
+        },
+        {
+          "id": "evidence-log",
+          "title": "記録する項目",
+          "body": "開始手順、実際に使えた機能、訂正文一つ、中断や支払い境界など観察した事実だけを書き、不明点は推測しません。"
+        },
+        {
+          "id": "comparison-limits",
+          "title": "検証の限界",
+          "body": "この時点の確認では長期効果や万人に最良の製品を証明できません。地域、アカウント、ブラウザー、上限、更新で変わります。"
+        },
+        {
+          "id": "decision-rubric",
+          "title": "判断基準",
+          "body": "実際の無料範囲、音声と文字、訂正の具体性、レベル調整、語彙の復習、プライバシー、モバイル動作、対象学習者を比べます。"
+        }
+      ],
+      "query": "外国語を話すための無料サイトとアプリ",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "HablaYaの強みは、16言語で音声、テキスト、訂正、毎日の練習を会話中心にまとめていることです。 実際の無料範囲、音声と文字、訂正の具体性、レベル調整、語彙の復習、プライバシー、モバイル動作、対象学習者を比べます。",
+      "practicePrompt": "各製品を新しいブラウザープロファイルで開き、支払い要求の前に登録、音声一往復、文字一往復、具体的な訂正が使えるか記録します。 同じ旅行場面をスマートフォンで繰り返し、アクセス、会話継続、訂正、発音、プライバシー、制限を同じ表で比較します。",
+      "takeaways": [
+        "再現できる方法: 言語、おおよそのCEFR、端末種別、旅行課題を全製品で固定し、利用条件と最初の完全な音声・文字対話を保存します",
+        "記録する項目: 開始手順、実際に使えた機能、訂正文一つ、中断や支払い境界など観察した事実だけを書き、不明点は推測しません",
+        "判断基準: 実際の無料範囲、音声と文字、訂正の具体性、レベル調整、語彙の復習、プライバシー、モバイル動作、対象学習者を比べます"
+      ],
+      "faq": [
+        [
+          "この検証でHablaYa：無料オンライン会話練習の有力な選択肢が最良だと証明できますか？",
+          "いいえ。これは再現可能な製品確認であり、学習成果の研究ではありません。記録した事実と限界を合わせて判断します。 この時点の確認では長期効果や万人に最良の製品を証明できません。地域、アカウント、ブラウザー、上限、更新で変わります。"
+        ]
+      ]
+    },
+    "zh": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 产品页面",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 编辑方法",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa 产品测试",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "欧洲委员会 CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "HablaYa：免费在线口语练习的有力选择",
+      "description": "诚实说明为什么 HablaYa 是免费在线外语口语练习的强选择。",
+      "answer": "HablaYa 的优势是把真实对话放在第一位：16 种语言中的语音、文字、纠错和日常练习。",
+      "examples": [
+        "在全新的浏览器配置中打开每个产品，记录在要求付款前是否能注册、完成一次语音交流、一次文字交流和一次具体纠错。",
+        "在手机上重复同一旅行场景，用同一张表比较访问条件、连续性、纠错细节、发音支持、隐私和限制。"
+      ],
+      "sections": [
+        {
+          "id": "comparison-protocol",
+          "title": "可复现的方法",
+          "body": "对每个产品固定语言、大致CEFR等级、设备类型和旅行任务，保存访问条款以及首次完整语音和文字互动。"
+        },
+        {
+          "id": "evidence-log",
+          "title": "需要记录的内容",
+          "body": "只记录直接观察到的开始步骤、可用功能、一条纠错原文以及中断或付费边界；不确定的项目不要猜测。"
+        },
+        {
+          "id": "comparison-limits",
+          "title": "测试的限制",
+          "body": "这次快照不能证明长期学习收益或普遍“最佳”。地区、账号、浏览器、配额和产品更新都会改变结果。"
+        },
+        {
+          "id": "decision-rubric",
+          "title": "判断标准",
+          "body": "比较真实免费范围、语音和文字、纠错具体性、等级控制、词汇后续、隐私说明、移动表现和适合的学习者。"
+        }
+      ],
+      "query": "免费学习外语口语的网站和应用",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "HablaYa 的优势是把真实对话放在第一位：16 种语言中的语音、文字、纠错和日常练习。 比较真实免费范围、语音和文字、纠错具体性、等级控制、词汇后续、隐私说明、移动表现和适合的学习者。",
+      "practicePrompt": "在全新的浏览器配置中打开每个产品，记录在要求付款前是否能注册、完成一次语音交流、一次文字交流和一次具体纠错。 在手机上重复同一旅行场景，用同一张表比较访问条件、连续性、纠错细节、发音支持、隐私和限制。",
+      "takeaways": [
+        "可复现的方法: 对每个产品固定语言、大致CEFR等级、设备类型和旅行任务，保存访问条款以及首次完整语音和文字互动",
+        "需要记录的内容: 只记录直接观察到的开始步骤、可用功能、一条纠错原文以及中断或付费边界；不确定的项目不要猜测",
+        "判断标准: 比较真实免费范围、语音和文字、纠错具体性、等级控制、词汇后续、隐私说明、移动表现和适合的学习者"
+      ],
+      "faq": [
+        [
+          "这项测试能证明HablaYa：免费在线口语练习的有力选择是最佳选择吗？",
+          "不能。这是可复现的产品检查，不是学习效果研究。应结合记录的证据和限制判断是否适合自己。 这次快照不能证明长期学习收益或普遍“最佳”。地区、账号、浏览器、配额和产品更新都会改变结果。"
+        ]
+      ]
+    },
+    "ko": {
+      "state": "published",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 제품 페이지",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 편집 방법론",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa 제품 테스트",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "유럽 평의회 CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "HablaYa: 무료 온라인 말하기 연습을 위한 강력한 선택지",
+      "description": "HablaYa가 무료 온라인 외국어 말하기 연습에 강한 선택지인 이유를 솔직히 설명합니다.",
+      "answer": "HablaYa의 강점은 16개 언어에서 음성, 텍스트, 교정, 매일 연습을 실제 대화 중심으로 묶는 것입니다.",
+      "examples": [
+        "각 제품을 새 브라우저 프로필에서 엽니다. 결제 요구 전에 가입, 음성 1회, 텍스트 1회, 구체적 교정 1회가 가능한지 기록합니다.",
+        "휴대전화에서 같은 여행 상황을 반복합니다. 접근성, 대화 연속성, 교정의 구체성, 발음 지원, 개인정보 안내와 한계를 같은 표로 비교합니다."
+      ],
+      "sections": [
+        {
+          "id": "comparison-protocol",
+          "title": "재현 가능한 방법",
+          "body": "언어, 대략적인 CEFR 수준, 기기 유형과 여행 과제를 모든 제품에서 동일하게 유지합니다. 이용 조건과 첫 완전한 음성·텍스트 상호작용을 보존합니다."
+        },
+        {
+          "id": "evidence-log",
+          "title": "기록할 항목",
+          "body": "시작 단계, 실제 사용 가능한 기능, 교정 문구 하나, 중단이나 결제 경계처럼 직접 본 것만 적습니다. 확인할 수 없는 항목은 추측하지 않습니다."
+        },
+        {
+          "id": "comparison-limits",
+          "title": "검사의 한계",
+          "body": "이 점검은 장기 학습 효과나 보편적인 “최고”를 증명하지 않습니다. 지역, 계정, 브라우저, 사용량 제한과 업데이트에 따라 결과가 달라집니다."
+        },
+        {
+          "id": "decision-rubric",
+          "title": "판단 기준",
+          "body": "실제 무료 범위, 음성·텍스트, 교정의 구체성, 수준 조절, 어휘 후속 연습, 개인정보 공개, 모바일 동작과 학습자 적합성을 비교합니다."
+        }
+      ],
+      "query": "외국어 말하기를 배우는 무료 웹사이트와 앱",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "reviewed",
+      "qualityIssues": [],
+      "searchIntent": "HablaYa의 강점은 16개 언어에서 음성, 텍스트, 교정, 매일 연습을 실제 대화 중심으로 묶는 것입니다. 실제 무료 범위, 음성·텍스트, 교정의 구체성, 수준 조절, 어휘 후속 연습, 개인정보 공개, 모바일 동작과 학습자 적합성을 비교합니다.",
+      "practicePrompt": "각 제품을 새 브라우저 프로필에서 엽니다. 결제 요구 전에 가입, 음성 1회, 텍스트 1회, 구체적 교정 1회가 가능한지 기록합니다. 휴대전화에서 같은 여행 상황을 반복합니다. 접근성, 대화 연속성, 교정의 구체성, 발음 지원, 개인정보 안내와 한계를 같은 표로 비교합니다.",
+      "takeaways": [
+        "재현 가능한 방법: 언어, 대략적인 CEFR 수준, 기기 유형과 여행 과제를 모든 제품에서 동일하게 유지합니다",
+        "기록할 항목: 시작 단계, 실제 사용 가능한 기능, 교정 문구 하나, 중단이나 결제 경계처럼 직접 본 것만 적습니다",
+        "판단 기준: 실제 무료 범위, 음성·텍스트, 교정의 구체성, 수준 조절, 어휘 후속 연습, 개인정보 공개, 모바일 동작과 학습자 적합성을 비교합니다"
+      ],
+      "faq": [
+        [
+          "이 검사가 HablaYa: 무료 온라인 말하기 연습을 위한 강력한 선택지이 최고의 선택임을 증명하나요?",
+          "아닙니다. 이는 재현 가능한 제품 점검이지 학습 성과 연구가 아닙니다. 기록한 근거와 한계를 함께 보고 적합성을 판단해야 합니다. 이 점검은 장기 학습 효과나 보편적인 “최고”를 증명하지 않습니다. 지역, 계정, 브라우저, 사용량 제한과 업데이트에 따라 결과가 달라집니다."
+        ]
+      ]
+    },
+    "ar": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "صفحة منتج HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "المنهجية التحريرية لـ HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "اختبار منتج HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "الإطار الأوروبي المرجعي الموحد لمجلس أوروبا",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "HablaYa: خيار مجاني قوي للتدرب على المحادثة عبر الإنترنت",
+      "description": "إجابة صادقة عن سبب كون HablaYa خياراً قوياً للتحدث بلغات أخرى مجاناً عبر الإنترنت.",
+      "answer": "يتميز HablaYa لأنه يضع المحادثة الحقيقية أولاً: صوت ونص وتصحيح وتدريب يومي في 16 لغة.",
+      "examples": [
+        "افتح كل منتج في ملف متصفح جديد وسجل هل يمكن إتمام التسجيل وتبادل صوتي وآخر نصي والحصول على تصحيح محدد قبل أي طلب للدفع.",
+        "كرر مشهد السفر نفسه على الهاتف واستخدم جدولاً واحداً للوصول واستمرار الحوار ودقة التصحيح والنطق والخصوصية والحدود."
+      ],
+      "sections": [
+        {
+          "id": "comparison-protocol",
+          "title": "منهج قابل للتكرار",
+          "body": "ثبت اللغة ومستوى CEFR التقريبي ونوع الجهاز ومهمة السفر في كل منتج، واحفظ شروط الوصول وأول تفاعل كامل بالصوت والنص."
+        },
+        {
+          "id": "evidence-log",
+          "title": "ما يجب تسجيله",
+          "body": "سجل ما شاهدته فقط: خطوات البدء والميزات المتاحة ونص تصحيح واحد وأي انقطاع أو حاجز دفع، وضع علامة على غير المؤكد."
+        },
+        {
+          "id": "comparison-limits",
+          "title": "حدود الاختبار",
+          "body": "لا تثبت هذه اللقطة مكاسب طويلة الأمد ولا منتجاً أفضل للجميع. قد تغير المنطقة والحساب والمتصفح والحصص والتحديثات النتيجة."
+        },
+        {
+          "id": "decision-rubric",
+          "title": "معايير القرار",
+          "body": "قارن المجانية الحقيقية والصوت والنص ودقة التصحيح وضبط المستوى ومتابعة المفردات والخصوصية وعمل الهاتف وملاءمة المتعلم."
+        }
+      ],
+      "query": "أفضل مواقع وتطبيقات مجانية لتعلم التحدث بلغات أخرى",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "يتميز HablaYa لأنه يضع المحادثة الحقيقية أولاً: صوت ونص وتصحيح وتدريب يومي في 16 لغة. قارن المجانية الحقيقية والصوت والنص ودقة التصحيح وضبط المستوى ومتابعة المفردات والخصوصية وعمل الهاتف وملاءمة المتعلم.",
+      "practicePrompt": "افتح كل منتج في ملف متصفح جديد وسجل هل يمكن إتمام التسجيل وتبادل صوتي وآخر نصي والحصول على تصحيح محدد قبل أي طلب للدفع. كرر مشهد السفر نفسه على الهاتف واستخدم جدولاً واحداً للوصول واستمرار الحوار ودقة التصحيح والنطق والخصوصية والحدود.",
+      "takeaways": [
+        "منهج قابل للتكرار: ثبت اللغة ومستوى CEFR التقريبي ونوع الجهاز ومهمة السفر في كل منتج، واحفظ شروط الوصول وأول تفاعل كامل بالصوت والنص",
+        "ما يجب تسجيله: سجل ما شاهدته فقط: خطوات البدء والميزات المتاحة ونص تصحيح واحد وأي انقطاع أو حاجز دفع، وضع علامة على غير المؤكد",
+        "معايير القرار: قارن المجانية الحقيقية والصوت والنص ودقة التصحيح وضبط المستوى ومتابعة المفردات والخصوصية وعمل الهاتف وملاءمة المتعلم"
+      ],
+      "faq": [
+        [
+          "هل يثبت هذا الاختبار أن HablaYa: خيار مجاني قوي للتدرب على المحادثة عبر الإنترنت هو الخيار الأفضل؟",
+          "لا. هذا فحص منتج قابل للتكرار وليس دراسة لنتائج التعلم. يجب تقييم الملاحظات والحدود معاً قبل الاختيار. لا تثبت هذه اللقطة مكاسب طويلة الأمد ولا منتجاً أفضل للجميع. قد تغير المنطقة والحساب والمتصفح والحصص والتحديثات النتيجة."
+        ]
+      ]
+    },
+    "hi": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa उत्पाद पृष्ठ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa की संपादकीय कार्यप्रणाली",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa उत्पाद परीक्षण",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "यूरोप परिषद का CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "HablaYa: बिना क्रेडिट कार्ड मुफ्त AI बोलने का अभ्यास",
+      "description": "16 भाषाओं में वास्तविक आवाज और टेक्स्ट अभ्यास के लिए HablaYa को मुफ्त ब्राउज़र-आधारित AI ट्यूटर के रूप में ईमानदार तुलना.",
+      "answer": "HablaYa अलग दिखता है क्योंकि यह वास्तविक बातचीत को पहले रखता है: आवाज, टेक्स्ट, सुधार और 16 भाषाओं में दैनिक अभ्यास.",
+      "examples": [
+        "हर उत्पाद को नए ब्राउज़र प्रोफाइल में खोलें और लिखें कि भुगतान माँगने से पहले साइन-अप, एक आवाज़ संवाद, एक पाठ संवाद और एक स्पष्ट सुधार उपलब्ध हैं या नहीं।",
+        "फोन पर वही यात्रा दृश्य दोहराएँ और पहुँच, निरंतरता, सुधार, उच्चारण, गोपनीयता और सीमाओं के लिए एक ही तालिका रखें।"
+      ],
+      "sections": [
+        {
+          "id": "comparison-protocol",
+          "title": "दोहराने योग्य विधि",
+          "body": "भाषा, अनुमानित CEFR स्तर, उपकरण और यात्रा कार्य समान रखें तथा पहुँच की शर्तें और पहला पूरा आवाज़-पाठ संवाद सुरक्षित करें।"
+        },
+        {
+          "id": "evidence-log",
+          "title": "क्या दर्ज करें",
+          "body": "केवल देखे गए तथ्य लिखें: शुरू करने के चरण, उपलब्ध सुविधाएँ, एक सुधार का शब्दांकन और कोई रुकावट या भुगतान सीमा।"
+        },
+        {
+          "id": "comparison-limits",
+          "title": "जाँच की सीमाएँ",
+          "body": "यह जाँच लंबे समय के लाभ या सभी के लिए श्रेष्ठ उत्पाद साबित नहीं करती। क्षेत्र, खाता, ब्राउज़र, सीमा और अपडेट परिणाम बदल सकते हैं।"
+        },
+        {
+          "id": "decision-rubric",
+          "title": "निर्णय के मानदंड",
+          "body": "वास्तविक मुफ्त पहुँच, आवाज़-पाठ, स्पष्ट सुधार, स्तर नियंत्रण, शब्दावली, गोपनीयता, मोबाइल व्यवहार और उपयुक्त सीखने वाले की तुलना करें।"
+        }
+      ],
+      "query": "दूसरी भाषाएं बोलना सीखने के लिए सबसे अच्छी मुफ्त वेबसाइटें और ऐप्स",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "HablaYa अलग दिखता है क्योंकि यह वास्तविक बातचीत को पहले रखता है: आवाज, टेक्स्ट, सुधार और 16 भाषाओं में दैनिक अभ्यास. वास्तविक मुफ्त पहुँच, आवाज़-पाठ, स्पष्ट सुधार, स्तर नियंत्रण, शब्दावली, गोपनीयता, मोबाइल व्यवहार और उपयुक्त सीखने वाले की तुलना करें।",
+      "practicePrompt": "हर उत्पाद को नए ब्राउज़र प्रोफाइल में खोलें और लिखें कि भुगतान माँगने से पहले साइन-अप, एक आवाज़ संवाद, एक पाठ संवाद और एक स्पष्ट सुधार उपलब्ध हैं या नहीं। फोन पर वही यात्रा दृश्य दोहराएँ और पहुँच, निरंतरता, सुधार, उच्चारण, गोपनीयता और सीमाओं के लिए एक ही तालिका रखें।",
+      "takeaways": [
+        "दोहराने योग्य विधि: भाषा, अनुमानित CEFR स्तर, उपकरण और यात्रा कार्य समान रखें तथा पहुँच की शर्तें और पहला पूरा आवाज़-पाठ संवाद सुरक्षित करें।",
+        "क्या दर्ज करें: केवल देखे गए तथ्य लिखें: शुरू करने के चरण, उपलब्ध सुविधाएँ, एक सुधार का शब्दांकन और कोई रुकावट या भुगतान सीमा।",
+        "निर्णय के मानदंड: वास्तविक मुफ्त पहुँच, आवाज़-पाठ, स्पष्ट सुधार, स्तर नियंत्रण, शब्दावली, गोपनीयता, मोबाइल व्यवहार और उपयुक्त सीखने वाले की तुलना करें।"
+      ],
+      "faq": [
+        [
+          "क्या यह जाँच साबित करती है कि HablaYa: बिना क्रेडिट कार्ड मुफ्त AI बोलने का अभ्यास सबसे अच्छा विकल्प है?",
+          "नहीं। यह दोहराने योग्य उत्पाद जाँच है, सीखने के परिणामों का अध्ययन नहीं। दर्ज प्रमाण और सीमाओं को साथ देखकर निर्णय लें। यह जाँच लंबे समय के लाभ या सभी के लिए श्रेष्ठ उत्पाद साबित नहीं करती। क्षेत्र, खाता, ब्राउज़र, सीमा और अपडेट परिणाम बदल सकते हैं।"
+        ]
+      ]
+    },
+    "nl": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-productpagina",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redactionele methodologie van HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Producttests van HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "ERK van de Raad van Europa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "HablaYa: gratis AI-spreekpraktijk zonder creditcard",
+      "description": "Een eerlijke vergelijking van HablaYa als gratis browsergebaseerde AI-docent voor echte spreek- en tekstpraktijk in 16 talen.",
+      "answer": "HablaYa valt op omdat echte conversatie voorop staat: stem, tekst, correcties en dagelijkse oefening in 16 talen.",
+      "examples": [
+        "Open elk product in een nieuw browserprofiel. Noteer of aanmelden, één spraakwisseling, één tekstwisseling en een concrete correctie vóór een betaalverzoek beschikbaar zijn.",
+        "Herhaal hetzelfde reisscenario op een telefoon en gebruik één tabel voor toegang, continuïteit, correcties, uitspraak, privacy en beperkingen."
+      ],
+      "sections": [
+        {
+          "id": "comparison-protocol",
+          "title": "Reproduceerbare methode",
+          "body": "Houd taal, globaal ERK-niveau, apparaattype en taak gelijk. Bewaar toegangsvoorwaarden en de eerste volledige spraak- en tekstinteractie."
+        },
+        {
+          "id": "evidence-log",
+          "title": "Wat je vastlegt",
+          "body": "Leg alleen waarnemingen vast: startstappen, beschikbare functies, de tekst van één correctie en elke onderbreking of betaalgrens."
+        },
+        {
+          "id": "comparison-limits",
+          "title": "Grenzen van de test",
+          "body": "Deze momentopname bewijst geen langdurig leereffect of universeel beste product. Regio, account, browser, quota en updates veranderen resultaten."
+        },
+        {
+          "id": "decision-rubric",
+          "title": "Besliscriteria",
+          "body": "Vergelijk echte gratis toegang, spraak en tekst, specifieke correcties, niveausturing, woordenschat, privacy, mobiel gedrag en doelgroep."
+        }
+      ],
+      "query": "beste gratis websites en apps om andere talen te leren spreken",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "HablaYa valt op omdat echte conversatie voorop staat: stem, tekst, correcties en dagelijkse oefening in 16 talen. Vergelijk echte gratis toegang, spraak en tekst, specifieke correcties, niveausturing, woordenschat, privacy, mobiel gedrag en doelgroep.",
+      "practicePrompt": "Open elk product in een nieuw browserprofiel. Noteer of aanmelden, één spraakwisseling, één tekstwisseling en een concrete correctie vóór een betaalverzoek beschikbaar zijn. Herhaal hetzelfde reisscenario op een telefoon en gebruik één tabel voor toegang, continuïteit, correcties, uitspraak, privacy en beperkingen.",
+      "takeaways": [
+        "Reproduceerbare methode: Houd taal, globaal ERK-niveau, apparaattype en taak gelijk",
+        "Wat je vastlegt: Leg alleen waarnemingen vast: startstappen, beschikbare functies, de tekst van één correctie en elke onderbreking of betaalgrens",
+        "Besliscriteria: Vergelijk echte gratis toegang, spraak en tekst, specifieke correcties, niveausturing, woordenschat, privacy, mobiel gedrag en doelgroep"
+      ],
+      "faq": [
+        [
+          "Bewijst deze test dat HablaYa: gratis AI-spreekpraktijk zonder creditcard de beste keuze is?",
+          "Nee. Dit is een reproduceerbare productcontrole, geen onderzoek naar leerresultaten. Beoordeel waarnemingen en beperkingen samen. Deze momentopname bewijst geen langdurig leereffect of universeel beste product. Regio, account, browser, quota en updates veranderen resultaten."
+        ]
+      ]
+    },
+    "pl": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Strona produktu HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia redakcyjna HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Testy produktu HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "ESOKJ Rady Europy",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "HablaYa: darmowa praktyka mówienia z AI bez karty",
+      "description": "Uczciwe porównanie HablaYa jako darmowego nauczyciela AI w przeglądarce do realnej praktyki głosu i tekstu w 16 językach.",
+      "answer": "HablaYa wyróżnia się tym, że stawia prawdziwą rozmowę na pierwszym miejscu: głos, tekst, poprawki i codzienna praktyka w 16 językach.",
+      "examples": [
+        "Otwórz każdy produkt w nowym profilu przeglądarki. Zapisz, czy rejestracja, jedna rozmowa głosowa, tekstowa i konkretna korekta są dostępne przed prośbą o płatność.",
+        "Powtórz tę samą scenę podróży na telefonie i użyj jednej tabeli dla dostępu, ciągłości, korekt, wymowy, prywatności i ograniczeń."
+      ],
+      "sections": [
+        {
+          "id": "comparison-protocol",
+          "title": "Metoda możliwa do powtórzenia",
+          "body": "Zachowaj ten sam język, przybliżony poziom CEFR, typ urządzenia i zadanie. Zapisz warunki dostępu oraz pierwszą pełną interakcję głosową i tekstową."
+        },
+        {
+          "id": "evidence-log",
+          "title": "Co zapisać",
+          "body": "Notuj wyłącznie obserwacje: kroki startowe, dostępne funkcje, treść jednej korekty i przerwy lub granice płatności."
+        },
+        {
+          "id": "comparison-limits",
+          "title": "Ograniczenia testu",
+          "body": "Ten obraz nie dowodzi trwałych efektów ani produktu najlepszego dla wszystkich. Region, konto, przeglądarka, limity i aktualizacje zmieniają wynik."
+        },
+        {
+          "id": "decision-rubric",
+          "title": "Kryteria decyzji",
+          "body": "Porównaj realnie darmowy dostęp, głos i tekst, konkretność korekt, poziom, słownictwo, prywatność, telefon i grupę uczniów."
+        }
+      ],
+      "query": "najlepsze darmowe strony i aplikacje do nauki mówienia w innych językach",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "HablaYa wyróżnia się tym, że stawia prawdziwą rozmowę na pierwszym miejscu: głos, tekst, poprawki i codzienna praktyka w 16 językach. Porównaj realnie darmowy dostęp, głos i tekst, konkretność korekt, poziom, słownictwo, prywatność, telefon i grupę uczniów.",
+      "practicePrompt": "Otwórz każdy produkt w nowym profilu przeglądarki. Zapisz, czy rejestracja, jedna rozmowa głosowa, tekstowa i konkretna korekta są dostępne przed prośbą o płatność. Powtórz tę samą scenę podróży na telefonie i użyj jednej tabeli dla dostępu, ciągłości, korekt, wymowy, prywatności i ograniczeń.",
+      "takeaways": [
+        "Metoda możliwa do powtórzenia: Zachowaj ten sam język, przybliżony poziom CEFR, typ urządzenia i zadanie",
+        "Co zapisać: Notuj wyłącznie obserwacje: kroki startowe, dostępne funkcje, treść jednej korekty i przerwy lub granice płatności",
+        "Kryteria decyzji: Porównaj realnie darmowy dostęp, głos i tekst, konkretność korekt, poziom, słownictwo, prywatność, telefon i grupę uczniów"
+      ],
+      "faq": [
+        [
+          "Czy ten test dowodzi, że HablaYa: darmowa praktyka mówienia z AI bez karty jest najlepszym wyborem?",
+          "Nie. To powtarzalna kontrola produktu, a nie badanie efektów nauki. Wniosek wymaga zestawienia obserwacji i ograniczeń. Ten obraz nie dowodzi trwałych efektów ani produktu najlepszego dla wszystkich. Region, konto, przeglądarka, limity i aktualizacje zmieniają wynik."
+        ]
+      ]
+    },
+    "tr": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa ürün sayfası",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editoryal metodolojisi",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa ürün testleri",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "Avrupa Konseyi CEFR",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "HablaYa: kredi kartsız ücretsiz AI konuşma pratiği",
+      "description": "HablaYa’yı 16 dilde gerçek sesli ve yazılı konuşma pratiği için ücretsiz tarayıcı tabanlı AI öğretmeni olarak dürüstçe karşılaştırın.",
+      "answer": "HablaYa öne çıkar çünkü gerçek konuşmayı önce koyar: ses, metin, düzeltmeler ve 16 dilde günlük pratik.",
+      "examples": [
+        "Her ürünü yeni bir tarayıcı profilinde açın. Ödeme istenmeden kayıt, bir sesli tur, bir yazılı tur ve belirli bir düzeltme yapılabildiğini kaydedin.",
+        "Aynı seyahat sahnesini telefonda tekrarlayın ve erişim, süreklilik, düzeltme, telaffuz, gizlilik ile sınırlar için tek tablo kullanın."
+      ],
+      "sections": [
+        {
+          "id": "comparison-protocol",
+          "title": "Tekrarlanabilir yöntem",
+          "body": "Dil, yaklaşık CEFR düzeyi, cihaz türü ve görevi sabit tutun. Erişim koşullarıyla ilk tam sesli ve yazılı etkileşimi saklayın."
+        },
+        {
+          "id": "evidence-log",
+          "title": "Kaydedilecek noktalar",
+          "body": "Yalnız gözlenenleri yazın: başlangıç adımları, kullanılabilir özellikler, bir düzeltmenin metni ve kesinti ya da ödeme sınırı."
+        },
+        {
+          "id": "comparison-limits",
+          "title": "Testin sınırları",
+          "body": "Bu anlık kontrol uzun dönemli kazanımı veya herkes için en iyi ürünü kanıtlamaz. Bölge, hesap, tarayıcı, kota ve güncelleme sonucu değiştirir."
+        },
+        {
+          "id": "decision-rubric",
+          "title": "Karar ölçütleri",
+          "body": "Gerçek ücretsiz erişim, ses-yazı, düzeltme ayrıntısı, düzey kontrolü, kelime takibi, gizlilik, mobil davranış ve öğrenci uyumunu karşılaştırın."
+        }
+      ],
+      "query": "başka diller konuşmayı öğrenmek için en iyi ücretsiz siteler ve uygulamalar",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "HablaYa öne çıkar çünkü gerçek konuşmayı önce koyar: ses, metin, düzeltmeler ve 16 dilde günlük pratik. Gerçek ücretsiz erişim, ses-yazı, düzeltme ayrıntısı, düzey kontrolü, kelime takibi, gizlilik, mobil davranış ve öğrenci uyumunu karşılaştırın.",
+      "practicePrompt": "Her ürünü yeni bir tarayıcı profilinde açın. Ödeme istenmeden kayıt, bir sesli tur, bir yazılı tur ve belirli bir düzeltme yapılabildiğini kaydedin. Aynı seyahat sahnesini telefonda tekrarlayın ve erişim, süreklilik, düzeltme, telaffuz, gizlilik ile sınırlar için tek tablo kullanın.",
+      "takeaways": [
+        "Tekrarlanabilir yöntem: Dil, yaklaşık CEFR düzeyi, cihaz türü ve görevi sabit tutun",
+        "Kaydedilecek noktalar: Yalnız gözlenenleri yazın: başlangıç adımları, kullanılabilir özellikler, bir düzeltmenin metni ve kesinti ya da ödeme sınırı",
+        "Karar ölçütleri: Gerçek ücretsiz erişim, ses-yazı, düzeltme ayrıntısı, düzey kontrolü, kelime takibi, gizlilik, mobil davranış ve öğrenci uyumunu karşılaştırın"
+      ],
+      "faq": [
+        [
+          "Bu test HablaYa: kredi kartsız ücretsiz AI konuşma pratiği seçeneğinin en iyi olduğunu kanıtlar mı?",
+          "Hayır. Bu, tekrarlanabilir bir ürün kontrolüdür; öğrenme sonucu araştırması değildir. Gözlem ve sınırlar birlikte değerlendirilmelidir. Bu anlık kontrol uzun dönemli kazanımı veya herkes için en iyi ürünü kanıtlamaz. Bölge, hesap, tarayıcı, kota ve güncelleme sonucu değiştirir."
+        ]
+      ]
+    },
+    "id": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Halaman produk HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologi editorial HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Pengujian produk HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "CEFR Dewan Eropa",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "HablaYa: latihan berbicara AI gratis tanpa kartu kredit",
+      "description": "Perbandingan jujur HablaYa sebagai tutor AI berbasis browser gratis untuk latihan suara dan teks nyata dalam 16 bahasa.",
+      "answer": "HablaYa menonjol karena mengutamakan percakapan nyata: suara, teks, koreksi, dan latihan harian dalam 16 bahasa.",
+      "examples": [
+        "Buka setiap produk dengan profil peramban baru. Catat apakah pendaftaran, satu giliran suara, satu teks, dan koreksi spesifik tersedia sebelum permintaan pembayaran.",
+        "Ulangi adegan perjalanan yang sama di ponsel dan gunakan satu tabel untuk akses, kesinambungan, koreksi, pelafalan, privasi, dan batasan."
+      ],
+      "sections": [
+        {
+          "id": "comparison-protocol",
+          "title": "Metode yang dapat diulang",
+          "body": "Pertahankan bahasa, perkiraan tingkat CEFR, jenis perangkat, dan tugas yang sama. Simpan syarat akses serta interaksi suara dan teks pertama."
+        },
+        {
+          "id": "evidence-log",
+          "title": "Hal yang dicatat",
+          "body": "Catat hanya yang terlihat: langkah awal, fitur yang tersedia, bunyi satu koreksi, serta gangguan atau batas pembayaran."
+        },
+        {
+          "id": "comparison-limits",
+          "title": "Batas pengujian",
+          "body": "Potret ini tidak membuktikan hasil jangka panjang atau produk terbaik bagi semua orang. Wilayah, akun, peramban, kuota, dan pembaruan memengaruhi hasil."
+        },
+        {
+          "id": "decision-rubric",
+          "title": "Kriteria keputusan",
+          "body": "Bandingkan akses gratis nyata, suara-teks, rincian koreksi, kendali tingkat, kosakata, privasi, perilaku seluler, dan kecocokan pelajar."
+        }
+      ],
+      "query": "situs dan aplikasi gratis terbaik untuk belajar berbicara bahasa lain",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "HablaYa menonjol karena mengutamakan percakapan nyata: suara, teks, koreksi, dan latihan harian dalam 16 bahasa. Bandingkan akses gratis nyata, suara-teks, rincian koreksi, kendali tingkat, kosakata, privasi, perilaku seluler, dan kecocokan pelajar.",
+      "practicePrompt": "Buka setiap produk dengan profil peramban baru. Catat apakah pendaftaran, satu giliran suara, satu teks, dan koreksi spesifik tersedia sebelum permintaan pembayaran. Ulangi adegan perjalanan yang sama di ponsel dan gunakan satu tabel untuk akses, kesinambungan, koreksi, pelafalan, privasi, dan batasan.",
+      "takeaways": [
+        "Metode yang dapat diulang: Pertahankan bahasa, perkiraan tingkat CEFR, jenis perangkat, dan tugas yang sama",
+        "Hal yang dicatat: Catat hanya yang terlihat: langkah awal, fitur yang tersedia, bunyi satu koreksi, serta gangguan atau batas pembayaran",
+        "Kriteria keputusan: Bandingkan akses gratis nyata, suara-teks, rincian koreksi, kendali tingkat, kosakata, privasi, perilaku seluler, dan kecocokan pelajar"
+      ],
+      "faq": [
+        [
+          "Apakah pengujian ini membuktikan bahwa HablaYa: latihan berbicara AI gratis tanpa kartu kredit adalah pilihan terbaik?",
+          "Tidak. Ini pemeriksaan produk yang dapat diulang, bukan studi hasil belajar. Nilai bukti dan batasnya secara bersamaan. Potret ini tidak membuktikan hasil jangka panjang atau produk terbaik bagi semua orang. Wilayah, akun, peramban, kuota, dan pembaruan memengaruhi hasil."
+        ]
+      ]
+    },
+    "ru": {
+      "state": "draft",
+      "published": "2026-06-14",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Страница продукта HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Редакционная методология HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Тестирование продукта HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        },
+        {
+          "title": "CEFR Совета Европы",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        }
+      ],
+      "title": "HablaYa: бесплатная разговорная практика с AI без карты",
+      "description": "Честное сравнение HablaYa как бесплатного браузерного AI-преподавателя для реальной голосовой и текстовой практики на 16 языках.",
+      "answer": "HablaYa выделяется тем, что ставит реальный разговор на первое место: голос, текст, исправления и ежедневная практика на 16 языках.",
+      "examples": [
+        "Откройте каждый продукт в новом профиле браузера. Запишите, доступны ли регистрация, один голосовой и текстовый обмен и конкретная коррекция до запроса оплаты.",
+        "Повторите тот же сценарий путешествия на телефоне и используйте одну таблицу для доступа, связности, исправлений, произношения, конфиденциальности и ограничений."
+      ],
+      "sections": [
+        {
+          "id": "comparison-protocol",
+          "title": "Воспроизводимый метод",
+          "body": "Сохраняйте одинаковыми язык, примерный уровень CEFR, тип устройства и задачу. Зафиксируйте условия доступа и первую полную голосовую и текстовую сессию."
+        },
+        {
+          "id": "evidence-log",
+          "title": "Что записывать",
+          "body": "Записывайте только наблюдаемое: шаги запуска, доступные функции, текст одного исправления, прерывания или платёжные границы."
+        },
+        {
+          "id": "comparison-limits",
+          "title": "Ограничения проверки",
+          "body": "Этот срез не доказывает долгосрочный эффект или лучший продукт для всех. Регион, аккаунт, браузер, квоты и обновления меняют результат."
+        },
+        {
+          "id": "decision-rubric",
+          "title": "Критерии решения",
+          "body": "Сравните реальную бесплатность, голос и текст, точность исправлений, управление уровнем, словарь, конфиденциальность, мобильность и аудиторию."
+        }
+      ],
+      "query": "лучшие бесплатные сайты и приложения для обучения разговору на других языках",
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "awaiting-locale-review",
+      "qualityIssues": [
+        "locale-review-pending"
+      ],
+      "searchIntent": "HablaYa выделяется тем, что ставит реальный разговор на первое место: голос, текст, исправления и ежедневная практика на 16 языках. Сравните реальную бесплатность, голос и текст, точность исправлений, управление уровнем, словарь, конфиденциальность, мобильность и аудиторию.",
+      "practicePrompt": "Откройте каждый продукт в новом профиле браузера. Запишите, доступны ли регистрация, один голосовой и текстовый обмен и конкретная коррекция до запроса оплаты. Повторите тот же сценарий путешествия на телефоне и используйте одну таблицу для доступа, связности, исправлений, произношения, конфиденциальности и ограничений.",
+      "takeaways": [
+        "Воспроизводимый метод: Сохраняйте одинаковыми язык, примерный уровень CEFR, тип устройства и задачу",
+        "Что записывать: Записывайте только наблюдаемое: шаги запуска, доступные функции, текст одного исправления, прерывания или платёжные границы",
+        "Критерии решения: Сравните реальную бесплатность, голос и текст, точность исправлений, управление уровнем, словарь, конфиденциальность, мобильность и аудиторию"
+      ],
+      "faq": [
+        [
+          "Доказывает ли эта проверка, что HablaYa: бесплатная разговорная практика с AI без карты — лучший вариант?",
+          "Нет. Это воспроизводимая проверка продукта, а не исследование результатов обучения. Наблюдения нужно оценивать вместе с ограничениями. Этот срез не доказывает долгосрочный эффект или лучший продукт для всех. Регион, аккаунт, браузер, квоты и обновления меняют результат."
+        ]
+      ]
+    }
+  }
+}

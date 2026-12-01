@@ -1,0 +1,495 @@
+:root {
+  /* Canonical semantic layer. Legacy aliases remain in style.css during the
+     migration so existing surfaces keep their current computed values. */
+  --hy-color-canvas: var(--bg, #f8fafc);
+  --hy-color-surface: var(--card-bg, #ffffff);
+  --hy-color-surface-elevated: var(--surface-elevated, #ffffff);
+  --hy-color-surface-muted: var(--bg-secondary, #f1f5f9);
+  --hy-color-surface-soft: var(--surface-soft, #f8fafc);
+  --hy-color-surface-hover: var(--surface-hover, #eef2ff);
+  --hy-color-text: var(--text-primary, #1e293b);
+  --hy-color-text-muted: var(--text-secondary, #475569);
+  --hy-color-text-subtle: var(--text-muted, #64748b);
+  --hy-color-border: var(--border-color, #d5ddea);
+  --hy-color-border-strong: var(--border-strong, #a8b5c8);
+  --hy-color-brand: var(--primary, #4361ee);
+  --hy-color-accent: var(--accent, #f72585);
+  --hy-color-action: var(--hy-color-brand);
+  --hy-color-action-hover: #344bd1;
+  --hy-color-on-action: #ffffff;
+  --hy-color-success: var(--success, #4ade80);
+  --hy-color-warning: var(--warning, #f59e0b);
+  --hy-color-danger: var(--error, #f43f5e);
+  --hy-space-1: 0.25rem;
+  --hy-space-2: 0.5rem;
+  --hy-space-3: 0.75rem;
+  --hy-space-4: 1rem;
+  --hy-space-5: 1.5rem;
+  --hy-space-6: 2rem;
+  --hy-space-7: 2.5rem;
+  --hy-space-8: 3rem;
+  --hy-control-min-size: 44px;
+  --hy-control-block-size: 46px;
+  --hy-layout-gutter: clamp(12px, 4vw, 24px);
+  --hy-layout-content: 1180px;
+  --hy-layout-content-standard: 980px;
+  --hy-layout-content-reading: 720px;
+  --hy-radius-control: 8px;
+  --hy-radius-card: 12px;
+  --hy-radius-pill: 999px;
+  --hy-radius-overlay: 16px;
+  --hy-elevation-card: var(--card-elevation-1, 0 4px 16px -8px rgba(0, 0, 0, 0.24));
+  --hy-elevation-overlay: var(--card-elevation-2, 0 12px 36px -16px rgba(0, 0, 0, 0.5));
+  --hy-focus-width: 3px;
+  --hy-focus-color: var(--focus-color, #4cc9f0);
+  --hy-focus-ring: 0 0 0 var(--hy-focus-width) color-mix(in srgb, var(--hy-focus-color) 58%, transparent);
+  --hy-motion-fast: var(--motion-duration-quick, 160ms);
+  --hy-motion-standard: var(--motion-duration-base, 240ms);
+  --hy-motion-slow: 420ms;
+  --hy-font-body: var(--font-body, system-ui, sans-serif);
+  --hy-font-display: var(--font-display, system-ui, sans-serif);
+  --hy-font-mono: var(--font-mono, ui-monospace, monospace);
+  --hy-type-body-size: 1rem;
+  --hy-type-body-leading: 1.55;
+  --hy-type-label-size: 0.875rem;
+  --hy-type-label-leading: 1.35;
+  --hy-type-caption-size: 0.8125rem;
+  --hy-type-title-size: clamp(1.5rem, 1.28rem + 0.9vw, 2rem);
+  --hy-type-title-leading: 1.12;
+  --hy-safe-top: env(safe-area-inset-top, 0px);
+  --hy-safe-right: env(safe-area-inset-right, 0px);
+  --hy-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --hy-safe-left: env(safe-area-inset-left, 0px);
+
+  /* Transitional aliases used by existing utility/component contracts. */
+  --color-canvas: var(--hy-color-canvas);
+  --color-surface: var(--hy-color-surface);
+  --color-surface-elevated: var(--hy-color-surface-elevated);
+  --color-surface-muted: var(--hy-color-surface-muted);
+  --color-text: var(--hy-color-text);
+  --color-text-muted: var(--hy-color-text-muted);
+  --color-border: var(--hy-color-border);
+  --color-brand: var(--hy-color-brand);
+  --color-accent: var(--hy-color-accent);
+  --control-min-size: var(--hy-control-min-size);
+  --layout-gutter: var(--hy-layout-gutter);
+  --layout-content: var(--hy-layout-content);
+  --radius-control: var(--hy-radius-control);
+  --radius-card: var(--hy-radius-card);
+  --elevation-card: var(--hy-elevation-card);
+  --motion-fast: var(--hy-motion-fast);
+  --motion-standard: var(--hy-motion-standard);
+  --safe-top: var(--hy-safe-top);
+  --safe-right: var(--hy-safe-right);
+  --safe-bottom: var(--hy-safe-bottom);
+  --safe-left: var(--hy-safe-left);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --hy-color-canvas: #f4f7fb;
+  --hy-color-surface: #fbfdff;
+  --hy-color-surface-elevated: #ffffff;
+  --hy-color-surface-muted: #edf2f9;
+  --hy-color-surface-soft: #f7f9fd;
+  --hy-color-surface-hover: #e8edff;
+  --hy-color-text: #172033;
+  --hy-color-text-muted: #526077;
+  --hy-color-text-subtle: #667085;
+  --hy-color-border: #d5ddea;
+  --hy-color-border-strong: #748196;
+  --hy-color-brand: #3f51d7;
+  --hy-color-accent: #c81e67;
+  --hy-color-action: #3f51d7;
+  --hy-color-action-hover: #3043c2;
+  --hy-color-on-action: #ffffff;
+  --hy-color-success: #147a4b;
+  --hy-color-warning: #9a5700;
+  --hy-color-danger: #b4233c;
+  --hy-focus-color: #185fa5;
+  --hy-elevation-card: 0 1px 2px rgba(23, 32, 51, 0.08), 0 10px 26px -18px rgba(23, 32, 51, 0.32);
+  --hy-elevation-overlay: 0 24px 60px -28px rgba(23, 32, 51, 0.42);
+  --hy-scrollbar-thumb: #a8b5c8;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --hy-color-canvas: #080d1d;
+  --hy-color-surface: #10172a;
+  --hy-color-surface-elevated: #151e34;
+  --hy-color-surface-muted: #0c1325;
+  --hy-color-surface-soft: #18223a;
+  --hy-color-surface-hover: #1c2946;
+  --hy-color-text: #f8fafc;
+  --hy-color-text-muted: #c5cedd;
+  --hy-color-text-subtle: #9eabc0;
+  --hy-color-border: #34415b;
+  --hy-color-border-strong: #7585a2;
+  --hy-color-brand: #8da2ff;
+  --hy-color-accent: #ff78b5;
+  --hy-color-action: #535bcd;
+  --hy-color-action-hover: #626bda;
+  --hy-color-on-action: #ffffff;
+  --hy-color-success: #54d393;
+  --hy-color-warning: #ffc268;
+  --hy-color-danger: #ff8da1;
+  --hy-focus-color: #67e8f9;
+  --hy-elevation-card: 0 1px 1px rgba(0, 0, 0, 0.32), 0 18px 44px -30px rgba(0, 0, 0, 0.82);
+  --hy-elevation-overlay: 0 28px 70px -30px rgba(0, 0, 0, 0.88);
+  --hy-scrollbar-thumb: #53627d;
+}
+
+[data-theme="dark"][data-oled="1"] {
+  --hy-color-canvas: #000000;
+  --hy-color-surface-muted: #04070d;
+}
+
+html {
+  min-inline-size: 100%;
+  background-color: var(--hy-color-canvas);
+  color: var(--hy-color-text);
+  scrollbar-color: var(--hy-scrollbar-thumb) var(--hy-color-canvas);
+}
+
+body {
+  min-inline-size: 100%;
+  min-block-size: 100dvh;
+  background-color: var(--hy-color-canvas);
+  color: var(--hy-color-text);
+}
+
+:where(.ui-button, .ui-icon-button, .ui-field, .ui-tab, .ui-chip, .ui-dialog-close) {
+  min-inline-size: var(--hy-control-min-size);
+  min-block-size: var(--hy-control-min-size);
+}
+
+:where(.ui-button, .ui-icon-button, .ui-field, .ui-tab, .ui-chip) {
+  box-sizing: border-box;
+  touch-action: manipulation;
+}
+
+:where(.ui-button, .ui-icon-button, .ui-field, .ui-tab, .ui-chip):focus-visible {
+  outline: 2px solid var(--hy-focus-color);
+  outline-offset: 2px;
+  box-shadow: var(--hy-focus-ring);
+}
+
+:where(.ui-button, .ui-icon-button, .ui-field, .ui-tab, .ui-chip):disabled,
+:where(.ui-button, .ui-icon-button, .ui-field, .ui-tab, .ui-chip)[aria-disabled="true"] {
+  cursor: not-allowed;
+  opacity: 0.58;
+}
+
+:where(.ui-button, .ui-icon-button)[aria-busy="true"] {
+  cursor: progress;
+}
+
+.ui-button,
+.ui-icon-button,
+.ui-field,
+.ui-tab,
+.ui-chip {
+  font: inherit;
+}
+
+.ui-card {
+  min-inline-size: 0;
+  border: 1px solid var(--hy-color-border);
+  border-radius: var(--hy-radius-card);
+  background: var(--hy-color-surface-elevated);
+  color: var(--hy-color-text);
+  box-shadow: var(--hy-elevation-card);
+}
+
+/* Authenticated learner-page primitives. These stay intentionally small so
+   native CSS and prefixed Tailwind utilities can compose around one durable
+   width, spacing, and action contract without a framework migration. */
+.ui-page-shell {
+  inline-size: min(100%, var(--ui-page-max, var(--hy-layout-content)));
+  min-inline-size: 0;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--ui-page-gap, var(--hy-space-4));
+}
+
+.ui-page-header,
+.ui-section-card {
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  border-radius: var(--hy-radius-card);
+}
+
+.ui-section-card {
+  border: 1px solid var(--hy-color-border);
+  background: var(--hy-color-surface-elevated);
+  box-shadow: var(--hy-elevation-card);
+}
+
+.ui-action-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ui-action-gap, var(--hy-space-3));
+  min-inline-size: 0;
+}
+
+.ui-action-row > * {
+  min-inline-size: 0;
+  max-inline-size: 100%;
+}
+
+.ui-stack { display: flex; flex-direction: column; gap: var(--ui-gap, 1rem); }
+.ui-cluster { display: flex; flex-wrap: wrap; align-items: center; gap: var(--ui-gap, 0.75rem); }
+.ui-responsive-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--ui-min, 16rem)), 1fr)); gap: var(--ui-gap, 1rem); }
+.ui-scroll-rail { display: flex; gap: var(--ui-gap, 1rem); overflow-x: auto; overscroll-behavior-inline: contain; scroll-snap-type: inline mandatory; scrollbar-width: thin; }
+.ui-scroll-rail > * { scroll-snap-align: start; min-inline-size: 0; }
+
+/* Shared accessibility utility. This file is loaded by the public, learner,
+   and admin shells and is also folded into the production shared CSS asset. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  max-width: 1px;
+  max-height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+table.sr-only { display: block; }
+
+/* Coordinated experience v3. These tokens never affect editorial/admin pages. */
+html[data-experience="next"] {
+  --font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --hy-font-body: var(--font-body);
+  --hy-radius-control: 12px;
+  --hy-radius-card: 20px;
+  --hy-radius-overlay: 24px;
+  --hy-layout-content: 1160px;
+  --hy-color-action: #535bcd;
+  --hy-color-action-hover: #454cb5;
+  --hy-color-on-action: #ffffff;
+  --hy-motion-fast: 120ms;
+  --hy-motion-standard: 180ms;
+  --hy-elevation-card: none;
+  --hy-type-body-leading: 1.65;
+  --hy-experience-accent-soft: color-mix(in srgb, var(--hy-color-brand) 10%, var(--hy-color-surface));
+}
+
+html[data-experience="next"][data-theme="light"] {
+  --hy-color-canvas: #f5f5fa;
+  --hy-color-surface: #ffffff;
+  --hy-color-surface-elevated: #ffffff;
+  --hy-color-surface-muted: #ededf5;
+  --hy-color-surface-soft: #f8f8fc;
+  --hy-color-text: #202039;
+  --hy-color-text-muted: #56566e;
+  --hy-color-text-subtle: #626279;
+  --hy-color-border: #dedee9;
+  --hy-color-brand: #535bcd;
+}
+
+html[data-experience="next"][data-theme="dark"] {
+  --hy-color-canvas: #10111b;
+  --hy-color-surface: #191b2a;
+  --hy-color-surface-elevated: #202335;
+  --hy-color-surface-muted: #141622;
+  --hy-color-surface-soft: #23263a;
+  --hy-color-text: #f4f4fa;
+  --hy-color-text-muted: #c2c4d8;
+  --hy-color-text-subtle: #a7aac3;
+  --hy-color-border: #373a50;
+  --hy-color-brand: #b0b5ff;
+}
+
+html[data-experience="next"][data-oled="1"][data-theme="dark"] {
+  --hy-color-canvas: #000000;
+  --hy-color-surface-muted: #080910;
+}
+
+/* Learner identity follows the public landing palette. Keep these on the
+   learner body so neither editorial pages nor release cohort changes inherit
+   an unrelated theme. Reading and conversation use the same calm surfaces. */
+body.app-shell {
+  --font-body: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --font-display: var(--font-body);
+  --hy-font-body: var(--font-body);
+  --hy-font-display: var(--font-display);
+  --hy-radius-control: 10px;
+  --hy-radius-card: 20px;
+  --hy-radius-overlay: 24px;
+  --hy-layout-content: 1160px;
+  --hy-type-body-leading: 1.65;
+  --hy-color-canvas: #f8f7f2;
+  --hy-color-surface: #ffffff;
+  --hy-color-surface-elevated: #ffffff;
+  --hy-color-surface-muted: #eeeee7;
+  --hy-color-surface-soft: #f4f5ed;
+  --hy-color-surface-hover: #e8edff;
+  --hy-color-text: #172922;
+  --hy-color-text-muted: #52635b;
+  --hy-color-text-subtle: #5c6b62;
+  --hy-color-border: #d7ddd4;
+  --hy-color-border-strong: #7a897f;
+  --hy-color-brand: #254dd8;
+  --hy-color-accent: #3d651c;
+  --hy-color-action: #254dd8;
+  --hy-color-action-hover: #1d3fb5;
+  --hy-color-on-action: #ffffff;
+  --hy-color-success: #236b43;
+  --hy-color-warning: #8c5600;
+  --hy-color-danger: #b4233c;
+  --hy-color-highlight: #e2efa9;
+  --hy-color-highlight-text: #273e20;
+  --hy-focus-color: #254dd8;
+  --hy-elevation-card: none;
+  --hy-elevation-overlay: 0 16px 48px rgba(23, 41, 34, 0.16);
+  --hy-experience-accent-soft: #e8edff;
+}
+
+[data-theme="dark"] body.app-shell {
+  --hy-color-canvas: #121c1b;
+  --hy-color-surface: #1b2927;
+  --hy-color-surface-elevated: #1f302c;
+  --hy-color-surface-muted: #172320;
+  --hy-color-surface-soft: #223430;
+  --hy-color-surface-hover: #283a5e;
+  --hy-color-text: #f0f3e9;
+  --hy-color-text-muted: #b5c5bc;
+  --hy-color-text-subtle: #a2b6a9;
+  --hy-color-border: #3b4e46;
+  --hy-color-border-strong: #82968a;
+  --hy-color-brand: #a8bcff;
+  --hy-color-accent: #c9df95;
+  --hy-color-action: #254dd8;
+  --hy-color-action-hover: #345fef;
+  --hy-color-success: #91d5ad;
+  --hy-color-warning: #f4c37b;
+  --hy-color-danger: #ff9cae;
+  --hy-color-highlight: #354732;
+  --hy-color-highlight-text: #e2efa9;
+  --hy-focus-color: #a8bcff;
+  --hy-elevation-overlay: 0 20px 56px rgba(0, 0, 0, 0.38);
+  --hy-experience-accent-soft: #283a5e;
+}
+
+[data-theme="dark"][data-oled="1"] body.app-shell {
+  --hy-color-canvas: #000000;
+  --hy-color-surface-muted: #080e0b;
+}
+
+/* Shared icon baseline used by learner components and public-site helpers. */
+.svg-icon {
+  display: inline-block;
+  flex: 0 0 auto;
+  vertical-align: -0.15em;
+  color: currentColor;
+}
+
+.lang-code-icon {
+  display: block;
+  width: 1em;
+  height: 1em;
+}
+
+/* Canonical brand images are shared by public, learner, and admin surfaces.
+   Keep theme swapping here so production CSS splitting cannot strand it. */
+.brand-logo-img {
+  display: block;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+[data-theme="light"] .brand-logo-img {
+  content: url('/icons/responsive/hablaya-logo-light-512.webp');
+}
+
+[data-theme="dark"] .brand-logo-img {
+  content: url('/icons/responsive/hablaya-logo-dark-512.webp');
+}
+
+/* Cross-surface accessibility baseline. Surface-specific motion cleanup stays
+   with each surface, while this duration clamp protects public, learner, and
+   admin UI even when their production stylesheets are split. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none !important;
+  }
+}
+
+@container (max-width: 480px) {
+  :where(.ui-responsive-grid, .ui-cluster) { --ui-gap: 0.625rem; }
+}
+
+/* Marketing home retains its established Ink & Lime identity. Keep this
+   existing namespace scoped to the homepage; learner and editorial colors
+   continue to resolve through their current semantic tokens. */
+#landing-home {
+  --lp-paper: #f3f1e7;
+  --lp-surface: #fffef9;
+  --lp-soft: #e8e6d9;
+  --lp-ink: #101f19;
+  --lp-ink-deep: #0a1410;
+  --lp-muted: #4d5c54;
+  --lp-line: #c9cfc1;
+  --lp-line-strong: #101f19;
+  --lp-blue: #1f43c9;
+  --lp-blue-soft: #e3e8ff;
+  --lp-lime: #dcf07f;
+  --lp-lime-deep: #b9d64f;
+  --lp-on-lime: #101f19;
+  --lp-on-lime-muted: #3f4a43;
+  --lp-cta-accent: #dcf07f;
+  --lp-on-cta-accent: #101f19;
+  --lp-on-primary: var(--lp-paper);
+  --lp-on-action-hover: #ffffff;
+  --lp-on-deep: #f2f4e8;
+  --lp-deep-grid: #ffffff0f;
+  --lp-deep-border: #ffffff59;
+  --lp-featured-link: var(--lp-blue);
+  --lp-radius: 4px;
+  --lp-radius-pill: 999px;
+  --lp-radius-media: 2px;
+  --lp-shadow-soft: 0 6px 16px #1229201f;
+  --lp-ease: cubic-bezier(.2, .7, .2, 1);
+  --lp-motion-fast: 160ms;
+  --lp-motion-standard: 240ms;
+  --lp-gutter: clamp(20px, 4.5vw, 76px);
+  --lp-gutter-compact: 20px;
+}
+
+html[data-theme="dark"] #landing-home {
+  --lp-paper: #0e1714;
+  --lp-surface: #16211d;
+  --lp-soft: #1d2a25;
+  --lp-ink: #f2f4e8;
+  --lp-ink-deep: #050a08;
+  --lp-muted: #a9b8ae;
+  --lp-line: #2f423a;
+  --lp-line-strong: #d8e2d2;
+  --lp-blue: #9db4ff;
+  --lp-blue-soft: #1b2b52;
+  --lp-lime: #3d5222;
+  --lp-lime-deep: #6f8f2e;
+  --lp-on-lime: #f2f4e8;
+  --lp-on-lime-muted: #c6d2bc;
+  --lp-on-primary: #0a1410;
+  --lp-featured-link: #a9bdff;
+  --lp-shadow-soft: 0 6px 16px #0000003d;
+}

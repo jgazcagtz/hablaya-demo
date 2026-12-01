@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 48" role="img" aria-label="Korean flag">
+  <rect width="72" height="48" fill="#fff"/>
+  <g transform="rotate(-32 36 24)">
+    <path d="M36 12a12 12 0 0 1 0 24 6 6 0 0 1 0-12 6 6 0 0 0 0-12Z" fill="#cd2e3a"/>
+    <path d="M36 36a12 12 0 0 1 0-24 6 6 0 0 1 0 12 6 6 0 0 0 0 12Z" fill="#0047a0"/>
+  </g>
+  <g stroke="#111" stroke-width="2.4" stroke-linecap="square">
+    <path d="M13 9.5h12M13 14.5h12M13 19.5h12"/>
+    <path d="M47 28.5h12M47 33.5h12M47 38.5h12"/>
+    <path d="M49 9.5h4M57 9.5h4M49 14.5h12M49 19.5h4M57 19.5h4"/>
+    <path d="M11 28.5h4M19 28.5h4M11 33.5h4M19 33.5h4M11 38.5h4M19 38.5h4"/>
+  </g>
+</svg>

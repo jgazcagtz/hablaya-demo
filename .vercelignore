@@ -1,0 +1,41 @@
+# Source files (style.css, script.js) MUST be uploaded so the build script
+# can read and minify them. They are deleted from the deploy output by
+# scripts/build.mjs after minification when running on Vercel (gated on
+# process.env.VERCEL), so the CDN still only serves the .min.* outputs.
+
+# Tests don't run in production
+tests/
+
+# Private localhost-only Course V3 human-review tooling never enters a deploy.
+lib/course-review-workbench.js
+scripts/course-review-workbench.mjs
+scripts/course-review-workbench/
+content/course-v3/drafts/
+.course-audio-work/
+.course-audio-release/
+.course-v3-review-packets/
+.course-review-workbench/
+
+# Misc
+*.log
+
+# Do not upload local/prebuilt source maps during manual deploys.
+*.map
+
+# Local audit artifacts, sessions and emulator harnesses do not ship to the CDN.
+.playwright-cli/
+.browser-test-*/
+.chat-browser-*/
+.mimosa/
+.cache/
+.claude/
+.codex/
+.codex-dev-server/
+.agents/
+output/
+docs/seo-growth/
+firebase.seo-test.json
+scripts/seo-emulator-server.mjs
+scripts/verify-seo-emulator.mjs
+scripts/check-seo-environment.mjs
+scripts/verify-seo-foundation.mjs

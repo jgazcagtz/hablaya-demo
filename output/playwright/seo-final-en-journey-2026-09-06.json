@@ -1,0 +1,32 @@
+{
+  "observedAtUtc": "2026-09-06T00:31:19Z",
+  "buildId": "build-8a1edeb55256",
+  "environment": "Loopback Chrome with demo-hablaya-seo Auth and Firestore; actual model provider",
+  "entry": "/blog/en/ai-speaking-partner/",
+  "publicPracticeId": "en-hotel-b1-v1",
+  "checks": {
+    "actualGeneratedCta": true,
+    "emailSignup": true,
+    "englishDisplayLanguage": true,
+    "englishLearningTarget": true,
+    "spanishNativeLanguage": true,
+    "accountPlacementA0Preserved": true,
+    "promisedHotelOnRoadmap": true,
+    "textPracticeCreation": true,
+    "fullDocumentReloadBeforeFirstTurn": true,
+    "authenticatedGetRestoredExistingRun": true,
+    "practiceCreationPosts": 1,
+    "actualChatResponses": 2,
+    "retrySentenceConfirmedAndScenarioContinued": true,
+    "googleAnalyticsBlockedByQaCsp": true
+  },
+  "serverEvidence": "../seo-growth-final-browser-en-ledger.json",
+  "prepracticeEvidence": "../seo-growth-final-browser-en-prepractice-ledger.json",
+  "limitations": [
+    "This is isolated Chrome evidence, not authenticated production, external Google OAuth or physical microphone evidence.",
+    "Initial local static proxy requests failed under host memory pressure; a reload recovered and both proxy/static child later returned 200 for the exact assets.",
+    "This build exposed an availability predicate mismatch with the existing sliding session; its receipt reported unavailable. A subsequent build must verify the correction with a new account.",
+    "REST ALREADY_EXISTS errors kept signup delivery retries pending despite a saved receipt. The corrected acknowledgment path requires a separate verification.",
+    "The original imperfect sentence received a beginner-level continuation, not an explicit immediate grammar correction. The learner's corrected retry was confirmed on the next turn."
+  ]
+}

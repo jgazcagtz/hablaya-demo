@@ -1,0 +1,862 @@
+{
+  "schemaVersion": 1,
+  "slug": "common-cultural-mistakes-language-learners",
+  "state": "published",
+  "cornerstone": false,
+  "locales": {
+    "es": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página del producto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodología editorial de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Pruebas del producto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "errores culturales comunes al aprender idiomas",
+      "title": "errores culturales comunes al aprender idiomas: guia practica para hablar mejor",
+      "description": "Guia util sobre errores culturales comunes al aprender idiomas con conversacion real, pronunciacion, cultura, rutina diaria y practica gratis en HablaYa.",
+      "answer": "La forma mas util de trabajar errores culturales comunes al aprender idiomas es practicar frases reales, recibir correccion breve y repetir el mismo escenario con mas confianza.",
+      "examples": [
+        "Usa «errores culturales comunes al aprender idiomas» como tarea. Completa cinco turnos en el idioma objetivo, guarda la primera corrección específica y vuelve a decir la frase corregida.",
+        "Repite la misma tarea 24 horas después con el mismo dispositivo y nivel. Compara el tiempo de inicio, la claridad de la corrección, la utilidad para la pronunciación y si el siguiente turno mantiene «errores culturales comunes al aprender idiomas»."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Prueba controlada de cinco turnos",
+          "body": "Para probar «errores culturales comunes al aprender idiomas», mantén iguales el idioma objetivo, el nivel CEFR, el dispositivo, la situación y los cinco turnos. Registra el tiempo de inicio y la primera corrección concreta en lugar de confiar en una impresión general."
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 1,
+        "averagePosition": 6
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "en": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa product surface",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editorial methodology",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa product testing",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "title": "Common cultural mistakes language learners make: a practical speaking-first…",
+      "description": "A useful guide to common cultural mistakes language learners make with real conversation, pronunciation, culture, daily routines, and free HablaYa practice.",
+      "query": "common cultural mistakes language learners make",
+      "answer": "The most useful way to approach common cultural mistakes language learners make is to practice real sentences, get brief correction, and repeat the same scene with more confidence.",
+      "examples": [
+        "Use “common cultural mistakes language learners make” as the task. Complete five turns in the target language, save the first specific correction, and say the revised sentence once more.",
+        "Repeat the same task after 24 hours on the same device and level. Compare start time, correction clarity, pronunciation usefulness, and whether the next turn still serves “common cultural mistakes language learners make”."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Controlled five-turn check",
+          "body": "To test “common cultural mistakes language learners make”, keep the target language, CEFR level, device, scenario, and five-turn length fixed. Record start time and the first concrete correction instead of relying on a general impression."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "pt": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Página do produto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editorial da HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Testes do produto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "erros culturais comuns ao aprender idiomas",
+      "title": "Erros culturais comuns ao aprender idiomas: guia prático para falar melhor",
+      "description": "Guia útil sobre erros culturais comuns ao aprender idiomas com conversa real, pronúncia, cultura, rotina diaria e prática grátis no HablaYa.",
+      "answer": "A melhor forma de trabalhar erros culturais comuns ao aprender idiomas e praticar frases reais, receber correção breve e repetir a mesma cena com mais confianca.",
+      "examples": [
+        "Use «erros culturais comuns ao aprender idiomas» como tarefa. Complete cinco turnos no idioma-alvo, salve a primeira correção específica e diga novamente a frase corrigida.",
+        "Repita a mesma tarefa após 24 horas no mesmo dispositivo e nível. Compare o tempo para começar, a clareza da correção, a utilidade para pronúncia e se o próximo turno ainda atende a «erros culturais comuns ao aprender idiomas»."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Teste controlado de cinco turnos",
+          "body": "Para testar «erros culturais comuns ao aprender idiomas», mantenha iguais o idioma-alvo, o nível CEFR, o dispositivo, a situação e os cinco turnos. Registre o tempo para começar e a primeira correção concreta, sem depender de uma impressão geral."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "fr": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Page du produit HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Méthodologie éditoriale de HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Tests du produit HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "erreurs culturelles frequentes des apprenants",
+      "title": "Erreurs culturelles frequentes des apprenants : guide pratique pour mieux parler",
+      "description": "Guide utile sur erreurs culturelles frequentes des apprenants avec conversation reelle, prononciation, culture, routine quotidienne et pratique gratuite sur HablaYa.",
+      "answer": "La meilleure facon de travailler erreurs culturelles frequentes des apprenants consiste a pratiquer des phrases reelles, recevoir une correction courte et repeter la meme scene avec plus d assurance.",
+      "examples": [
+        "Utilisez « erreurs culturelles frequentes des apprenants » comme tâche. Effectuez cinq tours dans la langue cible, conservez la première correction précise puis répétez la phrase corrigée.",
+        "Refaites la même tâche 24 heures plus tard avec le même appareil et le même niveau. Comparez le délai de démarrage, la clarté de la correction, l'aide à la prononciation et la continuité de « erreurs culturelles frequentes des apprenants »."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Test contrôlé en cinq tours",
+          "body": "Pour tester « erreurs culturelles frequentes des apprenants », gardez la langue cible, le niveau CECR, l'appareil, la situation et cinq tours identiques. Notez le délai de démarrage et la première correction concrète plutôt qu'une impression générale."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "it": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Pagina del prodotto HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia editoriale di HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Test del prodotto HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "errori culturali comuni di chi impara lingue",
+      "title": "Errori culturali comuni di chi impara lingue: guida pratica per parlare meglio",
+      "description": "Guida utile su errori culturali comuni di chi impara lingue con conversazione reale, pronuncia, cultura, routine quotidiana e pratica gratis su HablaYa.",
+      "answer": "Il modo piu utile per lavorare su errori culturali comuni di chi impara lingue e praticare frasi reali, ricevere correzioni brevi e ripetere la stessa scena con piu fiducia.",
+      "examples": [
+        "Usa «errori culturali comuni di chi impara lingue» come compito. Completa cinque turni nella lingua obiettivo, salva la prima correzione specifica e ripeti la frase corretta.",
+        "Ripeti lo stesso compito dopo 24 ore con lo stesso dispositivo e livello. Confronta il tempo di avvio, la chiarezza della correzione, l'utilità per la pronuncia e la continuità di «errori culturali comuni di chi impara lingue»."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Verifica controllata in cinque turni",
+          "body": "Per verificare «errori culturali comuni di chi impara lingue», mantieni uguali lingua obiettivo, livello QCER, dispositivo, situazione e cinque turni. Registra il tempo di avvio e la prima correzione concreta invece di affidarti a un'impressione generale."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "de": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-Produktseite",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redaktionsmethodik von HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Produkttests von HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "title": "Haeufige kulturelle Fehler beim Sprachenlernen: praktischer Guide zum besseren…",
+      "description": "Nuetzlicher Guide zu haeufige kulturelle Fehler beim Sprachenlernen mit echter Konversation, Aussprache, Kultur, Tagesroutine und kostenloser HablaYa Praxis.",
+      "query": "haeufige kulturelle Fehler beim Sprachenlernen",
+      "answer": "Am hilfreichsten fuer haeufige kulturelle Fehler beim Sprachenlernen sind echte Saetze, kurze Korrektur und Wiederholung derselben Szene mit mehr Sicherheit.",
+      "examples": [
+        "Nutze „haeufige kulturelle Fehler beim Sprachenlernen“ als Aufgabe. Führe fünf Runden in der Zielsprache durch, speichere die erste konkrete Korrektur und sprich den verbesserten Satz erneut.",
+        "Wiederhole dieselbe Aufgabe nach 24 Stunden auf demselben Gerät und Niveau. Vergleiche Startzeit, Klarheit der Korrektur, Nutzen für die Aussprache und ob die nächste Runde „haeufige kulturelle Fehler beim Sprachenlernen“ weiterverfolgt."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Kontrollierter Test mit fünf Runden",
+          "body": "Teste „haeufige kulturelle Fehler beim Sprachenlernen“ mit gleicher Zielsprache, gleichem GER-Niveau, Gerät, Szenario und fünf Runden. Notiere die Startzeit und die erste konkrete Korrektur, statt dich auf einen allgemeinen Eindruck zu verlassen."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "ja": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 製品ページ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa の編集方針",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa の製品テスト",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "言語学習者がしやすい文化的な間違い",
+      "title": "言語学習者がしやすい文化的な間違いの実用ガイド",
+      "description": "言語学習者がしやすい文化的な間違いを、実際の会話、発音、文化、毎日のルーティン、HablaYaの無料練習に結びつける実用ガイドです。",
+      "answer": "言語学習者がしやすい文化的な間違いでは、実際に使う文を練習し、短い訂正を受け、同じ場面を自信がつくまで繰り返すことが大切です。",
+      "examples": [
+        "「言語学習者がしやすい文化的な間違い」を課題にして、対象言語で5ターン続け、最初の具体的な訂正を保存してから、直した文をもう一度発話します。",
+        "24時間後に同じ端末とレベルで同じ課題を繰り返し、開始時間、訂正の明確さ、発音への有用性、次のターンが「言語学習者がしやすい文化的な間違い」を保つかを比べます。"
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "5ターンの統制テスト",
+          "body": "「言語学習者がしやすい文化的な間違い」を試すときは、対象言語、CEFRレベル、端末、場面、5ターンという条件をそろえます。全体的な印象ではなく、開始までの時間と最初の具体的な訂正を記録します。"
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "zh": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 产品页面",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 编辑方法",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa 产品测试",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "语言学习者常见的文化错误",
+      "title": "语言学习者常见的文化错误实用指南",
+      "description": "关于语言学习者常见的文化错误的实用指南，结合真实对话、发音、文化、每日 routine 和 HablaYa 免费练习。",
+      "answer": "练好语言学习者常见的文化错误的关键，是练真实句子，获得简短纠正，并把同一个场景重复到更有信心。",
+      "examples": [
+        "把“语言学习者常见的文化错误”设为任务，用目标语言完成五轮对话，保存第一条具体纠正，并再次说出修改后的句子。",
+        "24小时后在相同设备和级别下重复同一任务，比较启动时间、纠正是否清晰、发音帮助是否有用，以及下一轮是否继续围绕“语言学习者常见的文化错误”。"
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "五轮受控测试",
+          "body": "测试“语言学习者常见的文化错误”时，保持目标语言、CEFR级别、设备、场景和五轮对话完全一致。记录启动时间和第一条具体纠正，不要只依赖笼统印象。"
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 8,
+        "averagePosition": 15.88
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "ko": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa 제품 페이지",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa 편집 방법론",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa 제품 테스트",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "언어 학습자가 자주 하는 문화적 실수",
+      "title": "언어 학습자가 자주 하는 문화적 실수 실전 가이드",
+      "description": "언어 학습자가 자주 하는 문화적 실수을 실제 대화, 발음, 문화, 매일 루틴, HablaYa 무료 연습과 연결하는 실전 가이드입니다.",
+      "answer": "언어 학습자가 자주 하는 문화적 실수에서 중요한 것은 실제 문장을 말하고, 짧은 교정을 받고, 같은 장면을 더 자신 있게 반복하는 것입니다.",
+      "examples": [
+        "“언어 학습자가 자주 하는 문화적 실수”를 과제로 정하고 목표 언어로 다섯 차례 대화한 뒤, 첫 번째 구체적 교정을 저장하고 수정한 문장을 다시 말하세요.",
+        "24시간 뒤 같은 기기와 수준에서 같은 과제를 반복하세요. 시작 시간, 교정의 명확성, 발음 도움의 유용성, 다음 대화가 “언어 학습자가 자주 하는 문화적 실수”를 이어 가는지 비교하세요."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "5회 통제 테스트",
+          "body": "“언어 학습자가 자주 하는 문화적 실수”를 시험할 때 목표 언어, CEFR 수준, 기기, 상황, 다섯 차례 대화 조건을 같게 유지하세요. 막연한 인상 대신 시작 시간과 첫 번째 구체적 교정을 기록하세요."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "ar": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "صفحة منتج HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "المنهجية التحريرية لـ HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "اختبار منتج HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "query": "أخطاء ثقافية شائعة لدى متعلمي اللغات",
+      "title": "دليل عملي: أخطاء ثقافية شائعة لدى متعلمي اللغات",
+      "description": "دليل مفيد حول أخطاء ثقافية شائعة لدى متعلمي اللغات مع محادثة حقيقية ونطق وثقافة وروتين يومي وتدريب مجاني في HablaYa.",
+      "answer": "أفضل طريقة للعمل على أخطاء ثقافية شائعة لدى متعلمي اللغات هي تدريب جمل حقيقية، والحصول على تصحيح قصير، وتكرار الموقف نفسه بثقة أكبر.",
+      "examples": [
+        "استخدم «أخطاء ثقافية شائعة لدى متعلمي اللغات» كمهمة. أكمل خمس جولات باللغة المستهدفة، واحفظ أول تصحيح محدد، ثم قل الجملة المصححة مرة أخرى.",
+        "كرر المهمة نفسها بعد 24 ساعة على الجهاز والمستوى نفسيهما. قارن وقت البدء ووضوح التصحيح وفائدته للنطق وما إذا كانت الجولة التالية تواصل «أخطاء ثقافية شائعة لدى متعلمي اللغات»."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "اختبار مضبوط من خمس جولات",
+          "body": "لاختبار «أخطاء ثقافية شائعة لدى متعلمي اللغات»، ثبّت اللغة المستهدفة ومستوى CEFR والجهاز والموقف وعدد الجولات الخمس. سجّل وقت البدء وأول تصحيح ملموس بدلاً من الاعتماد على انطباع عام."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "hi": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa उत्पाद पृष्ठ",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa की संपादकीय कार्यप्रणाली",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa उत्पाद परीक्षण",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "title": "भाषा सीखने वाले सामान्य सांस्कृतिक गलतियाँ करते हैं: एक व्यावहारिक…",
+      "description": "वास्तविक बातचीत, उच्चारण, संस्कृति, दैनिक दिनचर्या और मुफ़्त HablaYa अभ्यास के साथ भाषा सीखने वाले सामान्य सांस्कृतिक गलतियाँ करते हैं के लिए एक उपयोगी मार्गदर्शिका।",
+      "query": "भाषा सीखने वाले सामान्य सांस्कृतिक गलतियाँ करते हैं",
+      "answer": "भाषा सीखने वाले सामान्य सांस्कृतिक गलतियाँ करते हैं तक पहुंचने का सबसे उपयोगी तरीका वास्तविक वाक्यों का अभ्यास करना, संक्षिप्त सुधार करना और उसी दृश्य को अधिक आत्मविश्वास के साथ दोहराना है।",
+      "examples": [
+        "“भाषा सीखने वाले सामान्य सांस्कृतिक गलतियाँ करते हैं” को कार्य बनाएं। लक्ष्य भाषा में पाँच दौर पूरे करें, पहला ठोस सुधार सुरक्षित करें और सुधारा हुआ वाक्य दोबारा बोलें।",
+        "24 घंटे बाद उसी डिवाइस और स्तर पर वही कार्य दोहराएं। शुरू होने का समय, सुधार की स्पष्टता, उच्चारण में उपयोगिता और अगला दौर “भाषा सीखने वाले सामान्य सांस्कृतिक गलतियाँ करते हैं” पर बना रहता है या नहीं, इसकी तुलना करें।"
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "पाँच दौर की नियंत्रित जाँच",
+          "body": "“भाषा सीखने वाले सामान्य सांस्कृतिक गलतियाँ करते हैं” की जाँच करते समय लक्ष्य भाषा, CEFR स्तर, डिवाइस, परिस्थिति और पाँच दौर समान रखें। सामान्य धारणा के बजाय शुरू होने का समय और पहला ठोस सुधार दर्ज करें।"
+        }
+      ],
+      "decision": "protect",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "clicks": 0,
+        "impressions": 1,
+        "averagePosition": 10
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "nl": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa-productpagina",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Redactionele methodologie van HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Producttests van HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "title": "veelvoorkomende culturele fouten die taalleerders maken: een praktische gids…",
+      "description": "Een nuttige gids voor veelvoorkomende culturele fouten die taalleerders maken met echte gesprekken, uitspraak, cultuur, dagelijkse routines en gratis HablaYa-oefeningen.",
+      "query": "veelvoorkomende culturele fouten die taalleerders maken",
+      "answer": "De handigste manier om de veelvoorkomende culturele fouten die taalleerders maken te benaderen is door echte zinnen te oefenen, een korte correctie te krijgen en dezelfde scène met meer vertrouwen te herhalen.",
+      "examples": [
+        "Gebruik ‘veelvoorkomende culturele fouten die taalleerders maken’ als opdracht. Rond vijf beurten af in de doeltaal, bewaar de eerste concrete correctie en spreek de verbeterde zin opnieuw uit.",
+        "Herhaal dezelfde opdracht na 24 uur op hetzelfde apparaat en niveau. Vergelijk de starttijd, duidelijkheid van de correctie, hulp bij uitspraak en of de volgende beurt ‘veelvoorkomende culturele fouten die taalleerders maken’ blijft volgen."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Gecontroleerde test van vijf beurten",
+          "body": "Test ‘veelvoorkomende culturele fouten die taalleerders maken’ met dezelfde doeltaal, hetzelfde ERK-niveau, apparaat, scenario en vijf beurten. Noteer de starttijd en de eerste concrete correctie in plaats van op een algemene indruk te vertrouwen."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "pl": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Strona produktu HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologia redakcyjna HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Testy produktu HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "title": "typowe błędy kulturowe popełniane przez osoby uczące się języków: praktyczny…",
+      "description": "Przydatny przewodnik po typowe błędy kulturowe popełniane przez osoby uczące się języków z prawdziwą rozmową, wymową, kulturą, codziennymi czynnościami i bezpłatną praktyką HablaYa.",
+      "query": "typowe błędy kulturowe popełniane przez osoby uczące się języków",
+      "answer": "Najbardziej użytecznym sposobem podejścia do typowe błędy kulturowe popełniane przez osoby uczące się języków jest przećwiczenie prawdziwych zdań, uzyskanie krótkiej korekty i powtórzenie tej samej sceny z większą pewnością.",
+      "examples": [
+        "Użyj „typowe błędy kulturowe popełniane przez osoby uczące się języków” jako zadania. Wykonaj pięć tur w języku docelowym, zapisz pierwszą konkretną poprawkę i ponownie wypowiedz poprawione zdanie.",
+        "Powtórz to samo zadanie po 24 godzinach na tym samym urządzeniu i poziomie. Porównaj czas rozpoczęcia, jasność poprawki, pomoc w wymowie i to, czy kolejna tura nadal realizuje „typowe błędy kulturowe popełniane przez osoby uczące się języków”."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Kontrolowany test pięciu tur",
+          "body": "Aby sprawdzić „typowe błędy kulturowe popełniane przez osoby uczące się języków”, zachowaj ten sam język docelowy, poziom CEFR, urządzenie, sytuację i pięć tur. Zapisz czas rozpoczęcia oraz pierwszą konkretną poprawkę zamiast polegać na ogólnym wrażeniu."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "tr": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "HablaYa ürün sayfası",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "HablaYa editoryal metodolojisi",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "HablaYa ürün testleri",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "title": "Dil öğrenenlerin yaptığı yaygın kültürel hatalar: pratik, öncelikli konuşma…",
+      "description": "Gerçek konuşma, telaffuz, kültür, günlük rutinler ve ücretsiz HablaYa alıştırmaları içeren faydalı bir Dil öğrenenlerin yaptığı yaygın kültürel hatalar kılavuzu.",
+      "query": "Dil öğrenenlerin yaptığı yaygın kültürel hatalar",
+      "answer": "Dil öğrenenlerin yaptığı yaygın kültürel hatalar'e yaklaşmanın en yararlı yolu gerçek cümlelerle pratik yapmak, kısa düzeltmeler yapmak ve aynı sahneyi daha özgüvenli bir şekilde tekrarlamaktır.",
+      "examples": [
+        "“Dil öğrenenlerin yaptığı yaygın kültürel hatalar” konusunu görev olarak kullanın. Hedef dilde beş tur tamamlayın, ilk somut düzeltmeyi kaydedin ve düzeltilen cümleyi yeniden söyleyin.",
+        "Aynı görevi 24 saat sonra aynı cihaz ve düzeyde tekrarlayın. Başlama süresini, düzeltmenin açıklığını, telaffuz yararını ve sonraki turun “Dil öğrenenlerin yaptığı yaygın kültürel hatalar” amacını sürdürüp sürdürmediğini karşılaştırın."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Beş turluk kontrollü test",
+          "body": "“Dil öğrenenlerin yaptığı yaygın kültürel hatalar” konusunu test ederken hedef dili, CEFR düzeyini, cihazı, senaryoyu ve beş turu aynı tutun. Genel izlenim yerine başlama süresini ve ilk somut düzeltmeyi kaydedin."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "id": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Halaman produk HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Metodologi editorial HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Pengujian produk HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "title": "kesalahan budaya umum yang dilakukan pembelajar bahasa: panduan praktis…",
+      "description": "Panduan berguna untuk kesalahan budaya umum yang dilakukan pembelajar bahasa dengan percakapan nyata, pengucapan, budaya, rutinitas harian, dan latihan HablaYa gratis.",
+      "query": "kesalahan budaya umum yang dilakukan pembelajar bahasa",
+      "answer": "Cara paling berguna untuk mendekati kesalahan budaya umum yang dilakukan pembelajar bahasa adalah dengan melatih kalimat nyata, mendapatkan koreksi singkat, dan mengulangi adegan yang sama dengan lebih percaya diri.",
+      "examples": [
+        "Gunakan “kesalahan budaya umum yang dilakukan pembelajar bahasa” sebagai tugas. Selesaikan lima giliran dalam bahasa target, simpan koreksi spesifik pertama, lalu ucapkan kembali kalimat yang sudah diperbaiki.",
+        "Ulangi tugas yang sama setelah 24 jam dengan perangkat dan tingkat yang sama. Bandingkan waktu mulai, kejelasan koreksi, manfaat untuk pelafalan, dan apakah giliran berikutnya tetap mendukung “kesalahan budaya umum yang dilakukan pembelajar bahasa”."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Uji terkontrol lima giliran",
+          "body": "Untuk menguji “kesalahan budaya umum yang dilakukan pembelajar bahasa”, pertahankan bahasa target, tingkat CEFR, perangkat, situasi, dan lima giliran yang sama. Catat waktu mulai serta koreksi konkret pertama, bukan hanya kesan umum."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    },
+    "ru": {
+      "state": "draft",
+      "published": "2026-06-21",
+      "modified": "2026-07-14",
+      "author": {
+        "name": "LearnWG",
+        "url": "https://learnwg.vercel.app"
+      },
+      "reviewer": {
+        "name": "HablaYa product team",
+        "scope": "Internal product and editorial review; no external credential is claimed."
+      },
+      "sources": [
+        {
+          "title": "Страница продукта HablaYa",
+          "url": "https://hablaya.cloud/"
+        },
+        {
+          "title": "Редакционная методология HablaYa",
+          "url": "https://hablaya.cloud/editorial-methodology/"
+        },
+        {
+          "title": "Тестирование продукта HablaYa",
+          "url": "https://hablaya.cloud/product-testing/"
+        }
+      ],
+      "title": "распространенные культурные ошибки, которые допускают изучающие язык…",
+      "description": "Полезное руководство по распространенные культурные ошибки, которые допускают изучающие язык с реальным разговором, произношением, культурой, распорядком дня и бесплатной практикой HablaYa.",
+      "query": "распространенные культурные ошибки, которые допускают изучающие язык",
+      "answer": "Самый полезный способ освоить распространенные культурные ошибки, которые допускают изучающие язык — это попрактиковаться в реальных предложениях, внести краткие исправления и повторить одну и ту же сцену с большей уверенностью.",
+      "examples": [
+        "Используйте «распространенные культурные ошибки, которые допускают изучающие язык» как задание. Выполните пять реплик на изучаемом языке, сохраните первое конкретное исправление и снова произнесите исправленную фразу.",
+        "Повторите то же задание через 24 часа на том же устройстве и уровне. Сравните время запуска, ясность исправления, пользу для произношения и то, продолжает ли следующая реплика задачу «распространенные культурные ошибки, которые допускают изучающие язык»."
+      ],
+      "sections": [
+        {
+          "id": "method",
+          "title": "Контролируемая проверка из пяти реплик",
+          "body": "Чтобы проверить «распространенные культурные ошибки, которые допускают изучающие язык», сохраните один язык, уровень CEFR, устройство, ситуацию и пять реплик. Запишите время запуска и первое конкретное исправление вместо общей субъективной оценки."
+        }
+      ],
+      "decision": "hold",
+      "decisionEvidence": {
+        "source": "search-console-pages-2026-07-14",
+        "reason": "absent-from-export"
+      },
+      "qualityStatus": "blocked-template",
+      "qualityIssues": [
+        "legacy-query-substitution-template",
+        "missing-external-visible-fields",
+        "insufficient-topic-depth"
+      ]
+    }
+  }
+}

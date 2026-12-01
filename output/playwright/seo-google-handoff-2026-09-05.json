@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "dateUtc": "2026-09-05",
+  "origin": "http://127.0.0.1:4310",
+  "project": "demo-hablaya-seo",
+  "session": "seo-google",
+  "build": "build-c2ec94690df7",
+  "evidence": "real_browser_local_auth_emulator_ui",
+  "privacy": "Synthetic example.test identity only; no account identifiers or network tokens retained in this summary.",
+  "cases": [
+    {
+      "locale": "fr",
+      "entry": "/learn/fr/",
+      "cta": "/index.html?entry=onboarding&target=fr&lang=fr&practice=fr-cafe-v1#signup",
+      "status": "passed",
+      "checks": [
+        "clicked_actual_generated_header_cta",
+        "french_signup_labels",
+        "local_google_auth_emulator_popup",
+        "synthetic_google_provider_signup",
+        "app_onboarding_redirect_preserves_target_and_locale_and_practice",
+        "french_onboarding_instructions",
+        "french_target_tile_active",
+        "english_native_selection_enables_next",
+        "french_placement_step_reached"
+      ],
+      "redirect": "/app.html#onboarding?target=fr&lang=fr&practice=fr-cafe-v1",
+      "limit": "Onboarding reached the placement step; this case did not complete onboarding or claim an activated user."
+    },
+    {
+      "locale": "ko",
+      "entry": "/learn/ko/",
+      "cta": "/index.html?entry=onboarding&target=ko&lang=ko&practice=ko-restaurant-v1#signup",
+      "status": "passed_existing_account_conflict",
+      "checks": [
+        "clicked_actual_generated_header_cta",
+        "korean_signup_labels_after_prior_french_ui",
+        "authenticated_redirect_in_korean",
+        "requested_ko_separate_from_existing_fr_target",
+        "korean_conflict_resume_notice",
+        "existing_french_target_tile_remains_active"
+      ],
+      "redirect": "/app.html#onboarding?target=ko&lang=ko&practice=ko-restaurant-v1",
+      "limit": "The logout confirmation dialog was not submitted. This is deliberately recorded as an existing French account case, not a new Korean registration or a logout defect."
+    }
+  ],
+  "followupFixes": [
+    "Observed legacy hash practice remaining after app redirect; backend agent fixed capture-before-strip and tombstone handling after this build.",
+    "Observed English picker secondary labels; onboarding-only label lookup now reuses existing dictionaries. No native translations were invented.",
+    "Conditional landing intent import added after this build."
+  ],
+  "focusedValidation": {
+    "suitesPassed": 4,
+    "testsPassed": 41,
+    "syntaxChecks": "passed",
+    "diffCheck": "passed"
+  },
+  "productionEvidence": false
+}

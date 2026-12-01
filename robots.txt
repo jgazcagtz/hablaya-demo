@@ -1,0 +1,61 @@
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /functions/
+Disallow: /node_modules/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+Disallow: /functions/
+Disallow: /node_modules/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /functions/
+Disallow: /node_modules/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /functions/
+Disallow: /node_modules/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /api/
+Disallow: /functions/
+Disallow: /node_modules/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+Disallow: /functions/
+Disallow: /node_modules/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /functions/
+Disallow: /node_modules/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+Disallow: /functions/
+Disallow: /node_modules/
+
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /api/
+Disallow: /functions/
+Disallow: /node_modules/
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /functions/
+Disallow: /node_modules/
+
+Sitemap: https://hablaya.cloud/sitemap.xml

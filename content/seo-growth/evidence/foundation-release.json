@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "type": "foundation_public_verification",
+  "passed": true,
+  "gitSha": "aa368e0fc8171a8733b9a3ab74ec9f890ea60715",
+  "deploymentId": "dpl_FBt98XpqLubrPzMszVZDckE1jqNT",
+  "productionAlias": "https://hablaya.cloud",
+  "buildId": "build-7a6b19ff6857",
+  "verifiedAtUtc": "2026-09-06T01:08:01.089Z",
+  "deploymentMetadataSource": "Operator-verified Git/Vercel SHA and deployment ID; public runtime bytes checked against local dist, with the single recorded production course-cache declaration expectation for the service worker.",
+  "limitations": [
+    "Public HTTP verification does not exercise authenticated practice or microphone behavior.",
+    "The operator must independently verify the Vercel deployment ID maps to this Git SHA and production alias."
+  ],
+  "checks": [
+    {
+      "id": "asset_manifest",
+      "pass": true,
+      "path": "/asset-manifest.json",
+      "status": 200,
+      "expectedSha256": "267566b90a024a94258a8763aedaac98dfdcf4a3f0cb39454b77991d48de3da9",
+      "servedSha256": "267566b90a024a94258a8763aedaac98dfdcf4a3f0cb39454b77991d48de3da9"
+    },
+    {
+      "id": "build_identity",
+      "pass": true
+    },
+    {
+      "id": "service_worker_bytes",
+      "pass": true,
+      "path": "/sw.js",
+      "status": 200,
+      "expectedSha256": "a49cb9de801b56773c0ef3b999b9685eede3b0a006161d140cf7be0f704cd60e",
+      "expectedProductionSha256": "a49cb9de801b56773c0ef3b999b9685eede3b0a006161d140cf7be0f704cd60e",
+      "localRawSha256": "7095acf5f3d7f5ab55afa22dd82f3970da912e066212023be0b66c8285f05d49",
+      "servedSha256": "a49cb9de801b56773c0ef3b999b9685eede3b0a006161d140cf7be0f704cd60e",
+      "courseCachePolicy": {
+        "source": "scripts/build.mjs + scripts/emit-course-v3.mjs + scripts/service-worker.mjs",
+        "contentVersion": "3.3.0",
+        "localMode": "preview",
+        "productionMode": "release",
+        "localDeclaration": "const COURSE_CONTENT_CACHE = \"habla-course-3.3.0-preview\";",
+        "productionDeclaration": "const COURSE_CONTENT_CACHE = \"habla-course-3.3.0-release\";",
+        "applied": true,
+        "reason": "The existing course build policy uses contentVersion-mode for COURSE_CONTENT_CACHE. Production requires release; only this declaration may differ from the validated local worker."
+      }
+    },
+    {
+      "id": "service_worker_build",
+      "pass": true
+    },
+    {
+      "id": "asset_landingJs",
+      "pass": true,
+      "path": "/assets/landing-a5bfdf6c9b7c.js",
+      "status": 200,
+      "expectedSha256": "a5bfdf6c9b7c622100fe54a673372f5f78771055d50c47317d88b9ae261ac454",
+      "servedSha256": "a5bfdf6c9b7c622100fe54a673372f5f78771055d50c47317d88b9ae261ac454"
+    },
+    {
+      "id": "asset_landingFirebaseJs",
+      "pass": true,
+      "path": "/assets/landing-firebase-f9070ac240f2.js",
+      "status": 200,
+      "expectedSha256": "f9070ac240f2ee9a90d03ffcc88710e96b661c61d8589c1f89d75db07ba9193b",
+      "servedSha256": "f9070ac240f2ee9a90d03ffcc88710e96b661c61d8589c1f89d75db07ba9193b"
+    },
+    {
+      "id": "asset_appJs",
+      "pass": true,
+      "path": "/assets/app/boot-5TD6RSZL.js",
+      "status": 200,
+      "expectedSha256": "2a3135828dd8dfce952f9a8513c3e0d29917edd909b3df184ccfe9b6b1efc808",
+      "servedSha256": "2a3135828dd8dfce952f9a8513c3e0d29917edd909b3df184ccfe9b6b1efc808"
+    },
+    {
+      "id": "asset_appHeadJs",
+      "pass": true,
+      "path": "/assets/app-head-be318f1693ef.js",
+      "status": 200,
+      "expectedSha256": "be318f1693ef14efe5a55bd7186d0c021f8a431c9b78155a7cef2d58be60ba66",
+      "servedSha256": "be318f1693ef14efe5a55bd7186d0c021f8a431c9b78155a7cef2d58be60ba66"
+    },
+    {
+      "id": "asset_headLandingJs",
+      "pass": true,
+      "path": "/assets/head-landing-ae364f9b1428.js",
+      "status": 200,
+      "expectedSha256": "ae364f9b142826a88772c9891001b88d89e69605fb8cc6497c1472c810b44c40",
+      "servedSha256": "ae364f9b142826a88772c9891001b88d89e69605fb8cc6497c1472c810b44c40"
+    },
+    {
+      "id": "asset_headSeoJs",
+      "pass": true,
+      "path": "/assets/head-seo-c55065f1e7c7.js",
+      "status": 200,
+      "expectedSha256": "c55065f1e7c7bd2f17317bf06f792bfe9988c98eb73cdbfdf105fbf6affaf745",
+      "servedSha256": "c55065f1e7c7bd2f17317bf06f792bfe9988c98eb73cdbfdf105fbf6affaf745"
+    },
+    {
+      "id": "asset_sharedCss",
+      "pass": true,
+      "path": "/assets/shared-94485bbc2d2e.css",
+      "status": 200,
+      "expectedSha256": "94485bbc2d2e1f8c4f43a4f5ec97b36162bedac0d6f363c96a44ee58256dcfbd",
+      "servedSha256": "94485bbc2d2e1f8c4f43a4f5ec97b36162bedac0d6f363c96a44ee58256dcfbd"
+    },
+    {
+      "id": "asset_publicCss",
+      "pass": true,
+      "path": "/assets/public-bb3b525e48b2.css",
+      "status": 200,
+      "expectedSha256": "bb3b525e48b24036734d76ec389db7e0908a3007cb977e85f0ae8cd5305ecffa",
+      "servedSha256": "bb3b525e48b24036734d76ec389db7e0908a3007cb977e85f0ae8cd5305ecffa"
+    },
+    {
+      "id": "homepage_bytes",
+      "pass": true,
+      "path": "/",
+      "status": 200,
+      "expectedSha256": "21639ec01e10544a12b2628b5e104f17308b58e2bdd765cfd1b161090508bef0",
+      "servedSha256": "21639ec01e10544a12b2628b5e104f17308b58e2bdd765cfd1b161090508bef0"
+    },
+    {
+      "id": "homepage_frozen_title",
+      "pass": true
+    },
+    {
+      "id": "homepage_frozen_description",
+      "pass": true
+    },
+    {
+      "id": "homepage_canonical",
+      "pass": true
+    },
+    {
+      "id": "homepage_hreflang",
+      "pass": true
+    },
+    {
+      "id": "app_shell_bytes",
+      "pass": true,
+      "path": "/app.html",
+      "status": 200,
+      "expectedSha256": "677dd123d8e56ddbaa7664297219be48b394797db0528caaa3e94a4b7eb15d8a",
+      "servedSha256": "677dd123d8e56ddbaa7664297219be48b394797db0528caaa3e94a4b7eb15d8a"
+    },
+    {
+      "id": "app_shell_entry",
+      "pass": true
+    },
+    {
+      "id": "page_bytes:/blog/en/best-free-ai-language-tutor/",
+      "pass": true,
+      "path": "/blog/en/best-free-ai-language-tutor/",
+      "status": 200,
+      "expectedSha256": "8bae98011e19088ac9cddd2b3d6b3ee488bdb5febf602f5c78a1d465744cd7a4",
+      "servedSha256": "8bae98011e19088ac9cddd2b3d6b3ee488bdb5febf602f5c78a1d465744cd7a4"
+    },
+    {
+      "id": "canonical:/blog/en/best-free-ai-language-tutor/",
+      "pass": true
+    },
+    {
+      "id": "hreflang:/blog/en/best-free-ai-language-tutor/",
+      "pass": true,
+      "expectedAlternates": 0
+    },
+    {
+      "id": "cta:/blog/en/best-free-ai-language-tutor/",
+      "pass": true,
+      "count": 2
+    },
+    {
+      "id": "page_bytes:/blog/en/ai-speaking-partner/",
+      "pass": true,
+      "path": "/blog/en/ai-speaking-partner/",
+      "status": 200,
+      "expectedSha256": "3c22335b188e3eadba4f33cc3b20e7664d6e8df7238e9ab1c4401408b8c522ec",
+      "servedSha256": "3c22335b188e3eadba4f33cc3b20e7664d6e8df7238e9ab1c4401408b8c522ec"
+    },
+    {
+      "id": "canonical:/blog/en/ai-speaking-partner/",
+      "pass": true
+    },
+    {
+      "id": "hreflang:/blog/en/ai-speaking-partner/",
+      "pass": true,
+      "expectedAlternates": 5
+    },
+    {
+      "id": "cta:/blog/en/ai-speaking-partner/",
+      "pass": true,
+      "count": 2
+    },
+    {
+      "id": "page_bytes:/blog/en/ai-pronunciation-feedback/",
+      "pass": true,
+      "path": "/blog/en/ai-pronunciation-feedback/",
+      "status": 200,
+      "expectedSha256": "2551db97c405448b2ccc6537dd6eea8a7d09c682033cd2f747ccfab25af2d7cf",
+      "servedSha256": "2551db97c405448b2ccc6537dd6eea8a7d09c682033cd2f747ccfab25af2d7cf"
+    },
+    {
+      "id": "canonical:/blog/en/ai-pronunciation-feedback/",
+      "pass": true
+    },
+    {
+      "id": "hreflang:/blog/en/ai-pronunciation-feedback/",
+      "pass": true,
+      "expectedAlternates": 5
+    },
+    {
+      "id": "cta:/blog/en/ai-pronunciation-feedback/",
+      "pass": true,
+      "count": 2
+    },
+    {
+      "id": "page_bytes:/learn/en/",
+      "pass": true,
+      "path": "/learn/en/",
+      "status": 200,
+      "expectedSha256": "20889279329e082606c3a74c4f70fc836aa4b0e85997d526de5e883434f1aa99",
+      "servedSha256": "20889279329e082606c3a74c4f70fc836aa4b0e85997d526de5e883434f1aa99"
+    },
+    {
+      "id": "canonical:/learn/en/",
+      "pass": true
+    },
+    {
+      "id": "hreflang:/learn/en/",
+      "pass": true,
+      "expectedAlternates": 0
+    },
+    {
+      "id": "cta:/learn/en/",
+      "pass": true,
+      "count": 2
+    },
+    {
+      "id": "page_bytes:/learn/fr/",
+      "pass": true,
+      "path": "/learn/fr/",
+      "status": 200,
+      "expectedSha256": "8d9c85292f9d855a4e4f4059d9f59a816a50ce0d920934c88b144897209256cc",
+      "servedSha256": "8d9c85292f9d855a4e4f4059d9f59a816a50ce0d920934c88b144897209256cc"
+    },
+    {
+      "id": "canonical:/learn/fr/",
+      "pass": true
+    },
+    {
+      "id": "hreflang:/learn/fr/",
+      "pass": true,
+      "expectedAlternates": 0
+    },
+    {
+      "id": "cta:/learn/fr/",
+      "pass": true,
+      "count": 2
+    },
+    {
+      "id": "page_bytes:/learn/ko/",
+      "pass": true,
+      "path": "/learn/ko/",
+      "status": 200,
+      "expectedSha256": "0ce38278d0a5a3945696d7c30ebfa3cda433b52fcfd0704b979dc8970bb225b0",
+      "servedSha256": "0ce38278d0a5a3945696d7c30ebfa3cda433b52fcfd0704b979dc8970bb225b0"
+    },
+    {
+      "id": "canonical:/learn/ko/",
+      "pass": true
+    },
+    {
+      "id": "hreflang:/learn/ko/",
+      "pass": true,
+      "expectedAlternates": 0
+    },
+    {
+      "id": "cta:/learn/ko/",
+      "pass": true,
+      "count": 2
+    },
+    {
+      "id": "sitemap_bytes",
+      "pass": true,
+      "path": "/sitemap.xml",
+      "status": 200,
+      "expectedSha256": "b78109a2e126f0a7c7cc72ecc2efcc0b99d488ce938c851761f86cadb567edb7",
+      "servedSha256": "b78109a2e126f0a7c7cc72ecc2efcc0b99d488ce938c851761f86cadb567edb7"
+    },
+    {
+      "id": "sitemap_439",
+      "pass": true,
+      "count": 439
+    },
+    {
+      "id": "health_liveness",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "id": "report_requires_auth",
+      "pass": true,
+      "status": 401
+    },
+    {
+      "id": "report_no_store",
+      "pass": true
+    }
+  ]
+}

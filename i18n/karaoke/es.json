@@ -1,0 +1,15 @@
+{
+  "language": "es",
+  "items": [
+    { "id": "es_tres_tristes",     "category": "tongue_twister", "text": "Tres tristes tigres tragaban trigo en un trigal.", "translation": "Three sad tigers swallowed wheat in a wheat field.", "difficulty": "A2" },
+    { "id": "es_el_perro",         "category": "tongue_twister", "text": "El perro de San Roque no tiene rabo.", "translation": "Saint Roch's dog has no tail.", "difficulty": "A1" },
+    { "id": "es_pablito_clavito",  "category": "tongue_twister", "text": "Pablito clavó un clavito. ¿Qué clavito clavó Pablito?", "translation": "Little Paul nailed a little nail. Which little nail did little Paul nail?", "difficulty": "B1" },
+    { "id": "es_como_poco_coco",   "category": "tongue_twister", "text": "Como poco coco como, poco coco compro.", "translation": "Since I eat little coconut, I buy little coconut.", "difficulty": "B1" },
+    { "id": "es_pepe_pecas",       "category": "tongue_twister", "text": "Pepe pica papas con un pico.", "translation": "Pepe chops potatoes with a pickaxe.", "difficulty": "B2" },
+    { "id": "es_cafe",             "category": "phrase",         "text": "Me das un café con leche, por favor.", "translation": "May I have a coffee with milk, please.", "difficulty": "A1" },
+    { "id": "es_directions",       "category": "phrase",         "text": "Disculpe, ¿dónde está la estación de metro?", "translation": "Excuse me, where is the metro station?", "difficulty": "A2" },
+    { "id": "es_pleased",          "category": "phrase",         "text": "Mucho gusto. Soy nuevo en la oficina.", "translation": "Pleased to meet you. I'm new in the office.", "difficulty": "A2" },
+    { "id": "es_hotel",            "category": "phrase",         "text": "Quisiera registrarme. Tengo una reserva a nombre de García.", "translation": "I'd like to check in. I have a reservation under García.", "difficulty": "B1" },
+    { "id": "es_doctor",           "category": "phrase",         "text": "No me siento bien. ¿Puede llamar a un médico, por favor?", "translation": "I'm not feeling well. Can you call a doctor, please?", "difficulty": "B1" }
+  ]
+}

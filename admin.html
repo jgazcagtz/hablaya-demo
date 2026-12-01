@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" data-theme-preference="system" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f8fafc">
+  <title>HablaYa Master Admin</title>
+  <link rel="icon" href="/icons/icon-192.svg" type="image/svg+xml">
+  <script src="/app/head-admin.js"></script>
+  <link rel="stylesheet" href="/fonts.css">
+  <link rel="stylesheet" href="/icons.css">
+  <link rel="stylesheet" href="/tailwind.min.css">
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/admin.css">
+</head>
+<body class="admin-app tw:min-h-dvh tw:bg-hy-canvas tw:text-hy-text tw:antialiased">
+<main id="admin-root" class="admin-root tw:min-h-dvh tw:w-full" aria-live="polite">
+    <section class="admin-auth tw:grid tw:min-h-dvh tw:place-items-center tw:px-4" data-screen="auth">
+      <div class="auth-panel tw:w-full tw:max-w-md">
+        <div class="brand-lock">
+          <img class="brand-logo-img admin-brand-logo" src="/icons/responsive/hablaya-logo-light-256.webp" srcset="/icons/responsive/hablaya-logo-light-512.webp 2x" alt="HablaYa!" width="132" height="42" loading="eager" decoding="async" fetchpriority="high">
+          <div>
+            <p class="eyebrow">HablaYa</p>
+            <h1>Master Admin</h1>
+          </div>
+        </div>
+        <form id="admin-login-form" class="admin-login-form">
+          <label>
+            <span>Email</span>
+            <input id="admin-email" name="email" type="email" autocomplete="username" inputmode="email" placeholder="admin@hablaya.cloud" required>
+          </label>
+          <label>
+            <span>Password</span>
+            <input id="admin-password" name="password" type="password" autocomplete="current-password" required>
+          </label>
+          <button type="submit" class="primary-btn">
+            <i class="fa-solid fa-arrow-right-to-bracket" aria-hidden="true"></i>
+            <span>Sign in</span>
+          </button>
+          <p class="form-error" data-slot="login-error" role="alert" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="admin-shell tw:min-h-dvh" data-screen="dashboard" hidden>
+      <header class="admin-topbar tw:sticky tw:top-0 tw:z-40">
+        <a href="/app.html#today" class="admin-brand">
+          <img class="brand-logo-img admin-brand-logo" src="/icons/responsive/hablaya-logo-light-256.webp" srcset="/icons/responsive/hablaya-logo-light-512.webp 2x" alt="HablaYa!" width="118" height="38" loading="eager" decoding="async" fetchpriority="high">
+          <span class="sr-only">HablaYa</span>
+          <b>Admin</b>
+        </a>
+        <div class="topbar-tools">
+          <button class="icon-btn" type="button" data-action="refresh" title="Refresh" aria-label="Refresh">
+            <i class="fa-solid fa-rotate" aria-hidden="true"></i>
+          </button>
+          <button class="icon-btn" type="button" data-action="theme" title="Theme" aria-label="Theme">
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+          </button>
+          <button class="text-btn" type="button" data-action="signout">
+            <i class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i>
+            <span>Sign out</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="admin-layout tw:min-w-0">
+        <aside class="admin-sidebar">
+          <div class="admin-user">
+            <span class="admin-avatar" data-slot="admin-initial">J</span>
+            <div>
+              <strong data-slot="admin-email">Admin</strong>
+              <span data-slot="server-time">Connected</span>
+            </div>
+          </div>
+
+          <label class="search-box">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input type="search" data-slot="search" placeholder="Search students" aria-label="Search students">
+          </label>
+
+          <div class="filter-stack" role="group" aria-label="Student filters">
+            <button type="button" class="filter-btn active" data-filter="all"><span>All</span><span class="filter-count" data-filter-count="all" aria-label="Count for all students"></span></button>
+            <button type="button" class="filter-btn" data-filter="onboarding"><span>Needs Setup</span><span class="filter-count" data-filter-count="onboarding"></span></button>
+            <button type="button" class="filter-btn" data-filter="inactive"><span>Ready Inactive</span><span class="filter-count" data-filter-count="inactive"></span></button>
+            <button type="button" class="filter-btn" data-filter="active"><span>Active</span><span class="filter-count" data-filter-count="active"></span></button>
+            <button type="button" class="filter-btn" data-filter="supporter"><span>Supporters</span><span class="filter-count" data-filter-count="supporter"></span></button>
+            <button type="button" class="filter-btn" data-filter="disabled"><span>Disabled</span><span class="filter-count" data-filter-count="disabled"></span></button>
+            <button type="button" class="filter-btn" data-filter="errors"><span>Errors</span><span class="filter-count" data-filter-count="errors"></span></button>
+          </div>
+        </aside>
+
+        <section class="admin-content tw:min-w-0">
+          <div class="metrics-row" data-slot="metrics"></div>
+          <section class="admin-diagnostic" data-slot="admin-diagnostic" role="status" hidden></section>
+          <section class="ops-panel" data-slot="ops-overview" aria-labelledby="ops-title" hidden></section>
+          <section class="ops-panel course-review-panel" data-slot="course-review" aria-labelledby="course-review-title">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Course &amp; Library V3</p>
+                <h2 id="course-review-title">Editorial review matrix</h2>
+              </div>
+              <button type="button" class="secondary-btn" data-action="refresh-course-review">
+                <i class="fa-solid fa-rotate" aria-hidden="true"></i>
+                <span>Refresh content</span>
+              </button>
+            </div>
+            <p class="muted" data-slot="course-review-status">Loading the structural and release gates…</p>
+            <div class="table-wrap" data-slot="course-review-table" hidden></div>
+          </section>
+
+          <div class="admin-command-bar" data-slot="admin-command-bar">
+            <button type="button" class="secondary-btn" data-action="refresh" title="Reload learners and metrics" aria-label="Reload dashboard">
+              <i class="fa-solid fa-rotate" aria-hidden="true"></i>
+              <span>Refresh</span>
+            </button>
+            <button type="button" class="secondary-btn" data-action="clear-search" title="Clear search and filters" aria-label="Clear search and filters">
+              <i class="fa-solid fa-eraser" aria-hidden="true"></i>
+              <span>Clear</span>
+            </button>
+            <label class="admin-select">
+              <span>Sort</span>
+              <select data-slot="sort-select" data-control="sort">
+                <option value="attention">Attention</option>
+                <option value="xp">XP</option>
+                <option value="activity">Activity</option>
+                <option value="signup">Signup</option>
+                <option value="name">Name</option>
+              </select>
+            </label>
+            <label class="admin-select">
+              <span>Direction</span>
+              <select data-slot="direction-select" data-control="direction">
+                <option value="desc">Desc</option>
+                <option value="asc">Asc</option>
+              </select>
+            </label>
+          </div>
+
+          <section class="students-panel student-workspace" aria-labelledby="students-title">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Student Workspace</p>
+                <h2 id="students-title">Learner Command Center</h2>
+              </div>
+              <button type="button" class="secondary-btn" data-action="load-more" hidden>
+                <i class="fa-solid fa-angles-down" aria-hidden="true"></i>
+                <span>More</span>
+              </button>
+            </div>
+            <div class="student-cards" data-slot="student-cards"></div>
+            <div class="table-wrap">
+              <table class="students-table">
+                <thead>
+                  <tr>
+                    <th>Student</th>
+                    <th>Health</th>
+                    <th>Signup</th>
+                    <th>Language</th>
+                    <th>Progress</th>
+                    <th>Activity</th>
+                  </tr>
+                </thead>
+                <tbody data-slot="students"></tbody>
+              </table>
+            </div>
+            <div class="admin-empty-state" data-slot="no-results" hidden></div>
+          </section>
+        </section>
+
+        <aside class="detail-panel" data-slot="detail" aria-live="polite"></aside>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="/admin-dashboard.js"></script>
+</body>
+</html>

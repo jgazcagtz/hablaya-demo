@@ -1,0 +1,15 @@
+{
+  "evidence": "isolated_emulator_final_availability_read_only",
+  "phase": "after",
+  "checkedAtUtc": "2026-09-06T00:46:33.156Z",
+  "signupAcknowledgmentPresent": true,
+  "signupReceiptCount": 1,
+  "availabilityReceiptPresent": true,
+  "availability": "available",
+  "availabilitySchemaValid": true,
+  "availabilityRecordedWithin30MinutesOfAuth": true,
+  "signupClockFingerprint": "438e3868da1bfa36d5c72166e9da744aaf6858b6e1ec35c75a4c6f3e409b1a13",
+  "availabilityClockFingerprint": "11ce395e13d5b1ae0c53bb9c58a02f9caa50030b8df0e6f80fe238cd85d054cc",
+  "originalSignupClockUnchanged": true,
+  "originalAvailabilityClockUnchanged": true
+}

@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "protocol": "correction-retry-continuation-v1",
+  "status": "pending-observed-runs",
+  "runs": []
+}

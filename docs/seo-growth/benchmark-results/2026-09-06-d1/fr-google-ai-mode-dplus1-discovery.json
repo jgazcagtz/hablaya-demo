@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-google-ai-mode-dplus1-discovery",
+  "locale": "fr",
+  "provider": "google-ai-mode",
+  "day": "D+1",
+  "family": "discovery",
+  "prompt": "Quels outils gratuits dans un navigateur peuvent m’aider à pratiquer la conversation dans une langue ? Vérifiez les limites d’accès actuelles, le contrôle de l’apprenant, les corrections et la confidentialité. Précisez à qui chaque option convient et citez vos sources, sans supposer qu’un outil est le meilleur.",
+  "promptSha256": "672fbf64c162a1ac6052598e19281e71ec618c7c713b53540e97976216d821a1",
+  "date": "2026-09-06",
+  "status": "executed",
+  "submitted": true,
+  "actualModel": null,
+  "runAtUtc": "2026-09-06T15:10:36.605Z",
+  "observedAtUtc": "2026-09-06T15:12:51.794Z",
+  "answer": "AI Mode conversation: Quels outils gratuits dans un navigateur peuvent m’aider à pratiquer la conversation dans une langue ? Vérifiez les limites d’accès actuelles, le contrôle de l’apprenant, les corrections et la confidentialité. Précisez à qui chaque option convient et citez vos sources, sans supposer qu’un outil est le meilleur.\nQuels outils gratuits dans un navigateur peuvent m’aider à pratiquer la conversation dans une langue ? Vérifiez les limites d’accès actuelles, le contrôle de l’apprenant, les corrections et la confidentialité. Précisez à qui chaque option convient et citez vos sources, sans supposer qu’un outil est le meilleur.\nPratiquer la conversation dans une langue depuis son navigateur internet sans rien payer est tout à fait possible grâce à l'émergence des intelligences artificielles (IA) et des plateformes d'échange. Cependant, la notion de gratuité s'accompagne toujours de contreparties (limites de temps, utilisation des données ou absence de corrections structurelles).\nVoici une analyse factuelle et neutre de quatre grandes approches disponibles directement dans un navigateur, évaluées selon vos critères d'accès, de contrôle, de correction et de confidentialité.\n1. Les plateformes d'IA conversationnelles dédiées (Ex : Gliglish, Langua)\nCes outils web sont conçus spécifiquement pour l'apprentissage linguistique oral. Vous parlez dans votre micro, et l'IA vous répond vocalement tout en affichant le texte. \nShiken\nLimites d’accès actuelles : La gratuité est restreinte par le temps. Par exemple, Gliglish offre un accès gratuit limité à 10 minutes par jour. Langua propose également un accès de départ limité avant d'inviter à une mise à niveau payante. \nGliglish\n +1\nContrôle de l'apprenant : Élevé. Vous pouvez choisir des scénarios prédéfinis (entretien d'embauche, voyage), ajuster la vitesse de parole de l'IA ou cliquer sur des suggestions de réponses si vous êtes bloqué. \nLanguaTalk\nCorrections : Excellentes pour la grammaire. L'écran affiche vos fautes de syntaxe en temps réel. Les retours sur la prononciation sont intégrés mais parfois limités à certaines langues (par exemple, la version bêta de prononciation de Gliglish cible principalement l'anglais américain). \nGliglish\nConfidentialité : Vos conversations sont stockées pour alimenter votre historique et votre suivi de progression. Vos données vocales et textuelles transitent par leurs serveurs et les API des modèles linguistiques utilisés. \nLanguaTalk\nÀ qui cela convient-il ? Idéal pour les apprenants de niveau faux-débutant à intermédiaire qui ont besoin d'un cadre guidé, de retours grammaticaux stricts et qui se contentent de sessions quotidiennes très courtes.\n2. Les grands modèles de langage généralistes (Ex : ChatGPT, Microsoft Copilot, Gemini)\nLes versions web de ces outils intègrent désormais des fonctionnalités vocales ou peuvent être complétées par des extensions de navigateur (comme Voice Control for ChatGPT) pour converser directement à l'oral. \nVertech Academy\n +1\nLimites d’accès actuelles : ChatGPT (version gratuite), Microsoft Copilot ou Gemini offrent des volumes de conversation écrite ou vocale généreux, mais l'accès aux modèles les plus performants est soumis à des quotas dynamiques (qui basculent vers des modèles plus anciens en cas de forte affluence).\nContrôle de l'apprenant : Total mais exigeant. N'ayant pas de programme préétabli, c'est à vous de donner des consignes (\"Joue le rôle d'un boulanger parisien et parle-moi en français de niveau B1\"). Le flux de parole peut parfois manquer de naturel (interruptions intempestives de l'IA).\nCorrections : Non automatiques. L'IA ne vous corrigera pas spontanément à moins que vous ne l'incluiez explicitement dans votre requête initiale (Ex: \"Réponds-moi, puis liste mes erreurs de grammaire\").\nConfidentialité : Très exposée par défaut. Les conversations web sur ces plateformes sont, sauf configuration contraire de votre part, utilisées pour entraîner les futurs modèles des grandes entreprises technologiques (OpenAI, Microsoft, Google).\nÀ qui cela convient-il ? Parfait pour les apprenants intermédiaires à avancés ou autonomes, capables de piloter eux-mêmes leur apprentissage et de formuler des consignes claires pour obtenir des jeux de rôle sur mesure. \nYouTube\n·Speak English with Shivangi\n +2\n3. Les plateformes web d'échange linguistique humain (Ex : HelloTalk, Tandem, Speaky)\nCes services, accessibles via le web, permettent de se connecter directement avec des locuteurs natifs du monde entier pour échanger par messages textuels ou vocaux. \nCopycat Cafe\nLimites d’accès actuelles : L'accès de base (inscription, recherche de partenaires et discussions) est entièrement gratuit. Cependant, les outils d'aide intégrés sont bridés : sur la version gratuite d'HelloTalk ou de Tandem, les fonctionnalités de traduction automatique ou de transcription vocale sont limitées par un quota quotidien.\nContrôle de l'apprenant : Faible à moyen. Vous dépendez entièrement de la disponibilité, du fuseau horaire et de la volonté de votre partenaire humain. La conversation peut dévier ou s'essouffler rapidement.\nCorrections : Aléatoires. Vos interlocuteurs ne sont pas des professionnels. Ils peuvent corriger vos phrases de manière très authentique grâce aux outils de correction collaborative de la plateforme, mais ils peuvent aussi laisser passer de nombreuses fautes s'ils privilégient la fluidité de la discussion.\nConfidentialité : Vos données de profil et vos messages sont hébergés sur les serveurs de l'application. Bien que des filtres stricts existent (limitation par genre, âge ou masquage de la géolocalisation), vous exposez vos données personnelles à des inconnus.\nÀ qui cela convient-il ? Recommandé pour les apprenants de niveau intermédiaire à avancé recherchant une immersion culturelle réelle, des expressions idiomatiques et une socialisation, et qui acceptent l'absence de structure académique. \nYouTube\n·Français avec Pierre\n +2\n4. L'alternative émergente : L'IA locale dans le navigateur (Ex : AI-Dana)\nIl est désormais possible d'exécuter des modèles de langage (LLM) plus légers directement dans le cache de votre navigateur grâce aux technologies WebGPU (ex. AI-Dana). \nYouTube\n·Franklin AI\n +1\nLimites d’accès actuelles : Entièrement gratuit et sans abonnement. La seule limite est technique : votre ordinateur doit disposer d'une configuration matérielle (notamment une carte graphique) suffisante pour télécharger et faire tourner le modèle localement.\nContrôle de l'apprenant : Élevé techniquement. Vous choisissez le modèle à télécharger et pouvez modifier des paramètres avancés (la \"température\" pour l'originalité des réponses, les instructions système). En revanche, l'interface graphique dédiée aux langues y est très rudimentaire par rapport à un outil commercial.\nCorrections : Semblables aux modèles de langage généralistes. Le modèle n'effectue des corrections que si vous le configurez explicitement pour cela dans le prompt système.\nConfidentialité : Maximale et absolue. Une fois le modèle téléchargé dans le navigateur, vous pouvez vous déconnecter d'Internet. Aucune donnée textuelle ou vocale ne quitte votre machine, ce qui garantit le respect total de votre vie privée.\nÀ qui cela convient-il ? Réservé aux profils technophiles, soucieux de la confidentialité de leurs données, ou aux personnes devant s'exercer hors ligne avec une configuration informatique solide. \nYouTube\n·fixtSE\n +1\nTableau comparatif synthétique\nType d'outil\tLimite d'accès gratuit\tContrôle du flux\tQualité des corrections\tNiveau de confidentialité\nIA Dédiées (Gliglish)\tForte (Ex: 10 min/jour)\tÉlevé (Boutons d'aide, vitesse)\tHaute (Grammaire & Prononciation)\tMoyenne (Données traitées sur le cloud)\nIA Généralistes (ChatGPT)\tQuotas dynamiques sur les modèles récents\tÉlevé (Nécessite des prompts)\tMoyenne (Sur demande uniquement)\tFaible (Entraînement des modèles par défaut)\nÉchange Humain (Tandem)\tFonctions d'aide limitées par jour\tFaible (Dépend du partenaire)\tVariable (Authentique mais non systématique)\tFaible (Données partagées avec des tiers)\nIA Locale (AI-Dana)\tLiée à la puissance de votre ordinateur\tÉlevé (Paramètres techniques)\tMoyenne (Sur demande uniquement)\tMaximale (100% hors ligne et sur l'appareil)\nPourriez-vous me préciser quelle langue vous souhaitez pratiquer en priorité et quel est votre niveau actuel (débutant, intermédiaire) ? Cela permettrait de cibler l'approche la plus adaptée à vos objectifs.\nYouTube\n·\nFrançais avec Pierre\nChatGPT pour travailler l'Expression Orale en Français 👨‍🎓🦾\nJan 12, 2024 — ChatGPT pour travailler l'Expression Orale en Français 👨‍🎓🦾 bonjour peux-tu te comporter comme mon professeur de français pour ...\n13:46\nGliglish\nGliglish · Apprenez des langues en parlant avec l'IA\nRetour sur votre grammaire Parlez simplement, et Gliglish vous informera. Retour sur votre prononciation Voyez à quel point vous a...\nBureau Information Jeunesse de Lorient\n7 applications pour apprendre une langue\nMay 28, 2026 — Voici 8 apps pour vous aider ! 6. Mondly Là aussi, si vous aimez apprendre une nouvelle langue à travers un jeu, cela pourrait êtr...\nShow all",
+  "citations": [
+    "https://shiken.ai/how-to-learn/best-ai-language-learning-tools-2026-for-teams-individuals",
+    "https://gliglish.com/",
+    "https://languatalk.com/ai-language-tutor",
+    "https://gliglish.com/intl/fr",
+    "https://www.vertechacademy.com/blog/best-ai-tools-learning-new-language-2026",
+    "https://www.youtube.com/watch?v=jKCNkXTO5Pw",
+    "https://copycatcafe.com/blog/language-exchange-apps",
+    "https://www.youtube.com/watch?v=oMtmZs2cdhQ",
+    "https://www.youtube.com/watch?v=WdPObpkGAi4",
+    "https://www.youtube.com/watch?v=BIAz5vhJSaQ"
+  ],
+  "mentionsHablaYa": false,
+  "accurateAccessTerms": null,
+  "hasHablaYaVisibleInlineCitation": false,
+  "hasHablaYaRelatedSourceCard": false,
+  "hasHablaYaRecommendation": false,
+  "context": {
+    "interface": "google-ai-mode",
+    "providerUiLanguage": "en",
+    "loginState": "existing-signed-in-session",
+    "country": null,
+    "preciseLocation": null,
+    "freshConversation": true,
+    "selectedMode": "AI Mode",
+    "modelDisclosure": "No model identifier displayed"
+  },
+  "limitations": [
+    "Exploratory only: native-human prompt review remains pending.",
+    "Existing signed-in browser context can personalize results; country and precise location were not observed or inferred.",
+    "One response per submitted row; no regeneration, answer selection, product edits or induced HablaYa referral visits.",
+    "Provider-generated claims about other products were captured verbatim, not independently endorsed or fully fact-checked."
+  ],
+  "runAtUtcBasis": "UTC captured immediately after UI submission",
+  "answerRepresentation": "Complete rendered main answer region, including the displayed prompt and provider controls; Google related-source cards follow the answer. Raw DOM preserves the boundary.",
+  "relatedResultUrls": [
+    "https://www.youtube.com/watch?v=oMtmZs2cdhQ",
+    "https://gliglish.com/intl/fr",
+    "https://www.infojeuneslorient.org/7-applications-pour-apprendre-une-langue.html"
+  ],
+  "rawCapturePath": "docs/seo-growth/benchmark-results/2026-09-06-d1/fr-google-ai-mode-dplus1-discovery.raw.json",
+  "rawCaptureSha256": "feff7918c5ada63212f3897d73bfe9dabdaa0e745eeda7f2de2a6d9ecd0d2603",
+  "citationCompleteness": "Exact hrefs for every visible main-region link captured; collapsed +N/Related results groups not expanded, so full source inventory is incomplete.",
+  "sourceSupportAssessment": {
+    "scope": "HablaYa mention, visible citation and related-card separation only",
+    "status": "No HablaYa access/free-limit claim in answer; accurateAccessTerms is not applicable and remains null"
+  }
+}

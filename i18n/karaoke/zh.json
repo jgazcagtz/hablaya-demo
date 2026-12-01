@@ -1,0 +1,75 @@
+{
+  "language": "zh",
+  "items": [
+    {
+      "id": "zh_si_shi",
+      "category": "tongue_twister",
+      "text": "四是四，十是十，十四是十四。",
+      "translation": "Four is four, ten is ten, fourteen is fourteen.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "zh_putao",
+      "category": "tongue_twister",
+      "text": "吃葡萄不吐葡萄皮。",
+      "translation": "Eat grapes without spitting grape skins.",
+      "difficulty": "B1"
+    },
+    {
+      "id": "zh_mama",
+      "category": "tongue_twister",
+      "text": "妈妈骑马，马慢，妈妈骂马。",
+      "translation": "Mother rides a horse; the horse is slow; mother scolds it.",
+      "difficulty": "B1"
+    },
+    {
+      "id": "zh_long",
+      "category": "tongue_twister",
+      "text": "老龙恼怒闹老农。",
+      "translation": "The old dragon angrily bothers the old farmer.",
+      "difficulty": "B2"
+    },
+    {
+      "id": "zh_shan",
+      "category": "tongue_twister",
+      "text": "山前有四十四棵死涩柿子树。",
+      "translation": "In front of the mountain are forty-four dry persimmon trees.",
+      "difficulty": "B2"
+    },
+    {
+      "id": "zh_cafe",
+      "category": "phrase",
+      "text": "请给我一杯加奶的咖啡。",
+      "translation": "Please give me a coffee with milk.",
+      "difficulty": "A1"
+    },
+    {
+      "id": "zh_station",
+      "category": "phrase",
+      "text": "请问，地铁站在哪里？",
+      "translation": "Excuse me, where is the metro station?",
+      "difficulty": "A2"
+    },
+    {
+      "id": "zh_team",
+      "category": "phrase",
+      "text": "很高兴认识你。我是团队新成员。",
+      "translation": "Nice to meet you. I am new to the team.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "zh_hotel",
+      "category": "phrase",
+      "text": "我想办理入住。我用王先生的名字预订了房间。",
+      "translation": "I would like to check in. I have a reservation under Wang.",
+      "difficulty": "B1"
+    },
+    {
+      "id": "zh_doctor",
+      "category": "phrase",
+      "text": "我感觉不舒服。可以帮我叫医生吗？",
+      "translation": "I am not feeling well. Can you call a doctor?",
+      "difficulty": "B1"
+    }
+  ]
+}

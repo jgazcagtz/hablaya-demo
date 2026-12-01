@@ -1,0 +1,75 @@
+{
+  "language": "de",
+  "items": [
+    {
+      "id": "de_fischers",
+      "category": "tongue_twister",
+      "text": "Fischers Fritz fischt frische Fische.",
+      "translation": "Fischer Fritz catches fresh fish.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "de_blaukraut",
+      "category": "tongue_twister",
+      "text": "Blaukraut bleibt Blaukraut und Brautkleid bleibt Brautkleid.",
+      "translation": "Red cabbage remains red cabbage and wedding dress remains wedding dress.",
+      "difficulty": "B1"
+    },
+    {
+      "id": "de_zehn_ziegen",
+      "category": "tongue_twister",
+      "text": "Zehn Ziegen zogen zehn Zentner Zucker zum Zoo.",
+      "translation": "Ten goats pulled sugar to the zoo.",
+      "difficulty": "B1"
+    },
+    {
+      "id": "de_schnecken",
+      "category": "tongue_twister",
+      "text": "Schnecken erschrecken, wenn Schnecken an Schnecken schlecken.",
+      "translation": "Snails get startled when snails lick snails.",
+      "difficulty": "B2"
+    },
+    {
+      "id": "de_zwetschgen",
+      "category": "tongue_twister",
+      "text": "Zwischen zwei Zwetschgenzweigen zwitschern zwei Schwalben.",
+      "translation": "Two swallows chirp between two plum branches.",
+      "difficulty": "B2"
+    },
+    {
+      "id": "de_cafe",
+      "category": "phrase",
+      "text": "Einen Kaffee mit Milch, bitte.",
+      "translation": "A coffee with milk, please.",
+      "difficulty": "A1"
+    },
+    {
+      "id": "de_station",
+      "category": "phrase",
+      "text": "Entschuldigung, wo ist der Bahnhof?",
+      "translation": "Excuse me, where is the train station?",
+      "difficulty": "A2"
+    },
+    {
+      "id": "de_team",
+      "category": "phrase",
+      "text": "Freut mich. Ich bin neu im Team.",
+      "translation": "Nice to meet you. I am new on the team.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "de_hotel",
+      "category": "phrase",
+      "text": "Ich möchte einchecken. Ich habe eine Reservierung auf den Namen Müller.",
+      "translation": "I would like to check in. I have a reservation under Müller.",
+      "difficulty": "B1"
+    },
+    {
+      "id": "de_doctor",
+      "category": "phrase",
+      "text": "Mir geht es nicht gut. Können Sie bitte einen Arzt rufen?",
+      "translation": "I am not feeling well. Can you call a doctor, please?",
+      "difficulty": "B1"
+    }
+  ]
+}

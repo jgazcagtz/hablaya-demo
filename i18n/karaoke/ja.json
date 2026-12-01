@@ -1,0 +1,75 @@
+{
+  "language": "ja",
+  "items": [
+    {
+      "id": "ja_namugi",
+      "category": "tongue_twister",
+      "text": "生麦生米生卵。",
+      "translation": "Raw wheat, raw rice, raw egg.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "ja_tonari",
+      "category": "tongue_twister",
+      "text": "隣の客はよく柿食う客だ。",
+      "translation": "The customer next door often eats persimmons.",
+      "difficulty": "B1"
+    },
+    {
+      "id": "ja_pajama",
+      "category": "tongue_twister",
+      "text": "赤パジャマ青パジャマ黄パジャマ。",
+      "translation": "Red pajamas, blue pajamas, yellow pajamas.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "ja_bus",
+      "category": "tongue_twister",
+      "text": "バスガス爆発。",
+      "translation": "Bus gas explosion.",
+      "difficulty": "B1"
+    },
+    {
+      "id": "ja_niwa",
+      "category": "tongue_twister",
+      "text": "裏庭には二羽、庭には二羽にわとりがいる。",
+      "translation": "There are two chickens in the backyard and two in the yard.",
+      "difficulty": "B2"
+    },
+    {
+      "id": "ja_cafe",
+      "category": "phrase",
+      "text": "コーヒーを一つお願いします。",
+      "translation": "One coffee, please.",
+      "difficulty": "A1"
+    },
+    {
+      "id": "ja_station",
+      "category": "phrase",
+      "text": "すみません、駅はどこですか。",
+      "translation": "Excuse me, where is the station?",
+      "difficulty": "A2"
+    },
+    {
+      "id": "ja_team",
+      "category": "phrase",
+      "text": "はじめまして。チームに入ったばかりです。",
+      "translation": "Nice to meet you. I am new to the team.",
+      "difficulty": "A2"
+    },
+    {
+      "id": "ja_hotel",
+      "category": "phrase",
+      "text": "チェックインしたいです。田中の名前で予約しています。",
+      "translation": "I would like to check in. I have a reservation under Tanaka.",
+      "difficulty": "B1"
+    },
+    {
+      "id": "ja_doctor",
+      "category": "phrase",
+      "text": "具合が悪いです。医者を呼んでいただけますか。",
+      "translation": "I am not feeling well. Could you call a doctor?",
+      "difficulty": "B1"
+    }
+  ]
+}

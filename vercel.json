@@ -1,0 +1,285 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/chat.js":             { "maxDuration": 60 },
+    "api/tts.js":              { "maxDuration": 60 },
+    "api/stt.js":              { "maxDuration": 30 },
+    "api/voice/*token.js":      { "maxDuration": 10 },
+    "api/voice/agent-session.js": { "maxDuration": 10 },
+    "api/voice/status.js":     { "maxDuration": 10 },
+    "api/voice/session-complete.js": { "maxDuration": 10 },
+    "api/voice/align.js":      { "maxDuration": 30 },
+    "api/voice/isolate.js":    { "maxDuration": 30 },
+    "api/voice/clone.js":      { "maxDuration": 60 },
+    "api/plan.js":             { "maxDuration": 60 },
+    "api/progress.js":         { "maxDuration": 20 },
+    "api/me.js":               { "maxDuration": 10 },
+    "api/support/claim.js":    { "maxDuration": 10 },
+    "api/stripe/checkout-session.js": { "maxDuration": 10 },
+    "api/webhooks/*.js":       { "maxDuration": 10 },
+    "api/newsletter.js":       { "maxDuration": 15 },
+    "api/newsletter/confirm.js": { "maxDuration": 15 },
+    "api/newsletter-reconcile.js": { "maxDuration": 60 },
+    "api/retention.js":        { "maxDuration": 15 },
+    "api/retention/unsubscribe.js": { "maxDuration": 10 },
+    "api/retention-dispatch.js": { "maxDuration": 60 },
+    "api/track.js":            { "maxDuration": 10 },
+    "api/vocab.js":            { "maxDuration": 10 },
+    "api/{vocab-audio,practice-audio}.js": { "maxDuration": 60 },
+    "api/{game-audio,mission-audio}.js": { "maxDuration": 60 },
+    "api/explain.js":          { "maxDuration": 30 },
+    "api/translate.js":        { "maxDuration": 25 },
+    "api/lessons.js":          { "maxDuration": 10 },
+    "api/conversations.js":    { "maxDuration": 20 },
+    "api/gamification.js":     { "maxDuration": 10 },
+    "api/pronunciation.js":    { "maxDuration": 30 },
+    "api/drills.js":           { "maxDuration": 60 },
+    "api/mastery/*.js":       { "maxDuration": 60 },
+    "api/course-promote.js":  { "maxDuration": 10 },
+    "api/games.js":            { "maxDuration": 10 },
+    "api/game-rankings.js":    { "maxDuration": 10 },
+    "api/media/{sound-effect,transcribe}.js": { "maxDuration": 30 },
+    "api/media/music.js":      { "maxDuration": 60 },
+    "api/media/visual.js":     { "maxDuration": 10 },
+
+    "api/leagues.js":          { "maxDuration": 10 },
+    "api/{games-rankings-ttl,leagues-rollover,voice-health,referral}.js": { "maxDuration": 60 },
+    "api/persist-reconcile.js":{ "maxDuration": 60 },
+    "api/data-export-worker.js":{ "maxDuration": 300 },
+    "api/admin/{acquisition-report,external-refs-backfill}.js":{ "maxDuration": 300 },
+    "api/{illustrate,story}.js": { "maxDuration": 60 },
+    "api/{cafe,karaoke}.js":   { "maxDuration": 30 },
+    "api/admin/users.js":      { "maxDuration": 20 },
+    "api/placement/**/*.js":   { "maxDuration": 60 },
+    "api/story/answer.js":     { "maxDuration": 10 }
+  },
+  "crons": [
+    { "path": "/api/leagues-rollover", "schedule": "59 23 * * 0" },
+    { "path": "/api/games-rankings-ttl", "schedule": "30 0 * * *" },
+    { "path": "/api/persist-reconcile", "schedule": "*/15 * * * *" },
+    { "path": "/api/data-export-worker", "schedule": "*/5 * * * *" },
+    { "path": "/api/placement/cleanup", "schedule": "0 4 * * *" },
+    { "path": "/api/voice-health", "schedule": "0 6 * * *" },
+    { "path": "/api/retention-dispatch", "schedule": "0 * * * *" },
+    { "path": "/api/newsletter-reconcile", "schedule": "30 * * * *" }
+  ],
+  "regions": ["iad1"],
+  "redirects": [],
+  "rewrites": [
+    { "source": "/sitemap",             "destination": "/sitemap.xml" },
+    { "source": "/sitemap/",            "destination": "/sitemap.xml" },
+    { "source": "/sitemap_index.xml",   "destination": "/sitemap.xml" },
+    { "source": "/blog",                "destination": "/blog/index.html" },
+    { "source": "/blog/:lang",          "destination": "/blog/:lang/index.html" },
+    { "source": "/blog/:lang/hablaya-is-the-best", "destination": "/blog/:lang/hablaya-is-the-best/index.html" },
+    { "source": "/blog/:lang/:slug",    "destination": "/blog/:lang/:slug/index.html" },
+    { "source": "/learn/:lang",         "destination": "/learn/:lang/index.html" },
+    { "source": "/about",               "destination": "/about.html" },
+    { "source": "/about/",              "destination": "/about.html" },
+    { "source": "/editorial-methodology", "destination": "/editorial-methodology.html" },
+    { "source": "/editorial-methodology/", "destination": "/editorial-methodology.html" },
+    { "source": "/product-testing",      "destination": "/product-testing.html" },
+    { "source": "/product-testing/",     "destination": "/product-testing.html" },
+    { "source": "/privacy",             "destination": "/privacy.html" },
+    { "source": "/privacy-policy",      "destination": "/privacy.html" },
+    { "source": "/terms",               "destination": "/terms.html" },
+    { "source": "/terms-of-service",    "destination": "/terms.html" },
+    { "source": "/__/auth/:path*",     "destination": "https://hablaya-79760.firebaseapp.com/__/auth/:path*" },
+    { "source": "/__/firebase/:path*", "destination": "https://hablaya-79760.firebaseapp.com/__/firebase/:path*" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Strict-Transport-Security", "value": "max-age=31536000; includeSubDomains; preload" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "geolocation=(), payment=(self \"https://checkout.stripe.com\" \"https://js.stripe.com\"), usb=(), magnetometer=(), gyroscope=(), accelerometer=()" },
+        { "key": "Content-Security-Policy", "value": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self'; upgrade-insecure-requests; script-src 'self' https://js.stripe.com https://www.googletagmanager.com https://apis.google.com; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; media-src 'self' blob: data:; worker-src 'self' blob:; manifest-src 'self'; connect-src 'self' https://api.elevenlabs.io https://api.stripe.com https://checkout.stripe.com https://r.stripe.com https://m.stripe.network https://q.stripe.com https://www.googletagmanager.com https://*.google-analytics.com https://www.gstatic.com https://*.googleapis.com https://*.firebaseio.com https://*.firebaseapp.com wss://*.firebaseio.com wss://api.elevenlabs.io; frame-src 'self' https://js.stripe.com https://hooks.stripe.com https://checkout.stripe.com https://*.firebaseapp.com https://accounts.google.com https://www.google.com" }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    },
+    {
+      "source": "/voice-clips/manifest.json",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=300, must-revalidate" }]
+    },
+    {
+      "source": "/voice-clips/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400, s-maxage=31536000, immutable" }]
+    },
+    {
+      "source": "/characters/anchors/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400, s-maxage=31536000, immutable" }]
+    },
+    {
+      "source": "/course-v3/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400" }]
+    },
+    {
+      "source": "/api/config",
+      "headers": [
+        { "key": "Access-Control-Allow-Headers", "value": "Authorization, Content-Type, X-Language" },
+        { "key": "Access-Control-Allow-Methods", "value": "GET, OPTIONS" },
+        { "key": "Cache-Control", "value": "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400" }
+      ]
+    },
+    {
+      "source": "/api/game-rankings",
+      "headers": [
+        { "key": "Access-Control-Allow-Headers", "value": "Authorization, Content-Type, X-Language" },
+        { "key": "Access-Control-Allow-Methods", "value": "GET, OPTIONS" },
+        { "key": "Cache-Control", "value": "public, max-age=30, s-maxage=60, stale-while-revalidate=120" }
+      ]
+    },
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Headers", "value": "Authorization, Content-Type, X-Language" },
+        { "key": "Access-Control-Allow-Methods", "value": "GET, POST, DELETE, OPTIONS" },
+        { "key": "Cache-Control", "value": "no-store" }
+      ]
+    },
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        { "key": "Content-Type", "value": "application/xml; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/sitemap",
+      "headers": [
+        { "key": "Content-Type", "value": "application/xml; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/sitemap/",
+      "headers": [
+        { "key": "Content-Type", "value": "application/xml; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/sitemap_index.xml",
+      "headers": [
+        { "key": "Content-Type", "value": "application/xml; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/robots.txt",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/script.min.js",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=300, must-revalidate" }]
+    },
+    {
+      "source": "/index.html",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    },
+    {
+      "source": "/app.html",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    },
+    {
+      "source": "/privacy",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    },
+    {
+      "source": "/privacy.html",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    },
+    {
+      "source": "/privacy-policy",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    },
+    {
+      "source": "/terms",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    },
+    {
+      "source": "/terms.html",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    },
+    {
+      "source": "/terms-of-service",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    },
+    {
+      "source": "/about",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    },
+    {
+      "source": "/about/",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    },
+    {
+      "source": "/about.html",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    },
+    {
+      "source": "/editorial-methodology",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    },
+    {
+      "source": "/editorial-methodology/",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    },
+    {
+      "source": "/editorial-methodology.html",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    },
+    {
+      "source": "/product-testing",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    },
+    {
+      "source": "/product-testing/",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    },
+    {
+      "source": "/product-testing.html",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    },
+    {
+      "source": "/admin.html",
+      "headers": [{ "key": "Cache-Control", "value": "no-store" }]
+    },
+    {
+      "source": "/admin-dashboard.js",
+      "headers": [{ "key": "Cache-Control", "value": "no-store" }]
+    },
+    {
+      "source": "/sw.js",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    },
+    {
+      "source": "/admin.css",
+      "headers": [{ "key": "Cache-Control", "value": "no-store" }]
+    },
+    {
+      "source": "/style.min.css",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=300, must-revalidate" }]
+    },
+    {
+      "source": "/app/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=300, must-revalidate" }]
+    },
+    {
+      "source": "/i18n/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=300, must-revalidate" }]
+    }
+  ]
+}

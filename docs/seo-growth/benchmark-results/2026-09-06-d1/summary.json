@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-09-06",
+  "benchmarkDay": "D+1",
+  "finalizedAtUtc": "2026-09-06T15:35:31.523Z",
+  "status": "partial-exploratory-pending-prompt-review-and-browser-recovery",
+  "plannedSlots": 24,
+  "counts": {
+    "completed": 7,
+    "unavailableLoginRequired": 12,
+    "pending": 5,
+    "pendingSubmittedUncaptured": 2,
+    "pendingUnsubmitted": 3
+  },
+  "byProvider": {
+    "chatgpt-search": {
+      "completed": 1,
+      "unavailableLoginRequired": 0,
+      "pending": 5
+    },
+    "perplexity": {
+      "completed": 0,
+      "unavailableLoginRequired": 6,
+      "pending": 0
+    },
+    "google-ai-mode": {
+      "completed": 6,
+      "unavailableLoginRequired": 0,
+      "pending": 0
+    },
+    "bing-copilot": {
+      "completed": 0,
+      "unavailableLoginRequired": 6,
+      "pending": 0
+    }
+  },
+  "hablaYaObservations": {
+    "completedResponseDenominator": 7,
+    "answerBodyMentions": 0,
+    "visibleInlineCitations": 0,
+    "recommendations": 0,
+    "relatedSourceCards": 1,
+    "relatedSourceRowIds": [
+      "en-google-ai-mode-dplus1-pronunciation"
+    ],
+    "accessTermsAccuracyEvaluableResponses": 0,
+    "accurateAccessTerms": null
+  },
+  "dayComparison": {
+    "matchedCompletedRows": 1,
+    "pair": "en-google-ai-mode-discovery",
+    "finding": "No HablaYa answer-body mention or visible inline citation on either captured date. The D+1 pronunciation related card has no completed D0 counterpart. This matrix does not establish a citation increase, volatility rate, causal SEO lift or activated-user impact."
+  },
+  "modelMix": "Completed ChatGPT EN discovery used 6 Pro with Search. Two later submitted but uncaptured rows used GPT-5.6 Sol / 5.6 Instantánea with Search. Google AI Mode did not display model IDs.",
+  "limitations": [
+    "Exploratory only: native-human prompt review remains pending.",
+    "Existing signed-in browser context can personalize results; country and precise location were not observed or inferred.",
+    "One response per submitted row; no regeneration, answer selection, product edits or induced HablaYa referral visits.",
+    "Provider-generated claims about other products were captured verbatim, not independently endorsed or fully fact-checked.",
+    "Google related cards are counted separately from answer-body mentions, recommendations and visible inline citations.",
+    "Pending rows are excluded from all answer-result denominators; browser tab titles do not prove a complete captured answer.",
+    "Provider login gates were observed once per provider and shared across six unsubmitted slots; no new accounts or access purchases."
+  ],
+  "pendingRows": [
+    {
+      "id": "en-chatgpt-search-dplus1-pronunciation",
+      "submitted": true,
+      "reason": "submitted_response_capture_blocked_by_browser_transport",
+      "browserTabId": "1622756302",
+      "conversationUrl": "https://chatgpt.com/c/6a9d86d1-3ea8-83e8-bad3-fd6268f1efb0",
+      "runAtUtc": "2026-09-06T15:29:20.762Z",
+      "actualModel": "GPT-5.6 Sol / 5.6 Instantánea"
+    },
+    {
+      "id": "fr-chatgpt-search-dplus1-discovery",
+      "submitted": true,
+      "reason": "submitted_response_capture_blocked_by_browser_transport",
+      "browserTabId": "1622756312",
+      "conversationUrl": "https://chatgpt.com/c/6a9d870e-a0a4-83e8-80f4-4e2f8fe9d2cc",
+      "runAtUtc": "2026-09-06T15:30:24.438Z",
+      "actualModel": "GPT-5.6 Sol / 5.6 Instantánea"
+    },
+    {
+      "id": "fr-chatgpt-search-dplus1-pronunciation",
+      "submitted": false,
+      "reason": "not_submitted_browser_transport_unavailable",
+      "browserTabId": "1622756315",
+      "conversationUrl": null,
+      "runAtUtc": null,
+      "actualModel": null
+    },
+    {
+      "id": "ko-chatgpt-search-dplus1-discovery",
+      "submitted": false,
+      "reason": "not_submitted_browser_transport_unavailable",
+      "browserTabId": null,
+      "conversationUrl": null,
+      "runAtUtc": null,
+      "actualModel": null
+    },
+    {
+      "id": "ko-chatgpt-search-dplus1-pronunciation",
+      "submitted": false,
+      "reason": "not_submitted_browser_transport_unavailable",
+      "browserTabId": null,
+      "conversationUrl": null,
+      "runAtUtc": null,
+      "actualModel": null
+    }
+  ],
+  "artifactPrivacy": "Only benchmark prompts, answer-region text/DOM, exact public citation hrefs and owned conversation IDs are preserved. No sidebar/history, account identity, credentials, inferred location or visitor identifiers.",
+  "validation": {
+    "allPromptsMatchManifest": true,
+    "allCompletedRawHashesVerified": true,
+    "d0RowsPreserved": true
+  }
+}

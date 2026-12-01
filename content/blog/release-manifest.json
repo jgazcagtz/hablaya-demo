@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "releaseVersion": "seo-growth-2026-08-15-v1",
+  "experiment": {
+    "priorCohort": "seo-recovery-2026-08-01-v2",
+    "priorStatus": "superseded",
+    "supersededOn": "2026-08-15",
+    "replacementCohort": "seo-growth-2026-08-15-v1",
+    "replacementStatus": "superseded",
+    "note": "The prior cohort history and locked holdout remain unchanged. Replacement attribution starts at production deployment dpl_BhjCzbjpMCCdncVJAT8WAmKDYHzz for Git SHA b64ec47b8ac3a93a0afb7276aa089068cba297d4.",
+    "closedOn": "2026-09-05",
+    "closureReason": "Overlapping changes and missing baseline exports prevent causal interpretation. Retained as descriptive history."
+  },
+  "baseline": {
+    "file": "baselines/legacy-sanitized-v1.json",
+    "version": "legacy-sanitized-v1",
+    "sanitizedModified": "2026-07-14",
+    "algorithm": "sha256-stable-json-v1",
+    "contentHash": "bdd888e43fe0725f51a551ef22db8f8b42676437a903005fde582cd30d7ed846"
+  },
+  "cohorts": [
+    {
+      "id": 1,
+      "locales": [
+        "en",
+        "es",
+        "fr",
+        "ko"
+      ],
+      "reviewStatus": "reviewed",
+      "reviewScope": "Six topic-specific cornerstone candidates passed implementation and adversarial editorial QA; no external credential is claimed.",
+      "releaseState": "candidate",
+      "reviewedSlugs": [
+        "hablaya-is-the-best",
+        "pwa-language-learning-app",
+        "ai-speaking-partner",
+        "free-ai-conversation-tutor",
+        "ai-pronunciation-feedback",
+        "best-language-learning-routine",
+        "english-pronunciation-for-spanish-speakers",
+        "spanish-ser-estar-speaking-practice",
+        "dele-ielts-speaking-exam-practice-with-ai",
+        "speaking-anxiety-how-to-overcome"
+      ]
+    },
+    {
+      "id": 2,
+      "locales": [
+        "pt",
+        "zh",
+        "tr",
+        "ja"
+      ],
+      "reviewStatus": "pending",
+      "reviewScope": "Candidate translations remain draft until locale review.",
+      "releaseState": "baseline",
+      "reviewedSlugs": []
+    },
+    {
+      "id": 3,
+      "locales": [
+        "ar",
+        "de",
+        "it",
+        "nl"
+      ],
+      "reviewStatus": "pending",
+      "reviewScope": "Candidate translations remain draft until locale review.",
+      "releaseState": "baseline",
+      "reviewedSlugs": []
+    },
+    {
+      "id": 4,
+      "locales": [
+        "hi",
+        "id",
+        "pl",
+        "ru"
+      ],
+      "reviewStatus": "pending",
+      "reviewScope": "Candidate translations remain draft until locale review.",
+      "releaseState": "baseline",
+      "reviewedSlugs": []
+    }
+  ],
+  "holdouts": [
+    {
+      "id": "cornerstone-cohort-1-holdout-v2",
+      "cohortId": 1,
+      "locked": true,
+      "percent": 20,
+      "strategy": "locale-stratified-v1",
+      "salt": "hablaya-seo-recovery-v1-expansion-600995",
+      "eligiblePopulation": "All 40 reviewed candidate URLs in cohort 1; global correctness and metadata hygiene still apply to controls.",
+      "eligibleUrlCount": 40,
+      "selectedUrlCount": 8,
+      "urls": [
+        "/blog/en/ai-speaking-partner/",
+        "/blog/en/speaking-anxiety-how-to-overcome/",
+        "/blog/es/ai-speaking-partner/",
+        "/blog/es/pwa-language-learning-app/",
+        "/blog/fr/dele-ielts-speaking-exam-practice-with-ai/",
+        "/blog/fr/hablaya-is-the-best/",
+        "/blog/ko/hablaya-is-the-best/",
+        "/blog/ko/spanish-ser-estar-speaking-practice/"
+      ]
+    }
+  ],
+  "priorityPromotions": [
+    {
+      "url": "/blog/en/best-free-ai-language-tutor/",
+      "approved": true,
+      "reviewStatus": "reviewed",
+      "releaseState": "candidate",
+      "approvedOn": "2026-08-01",
+      "evidenceSource": "search-console-pages-2026-07-31",
+      "endsHoldoutControl": false,
+      "reason": "English search demand supports a reviewed, query-specific replacement for the legacy template."
+    },
+    {
+      "url": "/blog/en/ai-pronunciation-feedback/",
+      "approved": true,
+      "reviewStatus": "reviewed",
+      "releaseState": "candidate",
+      "approvedOn": "2026-08-01",
+      "evidenceSource": "search-console-pages-2026-07-31",
+      "endsHoldoutControl": false,
+      "reason": "English pronunciation demand supports the materially revised, reproducible guide."
+    },
+    {
+      "url": "/blog/en/pwa-language-learning-app/",
+      "approved": true,
+      "reviewStatus": "reviewed",
+      "releaseState": "candidate",
+      "approvedOn": "2026-08-01",
+      "evidenceSource": "search-console-pages-2026-07-31",
+      "endsHoldoutControl": false,
+      "reason": "English PWA demand supports the materially revised installability and offline-boundary guide."
+    },
+    {
+      "url": "/blog/en/ai-speaking-partner/",
+      "approved": true,
+      "reviewStatus": "reviewed",
+      "releaseState": "candidate",
+      "approvedOn": "2026-08-01",
+      "evidenceSource": "search-console-pages-2026-07-31",
+      "endsHoldoutControl": true,
+      "reason": "Current English search evidence justifies ending control status for the reviewed acquisition revision."
+    },
+    {
+      "url": "/blog/en/how-to-learn-a-language-with-ai/",
+      "approved": true,
+      "reviewStatus": "reviewed",
+      "releaseState": "candidate",
+      "approvedOn": "2026-08-15",
+      "evidenceSource": "search-console-pages-2026-07-14",
+      "endsHoldoutControl": false,
+      "reason": "The replacement is a speaking-first weekly learning loop with original examples, measurable checks, privacy guidance, and explicit limits."
+    }
+  ],
+  "redirects": [],
+  "promotion": {
+    "rule": "A locale cohort may change to candidate only after reviewStatus is reviewed and reviewedSlugs lists each approved slug. Exact priority URLs require their own reviewed approval; a promotion that leaves a historical control must say so explicitly. The locked holdout record is never regenerated implicitly.",
+    "baselineFallback": "Every URL not explicitly released continues to render the versioned baseline and remains published and indexable."
+  },
+  "growthRelease": {
+    "manifest": "../seo-growth/release.json",
+    "candidates": "../seo-growth/candidates.json",
+    "default": "preserve-current-public-content"
+  }
+}

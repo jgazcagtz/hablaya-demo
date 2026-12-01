@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-09-06T15:23:37.100Z",
+  "phase": "partial_stabilization",
+  "immutableDay0Utc": "2026-09-06T01:08:01.089Z",
+  "earliestHealthyObservationStartUtc": "2026-09-06T02:14:51.736Z",
+  "completedConsecutiveHealthyDays": 0,
+  "baselineStarted": false,
+  "growthReleaseState": "pending",
+  "snapshots": [
+    {
+      "path": "2026-09-06-acquisition.json",
+      "sha256": "08f36c5a36fb4a892e113553691ba25fd8a8f4ba42160a91c111e4623293cb0c",
+      "observedAtUtc": "2026-09-06T15:01:56.690Z",
+      "bytes": 36138
+    },
+    {
+      "path": "2026-09-06-ledger.json",
+      "sha256": "52c430e8751ffcf804678d82459c48f94fe0697c98e8648ffb1d7620a9b72abb",
+      "observedAtUtc": "2026-09-06T15:09:16.572Z",
+      "bytes": 957
+    },
+    {
+      "path": "2026-09-06-public.json",
+      "sha256": "a0d1c52f72a46eb190f5086153ecbedd31a688f86fe5b77b87d8023eedaece93",
+      "observedAtUtc": "2026-09-06T15:06:06.416Z",
+      "bytes": 7079
+    }
+  ],
+  "hashPolicy": "SHA256 of exact UTF-8 file bytes; Git attributes preserve LF line endings."
+}

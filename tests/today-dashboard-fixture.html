@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es" data-theme="dark" data-lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Today dashboard layout fixture</title>
+  <link rel="stylesheet" href="/fonts.css">
+  <link rel="stylesheet" href="/icons.css">
+  <link rel="stylesheet" href="/tailwind.min.css">
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/course-v3.css?v=3">
+  <style>
+    body.app-shell { min-height: 100dvh; }
+  </style>
+</head>
+<body class="app-shell" data-course-v3="enabled">
+  <script>
+    // Parametrize the gated shape: /tests/today-dashboard-fixture.html?courseV3=disabled
+    // mirrors the production default (app.html ships data-course-v3="disabled"),
+    // while the unchanged default keeps the enabled shape for legacy cases.
+    if (new URLSearchParams(location.search).get('courseV3') === 'disabled') {
+      document.body.dataset.courseV3 = 'disabled';
+    }
+  </script>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="gradient-mesh" aria-hidden="true">
+    <span class="blob-shape blob-1"></span>
+    <span class="blob-shape blob-2"></span>
+    <span class="blob-shape blob-3"></span>
+  </div>
+
+  <header class="app-topbar" role="banner">
+    <a href="#today" class="app-brand" aria-label="HablaYa! home">
+      <img class="brand-logo-img app-brand-logo" src="/icons/hablaya-logo-light.png" alt="HablaYa!" width="118" height="38">
+    </a>
+    <div class="topbar-actions">
+      <button type="button" class="icon-btn" aria-label="Toggle theme">
+        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+      </button>
+      <button type="button" class="user-chip user-chip-btn" aria-label="Profile menu" aria-haspopup="menu" aria-expanded="false">
+        <span class="avatar" aria-hidden="true">A</span>
+        <span class="user-name">Alexandra International Longname</span>
+        <i class="fa-solid fa-chevron-down user-chip-caret" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <nav class="app-sidenav app-sidenav-2026" aria-label="Primary">
+    <ul>
+      <li><a class="active" href="#today" data-view="today" aria-current="page"><i class="fa-solid fa-sun" aria-hidden="true"></i><span>Today</span></a></li>
+      <li><a href="#learn" data-view="learn"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Learn</span></a></li>
+      <li><a href="#talk" data-view="talk"><i class="fa-solid fa-comments" aria-hidden="true"></i><span>Talk</span></a></li>
+      <li><a href="#practice" data-view="practice"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Practice</span></a></li>
+      <li><a href="#you?tab=progress" data-view="you"><i class="fa-solid fa-chart-line" aria-hidden="true"></i><span>Progress</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="main" class="app-main" tabindex="-1" data-active-view="today">
+    <div id="api-down-banner" class="api-down-banner" role="alert" aria-live="assertive">
+      <span class="api-down-icon" aria-hidden="true"><i class="fa-solid fa-triangle-exclamation"></i></span>
+      <span class="api-down-text">Local config is missing 6 public Firebase values. Add them to .env.local, then retry.</span>
+      <button type="button" class="api-down-retry">Retry</button>
+    </div>
+
+    <section class="view" data-view="today">
+      <div class="home-shell home-shell-2026 home-shell-v2 tw:mx-auto tw:w-full tw:max-w-7xl tw:min-w-0 tw:pb-8">
+        <section class="home-greeting ui-tilt" aria-label="Welcome">
+          <div class="greeting-row">
+            <div class="greeting-text">
+              <p class="greeting-eyebrow">Today</p>
+              <h1 class="greeting-title">Ready for one clear speaking win?</h1>
+              <div class="greeting-meta">
+                <span class="meta-chip meta-level"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><strong>B1</strong> target</span>
+                <span class="meta-chip meta-streak is-active"><i class="fa-solid fa-fire" aria-hidden="true"></i><strong>7</strong> day streak</span>
+                <span class="meta-chip meta-free"><i class="fa-solid fa-gift" aria-hidden="true"></i>Free access</span>
+              </div>
+            </div>
+            <div class="greeting-spark" aria-hidden="true">
+              <div class="sparkline"><svg viewBox="0 0 110 36" width="110" height="36"><polyline points="2,30 18,22 34,24 50,14 66,18 82,8 106,12" fill="none" stroke="currentColor" stroke-width="3"/></svg></div>
+              <span class="greeting-spark-caption">7-day XP</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="home-next glass ui-tilt" aria-labelledby="home-next-title">
+          <div class="next-card-row">
+            <div class="next-portrait" aria-hidden="true"><i class="fa-solid fa-comments"></i></div>
+            <div class="next-body">
+              <h2 id="home-next-title" class="next-title">Focus: speaking</h2>
+              <p class="next-sub">Help me practice my weakest skill: speaking. Keep it in English at CEFR A2.</p>
+              <div class="next-actions">
+                <a class="btn-next-primary" href="#talk?mode=voice"><i class="fa-solid fa-microphone" aria-hidden="true"></i><span>Start speaking</span></a>
+                <a class="btn-next-secondary" href="#practice"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Practice first</span></a>
+              </div>
+            </div>
+            <figure class="next-media" aria-hidden="true">
+              <img src="/images/generated/voice-lab-private.webp" alt="" width="1280" height="900" loading="lazy" decoding="async">
+            </figure>
+          </div>
+          <details class="next-disclosure">
+            <summary>Or do something else</summary>
+            <div class="next-alt-chips">
+              <a class="next-alt-chip" href="#vocab"><i class="fa-solid fa-brain" aria-hidden="true"></i><span>Review words</span></a>
+              <a class="next-alt-chip" href="#learn"><i class="fa-solid fa-route" aria-hidden="true"></i><span>Open path</span></a>
+            </div>
+          </details>
+        </section>
+
+        <section class="home-loop home-loop-v2" aria-label="Today's loop">
+          <div class="loop-cell loop-goal" data-slot="loop-goal" role="group" aria-label="Daily XP goal">
+            <div class="loop-goal-meta">
+              <strong>40<span class="loop-goal-sep">/60</span></strong>
+              <span>XP today</span>
+            </div>
+          </div>
+          <div class="loop-cell loop-vocab loop-reviews">
+            <a class="loop-vocab-link is-due" href="#vocab"><i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i><strong>2</strong><span>Due for review</span></a>
+          </div>
+          <div class="loop-cell loop-vocab loop-course">
+            <a class="loop-vocab-link" href="#you?tab=progress"><i class="fa-solid fa-route" aria-hidden="true"></i><strong>42%</strong><span>Learn · complete</span></a>
+          </div>
+        </section>
+
+        <details class="home-more ui-card glass">
+          <summary class="home-more-summary">
+            <span class="home-more-summary-icon" aria-hidden="true"><i class="fa-solid fa-compass"></i></span>
+            <span class="home-more-summary-copy"><strong>More</strong><small>Discover</small></span>
+            <i class="fa-solid fa-chevron-down home-more-chevron" aria-hidden="true"></i>
+          </summary>
+          <div class="home-more-content">
+            <section class="home-discover" aria-labelledby="home-discover-title">
+              <h2 id="home-discover-title" class="sr-only">Discover</h2>
+              <article class="home-card home-word ui-tilt">
+                <div class="card-head"><span class="card-eyebrow">Word</span><span class="card-flag">ES</span></div>
+                <h3>aprovechar</h3>
+                <p>Use an opportunity well.</p>
+                <div class="card-actions"><button class="word-listen" type="button">Listen</button><a class="word-practice" href="#talk">Use it</a></div>
+              </article>
+              <article class="home-card home-phrase ui-tilt">
+                <div class="card-head"><span class="card-eyebrow">Phrase</span><span class="card-flag">B1</span></div>
+                <h3>No hay mal que por bien no venga.</h3>
+                <p>Every cloud has a silver lining.</p>
+                <div class="card-actions"><a class="phrase-cta" href="#practice">Practice phrase</a></div>
+              </article>
+            </section>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <nav class="app-bottombar app-bottombar-2026" role="navigation" aria-label="Mobile primary" data-nav-layout="converged">
+    <a class="bb-tab active" href="#today" data-view="today"><i class="fa-solid fa-sun" aria-hidden="true"></i><span>Today</span></a>
+    <a class="bb-tab" href="#learn" data-view="learn"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Learn</span></a>
+    <a class="bb-fab" href="#talk?mode=voice" data-view="talk" aria-label="Talk to your tutor">
+      <span class="bb-fab-glow" aria-hidden="true"></span>
+      <i class="fa-solid fa-microphone" aria-hidden="true"></i>
+      <span class="bb-fab-label">Talk</span>
+    </a>
+    <a class="bb-tab" href="#practice" data-view="practice"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Practice</span></a>
+    <a class="bb-tab" href="#you?tab=progress" data-view="you"><i class="fa-solid fa-chart-line" aria-hidden="true"></i><span>Progress</span></a>
+  </nav>
+  <script type="module">
+    import { createGoalRing } from '/app/components/goalRing.js';
+
+    const goalHost = document.querySelector('[data-slot="loop-goal"]');
+    const goalMeta = goalHost?.querySelector('.loop-goal-meta');
+    const ring = createGoalRing({ value: 40, max: 60, size: 64, compact: true });
+    goalHost?.insertBefore(ring.el, goalMeta || null);
+  </script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+# Minimum CI — the non-browser verification gates this repo actually uses.
+#
+# Scope (mission WS7, 2026-11-16):
+#   * npm run build             — production dist build (FIRST: several
+#                                 non-browser tests and every audit read
+#                                 dist/asset-manifest.json + dist/index.html,
+#                                 which a fresh runner does not have)
+#   * npm test                  — the full non-browser group (scripts/run-test-group.mjs)
+#   * npm run test:security-data — privacy/security contract files
+#   * npm run audit:release     — toolchain, CSS, i18n, content, access-policy,
+#                                 performance (frozen budgets live here)
+#
+# Deliberately EXCLUDED: `npm run test:browser` (full responsive-browser run).
+# It is environmentally flaky — it fails on clean HEAD on the maintainer's
+# Windows machine (resource 404s from the dist dev server, fixture timeouts),
+# so gating PRs on it would block real work on noise. The filtered groups
+# (test:groups minus responsive-browser) cover the same files deterministically
+# and remain runnable locally.
+#
+# Known environmental caveats, kept visible rather than silenced:
+#   * audit:css:strict compares against local toolchain versions; on runners
+#     with a newer Lightning CSS it can flag formatting drift unrelated to the
+#     change. It stays a hard gate — if it flakes, fix the formatting, don't
+#     widen this.
+#   * No continue-on-error is set on any gate: a red X must mean code, not
+#     infrastructure. If a runner-level failure repeats, document it here.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies (npm ci, lockfile-resolved)
+        run: npm ci
+
+      - name: Production build (tests below read dist/)
+        run: npm run build
+
+      - name: Non-browser test suite
+        run: npm test
+
+      - name: Security and data contracts
+        run: npm run test:security-data
+
+      - name: Release audits (budgets, i18n, content, access policy)
+        run: npm run audit:release

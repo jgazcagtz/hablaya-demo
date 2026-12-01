@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Real Voice runtime fixture</title>
+  <script src="/app/language-resolver.js"></script>
+  <link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/icons.css"><link rel="stylesheet" href="/tailwind.min.css">
+  <link rel="stylesheet" href="/design-tokens.css"><link rel="stylesheet" href="/style.min.css"><link rel="stylesheet" href="/experience.css">
+  <script type="importmap">{"imports":{
+    "/app/api.js":"/tests/stubs/voice-runtime.js", "/app/auth.js":"/tests/stubs/voice-runtime.js",
+    "/app/router.js":"/tests/stubs/voice-runtime.js", "/app/lib/analytics.js":"/tests/stubs/voice-runtime.js"
+  }}</script>
+</head>
+<body class="app-shell">
+  <header class="app-topbar"><a class="app-brand" href="#talk">HABLAYA</a></header>
+  <main class="app-main" data-active-view="talk" data-talk-mode="voice"><section class="view active" data-view="talk">
+    <div class="talk-shell"><div class="talk-mode-toggle" role="tablist"><button id="fixture-voice" class="talk-mode-btn is-active" role="tab" aria-selected="true"></button><button id="fixture-text" class="talk-mode-btn" role="tab" aria-selected="false"></button></div><div class="talk-host" id="fixture-root"></div></div>
+  </section></main>
+  <script type="module">
+    import { initI18n, setLang, t } from '/i18n/index.js';
+    import { configureExperience } from '/app/lib/experience.js';
+    import { installMicrophoneFixture } from '/tests/stubs/voice-runtime.js';
+    const params = new URLSearchParams(location.search);
+    const language = params.get('lang') || 'en';
+    const target = params.get('target') || 'en';
+    document.documentElement.dataset.theme = params.get('theme') || 'light';
+    configureExperience({ enabled: params.get('experience') !== 'off', version: '3', rolloutPercent: 100 }, 'fixture-user');
+    localStorage.clear(); sessionStorage.clear();
+    window.__voiceFixture = { calls: [], events: [], navigations: [], audioAborts: 0, micRequests: 0, trackStops: 0, recordingStarts: 0, recordingStops: 0,
+      deferProfile: params.has('deferProfile'), alignmentTesting: params.get('alignment'), audioElements: [], playbackStarts: 0, audioStreamCancels: 0,
+      profile: { nativeLanguage: target === 'es' ? 'en' : 'es', targetLanguage: target, cefrLevel: 'A1', languageAccess: { allLanguages: true },
+        activeTrack: { targetLanguage: target, nativeLanguage: target === 'es' ? 'en' : 'es', cefrLevel: 'A1', voicePreferences: { speechSpeed: null, thinkingTimeMs: null, inputMode: 'push-to-talk' } } } };
+    window.__habla = { config: { courseV3: { targetLanguages: [] }, supportPrompts: { enabled: false } } };
+    try {
+      installMicrophoneFixture(); await initI18n(); await setLang(language); window.__habla.t = t;
+      document.querySelector('#fixture-voice').textContent = t('talk.modeVoice');
+      document.querySelector('#fixture-text').textContent = t('talk.modeText');
+      const voice = await import('/app/views/voice2.js');
+      const { conversationStore } = await import('/app/state/conversation.js');
+      const { createCaptionStream } = await import('/app/components/captionStream.js');
+      const { reconcileCaptionTokens } = await import('/app/lib/captionTokens.js');
+      const root = document.querySelector('#fixture-root');
+      await voice.mount(root, { lang: target });
+      Object.assign(__voiceFixture, { mount: (params = {}) => voice.mount(root, params),
+        unmount: () => { voice.unmount(); root.replaceChildren(); }, getConversation: conversationStore.get,
+        addAssistant: (content) => conversationStore.appendMessage({ role: 'assistant', content }), createCaptionStream, reconcileCaptionTokens });
+      document.documentElement.dataset.fixtureReady = 'true';
+    } catch (error) { document.documentElement.dataset.fixtureError = error.message; document.querySelector('#fixture-root').textContent = error.stack; }
+  </script>
+</body></html>

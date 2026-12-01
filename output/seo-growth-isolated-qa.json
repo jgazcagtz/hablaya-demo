@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "startedAtUtc": "2026-09-05T21:50:43.445Z",
+  "project": "demo-hablaya-seo",
+  "origin": "http://127.0.0.1:4310",
+  "evidence": "isolated_emulator_real_handlers",
+  "cases": [
+    {
+      "language": "en",
+      "mode": "text",
+      "level": "B1",
+      "checks": [
+        "email_auth_emulator_registration",
+        "server_profile_language_and_level",
+        "concurrent_run_idempotence",
+        "account_placement_overrides_link",
+        "client_qualification_rejected",
+        "real_provider_response",
+        "durable_qualified_receipt",
+        "immutable_first_milestone",
+        "replayed_turn_no_duplicate_or_clock_change",
+        "firestore_client_ledger_write_denied"
+      ],
+      "provider": "cerebras",
+      "model": "gpt-oss-120b",
+      "status": "passed"
+    },
+    {
+      "language": "fr",
+      "mode": "text",
+      "level": "A1",
+      "checks": [
+        "email_auth_emulator_registration",
+        "server_profile_language_and_level",
+        "concurrent_run_idempotence",
+        "account_placement_overrides_link",
+        "client_qualification_rejected",
+        "real_provider_response",
+        "durable_qualified_receipt",
+        "immutable_first_milestone",
+        "replayed_turn_no_duplicate_or_clock_change",
+        "firestore_client_ledger_write_denied"
+      ],
+      "provider": "cerebras",
+      "model": "gpt-oss-120b",
+      "status": "passed"
+    },
+    {
+      "language": "ko",
+      "mode": "text",
+      "level": "A1",
+      "checks": [
+        "email_auth_emulator_registration"
+      ],
+      "status": "failed",
+      "error": "Profile status 401: invalid_token undefined\n\n401 !== 200\n"
+    }
+  ],
+  "finishedAtUtc": "2026-09-05T21:54:54.263Z"
+}

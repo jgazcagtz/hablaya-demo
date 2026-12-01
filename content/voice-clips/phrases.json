@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "notes": "Source copy for pre-rendered voice-mode cinematic clips. Rendered offline by scripts/generate-voice-clips.mjs (ElevenLabs, premium multilingual model — one paid call per clip at build time, zero runtime AI cost). Greetings are spoken in the session's TARGET language, A1-friendly register, persona-flavored, and always end with one simple question so the learner has an immediate reply cue. Keep each line under ~160 characters so finished clips stay in the 4-7 s range.",
+  "moments": {
+    "greeting": {
+      "description": "Session opener spoken by the tutor immediately after the learner connects. Played from the pre-rendered clip instead of live LLM+TTS so the tutor greets instantly with the premium voice. When no clip exists for a persona+language pair the session stays learner-first, exactly as before this feature.",
+      "voice": { "modelId": "eleven_multilingual_v2", "stability": 0.5, "similarity": 0.78 },
+      "personas": {
+        "sophia": {
+          "es": "¡Hola! Soy Sophia. Me alegra mucho verte. ¿Qué te apetece conversar hoy?",
+          "en": "Hi, I'm Sophia. It's lovely to see you. What shall we talk about today?",
+          "pt": "Olá! Eu sou a Sophia. Que bom te ver. O que você quer conversar hoje?",
+          "fr": "Salut ! Je suis Sophia. Contente de te voir. De quoi veux-tu parler aujourd'hui ?",
+          "it": "Ciao! Sono Sophia. Che piacere sentirti. Di cosa ti va di parlare oggi?",
+          "de": "Hallo, ich bin Sophia. Schön, dich zu sehen. Worüber sprechen wir heute?",
+          "ja": "こんにちは、ソフィアです。会えて嬉しいです。今日は何についてお話ししましょうか？",
+          "zh": "你好，我是索菲亚。很高兴见到你。今天想聊点什么呢？",
+          "ko": "안녕하세요, 저는 소피아예요. 만나서 반가워요. 오늘은 무엇에 대해 이야기할까요?",
+          "ar": "مرحبًا! أنا صوفيا. سعيدة بلقائك. عمّذا تحب أن نتحدث اليوم؟",
+          "hi": "नमस्ते! मैं सोफ़िया हूँ। आपसे मिलकर खुशी हुई। आज किस बारे में बात करें?",
+          "nl": "Hoi, ik ben Sophia. Leuk je te zien. Waarover praten we vandaag?",
+          "pl": "Cześć! Jestem Sophia. Miło cię widzieć. O czym porozmawiamy dzisiaj?",
+          "tr": "Merhaba! Ben Sophia. Seni görmek güzel. Bugün ne hakkında konuşmak istersin?",
+          "id": "Hai, aku Sophia. Senang bertemu denganmu. Mau bicara tentang apa hari ini?",
+          "ru": "Привет! Я София. Рада тебя видеть. О чём поговорим сегодня?"
+        },
+        "marco": {
+          "es": "Hola, soy Marco. Listo para practicar. Cuéntame, ¿cómo va tu día?",
+          "en": "Hello, Marco here. Ready when you are. Tell me — how is your day going?",
+          "pt": "Olá, aqui é o Marco. Pronto para praticar. Me conta, como vai o seu dia?",
+          "fr": "Salut, Marco à l'appareil. Prêt quand tu veux. Alors, comment va ta journée ?",
+          "it": "Ciao, sono Marco. Pronto quando vuoi. Dimmi, come va la tua giornata?",
+          "de": "Hallo, Marco hier. Ich bin bereit. Sag mir — wie läuft dein Tag?",
+          "ja": "こんにちは、マルコです。準備はいいですか？今日の調子はどうですか？",
+          "zh": "你好，我是马尔科。随时可以开始。说说看，你今天过得怎么样？",
+          "ko": "안녕하세요, 마르코입니다. 준비됐나요? 오늘 하루는 어땠나요?",
+          "ar": "مرحبًا، أنا ماركو. جاهز متى شئت. أخبرني، كيف يمر يومك؟",
+          "hi": "नमस्ते, मैं मार्को हूँ। मैं तैयार हूँ। बताइए, आपका दिन कैसा जा रहा है?",
+          "nl": "Hoi, Marco hier. Ik ben klaar. Vertel — hoe gaat je dag?",
+          "pl": "Cześć, tu Marco. Gotowy, kiedy ty. No i jak minął twój dzień?",
+          "tr": "Merhaba, ben Marco. Hazırım. Anlat bakalım, günün nasıl geçiyor?",
+          "id": "Hai, Marco di sini. Aku siap. Ceritakan, bagaimana harimu?",
+          "ru": "Привет, это Марко. Я готов. Расскажи, как проходит твой день?"
+        },
+        "yuki": {
+          "es": "Hola, soy Yuki. Vamos con calma, paso a paso. ¿Qué te gustaría practicar hoy?",
+          "en": "Hello, this is Yuki. Let's take it one step at a time. What would you like to practice today?",
+          "pt": "Olá, sou a Yuki. Vamos com calma, passo a passo. O que você gostaria de praticar hoje?",
+          "fr": "Bonjour, c'est Yuki. Allons-y étape par étape. Que veux-tu pratiquer aujourd'hui ?",
+          "it": "Ciao, sono Yuki. Procediamo con calma, un passo alla volta. Cosa ti va di fare oggi?",
+          "de": "Hallo, hier ist Yuki. Gehen wir es Schritt für Schritt an. Was möchtest du heute üben?",
+          "ja": "こんにちは、ユキです。一歩ずつ、ゆっくり進めましょう。今日は何を練習したいですか？",
+          "zh": "你好，我是由纪。我们一步一步慢慢来。今天想练习什么呢？",
+          "ko": "안녕하세요, 유키예요. 한 걸음씩 천천히 해 봐요. 오늘은 무엇을 연습하고 싶어요?",
+          "ar": "مرحبًا، أنا يوكي. لنمضِ خطوة بخطوة. ماذا تحب أن تتدرب عليه اليوم؟",
+          "hi": "नमस्ते, मैं यूकी हूँ। चलिए एक-एक कदम चलें। आज आप क्या अभ्यास करना चाहेंगे?",
+          "nl": "Hallo, hier is Yuki. Laten we het stap voor stap doen. Wat wil je vandaag oefenen?",
+          "pl": "Cześć, tu Yuki. Idźmy krok po kroku. Co chciałbyś dziś przećwiczyć?",
+          "tr": "Merhaba, ben Yuki. Adım adım ilerleyelim. Bugün ne çalışmak istersin?",
+          "id": "Hai, aku Yuki. Ayo pelan-pelan, selangkah demi selangkah. Mau berlatih apa hari ini?",
+          "ru": "Здравствуйте, это Юки. Идём шаг за шагом. Что бы вы хотели потренировать сегодня?"
+        },
+        "lucas": {
+          "es": "¡Hola! Soy Lucas. ¡Qué gusto escucharte! ¿Qué está pasando en tu mundo hoy?",
+          "en": "Hey, I'm Lucas! Great to hear you. What's happening in your world today?",
+          "pt": "E aí! Sou o Lucas. Que bom te ouvir! O que está rolando no seu mundo hoje?",
+          "fr": "Salut ! Moi c'est Lucas. Content de t'entendre ! Qu'est-ce qui se passe dans ton monde aujourd'hui ?",
+          "it": "Ehi! Sono Lucas. Che bello sentirti! Cosa succede nel tuo mondo oggi?",
+          "de": "Hey, ich bin Lucas! Schön, dich zu hören! Was geht in deiner Welt heute so?",
+          "ja": "やあ！ルーカスだよ。声が聞けて嬉しいな！今日はどんな一日だった？",
+          "zh": "嘿！我是卢卡斯。真高兴听到你的声音！你的世界今天有什么新鲜事？",
+          "ko": "안녕! 나는 루카스야. 목소리 들어서 좋아! 오늘 네 하루는 어땠어?",
+          "ar": "مرحبًا! أنا لوكاس. يسعدني سماع صوتك! ما الجديد في عالمك اليوم؟",
+          "hi": "अरे! मैं लुकास हूँ। तुम्हारी आवाज़ सुनकर अच्छा लगा! आज तुम्हारी दुनिया में क्या चल रहा है?",
+          "nl": "Hé, ik ben Lucas! Leuk om je te horen. Wat gebeurt er vandaag in jouw wereld?",
+          "pl": "Hej, tu Lucas! Świetnie cię słyszeć. Co słychać w twoim świecie?",
+          "tr": "Selam! Ben Lucas. Sesini duymak harika! Bugün senin dünyanda neler oluyor?",
+          "id": "Hai! Aku Lucas. Senang dengar suaramu! Ada apa di duniamu hari ini?",
+          "ru": "Привет! Я Лукас. Здорово тебя слышать! Что нового в твоём мире сегодня?"
+        },
+        "nina": {
+          "es": "¡Hola, hola! Soy Nina. ¿Lista una charla con chispa? Dime, ¿té o café hoy?",
+          "en": "Hi hi, Nina here. Ready for a little sparkle? Tell me — tea or coffee today?",
+          "pt": "Olá, olá! Sou a Nina. Pronta para uma conversa com graça? Diga, chá ou café hoje?",
+          "fr": "Coucou, c'est Nina. Prêt pour un peu d'esprit ? Dis-moi, thé ou café aujourd'hui ?",
+          "it": "Ciao ciao, sono Nina. Pronta per una chiacchierata brillante? Dimmi, tè o caffè oggi?",
+          "de": "Hi hi, hier ist Nina. Bereit für ein bisschen Spritzigkeit? Sag mal — Tee oder Kaffee heute?",
+          "ja": "やっほー、ニナです。きらっとしたおしゃべり、準備はいい？ねえ、今日は紅茶？それともコーヒー？",
+          "zh": "嗨嗨，我是妮娜。来点妙趣聊天怎么样？说说看，今天喝茶还是咖啡？",
+          "ko": "안녕안녕, 나는 니나야. 재미난 대화 준비됐어? 말해 봐, 오늘은 홍차? 커피?",
+          "ar": "مرحبًا مرحبًا! أنا نينا. مستعد لحديث مرح؟ قل لي، شاي أم قهوة اليوم؟",
+          "hi": "अरे वाह! मैं नीना हूँ। एक रोचक बातचीत के लिए तैयार? बताइए, आज चाय या कॉफ़ी?",
+          "nl": "Hoi hoi, Nina hier. Klaar voor een sprankje? Zeg eens — thee of koffie vandaag?",
+          "pl": "Hej hej, tu Nina. Gotowa na odrobinę iskry? No powiedz — herbata czy kawa dzisiaj?",
+          "tr": "Merhaba merhaba, ben Nina. Biraz keyifli sohbete hazır mısın? Söyle bakalım, bugün çay mı kahve mi?",
+          "id": "Hai hai, aku Nina. Siap untuk obrolan yang seru? Bilang dong, hari ini teh atau kopi?",
+          "ru": "Привет-привет, это Нина. Готова к искристой беседе? Скажи-ка, чай или кофе сегодня?"
+        }
+      }
+    }
+  }
+}

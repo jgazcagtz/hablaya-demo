@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Real Chat runtime fixture</title>
+  <script src="/app/language-resolver.js"></script>
+  <link rel="stylesheet" href="/fonts.css">
+  <link rel="stylesheet" href="/icons.css">
+  <link rel="stylesheet" href="/tailwind.min.css">
+  <link rel="stylesheet" href="/design-tokens.css">
+  <link rel="stylesheet" href="/style.min.css">
+  <link rel="stylesheet" href="/experience.css">
+  <script type="importmap">{"imports":{
+    "/app/api.js":"/tests/stubs/chat-runtime.js",
+    "/app/auth.js":"/tests/stubs/chat-runtime.js",
+    "/app/router.js":"/tests/stubs/chat-runtime.js",
+    "/app/lib/analytics.js":"/tests/stubs/chat-runtime.js"
+  }}</script>
+</head>
+<body class="app-shell">
+  <header class="app-topbar"><a class="app-brand" href="#talk">HABLAYA</a></header>
+  <main class="app-main" data-active-view="talk" data-talk-mode="text">
+    <section class="view active" data-view="talk">
+      <div class="talk-shell"><div class="talk-mode-toggle" role="tablist"><button class="talk-mode-btn" role="tab" aria-selected="false" id="fixture-voice">Voice</button><button class="talk-mode-btn is-active" role="tab" aria-selected="true" id="fixture-text">Chat</button></div><div class="talk-host" id="fixture-root"></div></div>
+    </section>
+  </main>
+  <script type="module">
+    import { initI18n, setLang, t } from '/i18n/index.js';
+    import { configureExperience } from '/app/lib/experience.js';
+    const params = new URLSearchParams(location.search);
+    const language = params.get('lang') || 'en';
+    document.documentElement.dataset.theme = params.get('theme') || 'light';
+    configureExperience({ enabled: params.get('experience') !== 'off', version: '3', rolloutPercent: 100 }, 'fixture-user');
+    window.__chatFixture = { calls: [], navigations: [], historyPending: {}, listPending: {}, longHistory: params.get('long') === '1',
+      profile: { nativeLanguage: params.get('native') || (language === 'en' ? 'es' : language), targetLanguage: params.get('target') || 'en', cefrLevel: params.get('level') || 'A2', supporter: { active: true }, allLanguages: true } };
+    window.__habla = { config: { courseV3: { targetLanguages: [] }, supportPrompts: { enabled: false } } };
+    try {
+      if (params.get('css') === 'dist') {
+        const assets = await fetch('/dist/asset-manifest.json').then((response) => response.json());
+        const paths = [assets.fontsCss, assets.iconsCss, assets.tailwindCss, assets.sharedCss, assets.appCss, assets.routeCss?.talk, assets.modeCss?.talk?.text].filter(Boolean);
+        if (paths.length !== 7) throw new Error('Missing generated Chat CSS');
+        document.querySelectorAll('link[rel="stylesheet"]').forEach((link) => link.remove());
+        await Promise.all(paths.map((path) => new Promise((resolve, reject) => {
+          const link = document.createElement('link'); link.rel = 'stylesheet'; link.href = `/dist${path}`;
+          link.onload = resolve; link.onerror = reject; document.head.append(link);
+        })));
+        await document.fonts.ready;
+      }
+      await initI18n(); await setLang(language); window.__habla.t = t;
+      const chat = await import('/app/views/chat.js');
+      const { conversationStore } = await import('/app/state/conversation.js');
+      const root = document.querySelector('#fixture-root');
+      const initial = params.get('lesson') === 'recall' ? { lessonId: 'a0-greetings-core', level: 'A0' } : params.get('empty') === '1' ? {} : { cid: 'A' };
+      await chat.mount(root, initial);
+      Object.assign(window.__chatFixture, { mount: (params = {}) => chat.mount(root, params),
+        unmount: () => { chat.unmount(); root.replaceChildren(); }, getConversation: conversationStore.get,
+        setConversation: conversationStore.set, resetConversation: conversationStore.reset });
+      document.querySelector('#fixture-voice').textContent = t('talk.modeVoice');
+      document.querySelector('#fixture-text').textContent = t('talk.modeText');
+      document.documentElement.dataset.fixtureReady = 'true';
+    } catch (error) { document.documentElement.dataset.fixtureError = error.message; document.querySelector('#fixture-root').textContent = error.stack; }
+  </script>
+</body>
+</html>

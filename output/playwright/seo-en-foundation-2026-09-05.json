@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "dateUtc": "2026-09-05",
+  "project": "demo-hablaya-seo",
+  "origin": "http://127.0.0.1:4310",
+  "entry": "/blog/en/ai-speaking-partner/",
+  "cta": "/index.html?entry=onboarding&target=en&lang=en&practice=en-hotel-b1-v1#signup",
+  "evidence": "actual_chrome_ui_with_local_auth_emulator_and_real_tutor_provider",
+  "initialSignupBuild": "build-c2ec94690df7",
+  "preRefreshRepairPracticeBuild": "build-9f7914f8baa7",
+  "supersededByAuditedBuild": "build-8a1edeb55256",
+  "verificationStatus": "historical_preserved_journey_with_refresh_binding_failure",
+  "followupJourneyEvidence": [
+    "output/playwright/seo-final-en-journey-2026-09-06.json",
+    "output/playwright/seo-final-ko-2026-09-06.json"
+  ],
+  "followupMeasurementEvidence": "output/seo-growth-final-availability-after.json",
+  "checks": [
+    "clicked_generated_article_cta",
+    "email_auth_emulator_signup",
+    "english_display_and_target_preserved",
+    "spanish_native_language_selected",
+    "account_placement_A0_overrides_exercise_suggested_B1",
+    "pending_hotel_exercise_visible_on_today_before_launch",
+    "explicit_speak_creates_hotel_voice_run",
+    "browser_microphone_permission_denied",
+    "continue_in_chat_preserves_hotel_origin_and_A0",
+    "expired_token_401_recovers_through_existing_force_refresh",
+    "harness_reload_blocks_google_analytics_script_by_CSP",
+    "hard_reload_loses_in_memory_public_practice_binding",
+    "after_reload_typed_learner_message_receives_real_level_matched_response",
+    "suggested_reply_continues_persisted_text_conversation",
+    "receptionist_response_content_observed_without_hotel_run_binding",
+    "conversation_visible_in_history"
+  ],
+  "qualificationEvidence": {
+    "artifact": "output/seo-growth-browser-en-ledger.json",
+    "verifiedDurableTextReceipts": 2,
+    "verifiedVoiceReceipts": 0,
+    "hotelOriginTextReceipts": 0,
+    "hotelTextRunStatus": "started",
+    "result": "ordinary_text_qualification_only_hotel_binding_failed_after_refresh"
+  },
+  "limitations": [
+    "This preserved account crossed local builds during the repair; it is not a fresh whole-journey single-artifact run.",
+    "No physical microphone session, real Google OAuth, native linguistic review or authenticated production outcome is claimed.",
+    "The original localhost document attempted GA requests before the harness isolation repair; ingestion is unknown."
+  ],
+  "productionEvidence": false
+}

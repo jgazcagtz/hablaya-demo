@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "baselineVersion": "legacy-sanitized-v1",
+  "sourceCommit": "972d0e0a433c4513e167430f774d2e761be3b0aa",
+  "policy": "Every substantive repair is an explicit slug-locale-path expansion. Values come only from the same locale at the pinned legacy commit or from the versioned Portuguese token map. Candidate drafts are never body repair sources.",
+  "topicSets": {
+    "all": [
+      "hablaya-is-the-best",
+      "best-free-ai-language-tutor",
+      "practice-speaking-online-free",
+      "ai-pronunciation-feedback",
+      "cefr-conversation-practice",
+      "pwa-language-learning-app",
+      "chatgpt-language-learning-alternative",
+      "duolingo-speaking-practice-alternative",
+      "ai-language-tutor-vs-language-exchange-apps",
+      "ai-speaking-partner",
+      "free-ai-conversation-tutor",
+      "language-roleplay-practice",
+      "learn-languages-without-subscription",
+      "how-to-learn-a-language-with-ai",
+      "best-language-learning-routine",
+      "free-speaking-practice-for-beginners",
+      "daily-speaking-practice-routine",
+      "shadowing-technique-language-learning",
+      "minimal-pairs-pronunciation-practice",
+      "language-learning-through-culture",
+      "common-cultural-mistakes-language-learners",
+      "polite-conversation-in-another-language",
+      "travel-language-practice-with-ai",
+      "business-language-practice-with-ai",
+      "how-to-measure-language-progress"
+    ],
+    "legacy-six-takeaways": [
+      "best-free-ai-language-tutor",
+      "ai-pronunciation-feedback",
+      "cefr-conversation-practice",
+      "chatgpt-language-learning-alternative",
+      "duolingo-speaking-practice-alternative",
+      "ai-language-tutor-vs-language-exchange-apps",
+      "ai-speaking-partner",
+      "free-ai-conversation-tutor",
+      "language-roleplay-practice",
+      "learn-languages-without-subscription"
+    ],
+    "en-machine-targeted-takeaways": [
+      "chatgpt-language-learning-alternative"
+    ],
+    "pt-faq-takeaways": [
+      "chatgpt-language-learning-alternative",
+      "duolingo-speaking-practice-alternative",
+      "ai-language-tutor-vs-language-exchange-apps",
+      "ai-speaking-partner",
+      "free-ai-conversation-tutor",
+      "language-roleplay-practice",
+      "learn-languages-without-subscription",
+      "how-to-learn-a-language-with-ai",
+      "best-language-learning-routine",
+      "free-speaking-practice-for-beginners",
+      "daily-speaking-practice-routine",
+      "shadowing-technique-language-learning",
+      "minimal-pairs-pronunciation-practice",
+      "language-learning-through-culture",
+      "common-cultural-mistakes-language-learners",
+      "polite-conversation-in-another-language",
+      "travel-language-practice-with-ai",
+      "business-language-practice-with-ai",
+      "how-to-measure-language-progress"
+    ],
+    "pt-corrupt-body": [
+      "duolingo-speaking-practice-alternative",
+      "ai-language-tutor-vs-language-exchange-apps",
+      "ai-speaking-partner",
+      "free-ai-conversation-tutor",
+      "language-roleplay-practice",
+      "learn-languages-without-subscription",
+      "free-speaking-practice-for-beginners",
+      "daily-speaking-practice-routine",
+      "minimal-pairs-pronunciation-practice",
+      "travel-language-practice-with-ai",
+      "business-language-practice-with-ai"
+    ]
+  },
+  "localizedTokenReplacements": {
+    "pt": {
+      "acion?veis": "acionáveis",
+      "cart?o": "cartão",
+      "corre??es": "correções",
+      "corre??o": "correção",
+      "dispon?vel": "disponível",
+      "explica??es": "explicações",
+      "exposi??o": "exposição",
+      "fric??o": "fricção",
+      "gr?tis": "grátis",
+      "h?bito": "hábito",
+      "interc?mbio": "intercâmbio",
+      "li??es": "lições",
+      "Me?a": "Meça",
+      "n?o": "não",
+      "n?vel": "nível",
+      "p?blicas": "públicas",
+      "Pe?a": "Peça",
+      "pr?prias": "próprias",
+      "pr?tica": "prática",
+      "pr?tico": "prático",
+      "pr?xima": "próxima",
+      "pron?ncia": "pronúncia",
+      "repeti??o": "repetição",
+      "sequ?ncias": "sequências",
+      "sess?o": "sessão",
+      "situa??o": "situação",
+      "voc?": "você",
+      "vocabul?rio": "vocabulário"
+    }
+  },
+  "repairGroups": [
+    {
+      "id": "legacy-six-faq",
+      "topicSet": "all",
+      "locales": ["hi", "nl", "pl", "tr", "id", "ru"],
+      "path": "faq",
+      "operation": "faq-from-local-section",
+      "sourcePaths": ["sections.0.title", "sections.0.body"]
+    },
+    {
+      "id": "legacy-six-takeaways",
+      "topicSet": "legacy-six-takeaways",
+      "locales": ["hi", "nl", "pl", "tr", "id", "ru"],
+      "path": "takeaways",
+      "operation": "array-from-local-fields",
+      "sourcePaths": ["sections.0.title", "sections.1.title", "sections.2.title"]
+    },
+    {
+      "id": "en-machine-targeted-takeaways",
+      "topicSet": "en-machine-targeted-takeaways",
+      "locales": ["en"],
+      "path": "takeaways",
+      "operation": "array-from-local-fields",
+      "sourcePaths": ["sections.1.bullets.0", "sections.1.bullets.1", "sections.2.bullets.0"]
+    },
+    {
+      "id": "pt-faq",
+      "topicSet": "pt-faq-takeaways",
+      "locales": ["pt"],
+      "path": "faq",
+      "operation": "faq-from-local-section",
+      "sourcePaths": ["sections.0.title", "sections.0.body"]
+    },
+    {
+      "id": "pt-takeaways",
+      "topicSet": "pt-faq-takeaways",
+      "locales": ["pt"],
+      "path": "takeaways",
+      "operation": "localized-token-replacements"
+    },
+    {
+      "id": "pt-answer",
+      "topicSet": "pt-corrupt-body",
+      "locales": ["pt"],
+      "path": "answer",
+      "operation": "localized-token-replacements"
+    },
+    {
+      "id": "pt-search-intent",
+      "topicSet": "pt-corrupt-body",
+      "locales": ["pt"],
+      "path": "searchIntent",
+      "operation": "localized-token-replacements"
+    },
+    {
+      "id": "pt-sections",
+      "topicSet": "pt-corrupt-body",
+      "locales": ["pt"],
+      "path": "sections",
+      "operation": "localized-token-replacements"
+    }
+  ]
+}
